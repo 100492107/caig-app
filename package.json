@@ -31,7 +31,8 @@
     "qwen:reference:worker": "node --env-file=.env.qwen.local scripts/qwen-reference-worker.mjs",
     "qwen:commerce:worker": "node --env-file=.env.qwen.local scripts/qwen-commerce-worker.mjs",
     "qwen:production:qa": "node --env-file=.env.qwen.local scripts/qwen-production-qa-worker.mjs",
-    "telegram:bot": "node --env-file=.env.qwen.local scripts/telegram-ai-bot.mjs"
+    "telegram:bot": "node --env-file=.env.qwen.local scripts/telegram-ai-bot.mjs",
+    "video": "node cl/video/scripts/render.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^6.0.1",

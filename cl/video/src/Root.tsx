@@ -1,0 +1,41 @@
+import React from 'react';
+import { Composition, type CalculateMetadataFunction } from 'remotion';
+import { Video } from './Video';
+import { FPS, totalFrames, type VideoProps } from './types';
+
+const calc: CalculateMetadataFunction<VideoProps> = ({ props }) => ({ durationInFrames: totalFrames(props) });
+
+const sample = (format: VideoProps['format']): VideoProps => ({
+  id: `sample-${format}`,
+  format,
+  date: '2026-12-08',
+  is_ad: format !== 'C',
+  keyword: 'FIX',
+  products: [
+    { name: 'Test product', price_gbp: 12.99, date_checked: '2026-12-08', retailer: 'Amazon UK', link: '', pick: 'cara' },
+    { name: 'Test product 2', price_gbp: 14.99, date_checked: '2026-12-08', retailer: 'Amazon UK', link: '', pick: 'lila' },
+  ],
+  beats: [
+    { kind: 'hook', seconds: 2.5, speaker: 'cara', line: 'Sample hook line' },
+    { kind: 'vote', seconds: 2.5 },
+  ],
+});
+
+// One composition per format. Each video is a JSON file in cl/videos/<id>.json.
+export const RemotionRoot: React.FC = () => (
+  <>
+    {(['A', 'B', 'C'] as const).map((f) => (
+      <Composition
+        key={f}
+        id={`Format${f}`}
+        component={Video as React.FC<any>}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={150}
+        defaultProps={sample(f)}
+        calculateMetadata={calc as any}
+      />
+    ))}
+  </>
+);

@@ -1,0 +1,10 @@
+{
+  "id": "test-c", "format": "C", "date": "2026-12-08", "is_ad": false, "products": [],
+  "beats": [
+    { "kind": "text", "seconds": 3.5, "from": "Dev", "text": "Boiler man coming Thursday-ish x" },
+    { "kind": "say", "seconds": 3.5, "speaker": "lila", "line": "Thursday-ish." },
+    { "kind": "say", "seconds": 4, "speaker": "cara", "line": "He said that in October." },
+    { "kind": "text", "seconds": 3.5, "from": "Dev", "text": "Or Friday x" },
+    { "kind": "say", "seconds": 3, "speaker": "both", "line": "Not today, Dev." }
+  ]
+}

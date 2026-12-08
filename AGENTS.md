@@ -1,3 +1,5 @@
+> **8 Dec 2026: CLAUDE.md is the only plan.** Everything below and every file in docs/ is older context (Track A, Track B automation, Fanvue, YouTube automation, local AI) and is parked. Follow CLAUDE.md.
+
 # Cornerstone AI Enterprise Operating Rules
 
 **Canonical strategy document:** `docs/CORNERSTONE_MASTER_CONTEXT.md`  

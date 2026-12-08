@@ -1,0 +1,14 @@
+{
+  "id": "test-b", "format": "B", "date": "2026-12-08", "is_ad": true,
+  "products": [
+    {"name":"TEST placeholder A","price_gbp":0,"date_checked":"2026-12-08","retailer":"none","link":"","pick":"cara"},
+    {"name":"TEST placeholder B","price_gbp":0,"date_checked":"2026-12-08","retailer":"none","link":"","pick":"lila"}
+  ],
+  "beats": [
+    { "kind": "hook", "seconds": 3, "speaker": "both", "line": "Twenty quid. One cold flat. Two picks." },
+    { "kind": "say", "seconds": 4, "speaker": "cara", "line": "Does it work? Then it's beautiful." },
+    { "kind": "say", "seconds": 4, "speaker": "lila", "line": "It's not a blanket. It's an atmosphere." },
+    { "kind": "versus", "seconds": 4.5, "speaker": "none" },
+    { "kind": "vote", "seconds": 3.5, "line": "Who wins? Comment Cara or Lila." }
+  ]
+}

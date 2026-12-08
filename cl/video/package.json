@@ -1,0 +1,21 @@
+{
+  "name": "cl-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "video": "node scripts/render.mjs",
+    "studio": "remotion studio src/index.ts --public-dir=.."
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}

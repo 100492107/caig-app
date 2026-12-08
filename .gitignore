@@ -44,3 +44,6 @@ portable-ai-exports/
 .venv-qwen-vision/
 .venv-caption/
 .venv-source/
+
+# Rendered videos (large)
+cl/out/*.mp4
