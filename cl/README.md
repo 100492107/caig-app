@@ -42,6 +42,30 @@ To preview and tweak in a browser instead:
 cd cl/video && npm run studio
 ```
 
+## Exporting for posting
+
+`cl/queue.csv` is the running order. Each row is one post: the order, the date, the time, the post (a file in `cl/slides/`), the platforms (`tiktok|instagram|shorts|pinterest`), the status and a note. Only rows marked `ready` are exported.
+
+From the `caig-app` folder:
+
+```bash
+npm run export
+```
+
+For each post, in order, this writes `cl/export/<order>_<date>_<time>_<post>/` containing:
+
+- `tiktok/`: the slides at 1080×1920
+- `instagram/`: the same slides at 3:4 (1080×1440). Each slide sits on a blurred copy of itself, so no words get cropped.
+- `shorts.mp4`: every slide, timed to be read. It also works as a Reel or a TikTok video.
+- `pinterest.jpg`: slide 1 at 2:3 (1000×1500), only if Pinterest is in the row
+- `captions.txt`: the caption, hashtags, AI and Ad lines, and a checklist for each platform
+
+It also builds **`cl/export/index.html`**, the posting sheet. Every post is on one page in posting order, with thumbnails, a Copy button for each caption, and a tick box for each platform. Open it, post each one, tick it off, then set that row to `posted` in `queue.csv`.
+
+To export some posts only: `npm run export -- the-deposit-p1 the-deposit-p2`. If a post's slides have changed since they were last rendered, the export re-renders them first.
+
+The wording for each platform lives in the `post` block of each slide file. If a post has no `post` block, its `caption` is used everywhere.
+
 ## Before anything goes out
 
 - The product in the video is the exact one the link goes to, at today's price.

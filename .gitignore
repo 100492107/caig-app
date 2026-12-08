@@ -47,3 +47,5 @@ portable-ai-exports/
 
 # Rendered videos (large)
 cl/out/*.mp4
+cl/export/
+cl/out/*/

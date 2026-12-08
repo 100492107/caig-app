@@ -4,7 +4,9 @@
   "type": "module",
   "scripts": {
     "video": "node scripts/render.mjs",
-    "studio": "remotion studio src/index.ts --public-dir=.."
+    "slides": "node scripts/slides.mjs",
+    "studio": "remotion studio src/index.ts --public-dir=..",
+    "export": "node scripts/export.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.549",

@@ -1,5 +1,6 @@
 import React from 'react';
-import { Composition, type CalculateMetadataFunction } from 'remotion';
+import { Composition, Still, type CalculateMetadataFunction } from 'remotion';
+import { SlideStill } from './Slide';
 import { Video } from './Video';
 import { FPS, totalFrames, type VideoProps } from './types';
 
@@ -37,5 +38,12 @@ export const RemotionRoot: React.FC = () => (
         calculateMetadata={calc as any}
       />
     ))}
+    <Still
+      id="Slide"
+      component={SlideStill as React.FC<any>}
+      width={1080}
+      height={1920}
+      defaultProps={{ id: 'sample', is_ad: false, index: 0, slides: [{ image: 'assets/duo/test-sofa.jpg', texts: [{ text: 'Sample *slide*' }] }] }}
+    />
   </>
 );

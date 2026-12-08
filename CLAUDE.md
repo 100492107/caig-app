@@ -37,6 +37,8 @@ It is reached in stages. Each number is a target, not a forecast.
 - **World:** they share Flat 4B, a tired rented flat in Manchester, on a tight budget. Dev the landlord only ever texts, signed "x". Biscuit is the next-door neighbour's cat.
 - **The friendship:** they disagree about things, never about each other.
 
+**The show (added 8 Dec):** everything is made as **FLAT 4B PICTURES**: tiny renting problems played as Hollywood genres (a heist for the deposit, a horror for the draught, a nature documentary for Biscuit). The idea, the larger-than-life cast and the writing bar are in `cl/show.md`. It's the top of the creative stack.
+
 ## The three formats (standalone, 15–30 seconds)
 
 | Format | Job | Shape | Product? |
@@ -44,8 +46,9 @@ It is reached in stages. Each number is a target, not a forecast.
 | **A. "The £20 fix"** | Sales | Hook (the problem, in one line) → Cara or Lila's fix (real product photo and price) → before and after → "Comment FIX for the link" | Yes: tagged on TikTok Shop when eligible; Amazon link via Instagram DM |
 | **B. Cara vs Lila** | Follows and comments | Same budget, two picks (useful vs beautiful) → "Who wins?" Judged on taste, with no "better than" claims | On TikTok: untagged, then each product gets its own Format A video. On Instagram and Pinterest: both links. |
 | **C. Flat 4B moment** | Attachment and shares | A standalone running gag (Dev's texts, Biscuit, the window you shout at, Cara's keys), sometimes with a fix inside | About 1 in 3 |
+| **D. Slideshow** (added 8 Dec) | Follows, saves and sales, almost free | Photo carousel: ranked lists, two-slide twists, "£20 fix" lists, Cara vs Lila picks. Templates and rules in `cl/social.md`; every script must fit the show in `cl/show.md` and pass `cl/fizz.md` and `cl/anti-slop.md` | D3 lists, yes |
 
-**Daily mix:** 3 videos (1 A, 1 B, 1 C) on TikTok and Instagram, cross-posted to YouTube Shorts and Pinterest. Once a winner is clear, change the mix towards it.
+**Daily mix (updated 8 Dec):** 2 slideshows and 1 video on TikTok and Instagram, with videos cross-posted to YouTube Shorts and product lists to Pinterest. Test hooks cheaply as slideshows, and make paid videos only of the winners. Once a winner is clear, change the mix towards it. How we post: `cl/social.md`.
 
 **Seasonal hooks:**
 

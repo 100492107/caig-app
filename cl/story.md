@@ -13,10 +13,15 @@ The only source for who they are, where they live and how they talk. If this fil
 | Clothes | Mustard hoodie | Blush knit |
 | Prop | Tape measure | Notebook |
 | Delivery | Fast, dry, says the thing out loud | Calmer, precise, comfortable with a pause |
+| Wants | To beat the flat without paying anyone a penny | To live like a magazine on £0 |
+| Flaw | Tight and proud; her fixes work and are hideous | Romantic; would rather be cold and pretty; spends on vibes |
+| Rhythm | Opens with a number ("Fourteen degrees.") | Reframes, calm and wrong ("It's not cold. It's *hygge*.") |
+
+**The show (FLAT 4B PICTURES, genre films) and the larger-than-life cast (THE LEDGER, Graham the boiler, Lila's third-person narration) are in `cl/show.md`.** **The comic engine (wants, flaws, hills they die on, the episode shape and the fizz checks) is in `cl/fizz.md`. Read it before writing anything.**
 
 **Look:** stylised, warm, smiling, eyes to camera, in a collage world (paper textures, real product photos, moving captions). Never glamour shots. Never suggestive. Labelled as AI everywhere.
 
-**The friendship:** they disagree about things, never about each other. Sometimes Cara's right, sometimes Lila's right, sometimes neither. No manufactured drama.
+**The friendship:** they disagree about things, never about each other. Sometimes Cara's right, sometimes Lila's right, sometimes neither. The friction comes from their flaws, never from made-up drama between them. Dev, the flat and the cold are the enemy.
 
 ## The world: Flat 4B, Manchester
 

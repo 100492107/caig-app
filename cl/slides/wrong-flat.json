@@ -1,0 +1,32 @@
+{
+  "id": "wrong-flat",
+  "type": "C-slides",
+  "is_ad": false,
+  "hook": "11:52pm: Dev wants an inspection at 9am",
+  "caption": "we cleaned until 4am for flat 2 x what do we text dev back 🫠 #renting #landlord #flatshare #manchester #ukrenters · AI-generated characters",
+  "slides": [
+    { "image": "assets/flow/wrong-flat/1-cara-text.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "*11:52pm*", "y": 150, "size": 110 }],
+      "dev": "Inspection tomorrow 9am. Just a quick look round x", "devY": 1250 },
+    { "image": "assets/flow/wrong-flat/2-lila-doorway.jpg", "focus": "50% 40%",
+      "texts": [
+        { "text": "*Nine* hours.", "who": "cara", "y": 1140, "size": 70 },
+        { "text": "Define \"look round\".", "who": "lila", "y": 1370, "size": 70 }
+      ] },
+    { "image": "assets/flow/wrong-flat/3-mess.jpg", "focus": "50% 40%",
+      "texts": [
+        { "text": "It's not a mess.\nIt's *lived in*.", "who": "lila", "y": 1060, "size": 68 },
+        { "text": "By a cat that\ndoesn't *live* here.", "who": "cara", "y": 1400, "size": 68 }
+      ] },
+    { "image": "assets/flow/wrong-flat/4-clean-candle.jpg", "focus": "50% 40%",
+      "texts": [
+        { "text": "I'm scrubbing *grout*.", "who": "cara", "y": 1130, "size": 66 },
+        { "text": "I'm controlling\nthe *narrative*.", "who": "lila", "y": 1360, "size": 66 }
+      ] },
+    { "image": "assets/flow/wrong-flat/5-asleep-biscuit.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "*8:59am*", "y": 130, "size": 96 }],
+      "dev": "Sorry girls, that was meant for Flat 2 x", "devY": 1250 },
+    { "image": "assets/flow/wrong-flat/6-cara-deadeye.jpg", "focus": "50% 35%",
+      "texts": [{ "text": "Right.\n*Flat 2's* getting inspected.", "who": "cara", "y": 1260, "size": 70 }] }
+  ]
+}
