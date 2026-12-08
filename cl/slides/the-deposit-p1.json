@@ -1,6 +1,6 @@
 {
   "id": "the-deposit-p1",
-  "type": "D-slides (FLAT 4B PICTURES)",
+  "type": "D-slides (Cara & Lila)",
   "series": "THE DEPOSIT · Season 1",
   "episode": "THE JOB",
   "is_ad": false,
@@ -12,7 +12,7 @@
       "focus": "50% 50%",
       "texts": [
         {
-          "text": "*FLAT 4B PICTURES*",
+          "text": "*CARA & LILA*",
           "y": 120,
           "size": 44
         },
@@ -193,6 +193,11 @@
         {
           "text": "THE DEPOSIT · Part 1 of 4",
           "y": 1640,
+          "size": 40
+        },
+        {
+          "text": "*@caraandlila*",
+          "y": 1700,
           "size": 40
         }
       ]

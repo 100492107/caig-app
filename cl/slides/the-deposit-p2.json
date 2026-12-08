@@ -1,6 +1,6 @@
 {
   "id": "the-deposit-p2",
-  "type": "D-slides (FLAT 4B PICTURES)",
+  "type": "D-slides (Cara & Lila)",
   "series": "THE DEPOSIT · Season 1",
   "episode": "THAT NIGHT",
   "is_ad": false,
@@ -12,7 +12,7 @@
       "focus": "50% 45%",
       "texts": [
         {
-          "text": "*FLAT 4B PICTURES*",
+          "text": "*CARA & LILA*",
           "y": 80,
           "size": 40
         },
@@ -145,6 +145,11 @@
         {
           "text": "THE DEPOSIT · Part 2 of 4",
           "y": 1640,
+          "size": 40
+        },
+        {
+          "text": "*@caraandlila*",
+          "y": 1700,
           "size": 40
         }
       ]

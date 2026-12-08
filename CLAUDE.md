@@ -37,7 +37,7 @@ It is reached in stages. Each number is a target, not a forecast.
 - **World:** they share Flat 4B, a tired rented flat in Manchester, on a tight budget. Dev the landlord only ever texts, signed "x". Biscuit is the next-door neighbour's cat.
 - **The friendship:** they disagree about things, never about each other.
 
-**The show (added 8 Dec):** everything is made as **FLAT 4B PICTURES**: tiny renting problems played as Hollywood genres (a heist for the deposit, a horror for the draught, a nature documentary for Biscuit). The idea, the larger-than-life cast and the writing bar are in `cl/show.md`. It's the top of the creative stack.
+**The show (added 8 Dec):** the brand is **Cara & Lila** (@caraandlila everywhere; Joe's call, 8 Dec). The show inside it plays tiny renting problems as Hollywood genres (a heist for the deposit, a horror for the draught, a nature documentary for Biscuit). The idea, the larger-than-life cast and the writing bar are in `cl/show.md`. It's the top of the creative stack.
 
 ## The three formats (standalone, 15–30 seconds)
 

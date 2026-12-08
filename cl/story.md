@@ -17,7 +17,7 @@ The only source for who they are, where they live and how they talk. If this fil
 | Flaw | Tight and proud; her fixes work and are hideous | Romantic; would rather be cold and pretty; spends on vibes |
 | Rhythm | Opens with a number ("Fourteen degrees.") | Reframes, calm and wrong ("It's not cold. It's *hygge*.") |
 
-**The show (FLAT 4B PICTURES, genre films) and the larger-than-life cast (THE LEDGER, Graham the boiler, Lila's third-person narration) are in `cl/show.md`.** **The comic engine (wants, flaws, hills they die on, the episode shape and the fizz checks) is in `cl/fizz.md`. Read it before writing anything.**
+**The show (Cara & Lila genre films; on-screen brand CARA & LILA) and the larger-than-life cast (THE LEDGER, Graham the boiler, Lila's third-person narration) are in `cl/show.md`.** **The comic engine (wants, flaws, hills they die on, the episode shape and the fizz checks) is in `cl/fizz.md`. Read it before writing anything.**
 
 **Look:** stylised, warm, smiling, eyes to camera, in a collage world (paper textures, real product photos, moving captions). Never glamour shots. Never suggestive. Labelled as AI everywhere.
 

@@ -1,10 +1,10 @@
-# FLAT 4B PICTURES: the slate (8 Dec)
+# Cara & Lila: the slate (8 Dec)
 
 What comes after THE DEPOSIT, Season 1. Every franchise is from `show.md`. Every episode is one carousel of 8 to 12 slides. Each one opens cold, with the premise in one line, so a stranger gets it. Fans get the lore on top.
 
 **The rules each episode keeps:**
 
-- Slide 1 opens on the FLAT 4B PICTURES ident and a one-line premise.
+- Slide 1 opens on the CARA & LILA ident and a one-line premise. The last slide ends with @caraandlila.
 - Each episode turns once and pays off once.
 - The last slide says "Part X of Y".
 - Product episodes are marked 🛒. Their products come from `products.csv` once you've verified them, and the post gets the Ad label. Until then, the props are unbranded.

@@ -1,4 +1,4 @@
-# FLAT 4B PICTURES: the show
+# Cara & Lila: the show (working title FLAT 4B PICTURES)
 
 **This is the top of the creative stack.** `fizz.md` gives the comic engine and `anti-slop.md` the quality floor. This file is the *idea*: why anyone would stop, watch, share and come back. If a script doesn't fit here, it doesn't get made.
 
@@ -24,7 +24,7 @@ Why this works for us specifically:
 - **It's ownable.** Nobody else has Flat 4B, Dev or Biscuit. The genre turns them from "relatable" into *a world*.
 - **It's endlessly repeatable.** Every genre can be pointed at every renting problem: hundreds of films, never the same post twice.
 - **It's built to sell.** Every heist has a gear-up scene where the crew lays out its tools. That's our product slide, and people *love* the gear-up. A horror has the weapon that beats the monster: £14 of draught excluder against the Thing Under The Door.
-- **It's recognisable in one frame.** Every post opens with the same ident: **FLAT 4B PICTURES**, in gold, over a dark hallway. Like "Mm.", it's what people learn and look forward to.
+- **It's recognisable in one frame.** Every post opens with the same ident: **CARA & LILA**, in gold, over the first frame, and ends with **@caraandlila**. (Joe, 8 Dec: the brand name is Cara & Lila, not FLAT 4B PICTURES, because it matches every handle.) Like "Mm.", it's what people learn and look forward to.
 - **Each post stands alone.** Every film has a cold open that sets it up in one line. Lore rewards fans but never confuses strangers.
 
 ## The franchises

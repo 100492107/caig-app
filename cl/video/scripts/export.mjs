@@ -105,6 +105,14 @@ const copyFor = (post) => {
       title: yt.title.slice(0, 100),
       text: `${yt.description}\n\n${disclose}\n\n${tags(yt.hashtags)}`.trim(),
     },
+    facebook: { label: 'Facebook post', text: `${(p.facebook ?? ig).caption}\n\n${disclose}\n\n${tags(((p.facebook ?? ig).hashtags || []).slice(0, 3))}`.trim() },
+    x: (() => {
+      const xs = p.x ?? tk;
+      const tail = `\n\n${tags((xs.hashtags || []).slice(0, 2))}\n${disclose}`;
+      const room = 280 - tail.length;
+      const body = xs.caption.length > room ? xs.caption.slice(0, room - 1).trimEnd() + '…' : xs.caption;
+      return { label: 'X post', text: (body + tail).trim() };
+    })(),
     pinterest: {
       label: 'Pinterest',
       title: pin.title.slice(0, 100),
@@ -133,6 +141,16 @@ const checklistFor = (platform, post) => {
       'Answer "Yes" to altered or synthetic content',
       'Add a sound in the app if you like',
       ...(ad ? ['Tick "includes paid promotion"'] : []),
+    ],
+    facebook: [
+      'Post the Instagram (3:4) slides as one multi-photo post, in order, or shorts.mp4 as a Reel',
+      'Turn on the AI label if Facebook offers it',
+      ...(ad ? ['Turn on the paid partnership label if it applies'] : []),
+    ],
+    x: [
+      'Attach shorts.mp4 (X allows only 4 images, so the story goes as video)',
+      'Paste the text; it already fits in 280 characters',
+      ...(ad ? ['Keep "Ad" in the text'] : []),
     ],
     pinterest: [
       'Upload pinterest.jpg (or shorts.mp4 as a video Pin)',
@@ -168,14 +186,16 @@ for (const row of queue) {
     files.tiktok = Array.from({ length: n }, (_, i) => `tiktok/${pad2(i + 1)}.jpg`);
   }
   // Instagram: carousels are 3:4 (1080x1440). The 9:16 slide sits in the middle on a blurred copy of itself, so no words get cropped.
-  if (platforms.includes('instagram')) {
+  if (platforms.includes('instagram') || platforms.includes('facebook')) {
     mkdirSync(path.join(out, 'instagram'));
     const fc = '[0]scale=1080:1440:force_original_aspect_ratio=increase,crop=1080:1440,gblur=sigma=36,eq=brightness=-0.12[bg];[0]scale=-2:1440[fg];[bg][fg]overlay=(W-w)/2:0';
     for (let i = 1; i <= n; i++) ff('-i', path.join(src, `${pad2(i)}.png`), '-filter_complex', fc, '-q:v', '2', path.join(out, 'instagram', `${pad2(i)}.jpg`));
     files.instagram = Array.from({ length: n }, (_, i) => `instagram/${pad2(i + 1)}.jpg`);
+    if (platforms.includes('facebook')) files.facebook = files.instagram;
+    if (!platforms.includes('instagram')) delete files.instagram;
   }
   // Shorts (also works as a Reel or a TikTok video): every slide, timed to be read.
-  if (platforms.includes('shorts') || platforms.includes('reels')) {
+  if (['shorts', 'reels', 'x'].some((x) => platforms.includes(x))) {
     const list = post.slides.map((s, i) => `file '${path.join(src, `${pad2(i + 1)}.png`)}'\nduration ${slideSeconds(s).toFixed(2)}`).join('\n');
     const listFile = path.join(out, '.slides.txt');
     writeFileSync(listFile, `${list}\nfile '${path.join(src, `${pad2(n)}.png`)}'\n`);
@@ -183,7 +203,8 @@ for (const row of queue) {
       '-vf', 'scale=1080:1920,fps=30,format=yuv420p', '-c:v', 'libx264', '-crf', '18', '-preset', 'medium',
       '-c:a', 'aac', '-shortest', '-movflags', '+faststart', path.join(out, 'shorts.mp4'));
     rmSync(listFile);
-    files.shorts = ['shorts.mp4'];
+    if (platforms.includes('shorts') || platforms.includes('reels')) files.shorts = ['shorts.mp4'];
+    if (platforms.includes('x')) files.x = ['shorts.mp4'];
   }
   // Pinterest: one 2:3 pin (1000x1500) from slide 1.
   if (platforms.includes('pinterest')) {
@@ -205,12 +226,42 @@ for (const row of queue) {
   }
   writeFileSync(path.join(out, 'captions.txt'), lines.filter((l, i) => l !== '' || lines[i - 1] !== '').join('\n'));
   done.push({ row, post, platforms, folder, files, copy, n });
+  // Keep the folder's file list so the app can show it.
+  writeFileSync(path.join(out, '.files.json'), JSON.stringify(files));
   console.log(`  ✓ cl/export/${folder}/`);
 }
 
+// ---------- manifest for the Cara & Lila Studio app ----------
+// The app (cl/app/index.html, installed as a desktop app) reads this file.
+// It lists every row in the queue that is ready or posted, so posted ones stay visible.
+const readJSON = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return d; } };
+const allRows = parseCSV(readFileSync(queuePath, 'utf8')).filter((r) => ['ready', 'posted'].includes(r.status));
+const manifest = {
+  exported: new Date().toISOString(),
+  accounts: readJSON(path.join(CL, 'accounts.json'), {}),
+  posts: allRows.map((row) => {
+    const jp = path.join(CL, 'slides', `${row.post}.json`);
+    if (!existsSync(jp)) return null;
+    const post = JSON.parse(readFileSync(jp, 'utf8'));
+    const platforms = (row.platforms || 'tiktok|instagram').split('|').map((x) => x.trim()).filter(Boolean);
+    const folder = `${pad2(row.order)}_${row.date}_${row.time.replace(':', '')}_${row.post}`;
+    const files = readJSON(path.join(EXPORT, folder, '.files.json'), null);
+    const copy = copyFor(post);
+    return {
+      key: `${row.date}_${row.time}_${row.post}`,
+      order: Number(row.order), date: row.date, time: row.time, status: row.status, notes: row.notes || '',
+      id: row.post, series: post.series || '', episode: post.episode || '', hook: plain(post.hook || ''), is_ad: !!post.is_ad,
+      slides: post.slides.length, platforms, folder: files ? folder : null, files: files || {},
+      copy: Object.fromEntries(platforms.map((p) => [p, copy[p]]).filter(([, c]) => c)),
+      checklists: Object.fromEntries(platforms.map((p) => [p, checklistFor(p, post)])),
+    };
+  }).filter(Boolean).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time) || a.order - b.order),
+};
+writeFileSync(path.join(EXPORT, 'manifest.json'), JSON.stringify(manifest, null, 2));
+
 // ---------- the posting sheet ----------
 const esc = (s = '') => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const NAMES = { tiktok: 'TikTok', instagram: 'Instagram', shorts: 'YouTube Shorts', pinterest: 'Pinterest' };
+const NAMES = { tiktok: 'TikTok', instagram: 'Instagram', shorts: 'YouTube Shorts', facebook: 'Facebook', x: 'X', pinterest: 'Pinterest' };
 const card = ({ row, post, platforms, folder, files, copy, n }) => {
   const key = `${row.date}_${row.time}_${post.id}`;
   const thumbs = (files.tiktok ?? files.instagram ?? []).map((f) => `<img loading="lazy" src="${folder}/${f}">`).join('');
@@ -238,7 +289,7 @@ const card = ({ row, post, platforms, folder, files, copy, n }) => {
 };
 
 const html = `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Posting sheet · Flat 4B</title>
+<title>Posting sheet · Cara &amp; Lila</title>
 <style>
 :root{--bg:#f6f1ea;--card:#fff;--ink:#1d1408;--mut:#6b6258;--line:#e6ddd1;--gold:#E8A317;--pink:#F2B8C6}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -260,7 +311,7 @@ textarea{width:100%;font-family:inherit;font-size:13px;line-height:1.4;border:1p
 button{border:0;background:var(--ink);color:#fff;border-radius:7px;padding:4px 10px;font-size:12px;cursor:pointer}button.ok{background:#2e8b57}
 ul{margin:4px 0 2px 18px;padding:0;color:var(--mut);font-size:13px}code{font-size:12px}
 </style></head><body>
-<div class="top"><b>FLAT 4B · POSTING SHEET</b><span>${done.length} posts, in posting order · exported ${new Date().toLocaleString('en-GB')}</span><span>Tick a platform when it's posted (saved in this browser). Claude never posts.</span></div>
+<div class="top"><b>CARA &amp; LILA · POSTING SHEET</b><span>${done.length} posts, in posting order · exported ${new Date().toLocaleString('en-GB')}</span><span>Tick a platform when it's posted (saved in this browser). Claude never posts.</span></div>
 <main>${done.map(card).join('\n')}</main>
 <script>
 function cp(b){const t=b.closest('.f').querySelector('textarea');const ok=()=>{b.textContent='Copied';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1400)};const old=()=>{t.focus();t.select();try{document.execCommand('copy');ok()}catch(e){b.textContent='Select + copy'}};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t.value).then(ok,old)}else old()}

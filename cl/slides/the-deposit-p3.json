@@ -1,6 +1,6 @@
 {
   "id": "the-deposit-p3",
-  "type": "D-slides (FLAT 4B PICTURES)",
+  "type": "D-slides (Cara & Lila)",
   "series": "THE DEPOSIT · Season 1",
   "episode": "THE KIT",
   "is_ad": false,
@@ -12,7 +12,7 @@
       "focus": "50% 45%",
       "texts": [
         {
-          "text": "*FLAT 4B PICTURES*",
+          "text": "*CARA & LILA*",
           "y": 80,
           "size": 40
         },
@@ -149,6 +149,11 @@
         {
           "text": "THE DEPOSIT · Part 3 of 4",
           "y": 1720,
+          "size": 40
+        },
+        {
+          "text": "*@caraandlila*",
+          "y": 1780,
           "size": 40
         }
       ],

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cara &amp; Lila Studio</title>
+<meta name="claude:search" content="A desktop posting app for the Cara and Lila social media show. It lists every post in release order, previews each carousel on a phone frame, and gives the caption, title, hashtags, account link and checklist for TikTok, Instagram, YouTube Shorts, Facebook, X and Pinterest, with copy buttons and a mark-as-posted log. Like a film studio's release schedule or a social media scheduler.">
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday work tool with the show's own swagger: quick to scan, nothing in the way of posting
+   IDEA the studio's release schedule: FLAT 4B PICTURES lining up its films, one card per release
+   PICTURE the selected post on a phone at true 9:16 shape, swipeable, beside the platform it's going to
+   COLOUR paper ground, ink, Cara mustard as the studio band, Lila blush as support, tomato for due and Ad
+   TYPE Montserrat 800 (the slides' heavy sans) + Figtree
+   LAYOUT laptop: band, schedule rail | phone | platform panel; 720: rail becomes a strip; phone: title, phone, panel */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#15100a);--card:light-dark(#fff,#211910);--ink:light-dark(#1d1408,#f6ecdf);--mut:light-dark(#6f6355,#b6a896);--line:light-dark(#ebe1d3,#3a2e21);--gold:#E8A317;--gold2:light-dark(#fff3d6,#3b2a0c);--pink:#F2B8C6;--pink2:light-dark(#fde9ee,#3a2129);--red:#E5484D;--green:light-dark(#1f8a4c,#4cc47e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Figtree,-apple-system,"Helvetica Neue",sans-serif;overflow:hidden}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.app{display:grid;grid-template-rows:auto 1fr;height:100%}
+.band{background:var(--gold);color:#1d1408;display:flex;align-items:center;gap:14px;padding:12px 18px 12px 88px;app-region:drag;-webkit-app-region:drag;flex-wrap:wrap}
+.band button,.band a{app-region:no-drag;-webkit-app-region:no-drag}
+.mark{font:800 13px/1 Montserrat,sans-serif;background:#1d1408;color:var(--gold);padding:7px 9px;border-radius:7px;letter-spacing:.02em}
+.brand{font:800 18px/1.1 Montserrat,sans-serif;letter-spacing:-.01em}
+.next{font-weight:600;font-size:14px;opacity:.85;flex:1;min-width:200px}
+.next b{font-weight:800}
+.bbtn{border:0;background:#1d1408;color:#fff;border-radius:9px;padding:9px 14px;font-weight:700;font-size:14px;min-height:40px}
+.bbtn.ghost{background:transparent;color:#1d1408;box-shadow:inset 0 0 0 2px #1d1408}
+.bbtn:disabled{opacity:.6;cursor:wait}
+.main{display:grid;grid-template-columns:300px minmax(0,1fr) minmax(340px,420px);min-height:0}
+.rail{border-right:1px solid var(--line);overflow:auto;padding:14px 12px 30px}
+.day{font:800 12px/1 Montserrat,sans-serif;color:var(--mut);margin:16px 8px 8px}
+.day:first-child{margin-top:4px}
+.item{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;width:100%;text-align:left;border:0;background:transparent;border-radius:12px;padding:10px 8px;align-items:start}
+.item:hover{background:color-mix(in srgb,var(--gold) 12%,transparent)}
+.item.on{background:var(--card);box-shadow:0 0 0 2px var(--gold)}
+.item .t{font:800 17px/1.1 Montserrat,sans-serif;white-space:nowrap}
+.item .n{font-weight:700;line-height:1.25}
+.item .s{font-size:13px;color:var(--mut)}
+.dots{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.dot{font-size:11px;font-weight:700;padding:2px 7px;border-radius:20px;background:var(--line);color:var(--mut)}
+.dot.ok{background:var(--green);color:#fff}
+.flag{font-size:11px;font-weight:800;padding:2px 7px;border-radius:20px;background:var(--red);color:#fff;margin-left:4px;vertical-align:2px}
+.flag.soon{background:var(--gold);color:#1d1408}
+.flag.done{background:var(--green)}
+.stage{overflow:auto;padding:22px clamp(16px,3vw,36px) 30px;display:flex;flex-direction:column;align-items:center}
+.head{width:100%;max-width:560px;margin-bottom:16px}
+.when{font-weight:700;color:var(--mut);font-size:14px}
+h1{font:800 clamp(26px,3vw,34px)/1.05 Montserrat,sans-serif;letter-spacing:-.02em;margin:4px 0 6px;text-wrap:balance}
+.hook{margin:0;color:var(--mut)}
+.note{margin:10px 0 0;background:var(--gold2);border-radius:10px;padding:8px 12px;font-weight:600;font-size:14px}
+.phone{width:min(330px,80vw);background:#0d0a07;border-radius:38px;padding:10px;box-shadow:0 24px 50px -20px rgba(0,0,0,.45),inset 0 0 0 2px #2b241c}
+.screen{position:relative;border-radius:29px;overflow:hidden;background:#000;aspect-ratio:9/16}
+.screen.ig{aspect-ratio:3/4}
+.reel{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.reel img{flex:none;width:100%;height:100%;object-fit:cover;scroll-snap-align:center;display:block}
+.ph{flex:none;width:100%;height:100%;display:grid;place-items:center;color:#8a7d6c;font-size:13px}
+.count{position:absolute;top:10px;right:12px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:700;padding:3px 9px;border-radius:20px}
+.nav{display:flex;gap:10px;align-items:center;justify-content:center;margin:14px 0 4px;flex-wrap:wrap}
+.round{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:20px;line-height:1}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:transparent;padding:9px 12px;font-weight:600;font-size:13px;min-height:44px}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.link{border:0;background:none;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-weight:600;font-size:14px;padding:8px;min-height:40px}
+.panel{border-left:1px solid var(--line);overflow:auto;padding:16px 16px 30px;background:var(--card)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tab{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 12px;font-weight:700;font-size:14px;min-height:42px;display:flex;align-items:center;gap:7px}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tick{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.tick.ok{background:var(--green)}
+.acct{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:10px;padding:9px 13px;font-weight:700;font-size:14px;text-decoration:none;min-height:42px;border:0}
+.pill.main{background:var(--pink);color:#2a1219}
+.pill.sub{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.pill.warn{background:var(--pink2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--pink)}
+.field{margin-bottom:12px}
+.fl{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;font-size:13px;color:var(--mut);font-weight:600}
+.fl span b{color:var(--ink)}
+.copy{border:0;background:var(--ink);color:var(--bg);border-radius:8px;padding:6px 12px;font-weight:700;font-size:13px;min-height:34px}
+.copy.ok{background:var(--green);color:#fff}
+.txt{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45;overflow-wrap:anywhere;user-select:text}
+.files{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 14px;font-size:14px;color:var(--mut)}
+.check{list-style:none;padding:0;margin:0 0 16px}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:14px;border-bottom:1px solid var(--line);cursor:pointer}
+.check input{width:18px;height:18px;margin-top:1px;accent-color:var(--green);flex:none}
+.post{width:100%;border:0;border-radius:12px;padding:14px;font:800 16px/1 Montserrat,sans-serif;background:var(--gold);color:#1d1408;min-height:50px}
+.posted{display:flex;justify-content:space-between;align-items:center;gap:10px;background:color-mix(in srgb,var(--green) 14%,transparent);border-radius:12px;padding:10px 14px;font-weight:700}
+.empty{color:var(--mut);padding:30px 10px;text-align:center}
+.sheet{position:fixed;inset:0;background:rgba(20,14,8,.45);display:none;align-items:center;justify-content:center;padding:16px;z-index:5}
+.sheet.open{display:flex}
+.box{background:var(--card);border-radius:18px;padding:22px;width:min(560px,100%);max-height:90%;overflow:auto;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.box h2{font:800 22px/1.1 Montserrat,sans-serif;margin:0 0 6px}
+.box p{margin:0 0 14px;color:var(--mut)}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.6fr);gap:8px;align-items:center;margin-bottom:10px}
+.row input{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:10px;font-size:16px;min-height:44px}
+.row b{font-size:14px}
+.acts{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+.log{white-space:pre-wrap;font:12px/1.4 ui-monospace,Menlo,monospace;background:var(--bg);border-radius:10px;padding:10px;max-height:240px;overflow:auto;margin:0}
+.gate{height:100%;display:grid;place-items:center;padding:20px;background:var(--gold);color:#1d1408}
+.gate .box{color:var(--ink);text-align:left}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:1100px){.main{grid-template-columns:250px minmax(0,1fr) minmax(320px,380px)}}
+@media(max-width:900px){body{overflow:auto}.app{height:auto;min-height:100%}.main{grid-template-columns:1fr}.rail{border:0;border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px 12px}.day{display:none}.item{min-width:230px;background:var(--card)}.panel{border:0}.band{padding-left:18px}}
+@media(max-width:600px){.row{grid-template-columns:1fr}.next{min-width:100%}}
+@media(prefers-reduced-motion:reduce){.reel{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="app" class="app" hidden>
+  <header class="band">
+    <span class="mark">C&amp;L</span>
+    <span class="brand">Cara &amp; Lila · Release schedule</span>
+    <span class="next" id="next"></span>
+    <button class="bbtn ghost" id="bAcct">Accounts</button>
+    <button class="bbtn ghost" id="bFolder">Export folder</button>
+    <button class="bbtn" id="bExport">Re-export</button>
+  </header>
+  <div class="main">
+    <nav class="rail" id="rail" aria-label="Posts in release order"></nav>
+    <section class="stage" id="stage"></section>
+    <aside class="panel" id="panel"></aside>
+  </div>
+</div>
+<div id="gate" class="gate"><div class="box"><h2>Cara &amp; Lila Studio</h2><p id="gateMsg">Loading…</p><div id="gateBtn"></div></div></div>
+
+<div class="sheet" id="acctSheet" role="dialog" aria-modal="true" aria-labelledby="acctH">
+  <div class="box">
+    <h2 id="acctH">Your accounts</h2>
+    <p>The handle shows on the button; the link opens your profile. Saved to <code>cl/accounts.json</code>.</p>
+    <div id="acctRows"></div>
+    <div class="acts"><button class="bbtn ghost" id="acctCancel">Cancel</button><button class="bbtn" id="acctSave">Save</button></div>
+  </div>
+</div>
+<div class="sheet" id="expSheet" role="dialog" aria-modal="true" aria-labelledby="expH">
+  <div class="box">
+    <h2 id="expH">Exporting</h2>
+    <p id="expMsg">Rendering slides, videos and captions for every ready post. This takes about a minute.</p>
+    <pre class="log" id="expLog"></pre>
+    <div class="acts"><button class="bbtn" id="expClose" disabled>Close</button></div>
+  </div>
+</div>
+
+<script type="module">
+{
+const ROOT_DEFAULT = '~/Business/caig-app/cl';
+const P = {
+  tiktok: { name: 'TikTok', short: 'TT', upload: 'https://www.tiktok.com/upload', uploadLabel: 'Upload page' },
+  instagram: { name: 'Instagram', short: 'IG', upload: 'https://www.instagram.com/', uploadLabel: 'Instagram web' },
+  shorts: { name: 'YouTube Shorts', short: 'YT', upload: 'https://studio.youtube.com/', uploadLabel: 'YouTube Studio' },
+  facebook: { name: 'Facebook', short: 'FB', upload: 'https://www.facebook.com/', uploadLabel: 'Facebook' },
+  x: { name: 'X', short: 'X', upload: 'https://x.com/compose/post', uploadLabel: 'New post' },
+  pinterest: { name: 'Pinterest', short: 'Pin', upload: 'https://www.pinterest.com/pin-builder/', uploadLabel: 'Pin builder' },
+};
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safeUrl = (u) => (/^https:\/\//.test(u || '') ? u : '');
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+
+let D = null, root = store.get('f4b.root', ROOT_DEFAULT), M = { posts: [], accounts: {} }, LOG = {}, sel = store.get('f4b.sel', null), tab = null, view = 'tiktok', mtime = 0;
+const imgCache = new Map();
+const checks = store.get('f4b.checks', {});
+
+const when = (p) => { const [y, m, d] = p.date.split('-').map(Number); const [h, mi] = p.time.split(':').map(Number); return new Date(y, m - 1, d, h, mi); };
+const dayName = (dt) => dt.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+const short = (dt) => dt.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+const isPosted = (p, pl) => !!LOG[`${p.key}|${pl}`];
+const allPosted = (p) => p.platforms.every((pl) => isPosted(p, pl));
+const until = (dt) => { const ms = dt - Date.now(); if (ms < 0) return 'overdue'; const m = Math.round(ms / 60000), d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60); return d ? `in ${d}d ${h}h` : h ? `in ${h}h ${m % 60}m` : `in ${m}m`; };
+
+async function readJSON(path, fallback) { try { return JSON.parse(await D.fs.readFile(path, 'utf8')); } catch { return fallback; } }
+async function load() {
+  const m = await readJSON(`${root}/export/manifest.json`, null);
+  if (!m) { M = { posts: [], accounts: {} }; render(); $('stage').innerHTML = `<div class="empty"><h1>No export yet</h1><p>Press <b>Re-export</b> to build your posts from <code>cl/queue.csv</code>.</p></div>`; return; }
+  M = m; M.accounts = await readJSON(`${root}/accounts.json`, m.accounts || {});
+  LOG = await readJSON(`${root}/posting-log.json`, {});
+  if (!M.posts.find((p) => p.key === sel)) sel = (M.posts.find((p) => !allPosted(p)) || M.posts[0])?.key ?? null;
+  render();
+  badge();
+}
+async function watch() {
+  try { const s = await D.fs.stat(`${root}/export/manifest.json`); if (s.mtimeMs !== mtime) { const first = !mtime; mtime = s.mtimeMs; if (!first) { imgCache.clear(); await load(); } } } catch {}
+}
+async function img(rel) {
+  if (imgCache.has(rel)) return imgCache.get(rel);
+  const pr = D.fs.readFile(`${root}/export/${rel}`, 'base64').then((b) => { const bin = atob(b); const a = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i); return URL.createObjectURL(new Blob([a], { type: 'image/jpeg' })); });
+  imgCache.set(rel, pr); return pr;
+}
+
+function render() { renderNext(); renderRail(); renderStage(); renderPanel(); }
+function renderNext() {
+  const n = M.posts.find((p) => !allPosted(p));
+  $('next').innerHTML = n ? `Next: <b>${esc(n.episode || n.id)}</b> · ${esc(short(when(n)))} ${esc(n.time)} · ${esc(until(when(n)))}` : (M.posts.length ? 'Everything in the queue is posted.' : '');
+}
+function renderRail() {
+  let last = '';
+  $('rail').innerHTML = M.posts.map((p) => {
+    const dt = when(p), d = dayName(dt), head = d !== last ? `<div class="day">${esc(d)}</div>` : ''; last = d;
+    const done = allPosted(p), late = !done && dt < Date.now(), today = !done && dt.toDateString() === new Date().toDateString();
+    const flag = done ? '<span class="flag done">Posted</span>' : late ? '<span class="flag">Overdue</span>' : today ? '<span class="flag soon">Today</span>' : '';
+    return `${head}<button class="item${p.key === sel ? ' on' : ''}" data-k="${esc(p.key)}"><span class="t">${esc(p.time)}</span><span><span class="n">${esc(p.episode || p.id)}</span>${p.is_ad ? '<span class="flag">Ad</span>' : ''}${flag}<br><span class="s">${esc(p.series)}</span><span class="dots">${p.platforms.map((pl) => `<span class="dot${isPosted(p, pl) ? ' ok' : ''}">${esc(P[pl]?.short || pl)}</span>`).join('')}</span></span></button>`;
+  }).join('') || '<p class="empty">Nothing in the queue.</p>';
+  $('rail').querySelectorAll('.item').forEach((b) => (b.onclick = () => { sel = b.dataset.k; store.set('f4b.sel', sel); tab = null; render(); }));
+}
+const cur = () => M.posts.find((p) => p.key === sel);
+async function renderStage() {
+  const p = cur(); if (!p) return;
+  const dt = when(p);
+  const views = ['tiktok', 'instagram'].filter((v) => p.files[v]);
+  if (!views.includes(view)) view = views[0] || 'tiktok';
+  const list = p.files[view] || [];
+  $('stage').innerHTML = `<div class="head"><div class="when">${esc(dayName(dt))} · ${esc(p.time)} · ${esc(p.slides)} slides</div><h1>${esc(p.series ? p.series.split(' · ')[0] + ': ' : '')}${esc(p.episode || p.id)}</h1><p class="hook">${esc(p.hook)}</p>${p.notes ? `<p class="note">${esc(p.notes)}</p>` : ''}</div>
+    <div class="phone"><div class="screen${view === 'instagram' ? ' ig' : ''}"><div class="reel" id="reel">${list.map((f, i) => `<div class="ph" data-i="${i}">Loading slide ${i + 1}…</div>`).join('') || '<div class="ph">Not exported yet. Press Re-export.</div>'}</div><span class="count" id="count">1 / ${list.length || 0}</span></div></div>
+    <div class="nav"><button class="round" id="prev" aria-label="Previous slide">‹</button>${views.length > 1 ? `<span class="seg">${views.map((v) => `<button data-v="${v}" class="${v === view ? 'on' : ''}">${v === 'tiktok' ? '9:16 TikTok' : '3:4 Instagram'}</button>`).join('')}</span>` : ''}<button class="round" id="next2" aria-label="Next slide">›</button></div>
+    ${p.folder ? `<button class="link" id="reveal">Show ${esc(p.folder)} in Finder</button>` : ''}`;
+  const reel = $('reel');
+  const go = (d) => reel.scrollBy({ left: d * reel.clientWidth, behavior: 'smooth' });
+  $('prev').onclick = () => go(-1); $('next2').onclick = () => go(1);
+  reel.onscroll = () => { $('count').textContent = `${Math.round(reel.scrollLeft / reel.clientWidth) + 1} / ${list.length}`; };
+  $('stage').querySelectorAll('.seg button').forEach((b) => (b.onclick = () => { view = b.dataset.v; renderStage(); }));
+  if ($('reveal')) $('reveal').onclick = () => D.shell.showItemInFolder(`${root}/export/${p.folder}/${view}`).catch(err);
+  const key = p.key;
+  list.forEach(async (f, i) => {
+    try { const u = await img(`${p.folder}/${f}`); if (cur()?.key !== key) return; const ph = reel.querySelector(`[data-i="${i}"]`); if (ph) { const im = new Image(); im.src = u; im.alt = `Slide ${i + 1}`; ph.replaceWith(im); } } catch {}
+  });
+}
+function renderPanel() {
+  COPY.length = 0;
+  const p = cur(); if (!p) { $('panel').innerHTML = ''; return; }
+  if (!p.platforms.includes(tab)) tab = p.platforms.find((pl) => !isPosted(p, pl)) || p.platforms[0];
+  const c = p.copy[tab] || {}, acct = M.accounts?.[tab] || {}, url = safeUrl(acct.url), meta = P[tab] || { name: tab };
+  const files = p.files[tab] || [];
+  const ck = (i) => !!checks[`${p.key}|${tab}|${i}`];
+  const at = LOG[`${p.key}|${tab}`];
+  const filesLine = !p.folder ? 'Not exported yet.' : files.length > 1 ? `${files.length} images` : files.length ? esc(files[0]) : 'No files for this platform.';
+  $('panel').innerHTML = `<div class="tabs" role="tablist">${p.platforms.map((pl) => `<button class="tab${pl === tab ? ' on' : ''}" data-t="${pl}" role="tab" aria-selected="${pl === tab}"><span class="tick${isPosted(p, pl) ? ' ok' : ''}"></span>${esc(P[pl]?.name || pl)}</button>`).join('')}</div>
+    <div class="acct">${url ? `<a class="pill main" href="${esc(url)}">Open ${esc(acct.handle || meta.name)} ↗</a>` : `<button class="pill warn" id="addAcct">Add your ${esc(meta.name)} link</button>`}${meta.upload ? `<a class="pill sub" href="${meta.upload}">${esc(meta.uploadLabel)} ↗</a>` : ''}</div>
+    <div class="files">${filesLine}${p.folder && files.length ? ` · <button class="link" id="showFiles">Show in Finder</button>${files.length === 1 ? ` <button class="link" id="openFile">Open</button>` : ''}` : ''}</div>
+    ${c.title ? field('Title', c.title, 't') : ''}
+    ${field(c.title ? 'Description' : 'Caption', c.text || '', 'c', true)}
+    ${c.link ? field('Link', c.link, 'l') : ''}
+    <ul class="check">${(p.checklists[tab] || []).map((x, i) => `<li><label><input type="checkbox" data-i="${i}"${ck(i) ? ' checked' : ''}><span>${esc(x)}</span></label></li>`).join('')}</ul>
+    ${at ? `<div class="posted"><span>Posted ${esc(new Date(at).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }))}</span><button class="link" id="undo">Undo</button></div>` : `<button class="post" id="mark">Mark ${esc(meta.name)} as posted</button>`}`;
+  const P2 = $('panel');
+  P2.querySelectorAll('.tab').forEach((b) => (b.onclick = () => { tab = b.dataset.t; renderPanel(); }));
+  P2.querySelectorAll('.copy').forEach((b) => (b.onclick = () => copy(b, b.dataset.v)));
+  P2.querySelectorAll('.check input').forEach((x) => (x.onchange = () => { checks[`${p.key}|${tab}|${x.dataset.i}`] = x.checked; store.set('f4b.checks', checks); }));
+  if ($('addAcct')) $('addAcct').onclick = openAccounts;
+  if ($('showFiles')) $('showFiles').onclick = () => D.shell.showItemInFolder(`${root}/export/${p.folder}/${files[0]}`).catch(err);
+  if ($('openFile')) $('openFile').onclick = () => D.shell.openPath(`${root}/export/${p.folder}/${files[0]}`).catch(err);
+  if ($('mark')) $('mark').onclick = () => setPosted(p, tab, new Date().toISOString());
+  if ($('undo')) $('undo').onclick = () => setPosted(p, tab, null);
+}
+const COPY = [];
+function field(label, text, k, counted) {
+  COPY.push(text); const i = COPY.length - 1;
+  return `<div class="field"><div class="fl"><span>${esc(label)}${counted ? ` · <b>${text.length}</b> characters` : ''}</span><button class="copy" data-v="${i}">Copy</button></div><div class="txt">${esc(text)}</div></div>`;
+}
+async function copy(b, i) {
+  try { await navigator.clipboard.writeText(COPY[i]); b.textContent = 'Copied'; b.classList.add('ok'); setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('ok'); }, 1400); }
+  catch { const t = b.closest('.field').querySelector('.txt'); const r = document.createRange(); r.selectNodeContents(t); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Press ⌘C'; }
+}
+async function setPosted(p, pl, at) {
+  const k = `${p.key}|${pl}`; if (at) LOG[k] = at; else delete LOG[k];
+  try { await D.fs.writeFile(`${root}/posting-log.json`, JSON.stringify(LOG, null, 2) + '\n', 'utf8'); } catch (e) { err(e); }
+  if (allPosted(p)) await setQueueStatus(p, 'posted'); else if (!at) await setQueueStatus(p, 'ready');
+  if (at && allPosted(p)) { const n = M.posts.find((x) => !allPosted(x)); if (n) { sel = n.key; store.set('f4b.sel', sel); tab = null; } }
+  render(); badge();
+}
+// queue.csv: flip one row's status, keeping every other cell as written.
+const csvCells = (line) => { const out = []; let c = '', q = false; for (let i = 0; i < line.length; i++) { const ch = line[i]; if (q) { if (ch === '"' && line[i + 1] === '"') { c += '"'; i++; } else if (ch === '"') q = false; else c += ch; } else if (ch === '"') q = true; else if (ch === ',') { out.push(c); c = ''; } else c += ch; } out.push(c); return out; };
+const csvLine = (cells) => cells.map((c) => (/[",\n]/.test(c) ? `"${c.replace(/"/g, '""')}"` : c)).join(',');
+async function setQueueStatus(p, status) {
+  try {
+    const path = `${root}/queue.csv`; const txt = await D.fs.readFile(path, 'utf8'); const lines = txt.split('\n');
+    const head = csvCells(lines[0]); const ix = (n) => head.indexOf(n);
+    let changed = false;
+    for (let i = 1; i < lines.length; i++) { if (!lines[i].trim()) continue; const c = csvCells(lines[i]); if (c[ix('post')] === p.id && c[ix('date')] === p.date && c[ix('time')] === p.time && c[ix('status')] !== status) { c[ix('status')] = status; lines[i] = csvLine(c); changed = true; } }
+    if (changed) { await D.fs.writeFile(path, lines.join('\n'), 'utf8'); p.status = status; }
+  } catch (e) { err(e); }
+}
+function badge() { const n = M.posts.filter((p) => !allPosted(p) && when(p).toDateString() === new Date().toDateString() || (!allPosted(p) && when(p) < Date.now())).length; D?.app?.dock?.setBadge(n ? String(n) : '').catch(() => {}); }
+function err(e) { console.error(e); const n = $('next'); if (n) n.textContent = `Couldn't do that: ${String(e?.message || e).slice(0, 120)}`; }
+
+function openAccounts() {
+  $('acctRows').innerHTML = Object.keys(P).map((k) => `<div class="row"><b>${esc(P[k].name)}</b><input id="h-${k}" placeholder="@handle" value="${esc(M.accounts?.[k]?.handle || '')}"><input id="u-${k}" placeholder="https://…" inputmode="url" value="${esc(M.accounts?.[k]?.url || '')}"></div>`).join('');
+  $('acctSheet').classList.add('open'); $(`h-tiktok`).focus();
+}
+$('acctCancel').onclick = () => $('acctSheet').classList.remove('open');
+$('acctSave').onclick = async () => {
+  const a = {}; for (const k of Object.keys(P)) { const u = $(`u-${k}`).value.trim(); a[k] = { handle: $(`h-${k}`).value.trim(), url: /^https:\/\//.test(u) ? u : u ? `https://${u.replace(/^\w+:\/\//, '')}` : '' }; }
+  try { await D.fs.writeFile(`${root}/accounts.json`, JSON.stringify(a, null, 2) + '\n', 'utf8'); M.accounts = a; $('acctSheet').classList.remove('open'); renderPanel(); } catch (e) { err(e); }
+};
+$('bAcct').onclick = openAccounts;
+$('bFolder').onclick = () => D.shell.openPath(`${root}/export`).catch(err);
+$('bExport').onclick = async () => {
+  const b = $('bExport'); b.disabled = true; b.textContent = 'Exporting…';
+  $('expLog').textContent = ''; $('expMsg').textContent = 'Rendering slides, videos and captions for every ready post. This takes about a minute.'; $('expClose').disabled = true; $('expSheet').classList.add('open');
+  try {
+    const repo = root.replace(/\/cl\/?$/, '');
+    const r = await D.childProcess.exec(`/bin/zsh -lc 'cd ${repo.replace(/'/g, '')} && npm run export'`, { timeout: 900000 });
+    $('expLog').textContent = (r.stdout + r.stderr).trim().split('\n').slice(-40).join('\n');
+    $('expMsg').textContent = r.code === 0 ? 'Done. The schedule is up to date.' : 'The export stopped with an error. The last lines are below.';
+    imgCache.clear(); await load();
+  } catch (e) { $('expMsg').textContent = `Couldn't run the export: ${e.message}`; }
+  b.disabled = false; b.textContent = 'Re-export'; $('expClose').disabled = false;
+};
+$('expClose').onclick = () => $('expSheet').classList.remove('open');
+document.addEventListener('keydown', (e) => {
+  if (e.target.closest('input,textarea')) return;
+  if (e.key === 'Escape') document.querySelectorAll('.sheet.open').forEach((s) => s.classList.remove('open'));
+  const reel = $('reel'); if (!reel) return;
+  if (e.key === 'ArrowRight') reel.scrollBy({ left: reel.clientWidth, behavior: 'smooth' });
+  if (e.key === 'ArrowLeft') reel.scrollBy({ left: -reel.clientWidth, behavior: 'smooth' });
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { const i = M.posts.findIndex((p) => p.key === sel), j = i + (e.key === 'ArrowDown' ? 1 : -1); if (M.posts[j]) { e.preventDefault(); sel = M.posts[j].key; store.set('f4b.sel', sel); tab = null; render(); } }
+});
+
+function icon() {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+  g.fillStyle = '#E8A317'; g.beginPath(); g.roundRect(8, 8, 240, 240, 56); g.fill();
+  g.fillStyle = '#1d1408'; g.beginPath(); g.roundRect(40, 58, 176, 140, 22); g.fill();
+  g.fillStyle = '#F2B8C6'; for (let i = 0; i < 5; i++) { g.fillRect(56 + i * 32, 70, 16, 12); g.fillRect(56 + i * 32, 174, 16, 12); }
+  g.fillStyle = '#E8A317'; g.font = '800 60px Montserrat, Arial Black, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('C&L', 128, 131);
+  return c.toDataURL('image/png');
+}
+
+async function start() {
+  D = await window.claude?.use?.('desktop');
+  if (!D?.fs) {
+    const st = await D?.install?.state?.().catch(() => 'unavailable');
+    const btn = $('gateBtn');
+    const offer = (s) => {
+      if (s === 'available' || (s === 'installed' && D.install.open)) {
+        btn.innerHTML = `<button class="bbtn">${s === 'installed' ? 'Open the app' : 'Install as app'}</button>`;
+        btn.firstChild.onclick = () => D.install[s === 'installed' ? 'open' : 'request']().then((r) => { if (r === 'installed') offer('installed'); }).catch(console.error);
+      } else btn.innerHTML = '';
+    };
+    $('gateMsg').textContent = st === 'unavailable' || !st
+      ? 'This is your posting app. It reads your exported posts straight from your Mac, so it runs as an installed app. Open this page in the Claude desktop app and choose Install as app.'
+      : 'This is your posting app. It reads your exported posts straight from your Mac, so it runs as an installed app. Install it once, then it lives in your Dock with every post, caption and account link.';
+    offer(st);
+    return;
+  }
+  D.app.dock.setIcon(icon()).catch(() => {});
+  D.window.setOptions({ titleBarStyle: 'hiddenInset', dragHeight: 52, width: 1320, height: 860, minWidth: 760, minHeight: 600 }).catch(() => {});
+  const perm = await D.permissions.state('full-access').catch(() => 'unavailable');
+  if (perm !== 'granted') {
+    $('gateMsg').textContent = 'The app needs to read your export folder and save what you post. Allow it once to get started.';
+    $('gateBtn').innerHTML = `<button class="bbtn">${perm === 'denied' ? 'Open permissions' : 'Allow access'}</button>`;
+    $('gateBtn').firstChild.onclick = async () => { try { if (perm === 'denied') await D.permissions.manage(); else await D.permissions.request(['full-access']); } catch {} start(); };
+    return;
+  }
+  $('gate').hidden = true; $('app').hidden = false;
+  await load();
+  await watch();
+  setInterval(watch, 4000);
+  setInterval(() => { renderNext(); badge(); }, 60000);
+}
+start();
+}
+</script>
+</body>
+</html>

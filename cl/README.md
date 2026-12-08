@@ -44,7 +44,7 @@ cd cl/video && npm run studio
 
 ## Exporting for posting
 
-`cl/queue.csv` is the running order. Each row is one post: the order, the date, the time, the post (a file in `cl/slides/`), the platforms (`tiktok|instagram|shorts|pinterest`), the status and a note. Only rows marked `ready` are exported.
+`cl/queue.csv` is the running order. Each row is one post: the order, the date, the time, the post (a file in `cl/slides/`), the platforms (`tiktok|instagram|shorts|facebook|x|pinterest`), the status and a note. Only rows marked `ready` are exported.
 
 From the `caig-app` folder:
 
@@ -65,6 +65,23 @@ It also builds **`cl/export/index.html`**, the posting sheet. Every post is on o
 To export some posts only: `npm run export -- the-deposit-p1 the-deposit-p2`. If a post's slides have changed since they were last rendered, the export re-renders them first.
 
 The wording for each platform lives in the `post` block of each slide file. If a post has no `post` block, its `caption` is used everywhere.
+
+### The Cara & Lila Studio app
+
+The app is published at https://claude.ai/artifact/KufrVBa9N8W7h2te7iLCa7. The source is `cl/app/index.html`. To install it, open the link in the Claude desktop app and choose **Install as app**. Allow access once, and it lives in your Dock.
+
+It reads `cl/export/manifest.json` from your Mac, so each new export appears on its own within a few seconds.
+
+- **Left:** the release schedule, with Today, Overdue and Posted tags.
+- **Middle:** the post on a phone, swipeable, in the 9:16 TikTok or 3:4 Instagram version.
+- **Right:** a tab for each platform, with:
+  - your account link and the upload page
+  - the files, with Show in Finder
+  - the title and caption, each with Copy
+  - the checklist
+  - **Mark as posted**
+
+Marking a post saves the time to `cl/posting-log.json`. When every platform for a post is marked, its row in `queue.csv` switches to `posted`. **Re-export** runs `npm run export` for you. **Accounts** saves your profile links to `cl/accounts.json`.
 
 ## Before anything goes out
 
