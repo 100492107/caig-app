@@ -132,7 +132,7 @@ const Inset: React.FC<{ who: Who; voice: string }> = ({ who, voice }) => {
   );
 };
 
-const DevText: React.FC<{ text: string }> = ({ text }) => {
+export const DevText: React.FC<{ text: string }> = ({ text }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = spring({ frame: f, fps, config: { damping: 12, stiffness: 200 } });
@@ -150,7 +150,7 @@ const DevText: React.FC<{ text: string }> = ({ text }) => {
   );
 };
 
-const TitleWord: React.FC<{ t: string }> = ({ t }) => {
+export const TitleWord: React.FC<{ t: string }> = ({ t }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = spring({ frame: f, fps, config: { damping: 10, stiffness: 260 } });
@@ -192,7 +192,7 @@ const BeatView: React.FC<{ b: Beat; dur: number }> = ({ b, dur }) => {
   );
 };
 
-const Ident: React.FC = () => {
+export const Ident: React.FC = () => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 6, 40, 50], [0, 1, 1, 0], { extrapolateRight: 'clamp' });
   return (

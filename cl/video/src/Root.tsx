@@ -2,6 +2,8 @@ import React from 'react';
 import { Composition, Still, type CalculateMetadataFunction } from 'remotion';
 import { SlideStill } from './Slide';
 import { Video } from './Video';
+import { RigTest } from './toon/RigTest';
+import { Toon, TOON_FPS, toonFrames, type ToonProps } from './toon/Toon';
 import { Cut, CUT_FPS, cutFrames, type CutProps } from './Cut';
 import { Episode, EP_FPS, episodeFrames, type EpisodeProps } from './Episode';
 import { FPS, totalFrames, type VideoProps } from './types';
@@ -40,6 +42,17 @@ export const RemotionRoot: React.FC = () => (
         calculateMetadata={calc as any}
       />
     ))}
+    <Still id="RigTest" component={RigTest} width={1080} height={1920} />
+    <Composition
+      id="Toon"
+      component={Toon as React.FC<any>}
+      width={1080}
+      height={1920}
+      fps={TOON_FPS}
+      durationInFrames={300}
+      defaultProps={{ id: 'sample', is_ad: false, shots: [] } as ToonProps}
+      calculateMetadata={(({ props }: { props: ToonProps }) => ({ durationInFrames: toonFrames(props) })) as any}
+    />
     <Composition
       id="Cut"
       component={Cut as React.FC<any>}
