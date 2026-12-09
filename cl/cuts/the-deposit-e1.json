@@ -149,7 +149,7 @@
   {
    "shot": {
     "type": "still",
-    "src": "assets/flow/the-deposit/p2-wine.jpg"
+    "src": "assets/flow/the-deposit/p2-floor.jpg"
    },
    "sec": 1.1,
    "move": "shake",
@@ -256,7 +256,11 @@
   {
    "shot": {
     "type": "still",
-    "src": "assets/flow/the-deposit/e1-ledger.jpg"
+    "src": "assets/flow/the-deposit/e1-ledger.jpg",
+    "focus": [
+     0.47,
+     0.5
+    ]
    },
    "sec": 0.2,
    "move": "none"
@@ -362,7 +366,11 @@
   {
    "shot": {
     "type": "still",
-    "src": "assets/flow/the-deposit/e1-key.jpg"
+    "src": "assets/flow/the-deposit/e1-key.jpg",
+    "focus": [
+     0.43,
+     0.5
+    ]
    },
    "sec": 2.2,
    "move": "push",
@@ -405,7 +413,11 @@
   {
    "shot": {
     "type": "still",
-    "src": "assets/flow/the-deposit/e1-biscuit-4a.jpg"
+    "src": "assets/flow/the-deposit/e1-biscuit-4a.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
    },
    "sec": 2.4,
    "move": "push",
@@ -420,7 +432,11 @@
   {
    "shot": {
     "type": "still",
-    "src": "assets/flow/the-deposit/e1-door-light.jpg"
+    "src": "assets/flow/the-deposit/e1-door-light.jpg",
+    "focus": [
+     0.38,
+     0.6
+    ]
    },
    "sec": 2.0,
    "move": "push",

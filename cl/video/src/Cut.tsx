@@ -182,13 +182,13 @@ const BeatView: React.FC<{ b: Beat; dur: number }> = ({ b, dur }) => {
         </AbsoluteFill>
       ) : (
         <AbsoluteFill style={{ transform: tf, transformOrigin: s.focus ? `${s.focus[0] * 100}% ${s.focus[1] * 100}%` : 'center' }}>
-          <Img src={staticFile(s.src)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          <Img src={staticFile(s.src)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: s.focus ? `${s.focus[0] * 100}% ${s.focus[1] * 100}%` : 'center' }} />
         </AbsoluteFill>
       )}
       {b.voice && b.who && s.type !== 'face' ? <Inset who={b.who} voice={b.voice} /> : null}
       {b.title ? <TitleWord t={b.title} /> : null}
       {b.sub ? <div style={{ position: 'absolute', left: 0, right: 0, top: 1080, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 52, color: '#fff', textShadow: '0 4px 16px rgba(0,0,0,0.8)' }}>{b.sub}</div> : null}
-      {b.stamp ? <Stamp t={b.stamp} /> : null}
+      {b.stamp ? <Stamp t={b.stamp} top={b.text ? 1180 : 300} /> : null}
       {b.text ? <DevText text={b.text} /> : null}
       {b.line ? <Caption c={{ text: b.line, from: 0, to: b.sec, who: b.who }} /> : null}
       {b.voice ? <Audio src={staticFile(b.voice)} /> : null}
@@ -201,10 +201,10 @@ const BeatView: React.FC<{ b: Beat; dur: number }> = ({ b, dur }) => {
   );
 };
 
-const Stamp: React.FC<{ t: string }> = ({ t }) => {
+const Stamp: React.FC<{ t: string; top?: number }> = ({ t, top = 300 }) => {
   const f = useCurrentFrame();
   return (
-    <div style={{ position: 'absolute', top: 300, left: 0, right: 0, textAlign: 'center', fontFamily: '"Courier New", monospace', fontWeight: 900, fontSize: 92, letterSpacing: 6, color: '#ff2b2b', textShadow: '0 0 24px rgba(255,30,30,0.8), 0 4px 10px #000', opacity: f < 2 ? 0 : 1 }}>{t}</div>
+    <div style={{ position: 'absolute', top, left: 0, right: 0, textAlign: 'center', fontFamily: '"Courier New", monospace', fontWeight: 900, fontSize: 92, letterSpacing: 6, color: '#ff2b2b', textShadow: '0 0 24px rgba(255,30,30,0.8), 0 4px 10px #000', opacity: f < 2 ? 0 : 1 }}>{t}</div>
   );
 };
 
