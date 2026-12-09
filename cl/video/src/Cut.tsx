@@ -1,5 +1,6 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { useAudioData, visualizeAudio } from '@remotion/media-utils';
 import { Caption } from './Episode';
 
 // A fast-cut episode: many short beats (1–3s), each a shot with a camera move,
@@ -60,21 +61,74 @@ const useMove = (move: Beat['move'], dur: number) => {
   }
 };
 
-const Face: React.FC<{ who: Who; expr: string; bg: string; talking: boolean }> = ({ who, expr, bg, talking }) => {
+// Loudness of the voice at this frame, 0..1, scaled to the clip's own peak.
+// Drives the mouth (open only on real sound), head bob and emphasis nods.
+const useVoice = (src: string) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const pop = spring({ frame: f, fps, config: { damping: 13, stiffness: 240 } });
-  const e = talking ? (Math.floor(f / 4) % 2 ? 'talk-open' : 'talk-closed') : expr;
+  const data = useAudioData(staticFile(src));
+  const lv = (fr: number) => {
+    if (!data || fr < 0 || fr / fps > data.durationInSeconds) return 0;
+    const v = visualizeAudio({ audioData: data, frame: fr, fps, numberOfSamples: 32 });
+    return v.slice(1, 12).reduce((a, b) => a + b, 0) / 11;
+  };
+  const peak = React.useMemo(() => {
+    if (!data) return 1;
+    let m = 0;
+    for (let i = 0; i < data.durationInSeconds * fps; i += 2) m = Math.max(m, lv(i));
+    return m || 1;
+  }, [data]);
+  if (!data) return { level: 0, speaking: false, done: false };
+  const level = Math.min(1, Math.max(lv(f), lv(f - 1) * 0.7) / peak);
+  return { level, speaking: level > 0.22, done: f / fps > data.durationInSeconds - 0.05 };
+};
+
+type FaceProps = { who: Who; expr: string; bg: string; level?: number; speaking?: boolean; done?: boolean; voiced?: boolean };
+
+// Acting, not a slideshow: anticipation + overshoot on entry, squash and stretch,
+// breathing, a slow head sway, nods on stressed syllables, and the expression
+// held once the line lands.
+const Face: React.FC<FaceProps> = ({ who, expr, bg, level = 0, speaking = false, done = true, voiced = false }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({ frame: f - 3, fps, config: { damping: 9, stiffness: 210, mass: 0.8 } });
+  const antic = f < 3 ? 1 - 0.04 * Math.sin((f / 3) * Math.PI) : 1;
+  const wob = Math.exp(-f / 7) * Math.sin(f * 0.95);
+  const sx = antic * (1 + 0.05 * wob), sy = antic * (1 - 0.05 * wob);
+  const breathe = 1 + 0.008 * Math.sin((f / fps) * Math.PI * 0.9);
+  const sway = (who === 'cara' ? -2 : 2) + 1.4 * Math.sin((f / fps) * 1.3);
+  const nod = level * 2.2;
+  const e = voiced && !done ? (speaking ? 'talk-open' : f < 4 ? expr : 'talk-closed') : expr;
   const ring = who === 'cara' ? '#E8A317' : '#F2B8C6';
   return (
     <AbsoluteFill>
-      <Img src={staticFile(bg)} style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(18px) brightness(0.55)', transform: 'scale(1.1)' }} />
+      <Img src={staticFile(bg)} style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(18px) brightness(0.55)', transform: `scale(${1.12 + 0.02 * Math.sin(f / 40)}) translateX(${Math.sin(f / 50) * 12}px)` }} />
       <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
-        <div style={{ width: 900, height: 900, borderRadius: 60, overflow: 'hidden', border: `14px solid ${ring}`, boxShadow: '0 30px 80px rgba(0,0,0,0.55)', transform: `translateY(-120px) scale(${0.8 + 0.2 * pop}) rotate(${who === 'cara' ? -2 : 2}deg)` }}>
-          <Img src={staticFile(`assets/${who}/expressions/${e}.jpg`)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+        <div style={{ width: 900, height: 900, borderRadius: 60, overflow: 'hidden', border: `14px solid ${ring}`, boxShadow: '0 30px 80px rgba(0,0,0,0.55)', transformOrigin: '50% 90%', transform: `translateY(${-120 - level * 10 + (1 - pop) * 140}px) scale(${(0.82 + 0.18 * pop) * breathe}) scaleX(${sx}) scaleY(${sy}) rotate(${sway + nod}deg)` }}>
+          <Img src={staticFile(`assets/${who}/expressions/${e}.jpg`)} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1 + level * 0.015})` }} />
         </div>
       </AbsoluteFill>
     </AbsoluteFill>
+  );
+};
+
+const VoicedFace: React.FC<Omit<FaceProps, 'level' | 'speaking' | 'done' | 'voiced'> & { voice: string }> = ({ voice, ...p }) => {
+  const v = useVoice(voice);
+  return <Face {...p} {...v} voiced />;
+};
+
+// When the line is spoken over a cutaway, the speaker stays on screen in an inset.
+const Inset: React.FC<{ who: Who; voice: string }> = ({ who, voice }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const { level, speaking, done } = useVoice(voice);
+  const pop = spring({ frame: f - 4, fps, config: { damping: 10, stiffness: 220 } });
+  const e = !done && speaking ? 'talk-open' : 'talk-closed';
+  const ring = who === 'cara' ? '#E8A317' : '#F2B8C6';
+  return (
+    <div style={{ position: 'absolute', right: 50, top: 300, width: 360, height: 360, borderRadius: 180, overflow: 'hidden', border: `10px solid ${ring}`, boxShadow: '0 20px 50px rgba(0,0,0,0.6)', transform: `scale(${pop}) rotate(${(who === 'cara' ? -3 : 3) + level * 3}deg) translateY(${-level * 6}px)` }}>
+      <Img src={staticFile(`assets/${who}/expressions/${e}.jpg`)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+    </div>
   );
 };
 
@@ -110,11 +164,11 @@ const TitleWord: React.FC<{ t: string }> = ({ t }) => {
 const BeatView: React.FC<{ b: Beat; dur: number }> = ({ b, dur }) => {
   const tf = useMove(b.move, dur);
   const s = b.shot;
-  const talking = !!b.line && s.type === 'face' && b.who === s.who;
+  const talking = !!b.voice && s.type === 'face' && b.who === s.who;
   return (
     <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
       {s.type === 'face' ? (
-        <AbsoluteFill style={{ transform: tf }}><Face who={s.who} expr={s.expr} bg={s.bg} talking={talking} /></AbsoluteFill>
+        <AbsoluteFill style={{ transform: tf }}>{talking ? <VoicedFace who={s.who} expr={s.expr} bg={s.bg} voice={b.voice!} /> : <Face who={s.who} expr={s.expr} bg={s.bg} />}</AbsoluteFill>
       ) : s.type === 'clip' ? (
         <AbsoluteFill style={{ transform: tf }}>
           <OffthreadVideo muted src={staticFile(s.src)} startFrom={Math.round((s.from ?? 0) * CUT_FPS)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
@@ -124,6 +178,7 @@ const BeatView: React.FC<{ b: Beat; dur: number }> = ({ b, dur }) => {
           <Img src={staticFile(s.src)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
         </AbsoluteFill>
       )}
+      {b.voice && b.who && s.type !== 'face' ? <Inset who={b.who} voice={b.voice} /> : null}
       {b.title ? <TitleWord t={b.title} /> : null}
       {b.text ? <DevText text={b.text} /> : null}
       {b.line ? <Caption c={{ text: b.line, from: 0, to: b.sec, who: b.who }} /> : null}

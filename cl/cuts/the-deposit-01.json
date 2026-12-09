@@ -188,13 +188,15 @@
     },
     {
       "shot": {
-        "type": "still",
-        "src": "assets/flow/the-deposit/p4-dawn.jpg"
+        "type": "face",
+        "who": "lila",
+        "expr": "proud",
+        "bg": "assets/flow/the-deposit/p4-dawn.jpg"
       },
       "sec": 2.0,
       "move": "push",
       "who": "lila",
-      "line": "Lila had never been\n*so clean.*"
+      "line": "I have never been\n*so clean.*"
     },
     {
       "shot": {
