@@ -2,6 +2,7 @@ import React from 'react';
 import { Composition, Still, type CalculateMetadataFunction } from 'remotion';
 import { SlideStill } from './Slide';
 import { Video } from './Video';
+import { Episode, EP_FPS, episodeFrames, type EpisodeProps } from './Episode';
 import { FPS, totalFrames, type VideoProps } from './types';
 
 const calc: CalculateMetadataFunction<VideoProps> = ({ props }) => ({ durationInFrames: totalFrames(props) });
@@ -38,6 +39,16 @@ export const RemotionRoot: React.FC = () => (
         calculateMetadata={calc as any}
       />
     ))}
+    <Composition
+      id="Episode"
+      component={Episode as React.FC<any>}
+      width={1080}
+      height={1920}
+      fps={EP_FPS}
+      durationInFrames={240}
+      defaultProps={{ id: 'sample', is_ad: false, clips: [] } as EpisodeProps}
+      calculateMetadata={(({ props }: { props: EpisodeProps }) => ({ durationInFrames: episodeFrames(props) })) as any}
+    />
     <Still
       id="Slide"
       component={SlideStill as React.FC<any>}

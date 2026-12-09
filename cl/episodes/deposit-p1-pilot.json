@@ -1,0 +1,78 @@
+{
+  "id": "deposit-p1-pilot",
+  "is_ad": false,
+  "note": "Pilot: THE DEPOSIT Part 1 as animated Veo clips (Flow, free daily credits). Shot 2 failed (Google flagged automation) so the Dev text sits on shot 3. Caption timings are estimates: check them against the voices.",
+  "clips": [
+    {
+      "src": "assets/clips/deposit-p1/1-hallway.mp4",
+      "seconds": 7.9,
+      "captions": [
+        {
+          "text": "Our landlord hasn't\ngiven a deposit back\nin *11 years.*",
+          "from": 1.2,
+          "to": 4.8,
+          "who": "cara"
+        },
+        {
+          "text": "*Eleven.*",
+          "from": 5.0,
+          "to": 7.6,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "src": "assets/clips/deposit-p1/3-carpet.mp4",
+      "seconds": 7.9,
+      "captions": [
+        {
+          "text": "Inspection Friday 9am.\nI'll be thorough girls.\n*Especially the carpet x*",
+          "from": 0.2,
+          "to": 3.8,
+          "who": "dev"
+        },
+        {
+          "text": "We never told him\nabout the *carpet.*",
+          "from": 4.2,
+          "to": 7.7,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "src": "assets/clips/deposit-p1/4-plan.mp4",
+      "seconds": 7.9,
+      "captions": [
+        {
+          "text": "The wall. The hob.\nThe carpet. *Four days.*",
+          "from": 0.5,
+          "to": 4.6,
+          "who": "cara"
+        },
+        {
+          "text": "And one *Lila.*",
+          "from": 4.9,
+          "to": 7.7,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "src": "assets/clips/deposit-p1/5-window.mp4",
+      "seconds": 7.9,
+      "captions": [
+        {
+          "text": "Somebody's *talking.*",
+          "from": 4.0,
+          "to": 7.8
+        }
+      ]
+    }
+  ],
+  "endCard": {
+    "title": "THE DEPOSIT",
+    "sub": "Part 1 of 4",
+    "image": "assets/flow/the-deposit/04-title-walk.jpg",
+    "seconds": 2.5
+  }
+}

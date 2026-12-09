@@ -6,7 +6,8 @@
     "video": "node scripts/render.mjs",
     "slides": "node scripts/slides.mjs",
     "studio": "remotion studio src/index.ts --public-dir=..",
-    "export": "node scripts/export.mjs"
+    "export": "node scripts/export.mjs",
+    "episode": "node scripts/episode.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.549",
