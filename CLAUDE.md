@@ -24,7 +24,7 @@ It is reached in stages. Each number is a target, not a forecast.
 
 ## The four rules that decide everything
 
-1. **Every video stands on its own.** A stranger seeing it first must get it in 2 seconds. Recurring characters and running jokes build attachment; serial cliffhangers that need episode 1 don't. The algorithm shows strangers random videos.
+1. **Every video hooks a stranger in 2 seconds.** The algorithm shows strangers random videos, so every episode opens on a hook that needs no back story. **The show itself is now a serial (Joe, 9 Dec):** THE DEPOSIT runs as 50–70 second episodes that end on cliffhangers, with an audience vote every 3 episodes (`cl/scripts/the-deposit-season-1.md`). Sales formats (A, B, D) still stand alone.
 2. **Money density.** About 2 in 3 videos carry a product that visibly solves a problem. Followers come from the other third.
 3. **Test, then pile in.** Every format and product gets a fair test. Winners get repeated hard; losers get dropped fast (see Kill and scale rules).
 4. **Ship before building.** The video pipeline is time-boxed to this week. If it isn't working by Saturday, Joe posts by hand in CapCut on Monday and Claude Code finishes the pipeline alongside. **Never miss a launch for tooling.** That is what stalled this business for ten weeks.

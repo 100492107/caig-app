@@ -25,7 +25,7 @@ Why this works for us specifically:
 - **It's endlessly repeatable.** Every genre can be pointed at every renting problem: hundreds of films, never the same post twice.
 - **It's built to sell.** Every heist has a gear-up scene where the crew lays out its tools. That's our product slide, and people *love* the gear-up. A horror has the weapon that beats the monster: £14 of draught excluder against the Thing Under The Door.
 - **It's recognisable in one frame.** Every post opens with the same ident: **CARA & LILA**, in gold, over the first frame, and ends with **@caraandlila**. (Joe, 8 Dec: the brand name is Cara & Lila, not FLAT 4B PICTURES, because it matches every handle.) Like "Mm.", it's what people learn and look forward to.
-- **Each post stands alone.** Every film has a cold open that sets it up in one line. Lore rewards fans but never confuses strangers.
+- **Each episode hooks a stranger.** Every film has a cold open that sets it up in one line, even mid-season. Lore rewards fans; the first 2 seconds never need it.
 
 ## The franchises
 
@@ -68,7 +68,8 @@ Each check must be a yes, on top of `fizz.md` and `anti-slop.md`.
 ## Length
 
 - **Carousels: 10 to 14 slides.** Each slide is a scene, not a caption. A great 12-slide story keeps people swiping, and the swipe-through rate is what pushes a carousel.
-- **Videos: 45 to 75 seconds,** cut like a real trailer: cold open, title, rising stakes, a "this winter…" montage, the twist, the title again. Use a 15 to 30 second cut for A/B testing the hook.
+- **Serial episodes (Joe, 9 Dec): 50 to 70 seconds,** each ending on a cliffhanger, with an audience vote every 3 episodes. Psychological-thriller writing: clues in plain sight, a reveal that recolours what came before. Season 1 is in `scripts/the-deposit-season-1.md`.
+- **Other videos: 45 to 75 seconds,** cut like a real trailer: cold open, title, rising stakes, a "this winter…" montage, the twist, the title again. Use a 15 to 30 second cut for A/B testing the hook.
 
 ## Guardrails (unchanged)
 
