@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Make the voices for a cut with ElevenLabs: npm run voices -- <id> [--force]
-// Needs ELEVENLABS_API_KEY in cl/.env (never commit it, never paste it in chat)
+// Needs ELEVENLABS_API_KEY in cl/.env or the repo-root .env (never commit it, never paste it in chat)
 // and the two chosen voice IDs in cl/voices.json: {"cara": "...", "lila": "..."}.
 // Writes cl/voices/<id>/NN.mp3 (beat number). Existing files are kept unless --force.
 import { existsSync, readFileSync, mkdirSync, writeFileSync } from 'node:fs';
@@ -10,10 +10,11 @@ import { fileURLToPath } from 'node:url';
 const CL = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const [id, flag] = process.argv.slice(2);
 if (!id) { console.error('Usage: npm run voices -- <id> [--force]'); process.exit(1); }
-const envFile = path.join(CL, '.env');
-const env = existsSync(envFile) ? Object.fromEntries(readFileSync(envFile, 'utf8').split('\n').filter((l) => l.includes('=') && !l.startsWith('#')).map((l) => [l.slice(0, l.indexOf('=')).trim(), l.slice(l.indexOf('=') + 1).trim()])) : {};
+// cl/.env first, then the repo-root .env that `elevenlabs onboard init` writes.
+const readEnv = (f) => existsSync(f) ? Object.fromEntries(readFileSync(f, 'utf8').split('\n').filter((l) => l.includes('=') && !l.startsWith('#')).map((l) => [l.slice(0, l.indexOf('=')).trim(), l.slice(l.indexOf('=') + 1).trim().replace(/^["']|["']$/g, '')])) : {};
+const env = { ...readEnv(path.join(CL, '..', '.env')), ...Object.fromEntries(Object.entries(readEnv(path.join(CL, '.env'))).filter(([, v]) => v)) };
 const key = process.env.ELEVENLABS_API_KEY || env.ELEVENLABS_API_KEY;
-if (!key) { console.error('No ELEVENLABS_API_KEY in cl/.env. See cl/README.md, "Voices".'); process.exit(1); }
+if (!key) { console.error('No ELEVENLABS_API_KEY in cl/.env or .env. See cl/README.md, "Voices".'); process.exit(1); }
 const vf = path.join(CL, 'voices.json');
 if (!existsSync(vf)) { console.error('No cl/voices.json yet: pick the two voices first (see cl/README.md, "Voices").'); process.exit(1); }
 const voices = JSON.parse(readFileSync(vf, 'utf8'));
