@@ -2,6 +2,7 @@ import React from 'react';
 import { Composition, Still, type CalculateMetadataFunction } from 'remotion';
 import { SlideStill } from './Slide';
 import { Video } from './Video';
+import { Cut, CUT_FPS, cutFrames, type CutProps } from './Cut';
 import { Episode, EP_FPS, episodeFrames, type EpisodeProps } from './Episode';
 import { FPS, totalFrames, type VideoProps } from './types';
 
@@ -39,6 +40,16 @@ export const RemotionRoot: React.FC = () => (
         calculateMetadata={calc as any}
       />
     ))}
+    <Composition
+      id="Cut"
+      component={Cut as React.FC<any>}
+      width={1080}
+      height={1920}
+      fps={CUT_FPS}
+      durationInFrames={300}
+      defaultProps={{ id: 'sample', is_ad: false, beats: [] } as CutProps}
+      calculateMetadata={(({ props }: { props: CutProps }) => ({ durationInFrames: cutFrames(props) })) as any}
+    />
     <Composition
       id="Episode"
       component={Episode as React.FC<any>}

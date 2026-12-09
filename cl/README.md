@@ -103,3 +103,20 @@ Claude Code never posts, buys or signs up for anything. You do.
 In the Studio app's **Products** tab, drop a product photo or an affiliate link, then add today's price and the commission. It's saved to `products.csv` with status `inbox`, and the photo goes to `assets/products/`. When you say "today", Claude Code starts with any `inbox` products: it writes a "£20 fix" slideshow and a Cara vs Lila for each, and says whether the product fits a series in `slides/slate.md`. "Copy a request for Claude" on a product card gives you a ready-made message for the same thing.
 
 **Product posts fill themselves in.** A product slide in a slideshow names its product by ASIN (`"product": {"asin": "…"}`). When it renders, the photo, name and price come from `products.csv`. On each product card in the Products tab you can type today's price and the commission, then press Save (this sets the date checked to today), and drop or click to add the product photo. Until a product has a price checked in the last 3 days and a photo, its posts render with a red DRAFT mark and `npm run export` leaves them out. Once the price and photo are in, the next export includes them, with no status change needed. Still check the price on the day you post.
+
+## Fast-cut episodes (from 9 Dec)
+
+Show episodes are now fast cuts: a new shot every 1–3 seconds, made from our fixed stills and Cara and Lila's 9 fixed expressions (so faces never change), with sound effects and one music track underneath. Free Veo clips from Flow are used only for the odd wide "movie" shot.
+
+- The script is `cl/cuts/<id>.json`: one entry per shot (picture, camera move, line, Dev text, sounds).
+- `npm --prefix video run voices -- <id>` makes the voices. `npm --prefix video run cut -- <id>` renders `cl/out/<id>.mp4`, and each shot is lengthened to fit its voice.
+- Sounds and music come from `cl/assets/sounds/` (kept out of git). Some music needs a credit: the render prints the exact line to paste into the caption.
+- No AI label on the picture. Every caption says "AI-generated characters", and you switch on each platform's AI-content setting when posting. The "Ad" label stays on the picture for ads.
+
+## Voices (ElevenLabs), one-off setup
+
+1. Sign up at elevenlabs.io and choose **Starter**. The free plan doesn't allow commercial use, so check the price and commercial licence on the plan page.
+2. Profile → API keys → create a key. Text to speech is the only permission it needs.
+3. Make a file `cl/.env` containing one line: `ELEVENLABS_API_KEY=your-key`. Git ignores this file. **Never paste the key into chat.**
+4. In the Voice Library, pick two natural British women's voices in their 20s, ideally Northern: one dry (Cara), one warm and dramatic (Lila). Send Claude the two **voice IDs**. They aren't secret.
+5. Claude saves them in `cl/voices.json` and makes the voices. A 30-second episode uses about 300 characters.

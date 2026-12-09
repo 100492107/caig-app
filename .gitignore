@@ -49,3 +49,6 @@ portable-ai-exports/
 cl/out/*.mp4
 cl/export/
 cl/out/*/
+
+# Sound library (250 MB, from kaomei/stickman-video-director; licences in its CREDITS.md)
+cl/assets/sounds/

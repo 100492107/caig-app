@@ -28,16 +28,15 @@ export const Paper: React.FC<{ background?: string }> = ({ background }) => (
   </AbsoluteFill>
 );
 
-/* ---------- Ad + AI labels, always on ---------- */
+/* ---------- Ad label (AI disclosure is in the caption and the platform setting, not on the picture: Joe, 9 Dec) ---------- */
 export const Labels: React.FC<{ isAd: boolean }> = ({ isAd }) => {
   const pill: React.CSSProperties = {
     background: 'rgba(43,36,32,0.82)', color: 'white', fontFamily: theme.font, fontWeight: 700,
     fontSize: 34, padding: '10px 22px', borderRadius: 40,
   };
   return (
-    <AbsoluteFill style={{ padding: '120px 50px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+    <AbsoluteFill style={{ padding: '120px 50px', flexDirection: 'row', justifyContent: 'flex-start', alignItems: 'flex-start' }}>
       <div style={{ ...pill, visibility: isAd ? 'visible' : 'hidden' }}>Ad</div>
-      <div style={pill}>AI-generated characters</div>
     </AbsoluteFill>
   );
 };

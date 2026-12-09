@@ -25,7 +25,7 @@ const TAG = {
   dev: { name: 'DEV x', bg: '#3fbf5a', ink: '#fff' },
 } as const;
 
-const Caption: React.FC<{ c: Cap }> = ({ c }) => {
+export const Caption: React.FC<{ c: Cap }> = ({ c }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame: f, fps, config: { damping: 12, stiffness: 220 } });
@@ -49,9 +49,9 @@ const EndCard: React.FC<{ e: NonNullable<EpisodeProps['endCard']> }> = ({ e }) =
   return (
     <AbsoluteFill style={{ background: '#111', opacity: o, alignItems: 'center', justifyContent: 'center' }}>
       {e.image ? <Img src={staticFile(e.image)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.45 }} /> : null}
-      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 110, color: '#FFD60A', WebkitTextStroke: '8px #000', paintOrder: 'stroke fill', textAlign: 'center', whiteSpace: 'pre-line' }}>{e.title}</div>
-      {e.sub ? <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 52, color: '#fff', marginTop: 30, textAlign: 'center', whiteSpace: 'pre-line' }}>{e.sub}</div> : null}
-      <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 46, color: '#fff', marginTop: 50 }}>@caraandlila</div>
+      <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 110, color: '#FFD60A', WebkitTextStroke: '8px #000', paintOrder: 'stroke fill', textAlign: 'center', whiteSpace: 'pre-line' }}>{e.title}</div>
+      {e.sub ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 800, fontSize: 52, color: '#fff', marginTop: 30, textAlign: 'center', whiteSpace: 'pre-line' }}>{e.sub}</div> : null}
+      <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 800, fontSize: 46, color: '#fff', marginTop: 50 }}>@caraandlila</div>
     </AbsoluteFill>
   );
 };

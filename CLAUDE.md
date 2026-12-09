@@ -33,7 +33,7 @@ It is reached in stages. Each number is a target, not a forecast.
 
 - **Cara (BUILD):** practical and dry. Picks the useful thing. Brunette curls, green eyes, freckles, layered gold necklaces with a small cross. Mustard hoodie, tape measure. "Does it work? Then it's beautiful."
 - **Lila (NOTICE):** taste, detail, small luxuries. Honey-blonde waves, grey-green eyes, light freckles, minimal gold. Blush knit, notebook. "It's not a candle, it's an atmosphere."
-- **Look:** stylised, warm and smiling, eyes to camera, in a collage world (paper textures, real product photos, moving captions). Labelled as AI everywhere. Never glamour shots.
+- **Look:** stylised, warm and smiling, eyes to camera, in a collage world (paper textures, real product photos, moving captions). Labelled as AI everywhere: in every caption and with each platform's AI-content setting, not on the picture (Joe, 9 Dec). Never glamour shots.
 - **World:** they share Flat 4B, a tired rented flat in Manchester, on a tight budget. Dev the landlord only ever texts, signed "x". Biscuit is the next-door neighbour's cat.
 - **The friendship:** they disagree about things, never about each other.
 

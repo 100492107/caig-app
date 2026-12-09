@@ -52,7 +52,7 @@ ok(seconds >= 15 && seconds <= 30, `Length ${seconds.toFixed(1)}s (target 15–3
 
 const hasProduct = props.products.length > 0;
 if (hasProduct && !props.is_ad) problems.push('This video shows a product, so is_ad must be true');
-ok(true, 'AI-generated characters label burned in');
+console.log("! AI disclosure: put 'AI-generated characters' in the caption and switch on the platform's AI-content setting");
 ok(hasProduct ? props.is_ad : true, hasProduct ? 'Ad label burned in' : 'No product, no Ad label needed');
 
 for (const p of props.products) {

@@ -7,7 +7,9 @@
     "slides": "node scripts/slides.mjs",
     "studio": "remotion studio src/index.ts --public-dir=..",
     "export": "node scripts/export.mjs",
-    "episode": "node scripts/episode.mjs"
+    "episode": "node scripts/episode.mjs",
+    "cut": "node scripts/cut.mjs",
+    "voices": "node scripts/voices.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.549",
