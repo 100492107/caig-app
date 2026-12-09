@@ -1,0 +1,156 @@
+{
+ "id": "fix-walls",
+ "type": "D3 £20 fix (Cara & Lila)",
+ "is_ad": true,
+ "keyword": "WALLS",
+ "hook": "One tiny nail. Deposit: £1,200.",
+ "caption": "Ad. one tiny nail, she said. the deposit is £1,200 🖼️ · Link in bio (caraandlila.com/shop), or comment WALLS on Instagram. As an Amazon Associate we earn from qualifying purchases. AI-generated characters.",
+ "slides": [
+  {
+   "image": "assets/flow/fix/fix-walls-1.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "One *tiny* nail.",
+     "y": 1440,
+     "size": 80,
+     "who": "lila"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-walls-2.jpg",
+   "focus": "50% 40%",
+   "dev": "No nails in the walls please as per inventory x",
+   "devY": 1150,
+   "texts": [
+    {
+     "text": "Deposit: *£1,200.*",
+     "y": 1500,
+     "size": 76,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-walls-3.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Bare walls are\n*minimalist.*",
+     "y": 1420,
+     "size": 76,
+     "who": "lila"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-walls-4.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Six frames.\n*On the floor.*",
+     "y": 1420,
+     "size": 76,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-walls-5.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Up to *7kg*, says the pack.\nNo holes.",
+     "y": 1480,
+     "size": 64,
+     "who": "cara"
+    }
+   ],
+   "product": {
+    "asin": "B086NCXFBF"
+   },
+   "tag": [
+    600,
+    850
+   ],
+   "cardW": 400
+  },
+  {
+   "image": "assets/flow/fix/fix-walls-6.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "That's *fourteen.*",
+     "y": 1200,
+     "size": 68,
+     "who": "cara"
+    },
+    {
+     "text": "It's a *gallery.*",
+     "y": 1420,
+     "size": 72,
+     "who": "lila"
+    },
+    {
+     "text": "Link in bio · or comment *WALLS*",
+     "y": 1640,
+     "size": 44,
+     "style": "box"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "tiktok": {
+   "caption": "one tiny nail, she said. the deposit is £1,200 🖼️\n\nlink in bio 🔗 As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "rentalfriendly",
+    "gallerywall",
+    "flatshare"
+   ]
+  },
+  "instagram": {
+   "caption": "\"One tiny nail.\" The deposit is £1,200. 🖼️\n\nNo-nails picture strips: up to 7kg, says the pack. Lila stopped at fourteen frames.\n\nComment WALLS and we'll DM you the link, or it's on caraandlila.com/shop.\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "rentalfriendly",
+    "gallerywall",
+    "flatshare",
+    "nonails"
+   ]
+  },
+  "shorts": {
+   "title": "Hanging pictures without nails in a rented flat",
+   "description": "\"One tiny nail.\" The deposit is £1,200. 🖼️\n\nNo-nails picture strips: up to 7kg, says the pack. Lila stopped at fourteen frames.\n\nThe link is on caraandlila.com/shop. As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "shorts",
+    "renting",
+    "ukrenters"
+   ]
+  },
+  "facebook": {
+   "caption": "\"One tiny nail.\" The deposit is £1,200. 🖼️\n\nNo-nails picture strips: up to 7kg, says the pack. Lila stopped at fourteen frames.\n\nLink: caraandlila.com/shop\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "rentalfriendly"
+   ]
+  },
+  "x": {
+   "caption": "one tiny nail, she said. the deposit is £1,200 🖼️ · caraandlila.com/shop",
+   "hashtags": [
+    "renting",
+    "ukrenters"
+   ]
+  },
+  "pinterest": {
+   "title": "No-nails picture strips for a renter's gallery wall",
+   "description": "\"One tiny nail.\" The deposit is £1,200. 🖼️ As an Amazon Associate we earn from qualifying purchases.",
+   "link": "https://www.amazon.co.uk/dp/B086NCXFBF?tag=caraandlila0c-21"
+  }
+ }
+}

@@ -3,7 +3,8 @@
 // Reads cl/slides/<id>.json, writes cl/out/<id>/01.png, 02.png ... and prints a checklist.
 import { bundle } from '@remotion/bundler';
 import { renderStill, selectComposition } from '@remotion/renderer';
-import { existsSync, readFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { resolveProducts } from './products.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -21,8 +22,10 @@ if (!existsSync(jsonPath)) {
   console.error(`No such file: cl/slides/${id}.json`);
   process.exit(1);
 }
-const props = JSON.parse(readFileSync(jsonPath, 'utf8'));
-props.id ??= id;
+const raw = JSON.parse(readFileSync(jsonPath, 'utf8'));
+raw.id ??= id;
+// Product slides take their name, price and photo from cl/products.csv.
+const { props, issues: productIssues } = resolveProducts(raw, CL);
 
 const problems = [];
 const checks = [];
@@ -37,7 +40,8 @@ const hasProduct = slides.some((s) => s.product);
 if (hasProduct && !props.is_ad) problems.push('a slide shows a product, so is_ad must be true');
 ok(true, "AI disclosure: caption says \"AI-generated characters\"; switch on TikTok's AI-generated content setting when posting");
 ok(true, props.is_ad ? 'Ad label on every slide' : 'No product shown, so no Ad label');
-if (hasProduct) ok(false, 'Check each price and link yourself today before posting');
+if (hasProduct) ok(false, 'Check each price and link yourself on the day you post');
+for (const t of productIssues) ok(false, 'DRAFT: ' + t);
 ok(!!props.caption, props.caption ? 'Caption written' : 'No caption in the JSON');
 ok(false, 'Pick a trending sound in the TikTok app when posting');
 
@@ -57,7 +61,10 @@ for (let i = 0; i < slides.length; i++) {
   await renderStill({ composition, serveUrl, output: file, inputProps });
   process.stdout.write(`${i + 1} `);
 }
-console.log(`\n\nDone: cl/out/${id}/`);
+const draftFile = path.join(outDir, '.draft');
+if (productIssues.length) writeFileSync(draftFile, productIssues.join('\n') + '\n');
+else if (existsSync(draftFile)) rmSync(draftFile);
+console.log(`\n\nDone: cl/out/${id}/${productIssues.length ? '  (DRAFT: not ready to post)' : ''}`);
 console.log('\nChecklist (✓ fine, ! check by hand):');
 for (const [pass, text] of checks) console.log(`  ${pass ? '✓' : '!'} ${text}`);
 if (props.caption) console.log(`\nCaption:\n${props.caption}`);

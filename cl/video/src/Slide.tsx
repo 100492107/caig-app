@@ -20,8 +20,10 @@ export type Slide = {
   texts?: SlideText[];
   dev?: string; // a text message from Dev the landlord, shown as a phone notification
   devY?: number;
-  product?: { name: string; price_gbp: number; image?: string }; // a price sticker (product slides only)
-  tag?: [number, number];
+  // Product slides: { asin } in the JSON; slides.mjs fills name, price and photo from products.csv.
+  product?: { asin?: string; name?: string; price_gbp?: number; image?: string; draft?: boolean; card?: boolean };
+  tag?: [number, number]; // top-left of the price sticker, or of the product card
+  cardW?: number; // product card width (default 470)
 };
 
 export type SlideshowProps = {
@@ -102,6 +104,31 @@ const Pill: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   </div>
 );
 
+
+// The real product: its photo on a white card, with today's price on a sticker.
+const ProductCard: React.FC<{ p: NonNullable<Slide['product']>; x: number; y: number; w: number }> = ({ p, x, y, w }) => (
+  <div style={{ position: 'absolute', left: x, top: y, width: w, transform: 'rotate(3deg)' }}>
+    <div style={{ background: '#fff', borderRadius: 22, padding: 18, boxShadow: '0 22px 50px rgba(0,0,0,0.5)' }}>
+      <div style={{ width: '100%', height: w * 0.9, borderRadius: 12, background: p.image ? '#fff' : '#ddd', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
+        {p.image ? (
+          <Img src={staticFile(p.image)} style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+        ) : (
+          <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 34, color: '#777', textAlign: 'center' }}>PRODUCT<br />PHOTO</div>
+        )}
+      </div>
+      <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 30, color: theme.ink, marginTop: 12, lineHeight: 1.15, textAlign: 'center' }}>{p.name}</div>
+    </div>
+    <div
+      style={{
+        position: 'absolute', left: -46, top: -34, background: theme.red, color: '#fff', fontFamily: FONT, fontWeight: 900,
+        fontSize: p.price_gbp != null ? 74 : 44, padding: '12px 26px', borderRadius: 18, transform: 'rotate(-9deg)', boxShadow: '0 12px 26px rgba(0,0,0,0.45)',
+      }}
+    >
+      {p.price_gbp != null ? `£${p.price_gbp.toFixed(2)}` : 'CHECK PRICE'}
+    </div>
+  </div>
+);
+
 export const SlideStill: React.FC<SlideshowProps> = ({ slides, index = 0, is_ad }) => {
   const s = slides[index];
   if (!s) return <AbsoluteFill style={{ background: '#000' }} />;
@@ -116,7 +143,9 @@ export const SlideStill: React.FC<SlideshowProps> = ({ slides, index = 0, is_ad 
       />
       {(s.texts ?? []).map((t, i) => <Words key={i} t={t} />)}
       {s.dev ? <DevText text={s.dev} y={s.devY ?? 330} /> : null}
-      {s.product ? (
+      {s.product && s.product.card !== false && (s.product.image || s.product.draft) ? (
+        <ProductCard p={s.product} x={s.tag?.[0] ?? 560} y={s.tag?.[1] ?? 700} w={s.cardW ?? 470} />
+      ) : s.product ? (
         <div
           style={{
             position: 'absolute', left: s.tag?.[0] ?? 620, top: s.tag?.[1] ?? 1300, background: theme.red, color: '#fff',
@@ -124,12 +153,17 @@ export const SlideStill: React.FC<SlideshowProps> = ({ slides, index = 0, is_ad 
             boxShadow: '0 12px 26px rgba(0,0,0,0.45)', textAlign: 'center',
           }}
         >
-          £{s.product.price_gbp.toFixed(2)}
+          {s.product.price_gbp != null ? `£${s.product.price_gbp.toFixed(2)}` : 'CHECK PRICE'}
           <div style={{ fontSize: 26, fontWeight: 600, maxWidth: 320 }}>{s.product.name}</div>
         </div>
       ) : null}
-      {/* Labels sit low on the slide, clear of TikTok's top bar. Bottom-right is covered by the like/share buttons. */}
-      <div style={{ position: 'absolute', left: 40, bottom: 330, display: 'flex', gap: 12 }}>
+      {s.product?.draft ? (
+        <div style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', pointerEvents: 'none' }}>
+          <div style={{ transform: 'rotate(-28deg)', fontFamily: FONT, fontWeight: 900, fontSize: 210, color: 'rgba(255,40,40,0.38)', letterSpacing: 12, WebkitTextStroke: '4px rgba(255,255,255,0.5)' }}>DRAFT</div>
+        </div>
+      ) : null}
+      {/* The Ad label sits top left, below TikTok's top bar and clear of the captions. Bottom-right is covered by the like/share buttons. */}
+      <div style={{ position: 'absolute', left: 40, top: 230, display: 'flex', gap: 12 }}>
         {is_ad ? <Pill>Ad</Pill> : null}
       </div>
     </AbsoluteFill>

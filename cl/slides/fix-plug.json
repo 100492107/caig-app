@@ -1,0 +1,153 @@
+{
+ "id": "fix-plug",
+ "type": "D3 £20 fix (Cara & Lila)",
+ "is_ad": true,
+ "keyword": "PLUG",
+ "hook": "11:52pm. The switch is 4 metres away.",
+ "caption": "Ad. the fairy lights were 4 metres away. it was 11:52 💡 · Link in bio (caraandlila.com/shop), or comment PLUG on Instagram. As an Amazon Associate we earn from qualifying purchases. AI-generated characters.",
+ "slides": [
+  {
+   "image": "assets/flow/fix/fix-plug-1.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "11:52pm",
+     "y": 110,
+     "size": 44
+    },
+    {
+     "text": "Switch: *4 metres* away.",
+     "y": 1420,
+     "size": 76,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-plug-2.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Leave them on.\nIt's *romantic.*",
+     "y": 1420,
+     "size": 76,
+     "who": "lila"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-plug-3.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "It's *11:52.*",
+     "y": 1460,
+     "size": 80,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-plug-4.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Floor is *ice.*",
+     "y": 1440,
+     "size": 80,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-plug-5.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Off from bed.\n*Never moving again.*",
+     "y": 1480,
+     "size": 70,
+     "who": "cara"
+    }
+   ],
+   "product": {
+    "asin": "B0875DFSD3"
+   },
+   "tag": [
+    600,
+    850
+   ],
+   "cardW": 400
+  },
+  {
+   "image": "assets/flow/fix/fix-plug-6.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "It came in a\n*two-pack.*",
+     "y": 1380,
+     "size": 76,
+     "who": "lila"
+    },
+    {
+     "text": "Link in bio · or comment *PLUG*",
+     "y": 1640,
+     "size": 44,
+     "style": "box"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "tiktok": {
+   "caption": "the fairy lights were 4 metres away. it was 11:52 💡\n\nlink in bio 🔗 As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "smartplug",
+    "fairylights",
+    "flatshare"
+   ]
+  },
+  "instagram": {
+   "caption": "The fairy lights were 4 metres away. It was 11:52pm. 💡\n\nThe smart plug that switches them off from bed. It came in a two-pack. That was the mistake.\n\nComment PLUG and we'll DM you the link, or it's on caraandlila.com/shop.\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "smartplug",
+    "fairylights",
+    "flatshare",
+    "giftsunder20"
+   ]
+  },
+  "shorts": {
+   "title": "Turning the fairy lights off from bed (it came in a two-pack)",
+   "description": "The fairy lights were 4 metres away. It was 11:52pm. 💡\n\nThe smart plug that switches them off from bed. It came in a two-pack. That was the mistake.\n\nThe link is on caraandlila.com/shop. As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "shorts",
+    "renting",
+    "ukrenters"
+   ]
+  },
+  "facebook": {
+   "caption": "The fairy lights were 4 metres away. It was 11:52pm. 💡\n\nThe smart plug that switches them off from bed. It came in a two-pack. That was the mistake.\n\nLink: caraandlila.com/shop\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "smartplug"
+   ]
+  },
+  "x": {
+   "caption": "the fairy lights were 4 metres away. it was 11:52 💡 · caraandlila.com/shop",
+   "hashtags": [
+    "renting",
+    "ukrenters"
+   ]
+  },
+  "pinterest": {
+   "title": "Smart plug: switch fairy lights off from bed",
+   "description": "The fairy lights were 4 metres away. It was 11:52pm. 💡 As an Amazon Associate we earn from qualifying purchases.",
+   "link": "https://www.amazon.co.uk/dp/B0875DFSD3?tag=caraandlila0c-21"
+  }
+ }
+}

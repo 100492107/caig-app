@@ -177,6 +177,8 @@ table.inc td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:70
 .pc{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:6px}
 .pc .im{aspect-ratio:4/3;border-radius:10px;background:var(--line);overflow:hidden;display:grid;place-items:center;color:var(--mut);font-size:12px}
 .pc .im img{width:100%;height:100%;object-fit:cover}
+.pc .im{cursor:pointer;text-align:center;padding:6px}.pc .im.over{outline:2px dashed var(--acc,#E8A317)}.pc .im img{object-fit:contain;background:#fff}
+.pc .upd{display:flex;gap:6px}.pc .upd input{flex:1;min-width:0;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:13px}.pc .upd input[data-pc]{flex:0 0 56px}.pc .upd .bbtn{padding:6px 10px}
 .pc .nm{font-weight:800;line-height:1.25}
 .pc .mt{font-size:13px;color:var(--mut)}
 .pc select{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 8px;font:inherit;font-size:13px;color:var(--ink);min-height:36px}
@@ -590,11 +592,13 @@ function renderProducts() {
       </div>
     </div><div>
       <div class="cardx"><h2>Your products (${PROD.length})</h2><p>Inbox = new from you. Test = ready to post. Winner = it sells, make more. Prices are only as good as the date you checked them.</p>
-        <div class="plist">${list.map((r) => `<div class="pc"><div class="im" data-img="${esc(r.image_source)}">${esc(r.retailer || 'No photo')}</div>
+        <input type="file" id="cFile" accept="image/*" hidden>
+        <div class="plist">${list.map((r) => `<div class="pc"><div class="im" data-img="${esc(r.image_source)}" data-pick="${r._i}" tabindex="0" role="button" title="Drop or click to add the product photo">${/\.(jpe?g|png|webp)$/i.test(r.image_source || '') ? '' : 'Drop the product photo here'}</div>
           <div class="nm">${esc(r.product)}</div>
           <div class="mt">${r.price_gbp ? esc(gbp(r.price_gbp, 2)) : 'Price to check'}${r.date_checked ? ` · checked ${esc(r.date_checked)}` : ''}${r.commission_rate ? ` · ${esc(r.commission_rate)}%` : ''}</div>
           ${r.visible_problem_fixed ? `<div class="mt">${esc(r.visible_problem_fixed)}</div>` : ''}
           <div class="row2"><span class="chip ${esc(r.status)}">${esc(r.status || '?')}</span><select data-s="${r._i}" aria-label="Status">${STAT.map((x) => `<option${x === r.status ? ' selected' : ''}>${x}</option>`).join('')}${STAT.includes(r.status) ? '' : `<option selected>${esc(r.status)}</option>`}</select>${safeUrl(r.affiliate_link) ? `<a class="link" style="padding:4px" href="${esc(r.affiliate_link)}">Link ↗</a>` : ''}</div>
+          <div class="upd"><input type="number" min="0" step="0.01" data-pp="${r._i}" placeholder="£ today" aria-label="Price today in pounds"><input type="number" min="0" step="0.5" data-pc="${r._i}" placeholder="%" value="${esc(r.commission_rate)}" aria-label="Commission percent"><button class="bbtn" data-up="${r._i}">Save</button></div>
           <button class="copy" data-ask="${r._i}">Copy a request for Claude</button></div>`).join('')}</div>
       </div>
     </div></div></div>`;
@@ -604,6 +608,33 @@ function renderProducts() {
     const r = PROD.find((p) => p._i === +b.dataset.ask);
     const t = `Make posts for "${r.product}" from cl/products.csv: a "£20 fix" slideshow, a Cara vs Lila, and say if it fits a series in slate.md.${r.notes ? ` My ideas: ${r.notes}` : ''}`;
     try { await navigator.clipboard.writeText(t); b.textContent = 'Copied: paste it to Claude'; b.classList.add('ok'); } catch { b.textContent = t; }
+  }));
+  const putImg = async (r, file) => {
+    if (!file || !/^image\//.test(file.type)) return;
+    const data = await new Promise((ok) => { const rd = new FileReader(); rd.onload = () => ok(String(rd.result).split(',')[1]); rd.readAsDataURL(file); });
+    const ext = (file.type.split('/')[1] || 'jpg').replace('jpeg', 'jpg');
+    try {
+      await D.fs.mkdir(`${root}/assets/products`, { recursive: true });
+      const rel = `assets/products/${slug(r.product)}-${Date.now().toString(36)}.${ext}`;
+      await D.fs.writeFile(`${root}/${rel}`, data, 'base64');
+      r.image_source = rel; await saveProducts(); renderProducts();
+    } catch (e) { err(e); }
+  };
+  $('pageProducts').querySelectorAll('.im[data-pick]').forEach((el) => {
+    const r = PROD.find((p) => p._i === +el.dataset.pick);
+    el.onclick = () => { $('cFile').onchange = () => putImg(r, $('cFile').files[0]); $('cFile').value = ''; $('cFile').click(); };
+    el.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); } };
+    el.ondragover = (e) => { e.preventDefault(); el.classList.add('over'); };
+    el.ondragleave = () => el.classList.remove('over');
+    el.ondrop = (e) => { e.preventDefault(); el.classList.remove('over'); putImg(r, [...(e.dataTransfer.files || [])].find((x) => /^image\//.test(x.type))); };
+  });
+  $('pageProducts').querySelectorAll('[data-up]').forEach((b) => (b.onclick = async () => {
+    const i = +b.dataset.up, r = PROD.find((p) => p._i === i);
+    const pp = $('pageProducts').querySelector(`[data-pp="${i}"]`).value, pc = $('pageProducts').querySelector(`[data-pc="${i}"]`).value;
+    if (pp) { r.price_gbp = (+pp).toFixed(2); r.date_checked = ymd(new Date()); }
+    r.commission_rate = pc;
+    try { await saveProducts(); } catch (e) { err(e); }
+    renderProducts();
   }));
   wireDrop();
 }

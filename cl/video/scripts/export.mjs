@@ -10,6 +10,7 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { resolveProducts } from './products.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const VIDEO_DIR = path.resolve(here, '..');
@@ -49,10 +50,19 @@ const parseCSV = (txt) => {
   return body.map((r) => Object.fromEntries(head.map((h, i) => [h.trim(), (r[i] ?? '').trim()])));
 };
 
+// A product post stays "draft" until its product has a price checked in the last 3 days and a photo.
+// Then it exports like a ready post, without anyone flipping the status by hand.
+const productReady = (id) => {
+  const f = path.join(CL, 'slides', `${id}.json`);
+  if (!existsSync(f)) return false;
+  const post = JSON.parse(readFileSync(f, 'utf8'));
+  if (!(post.slides ?? []).some((s) => s.product?.asin)) return false;
+  return resolveProducts(post, CL).issues.length === 0;
+};
 const queuePath = path.join(CL, 'queue.csv');
 if (!existsSync(queuePath)) { console.error('No cl/queue.csv'); process.exit(1); }
 let queue = parseCSV(readFileSync(queuePath, 'utf8'))
-  .filter((r) => r.status === 'ready')
+  .filter((r) => r.status === 'ready' || (r.status === 'draft' && productReady(r.post)))
   .filter((r) => !only.length || only.includes(r.post))
   .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time) || Number(a.order) - Number(b.order));
 if (!queue.length) { console.error('Nothing in cl/queue.csv with status "ready".'); process.exit(1); }
@@ -76,12 +86,16 @@ const ensureSlides = (id, post) => {
   const first = path.join(dir, '01.png');
   const n = existsSync(dir) ? readdirSync(dir).filter((f) => /^\d+\.png$/.test(f)).length : 0;
   // Re-render only when the slides themselves changed (the captions live in the same JSON and don't count).
-  const hash = createHash('sha1').update(JSON.stringify([post.slides, post.is_ad])).digest('hex');
+  const { props: filled, issues } = resolveProducts(post, CL);
+  if (issues.length) throw new Error(`${id} is a draft:\n    ${issues.join('\n    ')}`);
+  const hash = createHash('sha1').update(JSON.stringify([filled.slides, post.is_ad])).digest('hex');
   const hashFile = path.join(dir, '.slides-hash');
-  const stale = existsSync(hashFile) && readFileSync(hashFile, 'utf8') !== hash;
+  // Draft renders (no price or photo yet) are never exported: always re-render those.
+  const stale = (existsSync(hashFile) && readFileSync(hashFile, 'utf8') !== hash) || existsSync(path.join(dir, '.draft'));
   if (!existsSync(first) || n !== post.slides.length || stale) {
     console.log(`  rendering slides for ${id}…`);
     run('node', [path.join(here, 'slides.mjs'), id], { cwd: VIDEO_DIR, stdio: 'inherit' });
+    if (existsSync(path.join(dir, '.draft'))) throw new Error(`${id} still renders as a draft`);
   }
   writeFileSync(hashFile, hash);
   return dir;
@@ -170,7 +184,8 @@ for (const row of queue) {
   const post = JSON.parse(readFileSync(jsonPath, 'utf8'));
   const platforms = (row.platforms || 'tiktok|instagram').split('|').map((s) => s.trim()).filter(Boolean);
   console.log(`\n${row.order}. ${id} → ${platforms.join(', ')}`);
-  const src = ensureSlides(id, post);
+  let src;
+  try { src = ensureSlides(id, post); } catch (e) { console.error(`  ✗ skipped: ${e.message}`); continue; }
   const n = post.slides.length;
 
   const folder = `${pad2(row.order)}_${row.date}_${row.time.replace(':', '')}_${id}`;
