@@ -1,0 +1,230 @@
+{
+  "updated": "2026-12-08",
+  "goal": {
+    "label": "House in cash",
+    "amount": 300000
+  },
+  "stages": [
+    {
+      "n": 1,
+      "label": "First tracked sale",
+      "monthly": 0,
+      "adds": "Proof the machine works"
+    },
+    {
+      "n": 2,
+      "label": "£500 a month",
+      "monthly": 500,
+      "adds": "A winning format and 5 winning products",
+      "by": "2027-03-31"
+    },
+    {
+      "n": 3,
+      "label": "£2,000 a month",
+      "monthly": 2000,
+      "adds": "TikTok Shop scaled, Pinterest, the email list",
+      "by": "2027-06-30"
+    },
+    {
+      "n": 4,
+      "label": "£5,000 a month",
+      "monthly": 5000,
+      "adds": "A second account in a new niche"
+    },
+    {
+      "n": 5,
+      "label": "£10,000+ a month",
+      "monthly": 10000,
+      "adds": "3 accounts, brand deals, YouTube long form, an own-brand product"
+    }
+  ],
+  "programmes": [
+    {
+      "id": "amazon",
+      "name": "Amazon Associates UK",
+      "when": "Now",
+      "status": "not started",
+      "pays": "Commission on anything bought within 24 hours of a click (basket items count for 89 days). Rates vary by category, up to 12%. CLAUDE.md assumes about 6% on home products: confirm in your dashboard.",
+      "paid": "About 60 days after the end of each month, once you have £25 or more.",
+      "needs": [
+        {
+          "id": "a1",
+          "text": "Sign up yourself (bank and tax details go in your own account)"
+        },
+        {
+          "id": "a2",
+          "text": "Make 3 qualifying sales within 180 days, or the account closes"
+        },
+        {
+          "id": "a3",
+          "text": "Add the line \"As an Amazon Associate I earn from qualifying purchases\" to the picks page and bios"
+        },
+        {
+          "id": "a4",
+          "text": "Set up comment-to-DM on Instagram (\"Comment FIX\")"
+        }
+      ],
+      "source": "https://affiliate-program.amazon.co.uk/help/operating/compare"
+    },
+    {
+      "id": "tiktokshop",
+      "name": "TikTok Shop UK affiliate",
+      "when": "At 500 followers",
+      "status": "locked",
+      "pays": "Commission per product sold through your video, usually 5–20%, set by each seller. Usually the biggest earner for product videos.",
+      "paid": "Through TikTok Shop's affiliate payouts (check the app for timing).",
+      "needs": [
+        {
+          "id": "t1",
+          "text": "Reach 500 followers on TikTok (confirm the number in the app; some sources still say 1,000)"
+        },
+        {
+          "id": "t2",
+          "text": "Be 18 or over and apply in TikTok Shop for Creators"
+        },
+        {
+          "id": "t3",
+          "text": "Under 5,000 followers there's a trial of at least 30 days with limits"
+        }
+      ],
+      "source": "https://www.sirency.com/blog/how-to-become-a-tiktok-shop-affiliate"
+    },
+    {
+      "id": "ypp",
+      "name": "YouTube Partner Programme",
+      "when": "Aim before 1 Feb 2027",
+      "status": "locked",
+      "pays": "Shopping and fan funding at the lower tier; a share of Shorts ad revenue at the higher tier.",
+      "paid": "Monthly through AdSense once over its threshold.",
+      "needs": [
+        {
+          "id": "y1",
+          "text": "500 subscribers, 3 uploads in 90 days and 3 million Shorts views in 90 days (lower tier: shopping and fan funding; check YouTube Studio)"
+        },
+        {
+          "id": "y2",
+          "text": "1,000 subscribers and 10 million Shorts views in 90 days (ad revenue)"
+        },
+        {
+          "id": "y3",
+          "text": "The requirements double for new applicants from 1 Feb 2027, so get in before then if you can"
+        }
+      ],
+      "source": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+    },
+    {
+      "id": "brandaff",
+      "name": "Brand affiliate programmes",
+      "when": "After 10 Format A videos",
+      "status": "locked",
+      "pays": "Higher commission than Amazon, set by each brand.",
+      "paid": "Varies by brand and network.",
+      "needs": [
+        {
+          "id": "b1",
+          "text": "Post 10 Format A (\"£20 fix\") videos"
+        },
+        {
+          "id": "b2",
+          "text": "Apply with the best videos as proof"
+        }
+      ]
+    },
+    {
+      "id": "deals",
+      "name": "Brand deals",
+      "when": "About 5,000 engaged followers",
+      "status": "locked",
+      "pays": "A brand pays to be the fix: £150–£400 a post to start (CLAUDE.md target, not a quote).",
+      "paid": "On invoice. Agree terms in writing first.",
+      "needs": [
+        {
+          "id": "d1",
+          "text": "About 5,000 engaged followers"
+        },
+        {
+          "id": "d2",
+          "text": "A one-page media kit (Claude Code can draft it from your numbers)"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "TikTok Creator Rewards",
+      "when": "Later",
+      "status": "locked",
+      "pays": "Pay per qualified view on videos of 1 minute or more. Estimates are about £0.40–£1.00 per 1,000 views; UK availability is disputed.",
+      "paid": "Monthly in TikTok.",
+      "needs": [
+        {
+          "id": "c1",
+          "text": "10,000 followers and 100,000 views in the last 30 days"
+        },
+        {
+          "id": "c2",
+          "text": "Make 1-minute videos (slideshows don't qualify)"
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "name": "X Original Content Rewards",
+      "when": "Later",
+      "status": "locked",
+      "pays": "A share of revenue from verified users' activity.",
+      "paid": "Through X, with a paid subscription required.",
+      "needs": [
+        {
+          "id": "x1",
+          "text": "500 verified followers and 500,000 impressions from verified users in 90 days"
+        }
+      ],
+      "source": "https://help.x.com/en/using-x/original-content-rewards"
+    },
+    {
+      "id": "fb",
+      "name": "Facebook in-stream ads",
+      "when": "Later",
+      "status": "locked",
+      "pays": "A share of ad revenue on eligible videos.",
+      "paid": "Monthly through Meta.",
+      "needs": [
+        {
+          "id": "f1",
+          "text": "About 10,000 followers and 600,000 minutes viewed in 60 days (sources conflict: check Meta's dashboard)"
+        }
+      ]
+    }
+  ],
+  "business": [
+    {
+      "id": "s1",
+      "text": "Open a separate bank account just for Cara & Lila (any free personal or business account)"
+    },
+    {
+      "id": "s2",
+      "text": "Log every payment in the Money tab when it lands (it saves to cl/income.csv)"
+    },
+    {
+      "id": "s3",
+      "text": "Keep every receipt for costs (Flow, ElevenLabs, domain, tools)"
+    },
+    {
+      "id": "s4",
+      "text": "Over £1,000 of income in a tax year (6 April to 5 April)? Register for Self Assessment by 5 October after that year ends"
+    },
+    {
+      "id": "s5",
+      "text": "File and pay by 31 January. Deduct either your real costs or the £1,000 trading allowance"
+    },
+    {
+      "id": "s6",
+      "text": "\"Ad\" at the start of every affiliate post, and the AI label on every account"
+    },
+    {
+      "id": "s7",
+      "text": "Put 25% of every payment aside for tax until you know your real figure"
+    }
+  ],
+  "done": {}
+}

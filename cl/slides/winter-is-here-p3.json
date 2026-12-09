@@ -1,0 +1,176 @@
+{
+  "id": "winter-is-here-p3",
+  "type": "D-slides (Cara & Lila)",
+  "series": "WINTER IS HERE",
+  "episode": "THE LAST RADIATOR",
+  "is_ad": false,
+  "hook": "Our boiler's been dead a week. The engineer isn't coming.",
+  "caption": "the boiler came back. our landlord knows its name 🔥 part 3 of 3 #renting #ukrenters #winter #flatshare #manchester · AI-generated characters",
+  "slides": [
+    {
+      "image": "assets/flow/winter/w3-phone.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*CARA & LILA*",
+          "y": 80,
+          "size": 40
+        },
+        {
+          "text": "Our boiler's been\ndead a *week.*",
+          "y": 1420,
+          "size": 76
+        }
+      ],
+      "dev": "Engineer coming Thursday x",
+      "devY": 200
+    },
+    {
+      "image": "assets/flow/winter/w3-clock.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Thursday. *5:59pm.*",
+          "y": 110,
+          "size": 80
+        },
+        {
+          "text": "He's not coming.",
+          "y": 1500,
+          "size": 68,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w3-torch.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "One year of engineering.",
+          "y": 1380,
+          "size": 62,
+          "who": "cara"
+        },
+        {
+          "text": "I *dropped out.*",
+          "y": 1560,
+          "size": 72,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w3-lila.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Pressure's at *zero.*",
+          "y": 1400,
+          "size": 66,
+          "who": "lila"
+        },
+        {
+          "text": "So's my patience.",
+          "y": 1580,
+          "size": 66,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w3-flame.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "...",
+          "y": 1500,
+          "size": 120
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w3-hug.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*GRAHAM!*",
+          "y": 1460,
+          "size": 130,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w3-dev.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "...",
+          "y": 1560,
+          "size": 100
+        }
+      ],
+      "dev": "Told you Graham just needed a talk x",
+      "devY": 200
+    },
+    {
+      "image": "assets/flow/winter/w3-wall.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "...We never told him\nthe *name.*",
+          "y": 1380,
+          "size": 70,
+          "who": "lila"
+        },
+        {
+          "text": "WINTER IS HERE · Part 3 of 3",
+          "y": 1640,
+          "size": 40
+        },
+        {
+          "text": "*@caraandlila*",
+          "y": 1700,
+          "size": 40
+        }
+      ]
+    }
+  ],
+  "post": {
+    "tiktok": {
+      "caption": "the boiler came back. our landlord knows its name 🔥 part 3 of 3",
+      "hashtags": [
+        "renting",
+        "ukrenters",
+        "winter",
+        "flatshare",
+        "manchester"
+      ]
+    },
+    "instagram": {
+      "caption": "The boiler came back. Our landlord knows its name. 🔥\n\nWINTER IS HERE · Part 3 of 3. Swipe ➡️\nWe never told him.",
+      "hashtags": [
+        "renting",
+        "ukrenters",
+        "winter",
+        "flatshare",
+        "manchester"
+      ]
+    },
+    "shorts": {
+      "title": "Our landlord knew the boiler's name (Part 3 of 3)",
+      "description": "WINTER IS HERE, Part 3: The Last Radiator. The engineer never comes, so Cara fixes Graham herself.",
+      "hashtags": [
+        "shorts",
+        "renting",
+        "winter"
+      ]
+    },
+    "pinterest": {
+      "title": "WINTER IS HERE, Part 3: our landlord knew the boiler's name",
+      "description": "The finale of a tiny war epic about a rented flat with no heating. Cara and Lila, Flat 4B, Manchester.",
+      "link": ""
+    }
+  }
+}

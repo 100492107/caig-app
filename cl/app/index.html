@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cara &amp; Lila Studio</title>
-<meta name="claude:search" content="A desktop posting app for the Cara and Lila social media show. It lists every post in release order, previews each carousel on a phone frame, and gives the caption, title, hashtags, account link and checklist for TikTok, Instagram, YouTube Shorts, Facebook, X and Pinterest, with copy buttons and a mark-as-posted log. Like a film studio's release schedule or a social media scheduler.">
+<meta name="claude:search" content="A desktop posting app for the Cara and Lila social media show, with a posting calendar, streaks and a money tracker for income, payout programmes and stage targets. It lists every post in release order, previews each carousel on a phone frame, and gives the caption, title, hashtags, account link and checklist for TikTok, Instagram, YouTube Shorts, Facebook, X and Pinterest, with copy buttons and a mark-as-posted log. Like a film studio's release schedule or a social media scheduler.">
 <script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -105,6 +105,85 @@ h1{font:800 clamp(26px,3vw,34px)/1.05 Montserrat,sans-serif;letter-spacing:-.02e
 .log{white-space:pre-wrap;font:12px/1.4 ui-monospace,Menlo,monospace;background:var(--bg);border-radius:10px;padding:10px;max-height:240px;overflow:auto;margin:0}
 .gate{height:100%;display:grid;place-items:center;padding:20px;background:var(--gold);color:#1d1408}
 .gate .box{color:var(--ink);text-align:left}
+.views{display:inline-flex;background:#1d1408;border-radius:11px;padding:3px;gap:2px}
+.views button{border:0;background:transparent;color:#f6ecdf;border-radius:8px;padding:7px 13px;font-weight:700;font-size:14px;min-height:36px}
+.views button.on{background:var(--gold);color:#1d1408}
+.page{overflow:auto;padding:22px clamp(16px,3vw,40px) 48px;min-height:0}
+.wrap{max-width:1120px;margin:0 auto}
+.ph1{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.ph1 h1{margin:0}
+.sub{color:var(--mut);margin:2px 0 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:18px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.tile .k{font-size:13px;color:var(--mut);font-weight:600}
+.tile .v{font:800 28px/1.1 Montserrat,sans-serif;margin-top:4px;font-variant-numeric:tabular-nums}
+.tile .h{font-size:13px;color:var(--mut);margin-top:2px}
+.tile.hot{background:var(--gold2);border-color:var(--gold)}
+.tile.bad .v{color:var(--red)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dow{font:800 12px/1 Montserrat,sans-serif;color:var(--mut);padding:4px 6px}
+.cell{background:var(--card);border:1px solid var(--line);border-radius:12px;min-height:108px;padding:7px;display:flex;flex-direction:column;gap:4px}
+.cell.out{opacity:.4}
+.cell.today{box-shadow:0 0 0 2px var(--gold)}
+.cell .dn{font-weight:800;font-size:13px;display:flex;justify-content:space-between}
+.cell .dn i{font-style:normal;font-weight:700;color:var(--mut)}
+.ev{border:0;text-align:left;border-radius:7px;padding:4px 6px;font-size:12px;font-weight:700;line-height:1.25;background:var(--line);color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ev.posted{background:var(--green);color:#fff}
+.ev.ready{background:var(--gold);color:#1d1408}
+.ev.late{background:var(--red);color:#fff}
+.ev.draft{background:transparent;outline:1.5px dashed var(--mut);outline-offset:-1.5px;color:var(--mut)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:12px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend b{width:12px;height:12px;border-radius:4px;display:inline-block}
+.grid2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:start}
+.cardx{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px}
+.cardx h2{font:800 18px/1.15 Montserrat,sans-serif;margin:0 0 4px}
+.cardx>p{margin:0 0 12px;color:var(--mut);font-size:14px}
+.bar{height:12px;border-radius:8px;background:var(--line);overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:8px}
+.ladder{list-style:none;margin:0;padding:0}
+.ladder li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.ladder li:last-child{border:0}
+.ladder .no{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:800 13px Montserrat,sans-serif;background:var(--line)}
+.ladder li.done .no{background:var(--green);color:#fff}
+.ladder li.now .no{background:var(--gold);color:#1d1408}
+.ladder small{display:block;color:var(--mut);font-size:13px}
+.prog{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;background:var(--bg)}
+.prog summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.prog summary::-webkit-details-marker{display:none}
+.prog .pn{font-weight:800}
+.prog .pw{font-size:13px;color:var(--mut)}
+.prog p{margin:8px 0;font-size:14px}
+.st{font-size:12px;font-weight:800;padding:3px 9px;border-radius:20px;background:var(--line);color:var(--mut);white-space:nowrap}
+.st.go{background:var(--green);color:#fff}
+.st.part{background:var(--gold);color:#1d1408}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.form label{font-size:13px;color:var(--mut);font-weight:600;display:flex;flex-direction:column;gap:4px}
+.form input,.form select{border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:9px 10px;font-size:15px;min-height:42px;color:var(--ink);font-family:inherit}
+.form .wide{grid-column:1/-1}
+table.inc{width:100%;border-collapse:collapse;font-size:14px}
+table.inc th{text-align:left;color:var(--mut);font-weight:600;font-size:13px;padding:6px 4px;border-bottom:1px solid var(--line)}
+table.inc td{padding:7px 4px;border-bottom:1px solid var(--line)}
+table.inc td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ans{background:var(--gold2);border-radius:12px;padding:12px 14px;margin-top:10px;font-size:15px}
+.ans b{font:800 20px Montserrat,sans-serif}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}.cell{min-height:80px}.ev{font-size:11px}}
+.drop{border:2px dashed var(--line);border-radius:16px;padding:18px;text-align:center;color:var(--mut);background:var(--bg);cursor:pointer;display:grid;place-items:center;min-height:150px;gap:6px}
+.drop.over{border-color:var(--gold);background:var(--gold2);color:var(--ink)}
+.drop img{max-height:200px;max-width:100%;border-radius:10px}
+.drop b{color:var(--ink);font-size:16px}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.pc{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:6px}
+.pc .im{aspect-ratio:4/3;border-radius:10px;background:var(--line);overflow:hidden;display:grid;place-items:center;color:var(--mut);font-size:12px}
+.pc .im img{width:100%;height:100%;object-fit:cover}
+.pc .nm{font-weight:800;line-height:1.25}
+.pc .mt{font-size:13px;color:var(--mut)}
+.pc select{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 8px;font:inherit;font-size:13px;color:var(--ink);min-height:36px}
+.pc .row2{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.chip{font-size:11px;font-weight:800;padding:2px 8px;border-radius:20px;background:var(--line);color:var(--mut)}
+.chip.inbox{background:var(--pink);color:#2a1219}.chip.test{background:var(--gold);color:#1d1408}.chip.winner{background:var(--green);color:#fff}
+.form textarea{border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:9px 10px;font:inherit;font-size:15px;color:var(--ink);min-height:70px;resize:vertical}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(max-width:1100px){.main{grid-template-columns:250px minmax(0,1fr) minmax(320px,380px)}}
 @media(max-width:900px){body{overflow:auto}.app{height:auto;min-height:100%}.main{grid-template-columns:1fr}.rail{border:0;border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px 12px}.day{display:none}.item{min-width:230px;background:var(--card)}.panel{border:0}.band{padding-left:18px}}
@@ -116,13 +195,17 @@ h1{font:800 clamp(26px,3vw,34px)/1.05 Montserrat,sans-serif;letter-spacing:-.02e
 <div id="app" class="app" hidden>
   <header class="band">
     <span class="mark">C&amp;L</span>
-    <span class="brand">Cara &amp; Lila · Release schedule</span>
+    <span class="brand">Cara &amp; Lila Studio</span>
+    <span class="views" role="tablist" aria-label="Views"><button data-pg="schedule" class="on">Schedule</button><button data-pg="calendar">Calendar</button><button data-pg="products">Products</button><button data-pg="money">Money</button></span>
     <span class="next" id="next"></span>
     <button class="bbtn ghost" id="bAcct">Accounts</button>
     <button class="bbtn ghost" id="bFolder">Export folder</button>
     <button class="bbtn" id="bExport">Re-export</button>
   </header>
-  <div class="main">
+  <section class="page" id="pageCal" hidden></section>
+  <section class="page" id="pageMoney" hidden></section>
+  <section class="page" id="pageProducts" hidden></section>
+  <div class="main" id="pageSchedule">
     <nav class="rail" id="rail" aria-label="Posts in release order"></nav>
     <section class="stage" id="stage"></section>
     <aside class="panel" id="panel"></aside>
@@ -183,6 +266,7 @@ async function load() {
   if (!M.posts.find((p) => p.key === sel)) sel = (M.posts.find((p) => !allPosted(p)) || M.posts[0])?.key ?? null;
   render();
   badge();
+  if (page === 'calendar' || page === 'money') { await loadExtra(); if (page === 'calendar') renderCal(); else renderMoney(); }
 }
 async function watch() {
   try { const s = await D.fs.stat(`${root}/export/manifest.json`); if (s.mtimeMs !== mtime) { const first = !mtime; mtime = s.mtimeMs; if (!first) { imgCache.clear(); await load(); } } } catch {}
@@ -315,11 +399,258 @@ $('expClose').onclick = () => $('expSheet').classList.remove('open');
 document.addEventListener('keydown', (e) => {
   if (e.target.closest('input,textarea')) return;
   if (e.key === 'Escape') document.querySelectorAll('.sheet.open').forEach((s) => s.classList.remove('open'));
-  const reel = $('reel'); if (!reel) return;
+  const reel = $('reel'); if (!reel || page !== 'schedule') return;
   if (e.key === 'ArrowRight') reel.scrollBy({ left: reel.clientWidth, behavior: 'smooth' });
   if (e.key === 'ArrowLeft') reel.scrollBy({ left: -reel.clientWidth, behavior: 'smooth' });
   if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { const i = M.posts.findIndex((p) => p.key === sel), j = i + (e.key === 'ArrowDown' ? 1 : -1); if (M.posts[j]) { e.preventDefault(); sel = M.posts[j].key; store.set('f4b.sel', sel); tab = null; render(); } }
 });
+
+// ---------- Calendar and Money ----------
+let page = store.get('f4b.page', 'schedule'), calMonth = null, Q = [], MON = null, INC = [], VID = [];
+const parseCSV = (txt) => { const lines = (txt || '').split('\n').filter((l) => l.trim()); if (!lines.length) return []; const h = csvCells(lines[0]).map((x) => x.trim()); return lines.slice(1).map((l) => { const c = csvCells(l); return Object.fromEntries(h.map((k, i) => [k, (c[i] ?? '').trim()])); }); };
+const readText = async (f) => { try { return await D.fs.readFile(f, 'utf8'); } catch { return ''; } };
+const gbp = (n, dp = 0) => '£' + Number(n || 0).toLocaleString('en-GB', { minimumFractionDigits: dp, maximumFractionDigits: dp });
+const ymd = (dt) => `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, '0')}-${String(dt.getDate()).padStart(2, '0')}`;
+async function loadExtra() {
+  Q = parseCSV(await readText(`${root}/queue.csv`)).filter((r) => r.date && r.post);
+  MON = await readJSON(`${root}/monetisation.json`, null);
+  INC = parseCSV(await readText(`${root}/income.csv`)).filter((r) => r.date && r.amount_gbp);
+  VID = parseCSV(await readText(`${root}/videos.csv`));
+}
+const rowKey = (r) => `${r.date}_${r.time}_${r.post}`;
+const rowPost = (r) => M.posts.find((p) => p.key === rowKey(r));
+const rowDone = (r) => r.status === 'posted' || (rowPost(r) && allPosted(rowPost(r)));
+const rowWhen = (r) => when({ date: r.date, time: r.time || '12:00' });
+const rowState = (r) => rowDone(r) ? 'posted' : r.status === 'ready' ? (rowWhen(r) < Date.now() ? 'late' : 'ready') : 'draft';
+function postedAt(r) { const p = rowPost(r); if (!p) return null; const t = p.platforms.map((pl) => LOG[`${p.key}|${pl}`]).filter(Boolean).sort()[0]; return t ? new Date(t) : null; }
+
+function calStats() {
+  const now = new Date(), today = ymd(now);
+  const byDay = {}; Q.forEach((r) => (byDay[r.date] ||= []).push(r));
+  // Streak: days in a row (back from today) where everything planned was posted. Today only counts once it's done.
+  let streak = 0; const first = Q.map((r) => r.date).sort()[0];
+  for (let d = new Date(now); first && ymd(d) >= first; d.setDate(d.getDate() - 1)) {
+    const rows = byDay[ymd(d)]; if (!rows) continue;
+    if (rows.every(rowDone)) streak++; else if (ymd(d) === today) continue; else break;
+  }
+  const done = Q.filter(rowDone), timed = done.map((r) => [r, postedAt(r)]).filter(([, t]) => t);
+  const onTime = timed.filter(([r, t]) => t - rowWhen(r) <= 2 * 3600e3).length;
+  const mon = new Date(now); mon.setHours(0, 0, 0, 0); mon.setDate(mon.getDate() - ((mon.getDay() + 6) % 7));
+  const sun = new Date(mon); sun.setDate(sun.getDate() + 7);
+  const week = Q.filter((r) => { const w = rowWhen(r); return w >= mon && w < sun; });
+  const late = Q.filter((r) => rowState(r) === 'late').length;
+  const bank = Q.filter((r) => r.status === 'ready' && !rowDone(r) && rowWhen(r) > now).length;
+  const lastPlanned = Q.map((r) => r.date).sort().pop();
+  return { streak, onTime, timed: timed.length, week, weekDone: week.filter(rowDone).length, late, bank, lastPlanned, byDay };
+}
+function renderCal() {
+  const s = calStats(), now = new Date();
+  if (!calMonth) calMonth = new Date(now.getFullYear(), now.getMonth(), 1);
+  const y = calMonth.getFullYear(), m = calMonth.getMonth();
+  const start = new Date(y, m, 1); start.setDate(1 - ((start.getDay() + 6) % 7));
+  const cells = [];
+  for (let i = 0; i < 42; i++) {
+    const d = new Date(start); d.setDate(start.getDate() + i); const k = ymd(d);
+    if (i >= 35 && d.getMonth() !== m) break;
+    const rows = (s.byDay[k] || []).sort((a, b) => (a.time || '').localeCompare(b.time || ''));
+    cells.push(`<div class="cell${d.getMonth() !== m ? ' out' : ''}${k === ymd(now) ? ' today' : ''}"><div class="dn">${d.getDate()}${rows.length ? `<i>${rows.filter(rowDone).length}/${rows.length}</i>` : ''}</div>${rows.map((r) => { const st = rowState(r), p = rowPost(r); return `<button class="ev ${st}" ${p ? `data-k="${esc(p.key)}"` : 'disabled'} title="${esc(`${r.time} ${r.post} (${st})${r.notes ? ' · ' + r.notes : ''}`)}">${esc(r.time || '')} ${esc((p?.episode || r.post).replace(/-/g, ' '))}</button>`; }).join('')}</div>`);
+  }
+  const rate = s.timed ? Math.round((s.onTime / s.timed) * 100) : null;
+  const daysLeft = s.lastPlanned ? Math.ceil((new Date(s.lastPlanned) - now) / 864e5) : 0;
+  $('pageCal').innerHTML = `<div class="wrap">
+    <div class="ph1"><div><h1>Calendar</h1><p class="sub">Everything planned in <code>cl/queue.csv</code>. The plan is 3 posts a day: 2 slideshows and 1 video.</p></div>
+    <div class="nav" style="margin:0"><button class="round" id="cPrev" aria-label="Previous month">‹</button><b style="font:800 18px Montserrat,sans-serif;min-width:150px;text-align:center">${esc(calMonth.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }))}</b><button class="round" id="cNext" aria-label="Next month">›</button><button class="link" id="cToday">Today</button></div></div>
+    <div class="tiles">
+      <div class="tile hot"><div class="k">Streak</div><div class="v">${s.streak} day${s.streak === 1 ? '' : 's'}</div><div class="h">Days in a row with everything posted</div></div>
+      <div class="tile"><div class="k">On time</div><div class="v">${rate === null ? '–' : rate + '%'}</div><div class="h">Posted within 2 hours of the slot (${s.onTime} of ${s.timed})</div></div>
+      <div class="tile"><div class="k">This week</div><div class="v">${s.weekDone} / ${s.week.length}</div><div class="h">Posted / planned. The plan says 21.</div></div>
+      <div class="tile${s.late ? ' bad' : ''}"><div class="k">Overdue</div><div class="v">${s.late}</div><div class="h">${s.late ? 'Post these first' : 'Nothing missed'}</div></div>
+      <div class="tile${s.bank < 9 ? ' bad' : ''}"><div class="k">Ready bank</div><div class="v">${s.bank} / 9</div><div class="h">${daysLeft > 0 ? `Planned up to ${esc(short(new Date(s.lastPlanned)))}` : 'Nothing planned ahead'}</div></div>
+    </div>
+    <div class="cal">${['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d) => `<div class="dow">${d}</div>`).join('')}${cells.join('')}</div>
+    <div class="legend"><span><b style="background:var(--green)"></b>Posted</span><span><b style="background:var(--gold)"></b>Ready</span><span><b style="background:var(--red)"></b>Overdue</span><span><b style="outline:1.5px dashed var(--mut);outline-offset:-1.5px"></b>Draft (not rendered yet)</span></div>
+  </div>`;
+  $('cPrev').onclick = () => { calMonth = new Date(y, m - 1, 1); renderCal(); };
+  $('cNext').onclick = () => { calMonth = new Date(y, m + 1, 1); renderCal(); };
+  $('cToday').onclick = () => { calMonth = null; renderCal(); };
+  $('pageCal').querySelectorAll('.ev[data-k]').forEach((b) => (b.onclick = () => { sel = b.dataset.k; store.set('f4b.sel', sel); tab = null; setPage('schedule'); }));
+}
+
+const SOURCES = ['Amazon Associates', 'TikTok Shop', 'YouTube', 'Brand affiliate', 'Brand deal', 'TikTok Creator Rewards', 'X', 'Facebook', 'Other'];
+function taxYearStart(dt = new Date()) { const y = dt.getMonth() > 3 || (dt.getMonth() === 3 && dt.getDate() >= 6) ? dt.getFullYear() : dt.getFullYear() - 1; return `${y}-04-06`; }
+function renderMoney() {
+  if (!MON) { $('pageMoney').innerHTML = `<div class="wrap"><div class="empty"><h1>No money plan found</h1><p>Expected <code>cl/monetisation.json</code>.</p></div></div>`; return; }
+  const now = new Date(), month = ymd(now).slice(0, 7), done = MON.done || {};
+  const amt = (r) => parseFloat(r.amount_gbp) || 0;
+  const total = INC.reduce((a, r) => a + amt(r), 0);
+  const paid = INC.filter((r) => r.status !== 'pending').reduce((a, r) => a + amt(r), 0);
+  const thisMonth = INC.filter((r) => r.date.startsWith(month)).reduce((a, r) => a + amt(r), 0);
+  const ty = taxYearStart(now), taxYear = INC.filter((r) => r.date >= ty).reduce((a, r) => a + amt(r), 0);
+  const byMonth = {}; INC.forEach((r) => (byMonth[r.date.slice(0, 7)] = (byMonth[r.date.slice(0, 7)] || 0) + amt(r)));
+  const best = Math.max(0, ...Object.values(byMonth));
+  const stages = MON.stages.map((st) => ({ ...st, done: st.n === 1 ? INC.some((r) => amt(r) > 0) : best >= st.monthly }));
+  const next = stages.find((st) => !st.done);
+  const goal = MON.goal?.amount || 300000, pct = Math.min(100, (total / goal) * 100);
+  const views = VID.reduce((a, r) => a + (parseFloat(r.views) || 0), 0), comm = VID.reduce((a, r) => a + (parseFloat(r.commission_gbp) || 0), 0);
+  const per1k = views ? (comm / views) * 1000 : null;
+  const perFormat = {}; VID.forEach((r) => { const f = r.format || '?'; perFormat[f] ||= { v: 0, c: 0 }; perFormat[f].v += parseFloat(r.views) || 0; perFormat[f].c += parseFloat(r.commission_gbp) || 0; });
+  const progState = (pr) => { const n = pr.needs.filter((x) => done[x.id]).length; return n === pr.needs.length ? ['go', 'Ready'] : n ? ['part', `${n}/${pr.needs.length}`] : ['', pr.when]; };
+  const chk = (x) => `<li><label><input type="checkbox" data-d="${esc(x.id)}"${done[x.id] ? ' checked' : ''}><span>${esc(x.text)}</span></label></li>`;
+  const target = next?.monthly || 500;
+  $('pageMoney').innerHTML = `<div class="wrap">
+    <div class="ph1"><div><h1>Money</h1><p class="sub">What's coming in, what you need to unlock each way of getting paid, and how far it is to the house.</p></div></div>
+    <div class="tiles">
+      <div class="tile hot"><div class="k">This month</div><div class="v">${gbp(thisMonth, 2)}</div><div class="h">${next ? `Next stage: ${esc(next.label)}` : 'Every stage reached'}</div></div>
+      <div class="tile"><div class="k">All time</div><div class="v">${gbp(total, 2)}</div><div class="h">${gbp(paid, 2)} paid · ${gbp(total - paid, 2)} pending</div></div>
+      <div class="tile${taxYear > 1000 ? ' bad' : ''}"><div class="k">This tax year</div><div class="v">${gbp(taxYear, 2)}</div><div class="h">${taxYear > 1000 ? 'Over £1,000: register for Self Assessment' : `${gbp(1000 - taxYear)} left under the £1,000 allowance`}</div></div>
+      <div class="tile"><div class="k">£ per 1,000 views</div><div class="v">${per1k === null ? '–' : gbp(per1k, 2)}</div><div class="h">${per1k === null ? 'Fills in as videos.csv gets numbers' : `${Math.round(views).toLocaleString('en-GB')} views logged`}</div></div>
+    </div>
+    <div class="cardx"><h2>The house: ${gbp(total)} of ${gbp(goal)}</h2><p>Earned so far, before tax and costs. At £8,000 saved a month it's about 3 years.</p><div class="bar"><i style="width:${pct.toFixed(2)}%"></i></div><small class="sub">${pct.toFixed(2)}%</small></div>
+    <div class="grid2"><div>
+      <div class="cardx"><h2>Ways to get paid</h2><p>Tick each step as you do it. You sign up and enter bank and tax details yourself.</p>
+        ${MON.programmes.map((pr) => { const [c, l] = progState(pr); return `<details class="prog"${pr.id === 'amazon' ? ' open' : ''}><summary><span><span class="pn">${esc(pr.name)}</span><br><span class="pw">${esc(pr.when)}</span></span><span class="st ${c}">${esc(l)}</span></summary><p><b>Pays:</b> ${esc(pr.pays)}</p><p><b>When the money lands:</b> ${esc(pr.paid)}</p><ul class="check">${pr.needs.map(chk).join('')}</ul>${safeUrl(pr.source) ? `<a class="link" style="padding:0" href="${esc(pr.source)}">Source ↗</a>` : ''}</details>`; }).join('')}
+      </div>
+      <div class="cardx"><h2>Run it as a business</h2><p>The things that keep the money legal and yours. Not tax advice: check gov.uk or an accountant for your situation.</p><ul class="check">${MON.business.map(chk).join('')}</ul></div>
+    </div><div>
+      <div class="cardx"><h2>Stages</h2><p>Best month so far: ${gbp(best, 2)}</p><ul class="ladder">${stages.map((st) => `<li class="${st.done ? 'done' : st === next ? 'now' : ''}"><span class="no">${st.done ? '✓' : st.n}</span><span><b>${esc(st.label)}</b><small>${esc(st.adds)}${st.by ? ` · by ${esc(new Date(st.by).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }))}` : ''}</small></span><span class="st${st.done ? ' go' : ''}">${st.done ? 'Done' : st.monthly ? gbp(st.monthly) + '/mo' : ''}</span></li>`).join('')}</ul></div>
+      <div class="cardx"><h2>What it takes</h2><p>Sales needed a month to hit a target. Change the numbers to match your dashboard.</p>
+        <div class="form calc"><label>Target / month<input id="kT" type="number" min="0" step="50" value="${target}"></label><label>Avg price £<input id="kP" type="number" min="1" step="1" value="20"></label><label>Commission %<input id="kR" type="number" min="0.5" step="0.5" value="6"></label></div>
+        <div class="ans" id="kA"></div></div>
+      <div class="cardx"><h2>Log a payment</h2><p>Saved to <code>cl/income.csv</code>. Log it when it shows in a dashboard (pending) and again as paid when it lands.</p>
+        <div class="form"><label>Date<input id="iD" type="date" value="${ymd(now)}"></label><label>Amount £<input id="iA" type="number" min="0" step="0.01" placeholder="0.00"></label><label>From<select id="iS">${SOURCES.map((x) => `<option>${x}</option>`).join('')}</select></label><label>Status<select id="iT"><option value="pending">Pending</option><option value="paid">Paid</option></select></label><label class="wide">Note<input id="iN" placeholder="e.g. Nov commission, heated throw"></label></div>
+        <div class="acts"><button class="bbtn" id="iSave">Add payment</button></div>
+        ${INC.length ? `<table class="inc"><thead><tr><th>Date</th><th>From</th><th>Status</th><th style="text-align:right">£</th></tr></thead><tbody>${INC.slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0, 12).map((r) => `<tr><td>${esc(r.date)}</td><td>${esc(r.source)}${r.note ? `<br><small class="sub">${esc(r.note)}</small>` : ''}</td><td>${esc(r.status)}</td><td class="n">${gbp(amt(r), 2)}</td></tr>`).join('')}</tbody></table>` : '<p class="sub" style="margin:12px 0 0">No payments yet. The first one is stage 1.</p>'}
+      </div>
+      ${Object.keys(perFormat).length ? `<div class="cardx"><h2>£ per 1,000 views by format</h2><table class="inc"><tbody>${Object.entries(perFormat).map(([f, x]) => `<tr><td>${esc(f)}</td><td class="n">${x.v ? gbp((x.c / x.v) * 1000, 2) : '–'}</td></tr>`).join('')}</tbody></table></div>` : ''}
+    </div></div></div>`;
+  const calc = () => {
+    const T = +$('kT').value || 0, Pr = +$('kP').value || 0, R = +$('kR').value || 0, per = Pr * R / 100;
+    const n = per ? Math.ceil(T / per) : 0;
+    $('kA').innerHTML = per ? `Each sale earns about <b>${gbp(per, 2)}</b>. To make ${gbp(T)} a month you need <b>${n.toLocaleString('en-GB')}</b> sales a month, about <b>${Math.ceil(n / 30)}</b> a day.${per1k ? ` At your ${gbp(per1k, 2)} per 1,000 views that's about <b>${Math.round((T / per1k) * 1000).toLocaleString('en-GB')}</b> views a month.` : ' Once videos.csv has numbers, this also shows the views you need.'}` : 'Enter a price and a commission rate.';
+  };
+  ['kT', 'kP', 'kR'].forEach((k) => ($(k).oninput = calc)); calc();
+  $('pageMoney').querySelectorAll('input[data-d]').forEach((x) => (x.onchange = async () => {
+    MON.done ||= {}; if (x.checked) MON.done[x.dataset.d] = new Date().toISOString().slice(0, 10); else delete MON.done[x.dataset.d];
+    try { await D.fs.writeFile(`${root}/monetisation.json`, JSON.stringify(MON, null, 2) + '\n', 'utf8'); } catch (e) { err(e); }
+    renderMoney();
+  }));
+  $('iSave').onclick = async () => {
+    const a = parseFloat($('iA').value); if (!(a > 0)) { $('iA').focus(); return; }
+    const row = { date: $('iD').value || ymd(now), source: $('iS').value, amount_gbp: a.toFixed(2), status: $('iT').value, note: $('iN').value.trim() };
+    try {
+      let txt = await readText(`${root}/income.csv`); if (!txt.trim()) txt = 'date,source,amount_gbp,status,note\n'; if (!txt.endsWith('\n')) txt += '\n';
+      await D.fs.writeFile(`${root}/income.csv`, txt + csvLine([row.date, row.source, row.amount_gbp, row.status, row.note]) + '\n', 'utf8');
+      INC.push(row); renderMoney();
+    } catch (e) { err(e); }
+  };
+}
+
+// ---------- Products: drop in a product you have an affiliate link for ----------
+let PROD = [], PHEAD = [], pImg = null;
+const STAT = ['inbox', 'candidate', 'test', 'winner', 'drop'];
+async function loadProducts() {
+  const txt = await readText(`${root}/products.csv`); const lines = txt.split('\n').filter((l) => l.trim());
+  PHEAD = lines.length ? csvCells(lines[0]).map((x) => x.trim()) : [];
+  PROD = lines.slice(1).map((l, i) => { const c = csvCells(l); return { _i: i, ...Object.fromEntries(PHEAD.map((k, j) => [k, (c[j] ?? '').trim()])) }; });
+}
+async function saveProducts() {
+  const out = [csvLine(PHEAD)].concat(PROD.map((r) => csvLine(PHEAD.map((k) => r[k] ?? '')))).join('\n') + '\n';
+  await D.fs.writeFile(`${root}/products.csv`, out, 'utf8');
+}
+const slug = (t) => (t || 'product').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'product';
+const hostOf = (u) => { try { const h = new URL(u).hostname.replace(/^www\./, ''); return /amzn|amazon/.test(h) ? 'Amazon UK' : /tiktok/.test(h) ? 'TikTok Shop' : h; } catch { return ''; } };
+const pimgCache = new Map();
+async function localImg(rel) {
+  if (!rel || /^https?:/.test(rel) || !/\.(jpe?g|png|webp)$/i.test(rel)) return null;
+  if (pimgCache.has(rel)) return pimgCache.get(rel);
+  const pr = D.fs.readFile(`${root}/${rel}`, 'base64').then((b) => { const bin = atob(b); const a = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i); return URL.createObjectURL(new Blob([a], { type: /png$/i.test(rel) ? 'image/png' : /webp$/i.test(rel) ? 'image/webp' : 'image/jpeg' })); }).catch(() => null);
+  pimgCache.set(rel, pr); return pr;
+}
+function renderProducts() {
+  const order = (r) => { const i = STAT.indexOf(r.status); return i < 0 ? 9 : i; };
+  const list = PROD.slice().sort((a, b) => order(a) - order(b));
+  $('pageProducts').innerHTML = `<div class="wrap">
+    <div class="ph1"><div><h1>Products</h1><p class="sub">Got an affiliate link for something? Drop it in here. It lands in <code>products.csv</code> as <b>inbox</b>, and next time you say "today" Claude builds posts or a series around it.</p></div></div>
+    <div class="grid2"><div>
+      <div class="cardx"><h2>Add a product</h2><p>Drag a product photo or a link onto the box, paste one (⌘V), or click to choose a photo.</p>
+        <div class="drop" id="drop" tabindex="0" role="button" aria-label="Drop a product photo or link"><span id="dropIn"><b>Drop a photo or link here</b><br>or click to choose a photo</span></div>
+        <input type="file" id="pFile" accept="image/*" hidden>
+        <div class="form" style="margin-top:12px">
+          <label class="wide">Affiliate link<input id="pL" inputmode="url" placeholder="https://amzn.to/…"></label>
+          <label class="wide">Product name<input id="pN" placeholder="e.g. Heated throw 160 x 130cm"></label>
+          <label>Price today £<input id="pP" type="number" min="0" step="0.01"></label>
+          <label>Commission %<input id="pC" type="number" min="0" step="0.5" placeholder="from your dashboard"></label>
+          <label>Retailer<input id="pR" placeholder="Amazon UK"></label>
+          <label>Comment keyword<input id="pK" placeholder="THROW"></label>
+          <label class="wide">The problem it fixes<input id="pF" placeholder="Freezing on the sofa with the heating off"></label>
+          <label class="wide">Ideas for posts (optional)<textarea id="pI" placeholder="e.g. Lila wears it as a cape; a Cara vs Lila against a hot water bottle"></textarea></label>
+        </div>
+        <div class="acts"><button class="bbtn ghost" id="pClear">Clear</button><button class="bbtn" id="pSave">Add to products</button></div>
+        <p class="sub" id="pMsg" style="margin-top:8px"></p>
+      </div>
+    </div><div>
+      <div class="cardx"><h2>Your products (${PROD.length})</h2><p>Inbox = new from you. Test = ready to post. Winner = it sells, make more. Prices are only as good as the date you checked them.</p>
+        <div class="plist">${list.map((r) => `<div class="pc"><div class="im" data-img="${esc(r.image_source)}">${esc(r.retailer || 'No photo')}</div>
+          <div class="nm">${esc(r.product)}</div>
+          <div class="mt">${r.price_gbp ? esc(gbp(r.price_gbp, 2)) : 'Price to check'}${r.date_checked ? ` · checked ${esc(r.date_checked)}` : ''}${r.commission_rate ? ` · ${esc(r.commission_rate)}%` : ''}</div>
+          ${r.visible_problem_fixed ? `<div class="mt">${esc(r.visible_problem_fixed)}</div>` : ''}
+          <div class="row2"><span class="chip ${esc(r.status)}">${esc(r.status || '?')}</span><select data-s="${r._i}" aria-label="Status">${STAT.map((x) => `<option${x === r.status ? ' selected' : ''}>${x}</option>`).join('')}${STAT.includes(r.status) ? '' : `<option selected>${esc(r.status)}</option>`}</select>${safeUrl(r.affiliate_link) ? `<a class="link" style="padding:4px" href="${esc(r.affiliate_link)}">Link ↗</a>` : ''}</div>
+          <button class="copy" data-ask="${r._i}">Copy a request for Claude</button></div>`).join('')}</div>
+      </div>
+    </div></div></div>`;
+  $('pageProducts').querySelectorAll('.im[data-img]').forEach(async (el) => { const u = await localImg(el.dataset.img); if (u) { el.textContent = ''; const im = new Image(); im.src = u; im.alt = ''; el.append(im); } });
+  $('pageProducts').querySelectorAll('select[data-s]').forEach((x) => (x.onchange = async () => { const r = PROD.find((p) => p._i === +x.dataset.s); r.status = x.value; try { await saveProducts(); } catch (e) { err(e); } renderProducts(); }));
+  $('pageProducts').querySelectorAll('[data-ask]').forEach((b) => (b.onclick = async () => {
+    const r = PROD.find((p) => p._i === +b.dataset.ask);
+    const t = `Make posts for "${r.product}" from cl/products.csv: a "£20 fix" slideshow, a Cara vs Lila, and say if it fits a series in slate.md.${r.notes ? ` My ideas: ${r.notes}` : ''}`;
+    try { await navigator.clipboard.writeText(t); b.textContent = 'Copied: paste it to Claude'; b.classList.add('ok'); } catch { b.textContent = t; }
+  }));
+  wireDrop();
+}
+function setPImg(file) {
+  if (!file || !/^image\//.test(file.type)) return;
+  const rd = new FileReader(); rd.onload = () => { pImg = { data: String(rd.result).split(',')[1], ext: (file.type.split('/')[1] || 'jpg').replace('jpeg', 'jpg') }; $('dropIn').innerHTML = ''; const im = new Image(); im.src = rd.result; im.alt = 'Product photo'; $('dropIn').append(im); };
+  rd.readAsDataURL(file);
+}
+function setPLink(u) { u = (u || '').trim().split('\n')[0]; if (!/^https?:\/\//.test(u)) return false; $('pL').value = u; if (!$('pR').value) $('pR').value = hostOf(u); $('pMsg').textContent = 'Link added. Fill in the name, today\'s price and the commission.'; return true; }
+function wireDrop() {
+  const dz = $('drop');
+  dz.onclick = () => $('pFile').click(); dz.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $('pFile').click(); } };
+  $('pFile').onchange = () => setPImg($('pFile').files[0]);
+  dz.ondragover = (e) => { e.preventDefault(); dz.classList.add('over'); };
+  dz.ondragleave = () => dz.classList.remove('over');
+  dz.ondrop = (e) => { e.preventDefault(); dz.classList.remove('over'); const f = [...(e.dataTransfer.files || [])].find((x) => /^image\//.test(x.type)); if (f) setPImg(f); setPLink(e.dataTransfer.getData('text/uri-list') || e.dataTransfer.getData('text/plain')); };
+  $('pL').onchange = () => { if (!$('pR').value) $('pR').value = hostOf($('pL').value.trim()); };
+  $('pClear').onclick = () => { pImg = null; renderProducts(); };
+  $('pSave').onclick = async () => {
+    const name = $('pN').value.trim(), link = $('pL').value.trim();
+    if (!name) { $('pMsg').textContent = 'Give it a name first.'; $('pN').focus(); return; }
+    if (link && !/^https:\/\//.test(link)) { $('pMsg').textContent = 'The link should start with https://'; $('pL').focus(); return; }
+    let image = '';
+    try {
+      if (pImg) { await D.fs.mkdir(`${root}/assets/products`, { recursive: true }); image = `assets/products/${slug(name)}-${Date.now().toString(36)}.${pImg.ext}`; await D.fs.writeFile(`${root}/${image}`, pImg.data, 'base64'); }
+      await loadProducts();
+      const row = Object.fromEntries(PHEAD.map((k) => [k, '']));
+      Object.assign(row, { product: name, price_gbp: $('pP').value, date_checked: $('pP').value ? ymd(new Date()) : '', retailer: $('pR').value.trim() || hostOf(link), affiliate_link: link, commission_rate: $('pC').value, image_source: image, visible_problem_fixed: $('pF').value.trim(), keyword: $('pK').value.trim().toUpperCase(), status: 'inbox', videos_made: '0', clicks: '0', orders: '0', commission_gbp: '0', notes: $('pI').value.trim() });
+      if (!PHEAD.includes('notes')) PHEAD.push('notes');
+      PROD.push({ _i: PROD.length, ...row }); await saveProducts();
+      pImg = null; renderProducts(); $('pMsg').textContent = `Added "${name}" to the inbox.`;
+    } catch (e) { $('pMsg').textContent = `Couldn't save: ${e.message}`; }
+  };
+}
+document.addEventListener('paste', (e) => {
+  if (page !== 'products' || e.target.closest('input,textarea')) return;
+  const f = [...(e.clipboardData?.files || [])].find((x) => /^image\//.test(x.type)); if (f) { e.preventDefault(); setPImg(f); return; }
+  if (setPLink(e.clipboardData?.getData('text/plain'))) e.preventDefault();
+});
+async function setPage(pg) {
+  page = pg; store.set('f4b.page', pg);
+  document.querySelectorAll('.views button').forEach((b) => { b.classList.toggle('on', b.dataset.pg === pg); b.setAttribute('aria-selected', b.dataset.pg === pg); });
+  $('pageSchedule').hidden = pg !== 'schedule'; $('pageCal').hidden = pg !== 'calendar'; $('pageMoney').hidden = pg !== 'money'; $('pageProducts').hidden = pg !== 'products';
+  if (pg !== 'schedule') await loadExtra();
+  if (pg === 'calendar') renderCal(); else if (pg === 'money') renderMoney(); else if (pg === 'products') { await loadProducts(); renderProducts(); } else render();
+}
+document.querySelectorAll('.views button').forEach((b) => (b.onclick = () => setPage(b.dataset.pg)));
 
 function icon() {
   const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
@@ -358,6 +689,7 @@ async function start() {
   }
   $('gate').hidden = true; $('app').hidden = false;
   await load();
+  await setPage(page);
   await watch();
   setInterval(watch, 4000);
   setInterval(() => { renderNext(); badge(); }, 60000);

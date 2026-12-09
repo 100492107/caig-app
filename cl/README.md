@@ -91,3 +91,13 @@ Marking a post saves the time to `cl/posting-log.json`. When every platform for 
 - No "I use this", no "review", no health or miracle claims.
 
 Claude Code never posts, buys or signs up for anything. You do.
+
+## Calendar and Money (in the Studio app)
+
+- **Calendar** shows everything in `queue.csv` by month (drafts dashed, ready gold, overdue red, posted green), plus the streak, on-time rate, posts this week and the ready bank (target 9).
+- **Money** shows income this month, all time and this tax year, the stage ladder to £300k, a checklist for every way of getting paid (`monetisation.json`), a "what it takes" calculator, and a form that logs payments to `income.csv`.
+- The rules behind it: `business.md`. Products waiting for checks: `products.csv` and `product-research.md`.
+
+## Products inbox
+
+In the Studio app's **Products** tab, drop a product photo or an affiliate link, then add today's price and the commission. It's saved to `products.csv` with status `inbox`, and the photo goes to `assets/products/`. When you say "today", Claude Code starts with any `inbox` products: it writes a "£20 fix" slideshow and a Cara vs Lila for each, and says whether the product fits a series in `slides/slate.md`. "Copy a request for Claude" on a product card gives you a ready-made message for the same thing.

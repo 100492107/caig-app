@@ -1,0 +1,188 @@
+{
+  "id": "winter-is-here-p1",
+  "type": "D-slides (Cara & Lila)",
+  "series": "WINTER IS HERE",
+  "episode": "THE FRONT",
+  "is_ad": false,
+  "hook": "Our boiler died. It's -2°C. His name was Graham.",
+  "caption": "our boiler died. his name was graham 🥶 part 1 of 3 #renting #ukrenters #winter #flatshare #manchester · AI-generated characters",
+  "slides": [
+    {
+      "image": "assets/flow/winter/w1-graham.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*CARA & LILA*",
+          "y": 80,
+          "size": 40
+        },
+        {
+          "text": "Our boiler died.\nIt's *-2°C.*",
+          "y": 1380,
+          "size": 80
+        },
+        {
+          "text": "His name was *Graham.*",
+          "y": 1620,
+          "size": 64
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w1-breath.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "I can see my *thoughts.*",
+          "y": 1400,
+          "size": 64,
+          "who": "lila"
+        },
+        {
+          "text": "Don't.\nThey'll freeze.",
+          "y": 1580,
+          "size": 64,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w1-hand.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "One radiator still works.",
+          "y": 120,
+          "size": 56
+        },
+        {
+          "text": "...It's *mine.*",
+          "y": 1500,
+          "size": 80,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w1-map.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Martial law.",
+          "y": 1380,
+          "size": 72,
+          "who": "cara"
+        },
+        {
+          "text": "The sofa is\nthe *front.*",
+          "y": 1540,
+          "size": 68,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w1-march.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "*WINTER IS HERE*",
+          "y": 80,
+          "size": 120
+        },
+        {
+          "text": "Lila had never\nbeen so *brave.*",
+          "y": 1460,
+          "size": 68,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w1-door.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "We hold the radiator.\n*Together.*",
+          "y": 1450,
+          "size": 64,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w1-biscuit.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "He's been there\nsince *October.*",
+          "y": 1380,
+          "size": 66
+        },
+        {
+          "text": "How does he *know?*",
+          "y": 1600,
+          "size": 64,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w1-window.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Day 1.\nWe lost the *sofa.*",
+          "y": 1380,
+          "size": 80
+        },
+        {
+          "text": "WINTER IS HERE · Part 1 of 3",
+          "y": 1640,
+          "size": 40
+        },
+        {
+          "text": "*@caraandlila*",
+          "y": 1700,
+          "size": 40
+        }
+      ]
+    }
+  ],
+  "post": {
+    "tiktok": {
+      "caption": "our boiler died. his name was graham 🥶 part 1 of 3",
+      "hashtags": [
+        "renting",
+        "ukrenters",
+        "winter",
+        "flatshare",
+        "manchester"
+      ]
+    },
+    "instagram": {
+      "caption": "Our boiler died. It's -2°C. His name was Graham. 🥶\n\nWINTER IS HERE · Part 1 of 3. Swipe ➡️\nFollow for Part 2: the supply line.",
+      "hashtags": [
+        "renting",
+        "ukrenters",
+        "winter",
+        "flatshare",
+        "manchester"
+      ]
+    },
+    "shorts": {
+      "title": "Our boiler died at -2°C. His name was Graham. (Part 1 of 3)",
+      "description": "WINTER IS HERE, Part 1: The Front. The boiler dies in a cold snap and Flat 4B goes to war with winter.",
+      "hashtags": [
+        "shorts",
+        "renting",
+        "winter"
+      ]
+    },
+    "pinterest": {
+      "title": "WINTER IS HERE, Part 1: our boiler died at -2°C",
+      "description": "A tiny war epic about a rented flat with no heating. Cara and Lila, Flat 4B, Manchester.",
+      "link": ""
+    }
+  }
+}
