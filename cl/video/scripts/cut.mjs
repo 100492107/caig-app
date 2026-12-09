@@ -33,6 +33,8 @@ for (const b of props.beats) {
   for (const x of b.sfx ?? []) files.push(x.src);
 }
 if (props.music) files.push(props.music.src);
+for (const c of props.cues ?? []) files.push(c.src);
+for (const b of props.beats) if (b.shot.type === 'face' && b.shot.mouths && b.voice) for (const m of ['m1', 'm2']) files.push(`assets/${b.shot.who}/expressions/${b.shot.expr}-${m}.jpg`);
 if (props.end) files.push(props.end.bg);
 const missing = files.filter((p) => !existsSync(path.join(CL, p)));
 if (missing.length) { console.error('Missing files:\n  ' + [...new Set(missing)].join('\n  ')); process.exit(1); }

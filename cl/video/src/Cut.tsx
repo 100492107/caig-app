@@ -14,7 +14,7 @@ export type Sfx = { src: string; at?: number; vol?: number; trim?: number; len?:
 export type Shot =
   | { type: 'still'; src: string; focus?: [number, number] }
   | { type: 'clip'; src: string; from?: number }
-  | { type: 'face'; who: Who; expr: string; bg: string };
+  | { type: 'face'; who: Who; expr: string; bg: string; mouths?: boolean };
 export type Beat = {
   shot: Shot;
   sec: number; // filled in by the render script from the voice length when there is one
@@ -25,12 +25,16 @@ export type Beat = {
   text?: string; // a text message from Dev
   sfx?: Sfx[];
   title?: string; // a big card word, e.g. "THE KIT"
+  sub?: string; // a smaller line under the title
+  stamp?: string; // a red time stamp, e.g. "1:07AM"
 };
+export type Cue = { src: string; beat: number; until?: number; vol?: number; from?: number }; // beats count from 1
 export type CutProps = {
   id: string;
   is_ad: boolean;
   ident?: boolean;
   music?: { src: string; vol?: number; from?: number };
+  cues?: Cue[]; // music that starts and stops on given beats
   beats: Beat[];
   end?: { title: string; sub?: string; bg: string; sec?: number };
 };
@@ -83,12 +87,14 @@ const useVoice = (src: string) => {
   return { level, speaking: level > 0.22, done: f / fps > data.durationInSeconds - 0.05 };
 };
 
-type FaceProps = { who: Who; expr: string; bg: string; level?: number; speaking?: boolean; done?: boolean; voiced?: boolean };
+type FaceProps = { who: Who; expr: string; bg: string; level?: number; speaking?: boolean; done?: boolean; voiced?: boolean; mouths?: boolean };
+// Mouth shapes are edits of the same picture (<expr>-m1 half open, <expr>-m2 open), so only the mouth moves.
+const mouthFor = (expr: string, level: number, done: boolean) => (done ? expr : level > 0.55 ? `${expr}-m2` : level > 0.22 ? `${expr}-m1` : expr);
 
 // Acting, not a slideshow: anticipation + overshoot on entry, squash and stretch,
 // breathing, a slow head sway, nods on stressed syllables, and the expression
 // held once the line lands.
-const Face: React.FC<FaceProps> = ({ who, expr, bg, level = 0, speaking = false, done = true, voiced = false }) => {
+const Face: React.FC<FaceProps> = ({ who, expr, bg, level = 0, speaking = false, done = true, voiced = false, mouths = false }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame: f - 3, fps, config: { damping: 9, stiffness: 210, mass: 0.8 } });
@@ -98,7 +104,7 @@ const Face: React.FC<FaceProps> = ({ who, expr, bg, level = 0, speaking = false,
   const breathe = 1 + 0.008 * Math.sin((f / fps) * Math.PI * 0.9);
   const sway = (who === 'cara' ? -2 : 2) + 1.4 * Math.sin((f / fps) * 1.3);
   const nod = level * 2.2;
-  const e = voiced && !done ? (speaking ? 'talk-open' : f < 4 ? expr : 'talk-closed') : expr;
+  const e = mouths ? (voiced ? mouthFor(expr, level, done) : expr) : voiced && !done ? (speaking ? 'talk-open' : f < 4 ? expr : 'talk-closed') : expr;
   const ring = who === 'cara' ? '#E8A317' : '#F2B8C6';
   return (
     <AbsoluteFill>
@@ -119,11 +125,12 @@ const VoicedFace: React.FC<Omit<FaceProps, 'level' | 'speaking' | 'done' | 'voic
 
 // When the line is spoken over a cutaway, the speaker stays on screen in an inset.
 const Inset: React.FC<{ who: Who; voice: string }> = ({ who, voice }) => {
+  const base = who === 'cara' ? 'unimpressed' : 'neutral';
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { level, speaking, done } = useVoice(voice);
   const pop = spring({ frame: f - 4, fps, config: { damping: 10, stiffness: 220 } });
-  const e = !done && speaking ? 'talk-open' : 'talk-closed';
+  const e = mouthFor(base, level, done);
   const ring = who === 'cara' ? '#E8A317' : '#F2B8C6';
   return (
     <div style={{ position: 'absolute', right: 50, top: 300, width: 360, height: 360, borderRadius: 180, overflow: 'hidden', border: `10px solid ${ring}`, boxShadow: '0 20px 50px rgba(0,0,0,0.6)', transform: `scale(${pop}) rotate(${(who === 'cara' ? -3 : 3) + level * 3}deg) translateY(${-level * 6}px)` }}>
@@ -168,7 +175,7 @@ const BeatView: React.FC<{ b: Beat; dur: number }> = ({ b, dur }) => {
   return (
     <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
       {s.type === 'face' ? (
-        <AbsoluteFill style={{ transform: tf }}>{talking ? <VoicedFace who={s.who} expr={s.expr} bg={s.bg} voice={b.voice!} /> : <Face who={s.who} expr={s.expr} bg={s.bg} />}</AbsoluteFill>
+        <AbsoluteFill style={{ transform: tf }}>{talking ? <VoicedFace who={s.who} expr={s.expr} bg={s.bg} mouths={s.mouths} voice={b.voice!} /> : <Face who={s.who} expr={s.expr} bg={s.bg} />}</AbsoluteFill>
       ) : s.type === 'clip' ? (
         <AbsoluteFill style={{ transform: tf }}>
           <OffthreadVideo muted src={staticFile(s.src)} startFrom={Math.round((s.from ?? 0) * CUT_FPS)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
@@ -180,6 +187,8 @@ const BeatView: React.FC<{ b: Beat; dur: number }> = ({ b, dur }) => {
       )}
       {b.voice && b.who && s.type !== 'face' ? <Inset who={b.who} voice={b.voice} /> : null}
       {b.title ? <TitleWord t={b.title} /> : null}
+      {b.sub ? <div style={{ position: 'absolute', left: 0, right: 0, top: 1080, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 52, color: '#fff', textShadow: '0 4px 16px rgba(0,0,0,0.8)' }}>{b.sub}</div> : null}
+      {b.stamp ? <Stamp t={b.stamp} /> : null}
       {b.text ? <DevText text={b.text} /> : null}
       {b.line ? <Caption c={{ text: b.line, from: 0, to: b.sec, who: b.who }} /> : null}
       {b.voice ? <Audio src={staticFile(b.voice)} /> : null}
@@ -192,6 +201,13 @@ const BeatView: React.FC<{ b: Beat; dur: number }> = ({ b, dur }) => {
   );
 };
 
+const Stamp: React.FC<{ t: string }> = ({ t }) => {
+  const f = useCurrentFrame();
+  return (
+    <div style={{ position: 'absolute', top: 300, left: 0, right: 0, textAlign: 'center', fontFamily: '"Courier New", monospace', fontWeight: 900, fontSize: 92, letterSpacing: 6, color: '#ff2b2b', textShadow: '0 0 24px rgba(255,30,30,0.8), 0 4px 10px #000', opacity: f < 2 ? 0 : 1 }}>{t}</div>
+  );
+};
+
 export const Ident: React.FC = () => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 6, 40, 50], [0, 1, 1, 0], { extrapolateRight: 'clamp' });
@@ -200,7 +216,7 @@ export const Ident: React.FC = () => {
   );
 };
 
-export const Cut: React.FC<CutProps> = ({ beats, music, is_ad, ident, end }) => {
+export const Cut: React.FC<CutProps> = ({ beats, music, cues, is_ad, ident, end }) => {
   const { durationInFrames } = useVideoConfig();
   const f = useCurrentFrame();
   let at = 0;
@@ -226,6 +242,16 @@ export const Cut: React.FC<CutProps> = ({ beats, music, is_ad, ident, end }) => 
         </Sequence>
       ) : null}
       {ident ? <Sequence durationInFrames={50}><Ident /></Sequence> : null}
+      {(cues ?? []).map((c, i) => {
+        const from = spans[c.beat - 1]?.from ?? 0;
+        const to = c.until ? spans[c.until - 1]?.to ?? durationInFrames : durationInFrames;
+        const len = Math.max(1, to - from);
+        return (
+          <Sequence key={`cue${i}`} from={from} durationInFrames={len}>
+            <Audio src={staticFile(c.src)} startFrom={Math.round((c.from ?? 0) * CUT_FPS)} volume={(fr) => (c.vol ?? 0.35) * (speaking ? 0.45 : 1) * interpolate(fr, [0, 4, len - 8, len], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })} />
+          </Sequence>
+        );
+      })}
       {music ? <Audio src={staticFile(music.src)} startFrom={Math.round((music.from ?? 0) * CUT_FPS)} volume={() => mvol} /> : null}
       {is_ad ? <div style={{ position: 'absolute', left: 40, top: 230, background: 'rgba(20,16,14,0.7)', color: '#fff', fontFamily: FONT, fontWeight: 700, fontSize: 28, padding: '8px 18px', borderRadius: 30 }}>Ad</div> : null}
     </AbsoluteFill>
