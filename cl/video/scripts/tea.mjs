@@ -4,6 +4,7 @@
 // Voices: cl/voices/<id>/NN.mp3 (beat number, from 01), made with `npm run voices -- <id>`.
 // A voiced beat lasts as long as its voice plus a short gap, never shorter than its "sec".
 // Captions are timed word by word from the voice (mlx_whisper), cached as NN.words.json.
+import { buildPost } from './post.mjs';
 import { bundle } from '@remotion/bundler';
 import { renderMedia, selectComposition } from '@remotion/renderer';
 import { existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
@@ -98,3 +99,7 @@ else console.log(`! No fact log at cl/facts/${id}.md. Don't post until every cla
 if (props.credits) console.log(`! Paste in the caption: ${props.credits}`);
 console.log(props.is_ad ? '! Ad: label it and switch on the commercial content setting when posting' : 'Not an ad');
 console.log("! Switch on the platform's AI-generated content setting, and put 'AI-generated characters. Not financial advice.' in the caption");
+
+const pack = buildPost(id);
+if (pack.file) console.log(`Captions: ${pack.file}`);
+for (const m of pack.problems) console.log('! ' + m);

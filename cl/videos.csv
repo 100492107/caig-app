@@ -1,1 +1,3 @@
-date,platform,format,hook_line,product,keyword,views,avg_watch_time_s,watch_through_pct,follows,comments,shares,saves,link_clicks,orders,commission_gbp,gbp_per_1000_views,decision
+date,id,platform,pillar,hook_line,length_s,product,views,avg_watch_time_s,watch_through_pct,follows,comments,shares,saves,link_clicks,email_signups,sales,revenue_gbp,gbp_per_1000_views,decision
+,ueno,,Drama,Three million people woke up… and their bank was just gone.,74,,,,,,,,,,,,,,
+,ftx-v2,,Drama,They got all their money back… and they still lost.,66,,,,,,,,,,,,,,

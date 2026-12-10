@@ -1,0 +1,7 @@
+{
+  "_note": "Videos in Joe's HubPost media library. Drafts get created per platform once the accounts are connected at hubpost.co/connections. Claude only makes drafts; Joe schedules.",
+  "media": [
+    { "id": "ueno", "file": "out/ueno.mp4", "mediaId": "f07df83f-739d-4030-a577-56cadd4cd105", "uploaded": "2026-12-10", "drafts": {} },
+    { "id": "ftx-v2", "file": "out/ftx-v2.mp4", "mediaId": "3759fd73-279c-422b-82aa-afb7b89a2c9a", "uploaded": "2026-12-10", "drafts": {} }
+  ]
+}

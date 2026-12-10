@@ -485,5 +485,22 @@
  },
  "inset": false,
  "gap": 0.08,
- "voices": "ftx-v2"
+ "voices": "ftx-v2",
+ "post": {
+  "title": "They got 119% back and still lost",
+  "hook": "They got all their money back… and they still lost.",
+  "caption": "FTX customers got back about 119% of what they were owed… and a lot of them still lost. Here's how the payout actually worked, and why the date mattered more than the percentage.",
+  "question": "Would you take the 119%, or your coins back?",
+  "hashtags": [
+   "money",
+   "crypto",
+   "ftx",
+   "bitcoin",
+   "moneytok"
+  ],
+  "youtube_title": "They got 119% back and still lost (the FTX payout twist)",
+  "pinterest_title": "They got 119% back and still lost: the FTX payout explained",
+  "pinterest_desc": "FTX customers were repaid about 119%, but at November 2022 prices. How the payout worked and why the date mattered more than the percentage.",
+  "x": "FTX customers got back 119% of what they were owed… and still lost. The twist is the date 👇"
+ }
 }
