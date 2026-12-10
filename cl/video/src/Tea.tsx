@@ -386,10 +386,10 @@ const Words: React.FC<{ words: Word[]; who?: Who }> = ({ words, who }) => {
   );
 };
 
-// The shot multiplier: one picture becomes wide → medium → close-up, a hard cut
-// every `every` seconds, with a jolt and a swish on each cut. Zooms centre on `focus` (the face).
-const FRAMES = [1, 1.5, 2.15, 1.25];
-const Reframe: React.FC<{ focus?: [number, number]; every?: number | false; dur: number; children: React.ReactNode }> = ({ focus = [0.5, 0.3], every = 0.9, dur, children }) => {
+// The shot multiplier, kept calm (Joe, 10 Dec: fast cuts on stills looked over-edited):
+// at most one reframe every `every` seconds (default 2.4), small zoom steps, with a jolt and a swish on each cut. Zooms centre on `focus` (the face).
+const FRAMES = [1, 1.28, 1.12];
+const Reframe: React.FC<{ focus?: [number, number]; every?: number | false; dur: number; children: React.ReactNode }> = ({ focus = [0.5, 0.3], every = 2.4, dur, children }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const seg = every ? Math.max(8, Math.round(every * fps)) : Infinity;
@@ -397,12 +397,12 @@ const Reframe: React.FC<{ focus?: [number, number]; every?: number | false; dur:
   const i = every ? Math.min(n - 1, Math.floor(f / seg)) : 0;
   const since = every ? f - i * seg : f;
   const z = FRAMES[i % FRAMES.length];
-  const jolt = i > 0 && since < 5 ? (5 - since) * 6 * (i % 2 ? 1 : -1) : 0;
+  const jolt = i > 0 && since < 4 ? (4 - since) * 2 * (i % 2 ? 1 : -1) : 0;
   return (
     <AbsoluteFill style={{ overflow: 'hidden' }}>
       <AbsoluteFill style={{ transformOrigin: `${focus[0] * 100}% ${focus[1] * 100}%`, transform: `scale(${z}) translate(${jolt}px, ${jolt / 2}px)` }}>{children}</AbsoluteFill>
       {Array.from({ length: n - 1 }, (_, k) => (
-        <Sequence key={k} from={(k + 1) * seg} durationInFrames={12}><Audio src={staticFile(SND.whoosh)} volume={0.35} /></Sequence>
+        <Sequence key={k} from={(k + 1) * seg} durationInFrames={12}><Audio src={staticFile(SND.whoosh)} volume={0.2} /></Sequence>
       ))}
     </AbsoluteFill>
   );

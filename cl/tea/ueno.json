@@ -1,0 +1,490 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-cipher.mp3",
+  "vol": 0.3
+ },
+ "credits": "Music: \"Cipher\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Record scratch: \"Scratch Speed\" by Racche, CC BY 3.0. Edited and synced to picture.",
+ "inset": false,
+ "gap": 0.08,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "clip",
+    "src": "assets/library/lila-gasp-clip.mp4",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Three *million* people woke up… and their bank was just *gone*.",
+   "say": "[whispers] Three million people woke up… [normal] and their bank was just gone.",
+   "head": "Paraguay, Nov 2026",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 2.0
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Not hacked. Not down for maintenance. *Gone.*",
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.4,
+     "pos": [
+      300,
+      1200
+     ],
+     "size": 160
+    },
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 1.0,
+     "pos": [
+      780,
+      1200
+     ],
+     "size": 160
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "phone",
+    "app": "ueno",
+    "rows": [
+     {
+      "text": "Service unavailable",
+      "ok": false
+     },
+     {
+      "text": "Payments: offline",
+      "ok": false
+     }
+    ],
+    "bg": "assets/library/lila-phone-horror-a.jpg"
+   },
+   "line": "Paraguay. November. The app of a bank called *Ueno* just stops working. *Overnight.*",
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "color": "#14304a",
+    "big": "UENO",
+    "small": "a phone bank\nstarted 2021"
+   },
+   "line": "Ueno was a phone bank. Started in *2021*. Grew insanely fast.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "2021",
+     "at": 1.2,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "By this year, *six in ten* adults in the whole country banked with it.",
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 6,
+     "suffix": " IN 10",
+     "at": 0.8,
+     "dur": 0.8,
+     "pos": [
+      540,
+      1200
+     ]
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Safety cushion\nthe law demands",
+     "value": "12%"
+    },
+    "right": {
+     "label": "Ueno's\nreal number",
+     "value": "5.5%",
+     "color": "#FF3B30"
+    },
+    "bg": "assets/library/cara-laptop-a.jpg"
+   },
+   "line": "Then the central bank checks the books. Banks need a safety cushion of *twelve percent*. Ueno's real number? *Five and a half.*",
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-shock-a.jpg",
+    "focus": [
+     0.5,
+     0.32
+    ]
+   },
+   "line": "That's *less than half* the legal minimum.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "UNDER HALF",
+     "at": 0.6,
+     "pos": "mid"
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "boxes",
+    "a": "UENO BANK",
+    "b": "ITS OWNERS' COMPANIES",
+    "bg": "assets/library/cara-explain-a.jpg"
+   },
+   "line": "And the money? About *146 million dollars* in risky loans… to companies linked to its *own owners*.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "~$146M",
+     "at": 0.3,
+     "pos": [
+      540,
+      1500
+     ],
+     "sound": "cash"
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Lending to your own side. *Bold.*",
+   "quiet": true,
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Oh, and the government had parked about *850 million dollars* of public money there. Including *pension* money.",
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 850000000,
+     "prefix": "$",
+     "at": 1.4,
+     "dur": 1.2,
+     "pos": [
+      540,
+      1200
+     ]
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.32
+    ]
+   },
+   "line": "*Pensions?!*",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.1,
+     "sound": "scratch"
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "color": "#3a0d0d",
+    "big": "ARREST\nWARRANTS",
+    "small": "for the bank's\ntop executives"
+   },
+   "line": "Arrest warrants for the top executives. The central bank boss *quits*. He used to *run* that bank.",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.2,
+     "sound": "gavel"
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.45,
+     0.3
+    ]
+   },
+   "line": "Wait. It gets *worse*.",
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "color": "#2b1a0d",
+    "big": "THE\nPRESIDENT",
+    "small": "owned shares in the\nbank's group until 2025"
+   },
+   "line": "The country's *president*? He'd owned shares in the bank's group until last year.",
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-shock-b.jpg",
+    "focus": [
+     0.5,
+     0.32
+    ]
+   },
+   "line": "Three days later, Congress *impeaches* him. Removed. He's been charged. *Not* convicted.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "REMOVED",
+     "at": 1.4,
+     "pos": "mid"
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So did everyone just lose *everything*?",
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "No. This is the useful bit. Paraguay *guarantees* bank savings. Up to *seventy-five* months of minimum wage, per person.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "75× MIN. WAGE",
+     "at": 2.6,
+     "pos": [
+      540,
+      1200
+     ],
+     "color": "#30D158",
+     "sound": "ding"
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-cheers-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "A month later, about *1.8 million* people had been paid. Around *650 million dollars*.",
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 1800000,
+     "suffix": " PAID",
+     "at": 0.6,
+     "dur": 1.0,
+     "pos": [
+      540,
+      1200
+     ],
+     "color": "#30D158"
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Bigger savers? Still *waiting*.",
+   "quiet": true,
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 1.4,
+     "vol": 0.5
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.32
+    ]
+   },
+   "line": "So here's the bit for *you*. Wherever you live.",
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "phone",
+    "app": "Is my money protected?",
+    "rows": [
+     {
+      "text": "US: $250,000 per bank",
+      "ok": true
+     },
+     {
+      "text": "UK: £120,000 per bank",
+      "ok": true
+     },
+     {
+      "text": "EU: €100,000 per bank",
+      "ok": true
+     }
+    ]
+   },
+   "line": "Most countries protect bank savings. *Up to a limit.* In the US it's *250 thousand* dollars per bank. In the UK, *120 thousand* pounds.",
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "And some money apps *look* like banks… but *aren't*. So check who actually holds your money.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "CHECK WHO HOLDS IT",
+     "at": 2.4,
+     "pos": [
+      540,
+      1200
+     ],
+     "sound": "pop"
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Would you keep it all in *one* bank… or *split* it?",
+   "head": "Your pick?",
+   "sec": 1
+  }
+ ],
+ "end": {
+  "title": "One bank or\nsplit it?",
+  "sub": "Tell us below.\nNot financial advice.",
+  "sec": 2.5,
+  "bg": "assets/library/both-lean-in-b.jpg"
+ }
+}
