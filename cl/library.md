@@ -83,3 +83,5 @@ These start from the batch 1 stills in Flow's Frames mode:
 ## Status (10 Dec)
 
 Batch 1 is done: all 20 reaction stills, 2 takes each, in `cl/assets/library/` as `<name>-a.jpg` and `<name>-b.jpg` (39 files: lila-whisper has one take, the other failed). Prompts 1–11 were made on Nano Banana 3, the other 9 on Nano Banana 2.1.
+
+Reaction clip 1 is done: `lila-gasp-clip.mp4` (Veo 3.1 Lite, 720x1280, 8s, from lila-gasp-a). She gasps, leans in towards the camera and keeps her hand over her mouth, so no lip-sync is needed. After it, Flow said the free credits were used up for the day; clips 2–5 (Cara's eye-roll, both laughing, Cara's slow turn, Lila collapsing onto the sofa) come next, after the credits refresh.
