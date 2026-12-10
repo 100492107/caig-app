@@ -72,3 +72,18 @@ Measured from Joe's two reference videos (the haircut and mould explainers) agai
 **What a video costs:**
 - **A full skit** like the Christmas one needs about 15 clips, so about 30,000 credits a video. That's more than a month of the current Starter plan.
 - **A hybrid** needs only 4–6 clips for the hook, the reactions and the twist, with stills and code-drawn edits for everything else. That's about 9,000–13,000 credits a video.
+
+## The cheaper way (Joe, 10 Dec): quality from the edit, not from paying per shot
+
+1. **The shot multiplier (free).** Every picture or clip is used 3–4 times: wide, medium, extreme close-up (eyes, a hand, a price tag), plus mirror, speed ramp, whip-pan, snap zoom, shake and flash frames. A cut every 0.4–0.8s with a sound on every cut. That's how the Christmas skit gets 61 cuts out of far fewer clips.
+2. **Fake motion on stills (free):**
+   - depth parallax, so the camera seems to move through the picture
+   - blinks, using one eyes-closed version per pose
+   - breathing, hair sway, head tilts
+3. **A reusable library, made once:**
+   - **Stills:** about 60 Pixar-style stills of Cara and Lila (poses and reactions in their flat, a café, on the phone, in bed with the banking app), plus about 20 money scenes. About 127 credits each, so about 10,000 once.
+   - **Reaction clips:** about 10 animated clips of their signature reactions (Lila's gasp, Cara's eye-roll, both losing it, the slow turn to camera). At about 1,500–2,100 credits each, that's about 15,000–20,000 once.
+   - Then they recur in every video, like the brand's own memes.
+4. **Per video after that:** 0–1 new clip plus 2–4 new stills, about 500–2,500 credits.
+
+**Not an option:** generating video on this Mac. It's an M1 Pro with 16 GB of memory and 33 GB of free disk, so open-source video models would be far too slow, or wouldn't fit.
