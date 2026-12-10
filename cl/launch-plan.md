@@ -30,7 +30,7 @@ Waiting until *everything* is built would mean launching into January with no da
 | ☐ | Approve `ceo.md` and answer its 5 open decisions | Joe |
 | ☐ | Update the bios on TikTok, Instagram, YouTube, Facebook and X. Proposed: "Two broke besties gossiping about money so you finally get it. AI characters. Not financial advice." | Claude drafts, Joe posts |
 | ☐ | Switch the AI-content setting on in every platform | Joe |
-| ☐ | Profile pictures and banners: Cara and Lila together, in the new money look | Claude |
+| ☑ | Profile pictures and banners: Cara and Lila together, in the new money look (`assets/brand/`, 10 Dec) | Claude |
 | ☐ | Create a Pinterest business account (@caraandlila); Joe said yes on 10 Dec | Joe |
 | ☐ | Delete or archive any old home-fixes posts that don't fit the new brand | Joe |
 
@@ -66,18 +66,18 @@ For each video, Claude does the script, the fact log and the render, and writes 
 
 | ✓ | Task | Who |
 | --- | --- | --- |
-| ☐ | Choose a free email tool (for example MailerLite or Kit: check the free-tier limits on the day) and create the account | Claude compares, Joe signs up |
-| ☐ | Lead magnet: **"The 10-minute money reset"** checklist PDF, in the Cara and Lila look, with every fact checked | Claude |
-| ☐ | Welcome emails: 3 emails over 5 days, in Cara and Lila's voice. They are gossip-y and useful, and lead to the template. | Claude drafts, Joe approves |
-| ☐ | Link-in-bio page on caraandlila.com: free checklist sign-up, latest videos, affiliate and AI disclosures, privacy notice. Reuse the existing site. | Claude, Joe deploys |
-| ☐ | Privacy notice for email sign-ups (UK GDPR: what we collect, why, and how to unsubscribe) | Claude drafts, Joe checks |
+| ☑ | Choose a free email tool (for example MailerLite or Kit: check the free-tier limits on the day) and create the account | Claude compares, Joe signs up |
+| ☑ | Lead magnet: **"The 10-minute money reset"** checklist PDF, in the Cara and Lila look, with every fact checked | Claude |
+| ☑ | Welcome emails (`launch/welcome-emails.md`, 10 Dec): 3 emails over 5 days, in Cara and Lila's voice. They are gossip-y and useful, and lead to the template. | Claude drafts, Joe approves |
+| ☑ | Link-in-bio page on caraandlila.com (branch `money-reset` in the site repo, not live yet): free checklist sign-up, latest videos, affiliate and AI disclosures, privacy notice. Reuse the existing site. | Claude, Joe deploys |
+| ☑ | Privacy notice for email sign-ups (updated on the same branch) (UK GDPR: what we collect, why, and how to unsubscribe) | Claude drafts, Joe checks |
 
 ### E. Rules and records
 
 | ✓ | Task | Who |
 | --- | --- | --- |
-| ☐ | Update `videos.csv` columns for the new show: pillar, hook, watch-through %, follows, link clicks, email sign-ups, sales, £ | Claude |
-| ☐ | A one-page compliance checklist run on every script: facts sourced? No advice? Risk shown? Ad label? AI label? | Claude |
+| ☑ | Update `videos.csv` columns for the new show: pillar, hook, watch-through %, follows, link clicks, email sign-ups, sales, £ | Claude |
+| ☑ | A one-page compliance checklist (`compliance.md`) run on every script: facts sourced? No advice? Risk shown? Ad label? AI label? | Claude |
 | ☐ | Read HMRC's guide for content creators and note when registration is needed | Joe |
 
 **Launch gate (Sun 13 Dec evening):**
