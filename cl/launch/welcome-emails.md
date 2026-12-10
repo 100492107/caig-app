@@ -5,12 +5,13 @@
 - Form **"Money reset sign-up (website)"** (embedded, ID azpV2Z, still a **draft**): adds people to that group, invisible reCAPTCHA on, consent box links to caraandlila.com/privacy.html.
 - Automation **"Welcome: money reset (3 emails)"** (still a **draft**, not active): joins group → email 1 → wait 2 days → email 2 → wait 3 days → email 3. The HTML for each is in `cl/launch/emails/`.
 
+**Done 10 Dec (after Sender verified the account):** double opt-in on; thank-you message now says to confirm by email; caraandlila.com added in Sender (verification email sent to sales@caraandlila.com); all 3 emails send from sales@caraandlila.com. Squarespace DNS: SPF edited to `v=spf1 include:_spf.google.com include:sendersrv.com ~all`, CNAME `sender._domainkey` → `dkim.sendersrv.com`, TXT `_dmarc` = `v=DMARC1; p=none;` (all checked live).
+
 **Before it can go live (Joe):**
-1. Finish Sender's account verification ("Request account review").
-2. Settings › Domains: add caraandlila.com and put Sender's DNS records (DKIM CNAME, SPF and DMARC TXT) at your domain host. Sender refuses @gmail.com senders.
-3. Put an @caraandlila.com address as the sender on all 3 emails (one that can receive replies, as the emails ask people to reply).
-4. Recheck email 2's payout line, then publish the form and activate the automation.
-5. Then Claude swaps the Kit form on the site's `money-reset` branch for Sender's embed code.
+1. Click the verification link Sender emailed to sales@caraandlila.com.
+2. Sender › Domains: run "Check SPF, DKIM and DMARC records".
+3. Recheck email 2's payout line, then publish the form and activate the automation.
+4. Then Claude swaps the Kit form on the site's `money-reset` branch for Sender's embed code.
 
 **Sender:** "Cara & Lila". Sender adds its own footer; each email also has an unsubscribe link.
 
