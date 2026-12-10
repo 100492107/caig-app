@@ -1,5 +1,7 @@
 # Cara & Lila: the show (working title FLAT 4B PICTURES)
 
+> **Parked, 10 Dec.** Joe's test audience didn't care about the heist serial. The show is now money tea: see `tea.md`. The characters, world and writing bar here still apply.
+
 **This is the top of the creative stack.** `fizz.md` gives the comic engine and `anti-slop.md` the quality floor. This file is the *idea*: why anyone would stop, watch, share and come back. If a script doesn't fit here, it doesn't get made.
 
 ## Why "relatable" wasn't enough (Joe, 8 Dec)

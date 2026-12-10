@@ -2,6 +2,22 @@
 
 **Read this first. It is the only plan.** Everything else (B2B, Track A, Track B automation, research workers, Fanvue, the older blueprints and franchise docs) is **parked or dropped**. Don't start work from those documents unless Joe (the operator) says so.
 
+## THE PIVOT (Joe, 10 Dec): money tea. This overrides anything below that conflicts.
+
+Joe showed THE DEPOSIT to 20 people he knows. They said "I don't care about that." What did land: **Cara and Lila look and sound like elite gossipers.** So they tell the tea, but about something useful.
+
+- **Niche: money tea.** The boring UK money stuff nobody under 30 reads about (council tax, tax codes, student loans, refunds, train delay pay-outs, subscription traps, switching bonuses, cashback, consumer rights), told the way girls tell the tea: intrigue, pace, "okay, I have tea". The format and rules are in `cl/tea.md`.
+- **Their ages:** Lila is 21, Cara is 22. They're not advisers; they're two broke girls who read the boring stuff so you don't have to.
+- **Length:** 60–75 seconds (TikTok Creator Rewards only pays on videos over 1 minute). Every video stands alone. THE DEPOSIT serial is **parked**.
+- **Look:** the reference-video style. A few pictures per video, edited every second: keyword captions, date and amount pills, recolouring specific things, ticks and crosses, a number badge, checklists, and a sound on every change. The talking faces use the aligned mouth shapes.
+- **Money:**
+  - TikTok Creator Rewards and YouTube ad revenue
+  - "Comment TEA" to the email list
+  - labelled affiliate links: cashback sites, switching and comparison deals, bank refer-a-friend, money-saving products
+  - later, our own digital product
+- **Regulatory red line (FCA):** never promote investments, crypto, credit cards, loans or any credit, and never give personal financial advice. Bills, rights, refunds, tax admin and savings hacks only. Every fact is checked on gov.uk or the official source on the day, with the source logged. Every affiliate link is labelled as an ad.
+- **Still true:** Joe posts, Claude Code drafts; nothing is invented; AI labels in every caption and platform setting.
+
 ## What we're building
 
 A **content factory**: two recurring AI characters, Cara and Lila, presenting cheap, useful products in short videos, at volume. People buy through affiliate links and TikTok Shop. Claude Code makes the videos; Joe approves, schedules and sells.
@@ -24,7 +40,7 @@ It is reached in stages. Each number is a target, not a forecast.
 
 ## The four rules that decide everything
 
-1. **Every video hooks a stranger in 2 seconds.** The algorithm shows strangers random videos, so every episode opens on a hook that needs no back story. **The show itself is now a serial (Joe, 9 Dec):** THE DEPOSIT runs as 50–70 second episodes that end on cliffhangers, with an audience vote every 3 episodes (`cl/scripts/the-deposit-season-1.md`). Sales formats (A, B, D) still stand alone.
+1. **Every video stands on its own.** A stranger seeing it first must get it in 2 seconds. (THE DEPOSIT serial is parked, 10 Dec.)
 2. **Money density.** About 2 in 3 videos carry a product that visibly solves a problem. Followers come from the other third.
 3. **Test, then pile in.** Every format and product gets a fair test. Winners get repeated hard; losers get dropped fast (see Kill and scale rules).
 4. **Ship before building.** The video pipeline is time-boxed to this week. If it isn't working by Saturday, Joe posts by hand in CapCut on Monday and Claude Code finishes the pipeline alongside. **Never miss a launch for tooling.** That is what stalled this business for ten weeks.
