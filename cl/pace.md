@@ -87,3 +87,12 @@ Measured from Joe's two reference videos (the haircut and mould explainers) agai
 4. **Per video after that:** 0–1 new clip plus 2–4 new stills, about 500–2,500 credits.
 
 **Not an option:** generating video on this Mac. It's an M1 Pro with 16 GB of memory and 33 GB of free disk, so open-source video models would be far too slow, or wouldn't fit.
+
+## Correction (10 Dec): it's free with the tools already connected
+
+- **Stills:** Nano Banana in Joe's Google Flow costs 0 credits, so the 80-still library is free.
+- **Reaction clips:** Veo 3.1 Lite in Flow gives 5 free 8-second clips a day, with voices. Use Frames mode from our Flow stills to keep the 3D look. That's 10 reaction clips in 2 days for free, then 5 new clips a day for the videos.
+- **Editing:** Remotion, free, already built in `cl/video/`. Plus the linusscales skills in `.claude/skills` for video structures.
+- **Background removal:** Canva.
+- **No fal.ai** (Joe, 8 Dec). ElevenLabs credits go on the voices only.
+- Don't push Flow faster than a person would: one burst of scripted submissions was flagged as "unusual activity". Protect Joe's Google account.
