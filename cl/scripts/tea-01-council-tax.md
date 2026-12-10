@@ -1,4 +1,6 @@
-# THE TEA, sample 01: "Your council tax band might be wrong" (draft for Joe)
+# Sample 01 (UK only): "Your council tax band might be wrong" (draft for Joe)
+
+> UK-only topic: post it only as a UK-labelled video. The worldwide sample is `tea-02-ftx.md`.
 
 **Niche:** money tea. The boring money stuff nobody under 30 reads about, told as gossip.
 **Length:** about 65 seconds, so it qualifies for TikTok Creator Rewards (which only pays on videos over a minute).
@@ -16,8 +18,8 @@
 
 | # | Picture | Line | On-screen edits |
 | --- | --- | --- | --- |
-| 1 | Lila close-up, leaning in, phone in hand | LILA: "Okay. I have *tea*. And it's about your council tax." | Pill: "THE TEA ☕". Word captions. A *ding* sound |
-| 2 | Cara close-up, unimpressed | CARA: "That's not tea. That's a bill." | Red pill "BILL". A record scratch |
+| 1 | Lila close-up, leaning in, phone in hand | LILA (low, fast): "Your council tax is based on a guess… from *1991*." | Headline "UK: council tax". Word captions. A *ding* sound |
+| 2 | Cara close-up, unimpressed | CARA: "Thirty-five years old. Still on your bill." | Red pill "1991". A record scratch |
 | 3 | Lila | LILA: "Your band is based on what your house was worth… in *1991*." (gov.uk: "1 April 1991, for England") | A "1991" date pill slams in, the picture tints sepia, a typewriter sound |
 | 4 | Street of identical terraced houses (new frame) | LILA: "Thirty-five years ago. And most people never check it." | The houses recolour one by one: A, B, C, D labels pop on |
 | 5 | Same street | CARA: "Next door's band B. Ours is band C." | Two houses glow: green "B", red "C" |
@@ -31,10 +33,10 @@
 | 13 | Same street, one house goes UP a band (red) | CARA: "They can also move you *up*." (VOA guide: outcomes can include "a Council Tax band increase") | The badge flips C→D, a warning buzz |
 | 14 | Lila | LILA: "So check the neighbours *first*. Don't be dramatic." | Pill: "CHECK FIRST" |
 | 15 | Cara | CARA: "Says you." | Rimshot |
-| 16 | Both, end card | LILA: "Comment *TEA* and we'll send the link." | "Comment TEA" card · @caraandlila |
+| 16 | Both, end card | LILA: "So… are you checking yours tonight?" | Question card · @caraandlila |
 
-**Caption:** "The council tax tea nobody told you ☕ Not financial advice; we just read the boring stuff so you don't have to. AI-generated characters."
-**Money:** Creator Rewards (over 60s). No product here, so this is a follower post; the "Comment TEA" DM builds the email list. Sales posts in this niche are cashback sites, switching deals and money-saving kit, each labelled as an ad.
+**Caption:** "UK: the council tax thing nobody told you. Not financial advice; we just read the boring stuff so you don't have to. AI-generated characters."
+**Money:** Creator Rewards (over 60s). No product here, so this is a follower post; the link in bio builds the email list. Sales posts in this niche are cashback sites, switching deals and money-saving kit, each labelled as an ad.
 
 **Why it should work (against your 20-person feedback):**
 - It's about *their* money, not two cartoon girls' deposit.

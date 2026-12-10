@@ -6,16 +6,13 @@
 
 Joe showed THE DEPOSIT to 20 people he knows. They said "I don't care about that." What did land: **Cara and Lila look and sound like elite gossipers.** So they tell the tea, but about something useful.
 
-- **Niche: money tea.** The boring UK money stuff nobody under 30 reads about (council tax, tax codes, student loans, refunds, train delay pay-outs, subscription traps, switching bonuses, cashback, consumer rights), told the way girls tell the tea: intrigue, pace, "okay, I have tea". The format and rules are in `cl/tea.md`.
-- **Their ages:** Lila is 21, Cara is 22. They're not advisers; they're two broke girls who read the boring stuff so you don't have to.
+- **Niche: money tea, worldwide.** Money stuff everyone *should* know but finds too boring or too serious to learn: how investing, stocks and markets actually work, the drama behind money stories (collapses, scandals, billionaires, bubbles), how companies price and trick you, inflation, interest, fees, subscriptions. **Topics must work for a viewer anywhere** (Joe, 10 Dec); country-specific rules (UK council tax and the like) only when a video says which country. The format and rules are in `cl/tea.md`.
+- **No catchphrases about "tea"** (Joe, 10 Dec). Never "I have tea" or "Comment TEA". The tone, the pace and the hook make it gossip.
+- **Their ages:** Lila is 21, Cara is 22. They're not advisers; they're two girls who know the story and tell it well.
 - **Length:** 60–75 seconds (TikTok Creator Rewards only pays on videos over 1 minute). Every video stands alone. THE DEPOSIT serial is **parked**.
 - **Look:** the reference-video style. A few pictures per video, edited every second: keyword captions, date and amount pills, recolouring specific things, ticks and crosses, a number badge, checklists, and a sound on every change. The talking faces use the aligned mouth shapes.
-- **Money:**
-  - TikTok Creator Rewards and YouTube ad revenue
-  - "Comment TEA" to the email list
-  - labelled affiliate links: cashback sites, switching and comparison deals, bank refer-a-friend, money-saving products
-  - later, our own digital product
-- **Regulatory red line (FCA):** never promote investments, crypto, credit cards, loans or any credit, and never give personal financial advice. Bills, rights, refunds, tax admin and savings hacks only. Every fact is checked on gov.uk or the official source on the day, with the source logged. Every affiliate link is labelled as an ad.
+- **Money:** TikTok Creator Rewards and YouTube ad revenue; the email list; labelled affiliate links; later, our own digital product.
+- **Investing is in scope (Joe, 10 Dec).** Fair, clear, not misleading, the FCA's standard: explain how things work, tell the real stories, show the risks as plainly as the upside. Never tell a viewer what to buy or sell, never promise returns, no personal advice. A paid or affiliate link to an investment, trading or crypto product goes only through the firm's own approved promotion, labelled as an ad, with its risk warning; check with Joe first. Every fact is checked on a primary source on the day and logged.
 - **Still true:** Joe posts, Claude Code drafts; nothing is invented; AI labels in every caption and platform setting.
 
 ## What we're building

@@ -4,30 +4,32 @@
 
 ## The idea
 
-> Two girls, 21 and 22, who read the boring money stuff so you don't have to, and tell it to you like the tea.
+> Two girls, 21 and 22, who know the money stories everyone else finds too boring or too serious, and tell them like gossip.
 
-The topic is dull (council tax, tax codes, refunds), so nobody reads it. The *delivery* is gossip: intrigue, pace, "okay, I have tea", a gasp, a twist. That gap is the whole show.
+The topic is dull or intimidating (stocks, markets, fees, how companies price), so nobody learns it. The *delivery* is gossip: the hook, the pace, the tone, a gasp, a twist. **We never say "tea".** You can tell it's gossip from how they talk, not from a label (Joe, 10 Dec).
+
+**Worldwide (Joe, 10 Dec):** every topic must make sense to a viewer anywhere. Use dollars for global stories (it's the default money language online), local currency only for a local story, and say the country whenever a rule is national.
 
 ## Who does what
 
 | | Lila (21) | Cara (22) |
 | --- | --- | --- |
 | Job | Has the tea. Opens, builds intrigue, reacts. | Has the receipts: numbers, dates, THE LEDGER. Cuts the drama down to the fact. |
-| Rhythm | "Okay. I have *tea*." / "And nobody tells you. *Obviously.*" / "Don't be dramatic." | Opens with a number. "That's not tea. That's a bill." / "Says you." |
+| Rhythm | Leans in, drops her voice for the secret, speeds up for the scandal. "And nobody tells you. *Obviously.*" / "Don't be dramatic." | Opens with a number, slow and flat. Undercuts Lila with the fact. "Says you." |
 | Tone | Fast, scandalised, delighted. Talks about herself in the third person when shocked. | Flat, dry, slower. Never excited about anything except a refund. |
 
-They never claim to be experts or to have done anything they haven't. They "read it", "found out", "checked". The caption always says: "Not financial advice."
+They never claim to be experts or to have done anything they haven't, and they never say what anyone should buy or sell. The caption always says: "Not financial advice."
 
 ## Shape (60–75 seconds, over 1 minute for Creator Rewards)
 
-1. **Hook (0–3s):** Lila: "Okay, I have tea" plus the topic, on her most expressive face.
-2. **Reality check:** Cara undercuts it ("That's not tea. That's a bill.").
+1. **Hook (0–3s):** the most surprising line of the story, said like a secret, on the most expressive face. No preamble, no "so, today", no "tea".
+2. **Reality check:** Cara undercuts it with a number.
 3. **The scandal:** the boring fact, framed as a secret ("decided in 1991").
 4. **Proof:** something you can see: a date, a number, a gov.uk screen.
 5. **What you do:** 2–3 steps, as a checklist that fills in.
 6. **The twist:** the catch nobody mentions.
 7. **The button:** a one-line exchange between the two of them.
-8. **The call to action:** "Comment TEA" (sends the link and builds the email list) or a question the viewer wants to answer.
+8. **The ending:** a question viewers want to answer in the comments, or the line that makes them send it to a friend. No "comment X" catchphrase.
 
 ## Look: copy the reference videos (the haircut and mould videos, 10 Dec)
 
@@ -50,20 +52,24 @@ They never claim to be experts or to have done anything they haven't. They "read
 ## Rules (non-negotiable)
 
 - **Facts:** every claim is checked on gov.uk or the official source on the day, and the URL goes in the script. Never invent amounts, deadlines or outcomes. If a source doesn't say it, we don't say it.
-- **FCA red line:**
-  - no investments, crypto, pensions advice, credit cards, loans or any credit product
-  - no personal advice ("you should…" about money products)
-  - bills, rights, refunds, tax admin and savings hacks only
+- **Investing and markets are in scope (Joe, 10 Dec).** Fair, clear and not misleading:
+  - explain how it works, tell the real story, and show the risk as plainly as the upside
+  - never say what to buy or sell, never promise or imply returns, no personal advice
+  - past performance is never shown as a promise
+  - paid or affiliate links to investment, trading or crypto products only through the firm's own approved promotion, with its risk warning, labelled as an ad, and only with Joe's OK
 - **Ads:** every affiliate or referral link is labelled as an ad, on the picture and in the caption.
-- **Scope:** UK, and say which nation if the rule differs (England, Wales, Scotland, Northern Ireland).
+- **Scope:** worldwide by default. A national rule is named as one ("in the UK…").
 
-## Topic bank (each must pass the fact check before scripting)
+## Topic bank (worldwide; each must pass the fact check before scripting)
 
-Council tax band reviews · single person discount · your tax code (and the emergency tax trap) · student loan repayment thresholds by plan · Delay Repay for late trains · flight delay compensation · Section 75 and chargeback (how refunds work, not a credit promotion) · subscription traps and how to cancel · broadband and mobile mid-contract price rises · switching energy, broadband and SIM-only · cashback stacking · bank switch bonuses (current accounts only) · marriage allowance · working-from-home tax relief · deposit protection schemes for renters · the Renters' Rights Act changes.
+- **Money stories (drama):** the FTX collapse · GameStop and the short squeeze · Enron · the 2008 crash in 60 seconds · tulip mania · Theranos · WeWork · the Bernie Madoff scheme · Nick Leeson and Barings Bank
+- **How markets work:** what a stock actually is · why prices move · what an index fund is · compound interest (and compound *fees*) · inflation eating savings · what "the Fed raised rates" means for you · why most active funds lose to the index (with the source)
+- **How companies get your money:** decoy pricing · subscription traps · "free" trials · drip pricing and hidden fees · shrinkflation · how airlines price seats · loyalty points maths · buy now, pay later
+- **Money psychology:** why £/$9.99 works · lifestyle creep · the latte myth, with real maths
 
 ## Money (per video)
 
 - **Ad revenue:** TikTok Creator Rewards, YouTube.
-- **"Comment TEA":** sends the link and joins the email list.
+- **Email list:** the link in bio, with a free guide.
 - **Sales posts (about 1 in 3), labelled as ads:** cashback sites, comparison and switching deals, bank refer-a-friend (current accounts only), money-saving products.
 - **Later:** our own digital product (a "bills reset" checklist or planner).
