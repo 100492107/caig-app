@@ -8,8 +8,8 @@
 **Done 10 Dec (after Sender verified the account):** double opt-in on; thank-you message now says to confirm by email; caraandlila.com added in Sender (verification email sent to sales@caraandlila.com); all 3 emails send from sales@caraandlila.com. Squarespace DNS: SPF edited to `v=spf1 include:_spf.google.com include:sendersrv.com ~all`, CNAME `sender._domainkey` → `dkim.sendersrv.com`, TXT `_dmarc` = `v=DMARC1; p=none;` (all checked live).
 
 **Before it can go live (Joe):**
-1. Click the verification link Sender emailed to sales@caraandlila.com.
-2. Sender › Domains: run "Check SPF, DKIM and DMARC records".
+1. ~~Click the verification link~~ done 10 Dec: domain verified, SPF, DKIM and DMARC all green; workflow 6/6 complete.
+2. ~~Check records~~ done.
 3. Recheck email 2's payout line, then publish the form and activate the automation.
 4. Then Claude swaps the Kit form on the site's `money-reset` branch for Sender's embed code.
 
