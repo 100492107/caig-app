@@ -1,10 +1,18 @@
 # Welcome emails: 3 over 5 days (draft for Joe, 10 Dec 2026)
 
-**Where they go in Kit:** Send > Sequences > new sequence "Welcome". Email 1 at 0 days, email 2 at 2 days, email 3 at 5 days. Then: Automations > "When a subscriber joins the form [your form]: add to sequence Welcome".
+**Where they live now: Sender (free plan), not Kit.** Kit's free plan locks sequences (checked 10 Dec). Built in Sender on 10 Dec:
+- Group **"Money reset list"**.
+- Form **"Money reset sign-up (website)"** (embedded, ID azpV2Z, still a **draft**): adds people to that group, invisible reCAPTCHA on, consent box links to caraandlila.com/privacy.html.
+- Automation **"Welcome: money reset (3 emails)"** (still a **draft**, not active): joins group → email 1 → wait 2 days → email 2 → wait 3 days → email 3. The HTML for each is in `cl/launch/emails/`.
 
-**The checklist:** upload `cl/launch/reset/10-minute-money-reset.pdf` to the form's incentive email in Kit (Grow > your form > Settings > Incentive > "Download" file). It's also on the site at `/free/10-minute-money-reset.pdf`, which email 1 links to.
+**Before it can go live (Joe):**
+1. Finish Sender's account verification ("Request account review").
+2. Settings › Domains: add caraandlila.com and put Sender's DNS records (DKIM CNAME, SPF and DMARC TXT) at your domain host. Sender refuses @gmail.com senders.
+3. Put an @caraandlila.com address as the sender on all 3 emails (one that can receive replies, as the emails ask people to reply).
+4. Recheck email 2's payout line, then publish the form and activate the automation.
+5. Then Claude swaps the Kit form on the site's `money-reset` branch for Sender's embed code.
 
-**Sender:** "Cara & Lila". Kit adds the unsubscribe link and your postal address to every email, which email law needs.
+**Sender:** "Cara & Lila". Sender adds its own footer; each email also has an unsubscribe link.
 
 **Rules these follow:** AI label and "not financial advice" in every footer; nothing invented (email 2's facts are from `cl/facts/ueno.md`, so recheck the payout line before the sequence goes live); no product is pushed. The template is only mentioned, with no price or date, until it exists.
 
