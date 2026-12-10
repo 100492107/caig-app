@@ -60,6 +60,17 @@ They never claim to be experts or to have done anything they haven't, and they n
 - **Ads:** every affiliate or referral link is labelled as an ad, on the picture and in the caption.
 - **Scope:** worldwide by default. A national rule is named as one ("in the UK…").
 
+## The five pillars (Joe, 10 Dec; research in `money-goldmine.md`)
+
+People avoid money content because it makes them feel judged, not because it's boring. Gossip removes the shame. The mix:
+- **Money drama:** 20%
+- **They're getting you:** how companies take your money, 25%
+- **Nobody told us:** the basics, 25%
+- **Skint glow-up:** Cara and Lila's own tight budget, 20%
+- **The feeling:** money shame and avoidance, never judged, 10%
+
+Cara and Lila are skint too, so they're never above the viewer.
+
 ## Topic bank (worldwide; each must pass the fact check before scripting)
 
 - **Money stories (drama):** the FTX collapse · GameStop and the short squeeze · Enron · the 2008 crash in 60 seconds · tulip mania · Theranos · WeWork · the Bernie Madoff scheme · Nick Leeson and Barings Bank
