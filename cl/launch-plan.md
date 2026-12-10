@@ -23,7 +23,7 @@ Waiting until *everything* is built would mean launching into January with no da
 | ☐ | Update the bios on TikTok, Instagram, YouTube, Facebook and X. Proposed: "Two broke besties gossiping about money so you finally get it. AI characters. Not financial advice." | Claude drafts, Joe posts |
 | ☐ | Switch the AI-content setting on in every platform | Joe |
 | ☐ | Profile pictures and banners: Cara and Lila together, in the new money look | Claude |
-| ☐ | Create a Pinterest account (@caraandlila), if Joe agrees | Joe |
+| ☐ | Create a Pinterest business account (@caraandlila); Joe said yes on 10 Dec | Joe |
 | ☐ | Delete or archive any old home-fixes posts that don't fit the new brand | Joe |
 
 ### B. The studio (make the videos)
@@ -90,7 +90,7 @@ If anything else is late, **we launch anyway.**
 | ☐ | Reply to comments as Cara or Lila (Claude drafts the replies) | Joe |
 | ☐ | Log every money question that appears in the comments; this is the product research | Claude |
 | ☐ | **Build the $12 "Money Reset" template** (Google Sheets and Notion), with setup instructions and the Cara and Lila look | Claude |
-| ☐ | Open the store (Gumroad or Lemon Squeezy; check the fees and terms on the day) and list the template | Joe |
+| ☐ | Open the store: a checkout on caraandlila.com with Stripe, using a merchant of record (Stripe's own, if available to us, or Lemon Squeezy) so worldwide sales tax is handled. Check the terms on the day. | Claude builds the page, Joe signs up |
 | ☐ | Apply for budgeting-app affiliate programmes (YNAB first; read each one's terms) | Joe |
 | ☐ | **Thu 24 Dec:** 10 videos live, template on sale, first Sunday report done | Both |
 

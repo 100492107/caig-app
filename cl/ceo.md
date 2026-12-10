@@ -234,10 +234,13 @@ This is a business that runs on **2 focused hours a day** and grows while it run
 
 And the work means something. Millions of young people feel stupid about money. If two cartoon girls gossiping make even a few thousand of them open their banking app, build a small emergency fund, or dodge a free-trial trap, that's real.
 
-## 13. Open decisions for Joe
+## 13. Decisions (Joe, 10 Dec)
 
-1. **Product prices:** $12, $29 and $49 are starting guesses. Prices in $ (worldwide) or £? *Recommendation: $, because the audience is worldwide.*
-2. **Store:** Gumroad or Lemon Squeezy (both handle worldwide sales tax), or Stan? *Recommendation: start on Gumroad, which is simplest, and check its current fees.*
-3. **Business setup:** register as a sole trader with HMRC once income starts. HMRC's guidance for content creators is in `business.md`. Speak to an accountant before stage 3.
-4. **The name of the reset product:** "Skint Girl Money Reset" or something more universal, such as "The Money Reset"?
-5. **Pinterest:** there's no account yet. Set one up for the product and the slideshows?
+1. **Prices in US dollars:** $12, $29 and $49 to start, then tested.
+2. **The store:** our own website (caraandlila.com) with Stripe checkout, plus a marketplace as well.
+   - **Tax catch:** selling direct makes us the seller, so worldwide digital sales tax (EU VAT from the first sale, some US states) is ours to handle.
+   - **Options:** Stripe's own "merchant of record" service, if it's available to us, or Lemon Squeezy (owned by Stripe) behind the site's checkout. Either way, the tax is handled for us.
+   - **Check before launch.** Speak to an accountant before stage 3.
+3. **Business setup:** register as a sole trader with HMRC when income starts (see `business.md`).
+4. **The product is called "The Money Reset".** It grows into "The 30-Day Money Reset".
+5. **Pinterest:** yes. Create @caraandlila for the slideshows and the product.
