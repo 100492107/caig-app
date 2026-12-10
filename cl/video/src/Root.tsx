@@ -5,6 +5,7 @@ import { Video } from './Video';
 import { RigTest } from './toon/RigTest';
 import { Toon, TOON_FPS, toonFrames, type ToonProps } from './toon/Toon';
 import { Cut, CUT_FPS, cutFrames, type CutProps } from './Cut';
+import { Tea, TEA_FPS, teaFrames, type TeaProps } from './Tea';
 import { Episode, EP_FPS, episodeFrames, type EpisodeProps } from './Episode';
 import { FPS, totalFrames, type VideoProps } from './types';
 
@@ -62,6 +63,16 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={300}
       defaultProps={{ id: 'sample', is_ad: false, beats: [] } as CutProps}
       calculateMetadata={(({ props }: { props: CutProps }) => ({ durationInFrames: cutFrames(props) })) as any}
+    />
+    <Composition
+      id="Tea"
+      component={Tea as React.FC<any>}
+      width={1080}
+      height={1920}
+      fps={TEA_FPS}
+      durationInFrames={300}
+      defaultProps={{ id: 'sample', is_ad: false, beats: [] } as TeaProps}
+      calculateMetadata={(({ props }: { props: TeaProps }) => ({ durationInFrames: teaFrames(props) })) as any}
     />
     <Composition
       id="Episode"

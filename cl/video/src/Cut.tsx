@@ -67,7 +67,7 @@ const useMove = (move: Beat['move'], dur: number) => {
 
 // Loudness of the voice at this frame, 0..1, scaled to the clip's own peak.
 // Drives the mouth (open only on real sound), head bob and emphasis nods.
-const useVoice = (src: string) => {
+export const useVoice = (src: string) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const data = useAudioData(staticFile(src));
@@ -89,7 +89,7 @@ const useVoice = (src: string) => {
 
 type FaceProps = { who: Who; expr: string; bg: string; level?: number; speaking?: boolean; done?: boolean; voiced?: boolean; mouths?: boolean };
 // Mouth shapes are edits of the same picture (<expr>-m1 half open, <expr>-m2 open), so only the mouth moves.
-const mouthFor = (expr: string, level: number, done: boolean) => (done ? expr : level > 0.55 ? `${expr}-m2` : level > 0.22 ? `${expr}-m1` : expr);
+export const mouthFor = (expr: string, level: number, done: boolean) => (done ? expr : level > 0.55 ? `${expr}-m2` : level > 0.22 ? `${expr}-m1` : expr);
 
 // Acting, not a slideshow: anticipation + overshoot on entry, squash and stretch,
 // breathing, a slow head sway, nods on stressed syllables, and the expression

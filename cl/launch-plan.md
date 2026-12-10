@@ -15,6 +15,14 @@ Waiting until *everything* is built would mean launching into January with no da
 
 ## Phase 1: before video 1 (Thu 10 – Sun 13 Dec)
 
+**Done 10 Dec:**
+- The edit kit: `npm run tea -- <id>` renders `cl/tea/<id>.json`.
+- Sounds and music from the licensed library in `assets/sounds`.
+- The fact logs in `cl/facts/`.
+- The bios: `launch/bios.md`.
+- The email tool pick, Kit: `launch/email-tool.md`.
+- First test render: `out/ftx.mp4`.
+
 ### A. Brand and accounts
 
 | ✓ | Task | Who |
@@ -30,13 +38,13 @@ Waiting until *everything* is built would mean launching into January with no da
 
 | ✓ | Task | Who |
 | --- | --- | --- |
-| ☐ | **The edit kit in Remotion:** a "Tea" composition with word captions, headline and sub-line, date and money pills, a number badge, ticks and crosses, a checklist that fills in, a counter, a recolour mask, a typing phone screen, punch zooms, and a sound on every change. Driven by a JSON file per video. | Claude |
-| ☐ | Sound-effect library: ding, whoosh, typewriter, cash register, record scratch, gasp, buzz, heartbeat, gavel, rimshot (free and licensed for commercial use, with the licence logged) | Claude |
-| ☐ | Background music: 3 tracks for tension, gossip and upbeat (licensed, with credits) | Claude |
+| ☑ | **The edit kit in Remotion:** a "Tea" composition with word captions, headline and sub-line, date and money pills, a number badge, ticks and crosses, a checklist that fills in, a counter, a recolour mask, a typing phone screen, punch zooms, and a sound on every change. Driven by a JSON file per video. | Claude |
+| ☑ | Sound-effect library: ding, whoosh, typewriter, cash register, record scratch, gasp, buzz, heartbeat, gavel, rimshot (free and licensed for commercial use, with the licence logged) | Claude |
+| ☑ | Background music: 3 tracks for tension, gossip and upbeat (licensed, with credits) | Claude |
 | ☐ | Voices: Cara (Anna) and Lila (Emily) are already chosen. Retune the voice settings for gossip pace: Lila faster and lower, Cara flatter. | Claude, Joe approves |
 | ☐ | Faces: add 6 new expressions with mouth shapes (leaning in, scandalised, smug, eye-roll, whisper, shocked laugh), at about 127 credits each | Claude |
 | ☐ | A reusable "scene" picture library: phone in hand, a bank app (no real bank's branding), a courtroom, a shop till, a bedroom with a laptop, a street at night. About 12 pictures. | Claude |
-| ☐ | `cl/facts/` fact log: one file per video, with every claim, its source URL and the date checked | Claude |
+| ☑ | `cl/facts/` fact log: one file per video, with every claim, its source URL and the date checked | Claude |
 
 ### C. The first 5 videos (the bank)
 
