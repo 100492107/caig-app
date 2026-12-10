@@ -1,0 +1,123 @@
+# Launch plan: the foundations before video 1
+
+**Written 10 Dec 2026.** The goal of `ceo.md`, made into a checklist. **Joe** = only Joe can do it (sign-ups, accounts, money, legal, posting). **Claude** = Claude Code builds it, and Joe approves.
+
+## The approach: launch lean, then build the shop while the first videos run
+
+The first ~20 videos are a test anyway. The algorithm needs volume before it shows us anything, and the comments tell us what people actually want to buy. So:
+- **Before video 1 (by Sun 13 Dec):** only what's needed to post well, label correctly and capture every interested viewer, starting with an email sign-up.
+- **In the first 10 days:** the $12 template, built partly from what the comments ask for.
+- **By 1 Jan:** the full 30-Day Money Reset, timed for the biggest money-content month of the year.
+
+Waiting until *everything* is built would mean launching into January with no data and no audience. That is the mistake that stalled this business for ten weeks.
+
+---
+
+## Phase 1: before video 1 (Thu 10 – Sun 13 Dec)
+
+### A. Brand and accounts
+
+| ✓ | Task | Who |
+| --- | --- | --- |
+| ☐ | Approve `ceo.md` and answer its 5 open decisions | Joe |
+| ☐ | Update the bios on TikTok, Instagram, YouTube, Facebook and X. Proposed: "Two broke besties gossiping about money so you finally get it. AI characters. Not financial advice." | Claude drafts, Joe posts |
+| ☐ | Switch the AI-content setting on in every platform | Joe |
+| ☐ | Profile pictures and banners: Cara and Lila together, in the new money look | Claude |
+| ☐ | Create a Pinterest account (@caraandlila), if Joe agrees | Joe |
+| ☐ | Delete or archive any old home-fixes posts that don't fit the new brand | Joe |
+
+### B. The studio (make the videos)
+
+| ✓ | Task | Who |
+| --- | --- | --- |
+| ☐ | **The edit kit in Remotion:** a "Tea" composition with word captions, headline and sub-line, date and money pills, a number badge, ticks and crosses, a checklist that fills in, a counter, a recolour mask, a typing phone screen, punch zooms, and a sound on every change. Driven by a JSON file per video. | Claude |
+| ☐ | Sound-effect library: ding, whoosh, typewriter, cash register, record scratch, gasp, buzz, heartbeat, gavel, rimshot (free and licensed for commercial use, with the licence logged) | Claude |
+| ☐ | Background music: 3 tracks for tension, gossip and upbeat (licensed, with credits) | Claude |
+| ☐ | Voices: Cara (Anna) and Lila (Emily) are already chosen. Retune the voice settings for gossip pace: Lila faster and lower, Cara flatter. | Claude, Joe approves |
+| ☐ | Faces: add 6 new expressions with mouth shapes (leaning in, scandalised, smug, eye-roll, whisper, shocked laugh), at about 127 credits each | Claude |
+| ☐ | A reusable "scene" picture library: phone in hand, a bank app (no real bank's branding), a courtroom, a shop till, a bedroom with a laptop, a street at night. About 12 pictures. | Claude |
+| ☐ | `cl/facts/` fact log: one file per video, with every claim, its source URL and the date checked | Claude |
+
+### C. The first 5 videos (the bank)
+
+| # | Video | Pillar |
+| --- | --- | --- |
+| 1 | "They got 119% back and still lost" (FTX), already written | Drama |
+| 2 | "Free trial. Says who." | They're getting you |
+| 3 | "Why your bank app gives you anxiety" | The feeling |
+| 4 | "The £5-a-day lie" (the latte myth, with real maths) | Nobody told us |
+| 5 | "Cara's no-buy week, day by day" | Skint glow-up |
+
+For each video, Claude does the script, the fact log and the render, and writes a caption pack for TikTok, Instagram, Shorts and Pinterest. Joe approves, checks the facts, and watches each video once.
+
+**Plus 5 slideshows** to test hooks cheaply. For example:
+- "5 money things nobody taught you"
+- "Subscriptions ranked by how much they betray you"
+
+### D. Capture every interested viewer
+
+| ✓ | Task | Who |
+| --- | --- | --- |
+| ☐ | Choose a free email tool (for example MailerLite or Kit: check the free-tier limits on the day) and create the account | Claude compares, Joe signs up |
+| ☐ | Lead magnet: **"The 10-minute money reset"** checklist PDF, in the Cara and Lila look, with every fact checked | Claude |
+| ☐ | Welcome emails: 3 emails over 5 days, in Cara and Lila's voice. They are gossip-y and useful, and lead to the template. | Claude drafts, Joe approves |
+| ☐ | Link-in-bio page on caraandlila.com: free checklist sign-up, latest videos, affiliate and AI disclosures, privacy notice. Reuse the existing site. | Claude, Joe deploys |
+| ☐ | Privacy notice for email sign-ups (UK GDPR: what we collect, why, and how to unsubscribe) | Claude drafts, Joe checks |
+
+### E. Rules and records
+
+| ✓ | Task | Who |
+| --- | --- | --- |
+| ☐ | Update `videos.csv` columns for the new show: pillar, hook, watch-through %, follows, link clicks, email sign-ups, sales, £ | Claude |
+| ☐ | A one-page compliance checklist run on every script: facts sourced? No advice? Risk shown? Ad label? AI label? | Claude |
+| ☐ | Read HMRC's guide for content creators and note when registration is needed | Joe |
+
+**Launch gate (Sun 13 Dec evening):**
+- 5 videos rendered and approved
+- the bios and AI labels set
+- the email sign-up working end to end, tested by Joe
+
+If anything else is late, **we launch anyway.**
+
+---
+
+## Phase 2: launch week (Mon 14 – Thu 24 Dec)
+
+| ✓ | Task | Who |
+| --- | --- | --- |
+| ☐ | Post 1 video and 1 slideshow a day on TikTok and Instagram; videos also to Shorts | Joe |
+| ☐ | Make 1–2 new videos a day to keep the bank at 5 | Claude, Joe approves |
+| ☐ | Reply to comments as Cara or Lila (Claude drafts the replies) | Joe |
+| ☐ | Log every money question that appears in the comments; this is the product research | Claude |
+| ☐ | **Build the $12 "Money Reset" template** (Google Sheets and Notion), with setup instructions and the Cara and Lila look | Claude |
+| ☐ | Open the store (Gumroad or Lemon Squeezy; check the fees and terms on the day) and list the template | Joe |
+| ☐ | Apply for budgeting-app affiliate programmes (YNAB first; read each one's terms) | Joe |
+| ☐ | **Thu 24 Dec:** 10 videos live, template on sale, first Sunday report done | Both |
+
+## Phase 3: the January push (Fri 25 Dec – Fri 1 Jan)
+
+| ✓ | Task | Who |
+| --- | --- | --- |
+| ☐ | Build the **$29 "30-Day Money Reset"**: the template, a day-by-day plan and 30 short daily emails | Claude |
+| ☐ | A "New Year money reset" video series, 7 videos for 26 Dec – 1 Jan, each standalone, leading to the reset | Claude |
+| ☐ | Launch email to the list on 1 Jan | Joe sends |
+| ☐ | A "no-buy January" content run, with Cara and Lila doing it on screen | Claude |
+
+---
+
+## What we deliberately leave until later
+
+These wait because they need real numbers first:
+- the $49 bundle
+- the membership
+- the second account or language
+- brand deals
+- the Etsy shop. It's cheap to add once the template is proven, so week 3–4.
+
+## What only Joe can do this week (the short list)
+
+1. Approve `ceo.md` and decide the 5 open questions.
+2. Switch on the AI labels on every platform, and post the new bios.
+3. Sign up for the email tool, and later the store.
+4. Check every fact link before each video is posted.
+5. Post.

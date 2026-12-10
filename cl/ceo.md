@@ -1,0 +1,243 @@
+# Cara & Lila: the CEO document
+
+**Owner:** Joe (CEO). **Written:** 10 December 2026. **Status:** the business plan. Read this before anything else.
+
+The detailed research is in `money-goldmine.md`. The video format and rules are in `tea.md`. The launch checklist is in `launch-plan.md`. Older plans (THE DEPOSIT serial, £20 home fixes, Amazon home products) are **parked**. Their tools, characters and pipeline carry over.
+
+Everything marked *(assumption)* is a planning guess, not a fact. It gets replaced with real numbers as soon as we have them.
+
+---
+
+## 1. The idea in one line
+
+> **Two broke best friends who gossip about money, so you finally learn it without feeling judged.**
+
+Cara (22) and Lila (21) are animated AI characters. They tell the money stories and the money basics that everyone needs but nobody watches, the way friends tell the tea: fast, funny, a little scandalised, and always on your side.
+
+## 2. Why this exists (the motive)
+
+Most young people are skint, stressed and secretly ashamed about money:
+- **Most never learned it.** Two in three adults worldwide fail a basic money quiz.
+- **They're stretched.** Almost half of Gen Z and millennials live paycheck to paycheck, and more than half are putting off big life decisions because of money.
+- **They feel guilty about it.** Four in ten young Americans feel guilty about money every week.
+
+They complain about money constantly, yet they scroll straight past money content. That isn't because it's boring. **Money content makes them feel judged.** A man in a suit saying "stop buying coffee" is a reminder that they're failing, so they look away, and looking away makes it worse. Researchers call this "money avoidance".
+
+**We fix the feeling first.** Gossip is the one way people happily take in information they would otherwise avoid. It starts with someone else's money (a scandal, a company's trick), so it feels safe. Then, quietly, it becomes about yours.
+
+## 3. Where it came from (the inspiration)
+
+- **The test that failed.** We showed THE DEPOSIT serial to 20 people Joe knows. They said "I don't care about that." What did land: Cara and Lila look and sound like elite gossipers. So we kept the gossip and changed the subject to something people need.
+- **Caleb Hammer (Financial Audit).** He goes through strangers' bad finances line by line and built a business with billions of views from it. His line: *"People come in for the tea… they exit with the finances."* That's our whole thesis.
+- **Vivian Tu (Your Rich BFF).** About 10 million followers, built by talking about money like a best friend on the couch, not a banker.
+- **The two reference videos Joe found** (the haircut and mould explainers). A few pictures, edited every second, with a sound on every change. That's our look.
+
+**The gap nobody fills:** the big money creators are one real adult on camera, mostly American, making one video at a time. Nobody does **two young women, gossiping, animated, for anyone anywhere, at volume.**
+
+## 4. The vision
+
+**In 3 years:** Cara & Lila is the first place a 16–30-year-old anywhere in the world goes when money feels scary. People will say: "I learned money from two cartoon girls gossiping."
+
+**What we stand for:**
+- **No shame, ever.** We laugh *with* the viewer, never *at* them. Cara and Lila are skint too.
+- **True, always.** Every fact is checked on a primary source on the day. If we can't prove it, we don't say it.
+- **Fair, clear, not misleading.** We show the risk as plainly as the upside. We never tell anyone what to buy or sell.
+- **Entertainment first.** If it isn't fun to watch, nobody learns anything.
+- **Honest about being AI.** The characters are labelled as AI everywhere, and ads are labelled as ads.
+
+## 5. Who we're for (the customer)
+
+**Main viewer: "Ellie", 23** (any country, English speaking):
+- Has a job or is a student, and has no idea where her money goes.
+- Hasn't opened her banking app in a week, "out of respect for herself".
+- Watches hours of TikTok but has never finished a money video.
+
+| What she feels | What she wants | What she'll pay for |
+| --- | --- | --- |
+| Behind, embarrassed, anxious | To feel in control without becoming a "finance person" | A simple, cute, done-for-you system: a template, a plan, a 30-day reset |
+
+**Second viewer:** anyone who loves a scandal (the money-drama videos). They come for the story, stay for the friendship, and some become Ellies.
+
+## 6. The product (the show)
+
+**The format:** 60–75-second standalone videos. That's over 1 minute, which TikTok's Creator Rewards needs.
+- **Lila** has the secret: she leans in, drops her voice and speeds up for the scandal.
+- **Cara** has the receipts: flat and dry, she brings the number that cuts through.
+- **No catchphrases:** the tone, the pace and the hook carry the gossip.
+
+**The look:** a few pictures per video, edited every second:
+- keyword captions, date and money pills
+- recolouring, ticks and crosses
+- checklists that fill in, counters that roll up
+- a phone screen that types
+- a sound on every change
+
+The faces are the Disney-style Cara and Lila with real mouth movement.
+
+**The five pillars (the mix):**
+
+| Pillar | Examples | Job | Share |
+| --- | --- | --- | --- |
+| Money drama | FTX, GameStop, Enron, Theranos | Reach | 20% |
+| They're getting you | Free trials, £9.99 pricing, subscriptions, BNPL, shrinkflation | Shares | 25% |
+| Nobody told us | Compound interest, emergency fund, how a budget works, credit scores | Saves | 25% |
+| Skint glow-up | Cara and Lila's no-buy week, their money audit, a £20 week | Bond and follows | 20% |
+| The feeling | Money shame, bank-app avoidance, comparing yourself to others | Comments and sales | 10% |
+
+**Also:** slideshows (carousels), which cost almost nothing, to test hooks and topics cheaply.
+
+**The world stays:** Flat 4B, Manchester, Dev the landlord who only texts, and Biscuit the neighbour's cat. Now it's the backdrop to their money life.
+
+## 7. Why we win (the edge)
+
+1. **Volume.** Claude Code plus a Remotion template makes each extra video almost free. A human creator posts 1 a day; we can test 3. More tests mean we find the winners faster.
+2. **Characters who never burn out, age or have a bad day.** The brand is the characters, so it can be sold, licensed or run by a team.
+3. **The tone nobody else has.** Gossip plus no shame, for a viewer who avoids every other money creator.
+4. **Worldwide from day one.** Global stories and universal basics, so the audience isn't capped at one country.
+5. **Our own products.** We sell our own templates at about 90% margin instead of living on 6% commission.
+
+**What could kill us,** and what we do about it:
+
+| Risk | What we do |
+| --- | --- |
+| Getting a fact wrong | A fact log for every video, primary sources only, rechecked on posting day |
+| Breaking financial-promotion rules (FCA, worldwide equivalents) | No buy/sell calls, no promised returns, investment links only via approved promotions with Joe's OK |
+| Platforms limiting AI content | Labels everywhere; real value in every video; the email list as a home we own |
+| Audience thinks "AI slop" | The anti-slop gate (`anti-slop.md`), real writing, Disney-quality faces |
+| Joe's time runs out | Claude Code drafts everything; Joe approves, posts and checks, 2 hours a day |
+| One platform bans or buries us | Post on TikTok, Instagram, YouTube Shorts and Pinterest; grow the email list from day 1 |
+
+## 8. The money
+
+### How money comes in (in order of when it arrives)
+
+| # | Stream | When it starts | Notes |
+| --- | --- | --- | --- |
+| 1 | **Our own digital products** | Week 2–3 | The main engine. About 90% margin. Sells from day one, with no follower threshold. |
+| 2 | **Affiliates**, labelled as ads | Week 1 | Budgeting apps (YNAB pays $6–$10 per free trial, from its own page), cashback sites, money-saving tools. Check each programme's terms before use. |
+| 3 | **The email list** | Day 1 | It isn't income itself, but every product launch sells to it. We own it. |
+| 4 | **TikTok Creator Rewards** | After 10K followers and 100K views in 30 days | Reported at about £0.40–£1.00 per 1,000 views, and finance tends to be at the high end *(estimate)*. Only videos over 1 minute count. |
+| 5 | **YouTube Shorts ads** | After the Partner Programme thresholds | YouTube's requirements double for new applicants from **1 Feb 2027**, so cross-post every video now. |
+| 6 | **Brand deals** | About 5,000–10,000 engaged followers | Budgeting apps, banks' youth accounts, cashback sites. Always labelled as an ad, and never an investment product without an approved promotion. |
+| 7 | **Membership** | Later (12+ months) | For example "The Flat 4B Club": a monthly money check-in, new templates and a community. This is Caleb Hammer's biggest earner. |
+
+**Key point:** ad revenue needs thresholds we don't meet yet. **Money from month one must come from our own products and affiliates.** That's why the product is built before launch, not after.
+
+### The product ladder
+
+| Step | Product | Price *(assumption, test it)* | Job |
+| --- | --- | --- | --- |
+| Free | **"The 10-minute money reset" checklist** (PDF) | £0 for an email address | Builds the list |
+| Entry | **"Skint Girl Money Reset"** budget template (Google Sheets and Notion) | $12 | The first sale. Sold from the link in bio and Etsy. |
+| Core | **"30-Day Money Reset"**: the template, a day-by-day plan and 30 short check-ins | $29 | The main product |
+| Bundle | Reset, plus a debt planner, savings tracker and subscription audit | $49 | A higher order value |
+| Ongoing | The Flat 4B Club membership | $5–$9 a month | Recurring income, later |
+
+Products are sold through a seller that handles worldwide sales tax for us (a "merchant of record", such as Gumroad or Lemon Squeezy). That saves us from registering for VAT in other countries. **Check the current terms before signing up.**
+
+### What it takes *(assumptions, to be replaced with real numbers)*
+
+Per 1 million views a month:
+- **Profile visits:** about 1% *(assumption)*, so about 10,000.
+- **Link clicks:** about 15% of those *(assumption)*, so about 1,500.
+- **Email sign-ups:** about 30% of clickers *(assumption)*, so about 450 a month.
+- **Product sales:** about 3% of clickers buy the $12 or $29 product *(assumption)*, so about 45 sales at an average of about $18, which is **about $800**.
+- **Creator Rewards,** once eligible: about £400–£1,000.
+- **So, 1 million views a month is roughly £1,000–£1,500** *(assumption)*.
+
+**The road to the house** (£300,000 in cash):
+
+| Stage | Monthly income | Roughly needs *(assumption)* | Target date |
+| --- | --- | --- | --- |
+| 1. Proof | First product sale | The first 20 videos | By 31 Dec 2026 |
+| 2. Traction | £500 | About 400K views a month, plus 500 on the email list | 28 Feb 2027 |
+| 3. Bills covered | £2,000 | About 1.5M views a month, plus the $29 product selling to the list | 30 Jun 2027 |
+| 4. Real business | £5,000 | About 3–4M views a month, Creator Rewards on, first brand deals | 31 Dec 2027 |
+| 5. House mode | £10,000+ | A second channel or language, membership, bundles | 2028 |
+
+At £10,000 a month, saving about £8,000, the house is about **3 years** from stage 5. Every stage pays for the next.
+
+### Costs (keep them tiny)
+
+| Cost | Notes |
+| --- | --- |
+| ElevenLabs (voices and images) | The current plan. Fill in the monthly price. |
+| Claude | The current plan. Fill in. |
+| Remotion | Free for an individual |
+| Store (Gumroad or Lemon Squeezy) | A % of each sale; no monthly fee to start *(check)* |
+| Email tool | Free tier to start *(check limits)* |
+| Domain (caraandlila.com) | Already owned |
+
+**Rule:** no new monthly cost until income covers it twice over.
+
+## 9. Goals and milestones
+
+| By | Goal |
+| --- | --- |
+| **Sun 13 Dec** | Foundations done (see `launch-plan.md`), 5 videos in the bank |
+| **Mon 14 Dec** | **Launch.** 1 video and 1 slideshow a day |
+| **Thu 24 Dec** | 10 videos live. Email sign-up live. The $12 template on sale. |
+| **Fri 1 Jan** | **The "New Year money reset" push.** January is the biggest month of the year for budgeting and money content. The 30-Day Reset launches on 1 Jan. |
+| **Sun 31 Jan** | 40+ videos, one clear winning pillar, 1,000 emails *(target)* |
+| **Before 1 Feb** | Apply for anything YouTube we qualify for, before the rules double |
+| **31 Mar** | £500 a month |
+| **30 Jun** | £2,000 a month |
+
+## 10. How we run it (the operating system)
+
+**Roles:**
+- **Joe (CEO):** decides, approves every script and fact, posts, replies to comments, signs up for things, and handles all money and legal matters.
+- **Claude Code (the studio):** research, scripts, fact checks, voices, pictures, edits, renders, captions, products, the numbers, the weekly report. It never posts, buys or signs up.
+
+**Joe's 2 hours a day:**
+
+| Time | Task |
+| --- | --- |
+| 0:00–0:15 | Yesterday's numbers into the log. Reply to the top comments as Cara or Lila. |
+| 0:15–0:40 | Say "today". Approve tomorrow's scripts, and check every fact against its source link. |
+| 0:40–1:10 | Watch the renders and ask for fixes. |
+| 1:10–1:30 | Schedule the posts with AI labels on, and the ad label where needed. |
+| 1:30–2:00 | Build the bank (aim for 5 videos ready at all times), or work on products and email. |
+
+**Every Sunday (20 minutes):**
+- **Report:** views, follows, watch-through %, link clicks, emails, sales and £.
+- **Decide:** the best and worst pillar and hook.
+- **Next week:** the mix.
+
+**Numbers that matter, in this order:**
+1. **Watch-through %**, which tells us whether the video is good.
+2. **Follows per 1,000 views**, which tells us whether they want more.
+3. **Link clicks and email sign-ups**, which tell us whether they trust us.
+4. **£ per 1,000 views**, which tells us whether it pays.
+
+**Kill and scale rules:**
+- **Hook:** any video at 3× the median views gets 3 remakes with new topics within a week.
+- **Pillar:** after 15 videos, if it's in the bottom two on both watch-through and follows, cut its share in half.
+- **Product:** after 2 weeks of being promoted with no sales, change the price or the offer once, then replace it.
+
+## 11. Rules we never break
+
+1. **Facts:** a primary source for every claim, logged in the script and rechecked on posting day.
+2. **No financial advice:** we explain and tell stories. We never say what to buy or sell, never promise returns, and never give personal advice. Every caption says "Not financial advice."
+3. **Investment, trading and crypto links:** only through a firm's approved promotion, labelled as an ad, with its risk warning, and only with Joe's OK.
+4. **Ads:** every affiliate link, brand deal or own-product plug is clearly labelled.
+5. **AI:** labelled in every caption and with every platform's AI-content setting.
+6. **Joe posts; Claude Code drafts.** Claude Code never posts, buys or signs up for anything.
+7. **No shame.** We never mock a viewer's money situation.
+8. **Ship before building.** Tools never delay a launch.
+
+## 12. The life (why it's worth it)
+
+This is a business that runs on **2 focused hours a day** and grows while it runs. Every video is an asset that keeps working, and every email address is a customer we own. Every template sells again tomorrow without being made again.
+
+**The finish line is a house bought in cash, £300,000, with no mortgage.** After that it's a media brand that can keep earning, be grown into new languages, or be sold.
+
+And the work means something. Millions of young people feel stupid about money. If two cartoon girls gossiping make even a few thousand of them open their banking app, build a small emergency fund, or dodge a free-trial trap, that's real.
+
+## 13. Open decisions for Joe
+
+1. **Product prices:** $12, $29 and $49 are starting guesses. Prices in $ (worldwide) or £? *Recommendation: $, because the audience is worldwide.*
+2. **Store:** Gumroad or Lemon Squeezy (both handle worldwide sales tax), or Stan? *Recommendation: start on Gumroad, which is simplest, and check its current fees.*
+3. **Business setup:** register as a sole trader with HMRC once income starts. HMRC's guidance for content creators is in `business.md`. Speak to an accountant before stage 3.
+4. **The name of the reset product:** "Skint Girl Money Reset" or something more universal, such as "The Money Reset"?
+5. **Pinterest:** there's no account yet. Set one up for the product and the slideshows?

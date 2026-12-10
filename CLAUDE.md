@@ -2,6 +2,10 @@
 
 **Read this first. It is the only plan.** Everything else (B2B, Track A, Track B automation, research workers, Fanvue, the older blueprints and franchise docs) is **parked or dropped**. Don't start work from those documents unless Joe (the operator) says so.
 
+## START HERE (10 Dec): `cl/ceo.md` is the business plan
+
+**`cl/ceo.md`** has the idea, vision, customer, money and goals. **`cl/launch-plan.md`** is the checklist before and after launch (Mon 14 Dec). **`cl/money-goldmine.md`** is the research, and **`cl/tea.md`** is the video format. Where this file conflicts with them, they win. The sections below the pivot (home products, Amazon, the £20 fix) are **parked**; the rules for Claude Code at the bottom still apply.
+
 ## THE PIVOT (Joe, 10 Dec): money tea. This overrides anything below that conflicts.
 
 Joe showed THE DEPOSIT to 20 people he knows. They said "I don't care about that." What did land: **Cara and Lila look and sound like elite gossipers.** So they tell the tea, but about something useful.
