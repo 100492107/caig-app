@@ -7,6 +7,8 @@
   "seconds": 74,
   "rendered": "2026-12-10",
   "video": "videos/ueno.mp4",
+  "preview": "videos/ueno.preview.mp4",
+  "mb": 28,
   "poster": "videos/ueno.jpg",
   "checks": [
    {
@@ -64,6 +66,8 @@
   "seconds": 66,
   "rendered": "2026-12-10",
   "video": "videos/ftx-v2.mp4",
+  "preview": "videos/ftx-v2.preview.mp4",
+  "mb": 28,
   "poster": "videos/ftx-v2.jpg",
   "checks": [
    {
