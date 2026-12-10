@@ -39,3 +39,36 @@ Measured from Joe's two reference videos (the haircut and mould explainers) agai
   - **Generated pictures (about 4–8 per video):** recurring scenes in one style, reused across videos. For example: a courtroom, a trading floor, a bedroom with a laptop, a shop till, a city at night.
 - **Voices:** about 4 words a second, no gaps, and lines that cut in on each other. Written with reactions: gasps, scoffs, laughs, whispers.
 - **Music:** a modern beat under the whole video (not library comedy tracks), with drama stings on the twists.
+
+---
+
+## Joe's 3 skit references (measured 10 Dec)
+
+| | Christmas shopping skit | "Did you get my text?" skit | "Too broke for me" trading skit |
+| --- | --- | --- | --- |
+| Length | 61s | 30s | 45s |
+| Hard cuts a second | **1.0** (61 cuts) | 0.2 | 0.5 |
+| A picture change every | **0.4s** | 0.9s | 0.7s |
+| Words a second | 2.1 (dialogue, with action between lines) | 1.8 | 2.0 |
+| Sound hits a second | 2.0 | 2.3 | 1.9 |
+
+**What they do:**
+- **Pixar-style 3D characters that actually move** (AI video clips): head turns, eye-rolls, cars, crowds. The lip-sync comes from the video model, so the mouths look natural.
+- **A short story with characters and a twist or punchline** at the end ("we're going to my mum's for dinner"; "I saw it, I just didn't feel like answering").
+- **Extreme close-ups for reactions** (eyes, a hand on a button, a gasp), cut in between lines.
+- **Captions:** 2–3 words, one coloured keyword.
+- Slower talking than the explainers, but more happening on screen.
+
+**Watch out:**
+- The trading skit is the "broke, then I learned to trade, now I have a supercar" story. We can't copy that message: it implies easy returns and would fail the FCA's fair, clear and not misleading test.
+- We can copy the structure: a money story with a twist.
+
+**Cost of real animation (priced 10 Dec, ElevenLabs, per clip of a few seconds, before generating):**
+- LTX 2 Fast: about 1,450 credits
+- Kling 2.5 Turbo: about 2,100
+- Veo 3.1 Lite: about 2,400
+- Seedance 2.5 Flash: about 9,200
+
+**What a video costs:**
+- **A full skit** like the Christmas one needs about 15 clips, so about 30,000 credits a video. That's more than a month of the current Starter plan.
+- **A hybrid** needs only 4–6 clips for the hook, the reactions and the twist, with stills and code-drawn edits for everything else. That's about 9,000–13,000 credits a video.
