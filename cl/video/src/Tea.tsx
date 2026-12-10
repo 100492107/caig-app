@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { useVoice, mouthFor } from './Cut';
 
 // THE TEA: the money-gossip format. A few pictures, edited every second.
@@ -49,7 +49,8 @@ export type Fx = { at?: number; sound?: Snd; vol?: number } & (
 );
 
 export type TeaShot =
-  | { type: 'still'; src: string; focus?: [number, number] }
+  | { type: 'still'; src: string; focus?: [number, number]; cuts?: number | false } // cuts: seconds between reframes (wide → medium → close-up), false = one framing
+  | { type: 'clip'; src: string; from?: number; focus?: [number, number]; vol?: number }
   | { type: 'face'; who: Who; expr: string; bg?: string; mouths?: boolean }
   | { type: 'phone'; app?: string; query?: string; rows?: { text: string; ok?: boolean }[]; button?: string; taps?: number; bg?: string }
   | { type: 'split'; left: { label: string; value: string; color?: string }; right: { label: string; value: string; color?: string }; bg?: string }
@@ -79,6 +80,9 @@ export type TeaProps = {
   beats: TeaBeat[];
   end?: { title: string; sub?: string; bg?: string; sec?: number };
   credits?: string;
+  inset?: boolean; // false: no talking-face circle over pictures (the voice alone carries it)
+  gap?: number; // seconds after each voiced line (render script)
+  voices?: string; // voice folder under cl/voices, if not the id
 };
 
 export const teaFrames = (p: TeaProps) =>
@@ -382,9 +386,31 @@ const Words: React.FC<{ words: Word[]; who?: Who }> = ({ words, who }) => {
   );
 };
 
+// The shot multiplier: one picture becomes wide → medium → close-up, a hard cut
+// every `every` seconds, with a jolt and a swish on each cut. Zooms centre on `focus` (the face).
+const FRAMES = [1, 1.5, 2.15, 1.25];
+const Reframe: React.FC<{ focus?: [number, number]; every?: number | false; dur: number; children: React.ReactNode }> = ({ focus = [0.5, 0.3], every = 0.9, dur, children }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const seg = every ? Math.max(8, Math.round(every * fps)) : Infinity;
+  const n = every ? Math.max(1, Math.round(dur / seg)) : 1;
+  const i = every ? Math.min(n - 1, Math.floor(f / seg)) : 0;
+  const since = every ? f - i * seg : f;
+  const z = FRAMES[i % FRAMES.length];
+  const jolt = i > 0 && since < 5 ? (5 - since) * 6 * (i % 2 ? 1 : -1) : 0;
+  return (
+    <AbsoluteFill style={{ overflow: 'hidden' }}>
+      <AbsoluteFill style={{ transformOrigin: `${focus[0] * 100}% ${focus[1] * 100}%`, transform: `scale(${z}) translate(${jolt}px, ${jolt / 2}px)` }}>{children}</AbsoluteFill>
+      {Array.from({ length: n - 1 }, (_, k) => (
+        <Sequence key={k} from={(k + 1) * seg} durationInFrames={12}><Audio src={staticFile(SND.whoosh)} volume={0.35} /></Sequence>
+      ))}
+    </AbsoluteFill>
+  );
+};
+
 // ---------- a beat ----------
 
-const BeatView: React.FC<{ b: TeaBeat; dur: number }> = ({ b, dur }) => {
+const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean }> = ({ b, dur, inset }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = b.shot;
@@ -399,7 +425,7 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number }> = ({ b, dur }) => {
   }, 0);
   const sepiaAt = fx.find((x) => x.type === 'sepia');
   const sepia = sepiaAt ? interpolate(f, [Math.round((sepiaAt.at ?? 0) * fps), Math.round((sepiaAt.at ?? 0) * fps) + 8], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) : 0;
-  const mv = b.move ?? (s.type === 'still' ? 'push' : 'none');
+  const mv = b.move ?? (s.type === 'still' || s.type === 'clip' ? 'push' : 'none');
   const base = mv === 'push' ? 1.03 + 0.1 * t : mv === 'pull' ? 1.14 - 0.1 * t : mv === 'left' ? 1.12 : mv === 'right' ? 1.12 : 1;
   const tx = mv === 'left' ? 30 - 60 * t : mv === 'right' ? -30 + 60 * t : 0;
   const talkingFace = s.type === 'face' && b.voice && b.who === s.who;
@@ -407,7 +433,13 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number }> = ({ b, dur }) => {
     <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
       <AbsoluteFill style={{ transform: `scale(${base + punch}) translateX(${tx}px)`, filter: sepia ? `sepia(${sepia}) contrast(${1 + 0.1 * sepia})` : undefined }}>
         {s.type === 'still' ? (
-          <Img src={staticFile(s.src)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: s.focus ? `${s.focus[0] * 100}% ${s.focus[1] * 100}%` : 'center' }} />
+          <Reframe focus={s.focus} every={s.cuts} dur={dur}>
+            <Img src={staticFile(s.src)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          </Reframe>
+        ) : s.type === 'clip' ? (
+          <Reframe focus={s.focus} every={false} dur={dur}>
+            <OffthreadVideo src={staticFile(s.src)} startFrom={Math.round((s.from ?? 0) * fps)} volume={s.vol ?? 0} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          </Reframe>
         ) : s.type === 'face' ? (
           <FaceShot s={s} voice={talkingFace ? b.voice : undefined} />
         ) : s.type === 'phone' ? (
@@ -420,7 +452,7 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number }> = ({ b, dur }) => {
           <Card s={s} />
         )}
       </AbsoluteFill>
-      {s.type === 'still' ? <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.55) 100%)' }} /> : null}
+      {s.type === 'still' || s.type === 'clip' ? <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.55) 100%)' }} /> : null}
       {fx.map((x, i) => {
         const at = Math.round((x.at ?? 0) * fps);
         const snd = sndOf(x);
@@ -431,7 +463,7 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number }> = ({ b, dur }) => {
           </Sequence>
         );
       })}
-      {b.voice && b.who && !talkingFace ? <Inset who={b.who} voice={b.voice} /> : null}
+      {inset && b.voice && b.who && !talkingFace ? <Inset who={b.who} voice={b.voice} /> : null}
       {b.head || b.sub ? <Headline head={b.head} sub={b.sub} /> : null}
       {b.words?.length ? <Words words={b.words} who={b.who} /> : null}
       {b.voice ? <Audio src={staticFile(b.voice)} /> : null}
@@ -444,7 +476,7 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number }> = ({ b, dur }) => {
   );
 };
 
-export const Tea: React.FC<TeaProps> = ({ beats, music, is_ad, end }) => {
+export const Tea: React.FC<TeaProps> = ({ beats, music, is_ad, end, inset = true }) => {
   const { durationInFrames } = useVideoConfig();
   let at = 0;
   const spans = beats.map((b) => { const from = Math.round(at * TEA_FPS); at += b.sec; return { from, to: Math.round(at * TEA_FPS) }; });
@@ -453,7 +485,7 @@ export const Tea: React.FC<TeaProps> = ({ beats, music, is_ad, end }) => {
     <AbsoluteFill style={{ background: '#000' }}>
       {beats.map((b, i) => (
         <Sequence key={i} from={spans[i].from} durationInFrames={Math.max(1, spans[i].to - spans[i].from)}>
-          <BeatView b={b} dur={spans[i].to - spans[i].from} />
+          <BeatView b={b} dur={spans[i].to - spans[i].from} inset={inset} />
         </Sequence>
       ))}
       {end ? (

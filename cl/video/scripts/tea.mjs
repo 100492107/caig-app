@@ -58,12 +58,12 @@ const timeWords = (line, mp3, cache) => {
 let voiced = 0;
 props.beats.forEach((b, i) => {
   const nn = String(i + 1).padStart(2, '0');
-  const v = `voices/${id}/${nn}.mp3`;
+  const v = `voices/${props.voices ?? id}/${nn}.mp3`;
   const abs = path.join(CL, v);
   if (b.line && existsSync(abs)) {
     b.voice = v;
-    b.sec = Math.max(b.sec ?? 0, dur(abs) + 0.25);
-    b.words = timeWords(b.line, abs, path.join(CL, `voices/${id}/${nn}.words.json`));
+    b.sec = Math.max(b.sec ?? 0, dur(abs) + (props.gap ?? 0.25));
+    b.words = timeWords(b.line, abs, path.join(CL, `voices/${props.voices ?? id}/${nn}.words.json`));
     voiced++;
   }
   b.sec ??= 1.5;
