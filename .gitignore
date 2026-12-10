@@ -52,3 +52,6 @@ cl/out/*/
 
 # Sound library (250 MB, from kaomei/stickman-video-director; licences in its CREDITS.md)
 cl/assets/sounds/
+
+# Studio artifact copies of rendered videos
+cl/app/studio/videos/*.mp4

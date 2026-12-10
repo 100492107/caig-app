@@ -501,6 +501,15 @@
   "youtube_title": "They got 119% back and still lost (the FTX payout twist)",
   "pinterest_title": "They got 119% back and still lost: the FTX payout explained",
   "pinterest_desc": "FTX customers were repaid about 119%, but at November 2022 prices. How the payout worked and why the date mattered more than the percentage.",
-  "x": "FTX customers got back 119% of what they were owed… and still lost. The twist is the date 👇"
+  "x": "FTX customers got back 119% of what they were owed… and still lost. The twist is the date 👇",
+  "checks": [
+   {
+    "text": "The video shows 1 bitcoin at about $46,000 (7 Dec). Ask Claude to re-render with today's price before posting."
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "rerender"
  }
 }

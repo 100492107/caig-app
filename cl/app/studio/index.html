@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cara &amp; Lila Studio</title>
+<meta name="claude:search" content="The posting desk for the Cara and Lila money videos. Pick a finished video, watch it, save it to your phone or computer, run the posting-day checks, then copy the ready-made caption for TikTok, Instagram, YouTube Shorts, Facebook, Pinterest or X and mark each platform as posted. Works like a film studio's release desk or a social media scheduler's drafts tray.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday work tool with the show's swagger: quick to scan, nothing between Joe and posting
+   IDEA a film studio's release desk: each video is a reel in the tray, the open one sits on the editing bench
+   PICTURE the open video itself, at true 9:16, with its save button, beside the six captions ready to copy
+   COLOUR AND TYPE Cara mustard as the studio band, Lila blush as support, tomato for "do this first"; Montserrat 800 + Figtree
+   LAYOUT tray of reels on the left (a scroller on phones), bench on the right: video, checks, then the platform captions */
+:root{color-scheme:light dark;
+  --bg:light-dark(#fff8ec,#140e07);--card:light-dark(#ffffff,#21170d);--ink:light-dark(#22160b,#f7ecdc);--soft:light-dark(#6b5a48,#c2ae95);
+  --line:light-dark(#eadfcc,#3a2c1c);--mustard:#f2b705;--blush:light-dark(#f6bec4,#6b3a40);--tomato:#e4572e;--ok:light-dark(#1d7a46,#5fd08f);--band:#22160b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0}
+button,a.btn{font:700 15px Figtree,system-ui,sans-serif;min-height:44px;padding:10px 16px;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;justify-content:center}
+button:focus-visible,a:focus-visible,.reel:focus-visible{outline:3px solid var(--tomato);outline-offset:2px}
+button.main{background:var(--mustard);border-color:var(--mustard);color:#22160b}
+button.done{background:var(--ok);border-color:var(--ok);color:#fff}
+button:disabled{opacity:.55;cursor:default}
+header{background:var(--band);color:#fff8ec;padding:18px max(4vw,16px)}
+header .row{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px}
+header h1{font-size:clamp(24px,4vw,34px)}header h1 b{color:var(--mustard)}
+#summary{color:#f6bec4;font-size:15px}
+main{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 48px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px}
+.tray{display:grid;gap:12px;align-content:start}
+.reel{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;padding:10px;border-radius:16px;background:var(--card);border:2px solid var(--line);cursor:pointer;text-align:left;color:var(--ink);font:inherit;min-height:0}
+.reel[aria-current=true]{border-color:var(--mustard);box-shadow:0 0 0 2px var(--mustard) inset}
+.reel img{width:64px;height:114px;object-fit:cover;border-radius:10px;background:var(--line)}
+.reel b{display:block;font-weight:700;line-height:1.25}
+.reel small{color:var(--soft);display:block;margin-top:4px}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;margin-top:6px}
+.chip.ready{background:var(--mustard);color:#22160b}.chip.rerender{background:var(--tomato);color:#fff}.chip.posted{background:var(--ok);color:#fff}
+.dots{display:flex;gap:4px;margin-top:6px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ok)}
+.bench{display:grid;grid-template-columns:minmax(220px,340px) minmax(0,1fr);gap:24px;align-items:start}
+.player{position:sticky;top:16px;display:grid;gap:10px}
+video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;display:block}
+.meta{color:var(--soft);font-size:14px}
+.note{font-size:14px;color:var(--soft);min-height:1.5em}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.panel+.panel{margin-top:16px}
+h2{font-size:clamp(22px,3vw,30px);margin-bottom:6px;text-wrap:balance}
+h3{font-size:17px;margin-bottom:10px}
+.warn{background:var(--tomato);color:#fff;border-radius:14px;padding:12px 14px;margin:12px 0 0;font-weight:600}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.checks label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;cursor:pointer}
+.checks input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--ok)}
+.checks a{color:var(--ink);font-weight:600}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px}
+.tabs button{flex:none;padding:8px 14px;border-width:2px;border-color:var(--line)}
+.tabs button[aria-selected=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.tabs button .tick{color:var(--ok)}.tabs button[aria-selected=true] .tick{color:var(--mustard)}
+.field{margin:0 0 14px}
+.field .lab{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px;font-weight:700}
+.field .lab button{min-height:38px;padding:6px 14px;font-size:14px}
+.text{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px;max-height:340px;overflow:auto}
+.settings{font-size:14px;background:var(--blush);color:var(--ink);border-radius:10px;padding:8px 12px;margin-bottom:14px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.actions .when{color:var(--ok);font-weight:700;font-size:14px}
+.empty{padding:40px 20px;text-align:center;color:var(--soft)}
+.sr{position:absolute;left:-9999px}
+@media (max-width:1000px){main{grid-template-columns:minmax(0,1fr)}.tray{grid-auto-flow:column;grid-auto-columns:minmax(230px,78%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.reel{scroll-snap-align:start}}
+@media (max-width:700px){.bench{grid-template-columns:minmax(0,1fr)}.player{position:static;max-width:360px;width:100%;margin:0 auto}}
+@media (prefers-reduced-motion:no-preference){.reel{transition:border-color .15s}}
+</style>
+</head>
+<body>
+<header><div class="row"><h1>Cara <b>&amp;</b> Lila Studio</h1><span id="summary">Loading the videos…</span></div></header>
+<main>
+  <nav class="tray" id="tray" aria-label="Videos ready to post"></nav>
+  <section id="bench" aria-live="polite"><div class="empty">Loading…</div></section>
+</main>
+<script>
+{
+const PLAT = [
+  ['tiktok', 'TikTok', 'https://www.tiktok.com/tiktokstudio/upload', 'Open TikTok Studio'],
+  ['instagram', 'Instagram', 'https://business.facebook.com/latest/composer', 'Open Meta Business Suite'],
+  ['youtube', 'YouTube', 'https://studio.youtube.com', 'Open YouTube Studio'],
+  ['facebook', 'Facebook', 'https://business.facebook.com/latest/composer', 'Open Meta Business Suite'],
+  ['pinterest', 'Pinterest', 'https://www.pinterest.com/pin-creation-tool/', 'Open Pinterest'],
+  ['x', 'X', 'https://x.com/compose/post', 'Open X'],
+];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const $ = (s) => document.querySelector(s);
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+let posts = [], cur = null, tab = store.get('cl-tab', 'tiktok'), posted = {}, db = null, downloads = null;
+
+const when = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) + ' ' + d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }); };
+const countPosted = (p) => PLAT.filter(([k]) => posted[p.id + '__' + k]).length;
+
+function summary() {
+  const ready = posts.filter((p) => p.status === 'ready').length, rr = posts.length - ready;
+  const done = posts.reduce((n, p) => n + countPosted(p), 0), all = posts.length * PLAT.length;
+  $('#summary').textContent = `${ready} ready to post${rr ? ` · ${rr} to re-render` : ''} · ${done} of ${all} posts done`;
+}
+
+function tray() {
+  $('#tray').innerHTML = posts.map((p) => {
+    const n = countPosted(p);
+    const chip = n === PLAT.length ? '<span class="chip posted">All posted</span>' : p.status === 'ready' ? '<span class="chip ready">Ready</span>' : '<span class="chip rerender">Re-render first</span>';
+    return `<button class="reel" data-id="${esc(p.id)}" aria-current="${cur && cur.id === p.id}">
+      <img src="${esc(p.poster)}" alt="" loading="lazy"><span><b>${esc(p.title)}</b><small>${esc(p.seconds)}s · rendered ${esc(p.rendered)}</small>${chip}
+      <span class="dots" aria-label="${n} of ${PLAT.length} platforms posted">${PLAT.map(([k]) => `<i class="${posted[p.id + '__' + k] ? 'on' : ''}"></i>`).join('')}</span></span></button>`;
+  }).join('');
+}
+
+function bench() {
+  const p = cur;
+  if (!p) { $('#bench').innerHTML = '<div class="empty">No videos yet. Ask Claude to render one and run <b>npm run post-studio</b>.</div>'; return; }
+  const ticks = store.get('cl-checks-' + p.id, {});
+  const pl = p.platforms[tab] ?? p.platforms.tiktok;
+  const [k, name, url, open] = PLAT.find(([x]) => x === tab) ?? PLAT[0];
+  const key = p.id + '__' + k, done = posted[key];
+  const field = (label, text, id) => text ? `<div class="field"><div class="lab"><span>${label}</span><button data-copy="${id}">Copy</button></div><div class="text" id="${id}">${esc(text)}</div></div>` : '';
+  $('#bench').innerHTML = `<div class="bench">
+    <div class="player">
+      <video src="${esc(p.video)}" poster="${esc(p.poster)}" controls playsinline preload="metadata"></video>
+      <button class="main" id="save">Save video</button>
+      <p class="note" id="saveNote">${downloads ? 'Saves the MP4 to this device. On iPhone, pick "Save Video" to put it in Photos.' : 'Saving opens in claude.ai, in a browser or the Claude app.'}</p>
+    </div>
+    <div>
+      <div class="panel">
+        <h2>${esc(p.title)}</h2>
+        <p class="meta">${esc(p.seconds)} seconds · rendered ${esc(p.rendered)} · opens on “${esc(p.hook)}”</p>
+        ${p.status !== 'ready' ? '<p class="warn">Don\'t post this one yet: it needs a re-render first. See the checks below.</p>' : ''}
+        ${p.problems.length ? `<p class="warn">Caption problems: ${esc(p.problems.join('; '))}</p>` : ''}
+      </div>
+      <div class="panel">
+        <h3>Before you post (on the day)</h3>
+        <ul class="checks">${p.checks.map((c, i) => `<li><label><input type="checkbox" data-check="${i}" ${ticks[i] ? 'checked' : ''}><span>${esc(c.text)}${c.url && /^https:\/\//.test(c.url) ? ` <a href="${esc(c.url)}" target="_blank" rel="noopener">Open</a>` : ''}</span></label></li>`).join('')}</ul>
+      </div>
+      <div class="panel">
+        <div class="tabs" role="tablist" aria-label="Platform">${PLAT.map(([x, n]) => `<button role="tab" data-tab="${x}" aria-selected="${x === k}">${posted[p.id + '__' + x] ? '<span class="tick" aria-label="posted">✓</span>' : ''}${n}</button>`).join('')}</div>
+        <p class="settings"><b>Setting:</b> ${esc(pl.settings)}</p>
+        ${field('Title', pl.title, 'f-title')}
+        ${field('Caption', pl.caption, 'f-caption')}
+        ${field('First reply', pl.reply, 'f-reply')}
+        <div class="actions">
+          <a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${open}</a>
+          ${done ? `<button id="unpost">Undo posted</button><span class="when">Posted ${esc(when(done.at))}</span>`
+                 : `<button class="done" id="post" ${db ? '' : 'disabled'}>Mark ${name} posted</button>${db ? '' : '<span class="note">Sign in to claude.ai to save “posted”.</span>'}`}
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function render() { tray(); bench(); summary(); }
+
+function select(id) {
+  cur = posts.find((p) => p.id === id) ?? posts[0] ?? null;
+  if (cur && location.hash.slice(1) !== cur.id) history.replaceState(null, '', '#' + cur.id);
+  render();
+}
+
+document.addEventListener('click', async (e) => {
+  const reel = e.target.closest('.reel'); if (reel) { select(reel.dataset.id); $('#bench').scrollIntoView({ block: 'start' }); return; }
+  const t = e.target.closest('[data-tab]'); if (t) { tab = t.dataset.tab; store.set('cl-tab', tab); bench(); return; }
+  const c = e.target.closest('[data-copy]');
+  if (c) {
+    const text = document.getElementById(c.dataset.copy).textContent;
+    try { await navigator.clipboard.writeText(text); c.textContent = 'Copied'; }
+    catch { const r = document.createRange(); r.selectNodeContents(document.getElementById(c.dataset.copy)); const s = getSelection(); s.removeAllRanges(); s.addRange(r); c.textContent = 'Selected: copy it'; }
+    setTimeout(() => { c.textContent = 'Copy'; }, 1800); return;
+  }
+  if (e.target.id === 'save') {
+    const b = e.target, note = $('#saveNote');
+    if (!downloads) { note.textContent = 'Saving isn\'t available in this view. Open the Studio in claude.ai.'; return; }
+    b.disabled = true; b.textContent = 'Getting the video…';
+    try {
+      const res = await fetch(cur.video); if (!res.ok) throw new Error('fetch');
+      const blob = await res.blob();
+      b.textContent = 'Saving…';
+      await downloads.save({ filename: `cara-lila-${cur.id}.mp4`, data: blob });
+      note.textContent = 'Saved. Now pick a platform below and copy its caption.';
+    } catch (err) {
+      const code = err && err.code;
+      note.textContent = code === 'declined' ? 'Not saved. Press Save video to try again.'
+        : code === 'rate_limited' ? 'A save is already open. Finish that one, then try again.'
+        : code === 'host_unavailable' ? 'This app can\'t save files. Open the Studio in a browser to save it.'
+        : 'Couldn\'t save the video here. Try again, or open the Studio in a browser.';
+    }
+    b.disabled = false; b.textContent = 'Save video'; return;
+  }
+  if (e.target.id === 'post' || e.target.id === 'unpost') {
+    if (!db || !cur) return;
+    const key = cur.id + '__' + tab, b = e.target; b.disabled = true;
+    try {
+      if (b.id === 'post') { const v = { video: cur.id, platform: tab, at: new Date().toISOString() }; await db.doc('posted/' + key).set(v); posted[key] = v; }
+      else { await db.doc('posted/' + key).delete(); delete posted[key]; }
+      render();
+    } catch { b.disabled = false; b.textContent = 'Couldn\'t save. Try again'; }
+  }
+});
+
+document.addEventListener('change', (e) => {
+  const c = e.target.closest('[data-check]'); if (!c || !cur) return;
+  const ticks = store.get('cl-checks-' + cur.id, {}); ticks[c.dataset.check] = c.checked; store.set('cl-checks-' + cur.id, ticks);
+});
+addEventListener('hashchange', () => { const id = location.hash.slice(1); if (id && (!cur || id !== cur.id)) select(id); });
+
+fetch('posts.json').then((r) => r.json()).then((list) => {
+  posts = Array.isArray(list) ? list : [];
+  select(location.hash.slice(1));
+}).catch(() => { $('#summary').textContent = 'Couldn\'t load the videos.'; $('#bench').innerHTML = '<div class="empty">The video list didn\'t load. Reload the page.</div>'; });
+
+if (window.claude && window.claude.use) {
+  claude.use('downloads').then((d) => { downloads = d; if (cur) bench(); }).catch(() => {});
+  claude.use('db').then((d) => {
+    if (!d) return; db = d;
+    d.collection('posted').onSnapshot((snap) => {
+      posted = {}; snap.docs.forEach((s) => { if (!s.exists) return; const v = s.data(); const k = v && v.video && v.platform ? v.video + '__' + v.platform : s.id; if (k) posted[k] = v; });
+      render();
+    }, () => {});
+    render();
+  }).catch(() => {});
+}
+}
+</script>
+</body>
+</html>

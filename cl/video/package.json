@@ -11,6 +11,7 @@
     "cut": "node scripts/cut.mjs",
     "tea": "node scripts/tea.mjs",
     "post": "node scripts/post.mjs",
+    "post-studio": "node scripts/studio.mjs",
     "voices": "node scripts/voices.mjs",
     "toon": "node scripts/toon.mjs"
   },

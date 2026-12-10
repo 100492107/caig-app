@@ -330,6 +330,24 @@
   "youtube_title": "3 million people lost their bank overnight (the Ueno Bank story)",
   "pinterest_title": "The bank that vanished overnight, and what protects your savings",
   "pinterest_desc": "Paraguay's Ueno Bank went offline overnight in November 2026. What happened, the president twist, and how deposit protection works in the US, UK and EU.",
-  "x": "3 million people woke up and their bank was gone. Paraguay, Nov 2026. Here's what happened, and what actually protects your savings 👇"
+  "x": "3 million people woke up and their bank was gone. Paraguay, Nov 2026. Here's what happened, and what actually protects your savings 👇",
+  "checks": [
+   {
+    "text": "Open the Central Bank of Paraguay payout page and check the payout numbers still match (1.8 million paid).",
+    "url": "https://www.bcp.gov.py/en/web/institucional/w/pago-del-anticipo-de-la-garantia-del-fondo-de-garantia-de-depositos-a-los-ahorristas-de-ueno-bank-s.a"
+   },
+   {
+    "text": "Check the US limit is still $250,000 (FDIC).",
+    "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+   },
+   {
+    "text": "Check the UK limit is still £120,000 (FSCS).",
+    "url": "https://www.fscs.org.uk/check/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
  }
 }
