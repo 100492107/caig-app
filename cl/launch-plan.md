@@ -66,10 +66,10 @@ For each video, Claude does the script, the fact log and the render, and writes 
 
 | ✓ | Task | Who |
 | --- | --- | --- |
-| ☑ | Choose a free email tool (for example MailerLite or Kit: check the free-tier limits on the day) and create the account | Claude compares, Joe signs up |
+| ☑ | Email tool: **Sender** (free, has automations; Kit's free plan locks them). Domain verified, form published, 3 welcome emails built (10 Dec) | Claude builds, Joe publishes |
 | ☑ | Lead magnet: **"The 10-minute money reset"** checklist PDF, in the Cara and Lila look, with every fact checked | Claude |
 | ☑ | Welcome emails (`launch/welcome-emails.md`, 10 Dec): 3 emails over 5 days, in Cara and Lila's voice. They are gossip-y and useful, and lead to the template. | Claude drafts, Joe approves |
-| ☑ | Link-in-bio page on caraandlila.com (branch `money-reset` in the site repo, not live yet): free checklist sign-up, latest videos, affiliate and AI disclosures, privacy notice. Reuse the existing site. | Claude, Joe deploys |
+| ☑ | Link-in-bio page on caraandlila.com (**live 10 Dec**; Sender form on the home page): free checklist sign-up, latest videos, affiliate and AI disclosures, privacy notice. Reuse the existing site. | Claude, Joe deploys |
 | ☑ | Privacy notice for email sign-ups (updated on the same branch) (UK GDPR: what we collect, why, and how to unsubscribe) | Claude drafts, Joe checks |
 
 ### E. Rules and records
