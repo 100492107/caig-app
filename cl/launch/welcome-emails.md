@@ -88,7 +88,7 @@ The fix takes two minutes:
 
 **What's next:** Lila and I are building a simple monthly money reset you can do in one sitting, a template that does the maths for you. If you'd like first look when it's ready, just reply "me". No pressure.
 
-Every week we'll send you one money story nobody tells you, explained like gossip. If that's not your thing, the unsubscribe link is at the bottom, and no hard feelings.
+From now on it's one email a week: one money trick worth knowing. A way to pay less, keep more, or stop getting caught out. Short, practical, no lecture. If that's not your thing, the unsubscribe link is at the bottom, and no hard feelings.
 
 Cara
 
