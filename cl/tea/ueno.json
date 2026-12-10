@@ -6,7 +6,7 @@
  },
  "credits": "Music: \"Cipher\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Record scratch: \"Scratch Speed\" by Racche, CC BY 3.0. Edited and synced to picture.",
  "inset": false,
- "gap": 0.08,
+ "gap": 0.06,
  "beats": [
   {
    "who": "lila",
@@ -62,7 +62,8 @@
      "size": 160
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[deadpan] Not hacked. Not down for maintenance. Gone."
   },
   {
    "who": "lila",
@@ -82,7 +83,8 @@
     "bg": "assets/library/lila-phone-horror-a.jpg"
    },
    "line": "Paraguay. November. The app of a bank called *Ueno* just stops working. *Overnight.*",
-   "sec": 1
+   "sec": 1,
+   "say": "[fast, gossiping] Paraguay. November. The app of a bank called Ueno just stops working. Overnight."
   },
   {
    "who": "cara",
@@ -102,7 +104,8 @@
      "sound": "pop"
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[matter-of-fact] Ueno was a phone bank. Started in 2021. Grew insanely fast."
   },
   {
    "who": "lila",
@@ -129,7 +132,8 @@
      ]
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[excited] By this year, six in ten adults in the whole country banked with it."
   },
   {
    "who": "cara",
@@ -147,7 +151,8 @@
     "bg": "assets/library/cara-laptop-a.jpg"
    },
    "line": "Then the central bank checks the books. Banks need a safety cushion of *twelve percent*. Ueno's real number? *Five and a half.*",
-   "sec": 1
+   "sec": 1,
+   "say": "[dry] Then the central bank checks the books. Banks need a safety cushion of twelve percent. Ueno's real number? Five and a half."
   },
   {
    "who": "lila",
@@ -168,7 +173,8 @@
      "pos": "mid"
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[gasps] That's less than half the legal minimum."
   },
   {
    "who": "cara",
@@ -186,12 +192,13 @@
      "at": 0.3,
      "pos": [
       540,
-      1500
+      890
      ],
      "sound": "cash"
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[scoffs] And the money? About 146 million dollars in risky loans… to companies linked to its own owners."
   },
   {
    "who": "lila",
@@ -205,7 +212,8 @@
    },
    "line": "Lending to your own side. *Bold.*",
    "quiet": true,
-   "sec": 1
+   "sec": 1,
+   "say": "[sarcastically] Lending to your own side. Bold."
   },
   {
    "who": "cara",
@@ -232,7 +240,8 @@
      ]
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[casually] Oh, and the government had parked about 850 million dollars of public money there. Including pension money."
   },
   {
    "who": "lila",
@@ -252,7 +261,8 @@
      "sound": "scratch"
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[shocked] Pensions?!"
   },
   {
    "who": "cara",
@@ -270,7 +280,8 @@
      "sound": "gavel"
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[fast] Arrest warrants for the top executives. The central bank boss quits. He used to run that bank."
   },
   {
    "who": "lila",
@@ -283,7 +294,8 @@
     ]
    },
    "line": "Wait. It gets *worse*.",
-   "sec": 1
+   "sec": 1,
+   "say": "[whispers] Wait. It gets worse."
   },
   {
    "who": "cara",
@@ -294,7 +306,8 @@
     "small": "owned shares in the\nbank's group until 2025"
    },
    "line": "The country's *president*? He'd owned shares in the bank's group until last year.",
-   "sec": 1
+   "sec": 1,
+   "say": "[dramatic pause] The country's president? He'd owned shares in the bank's group until last year."
   },
   {
    "who": "lila",
@@ -315,7 +328,8 @@
      "pos": "mid"
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[scandalised] Three days later, Congress impeaches him. Removed. He's been charged. Not convicted."
   },
   {
    "who": "lila",
@@ -328,7 +342,8 @@
     ]
    },
    "line": "So did everyone just lose *everything*?",
-   "sec": 1
+   "sec": 1,
+   "say": "[worried] So did everyone just lose everything?"
   },
   {
    "who": "cara",
@@ -354,7 +369,8 @@
      "sound": "ding"
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[reassuring] No. This is the useful bit. Paraguay guarantees bank savings. Up to seventy-five months of minimum wage, per person."
   },
   {
    "who": "lila",
@@ -382,7 +398,8 @@
      "color": "#30D158"
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[relieved] A month later, about 1.8 million people had been paid. Around 650 million dollars."
   },
   {
    "who": "cara",
@@ -403,7 +420,8 @@
      "vol": 0.5
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[dry] Bigger savers? Still waiting."
   },
   {
    "who": "lila",
@@ -416,7 +434,8 @@
     ]
    },
    "line": "So here's the bit for *you*. Wherever you live.",
-   "sec": 1
+   "sec": 1,
+   "say": "[leaning in, conspiratorial] So here's the bit for you. Wherever you live."
   },
   {
    "who": "cara",
@@ -439,7 +458,8 @@
     ]
    },
    "line": "Most countries protect bank savings. *Up to a limit.* In the US it's *250 thousand* dollars per bank. In the UK, *120 thousand* pounds.",
-   "sec": 1
+   "sec": 1,
+   "say": "[clearly] Most countries protect bank savings. Up to a limit. In the US it's 250 thousand dollars per bank. In the UK, 120 thousand pounds."
   },
   {
    "who": "lila",
@@ -464,7 +484,8 @@
      "sound": "pop"
     }
    ],
-   "sec": 1
+   "sec": 1,
+   "say": "[knowing] And some money apps look like banks… but aren't. So check who actually holds your money."
   },
   {
    "who": "cara",
@@ -478,7 +499,8 @@
    },
    "line": "Would you keep it all in *one* bank… or *split* it?",
    "head": "Your pick?",
-   "sec": 1
+   "sec": 1,
+   "say": "[playful] Would you keep it all in one bank… or split it?"
   }
  ],
  "end": {
@@ -486,5 +508,6 @@
   "sub": "Tell us below.\nNot financial advice.",
   "sec": 2.5,
   "bg": "assets/library/both-lean-in-b.jpg"
- }
+ },
+ "voices": "ueno-fast"
 }
