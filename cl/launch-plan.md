@@ -1,5 +1,48 @@
 # Launch plan: the foundations before video 1
 
+## START HERE: what's left before the first post (updated Fri 11 Dec)
+
+Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If something on Claude's list slips, we launch anyway; if something on Joe's list slips, it's usually a blocker (labels, sign-in, facts).
+
+### Done (11 Dec)
+- ☑ New brand, "gossip magazine": hot pink, black, white; DM Serif Display and Inter. It's on the site, Studio, the videos, the banners and the profile picture.
+- ☑ Website rebuilt as a magazine front page: the two real stories with their sources, the sign-up and a plain FAQ. **Committed, not live yet** (Joe says "push the site").
+- ☑ Ueno and FTX re-rendered in the new look, and both are in Studio.
+- ☑ Studio: the dashboard, the numbers log and the posting desk, all in the new look.
+- ☑ Remote Control is on for this chat, so Joe can use it from claude.ai/code or the Claude app (the Mac has to be on).
+
+### Joe: must do before the first post
+| ✓ | Task | Why it blocks |
+| --- | --- | --- |
+| ☐ | Say "push the site", then look at caraandlila.com on your phone | The new page isn't live until you do |
+| ☐ | Upload the new profile picture and banners (`cl/assets/brand/`) to TikTok, Instagram, YouTube, Facebook and X | The accounts still show the old look |
+| ☐ | Post the bios (`cl/launch/bios.md`), each with the link to caraandlila.com | People need to know where to sign up |
+| ☐ | Switch on the AI-generated content setting on every platform | Required: the characters are AI |
+| ☐ | Sign up with your own email on the live site, then confirm the checklist PDF and email 1 arrive | Proves the email funnel works end to end |
+| ☐ | Sign in to Google Flow in the browser pane, so the new expressions and scene pictures can be made (the run stopped at the sign-in page on 11 Dec) | No new faces or scenes until then |
+| ☐ | Open the Central Bank of Paraguay payout notice (link in `cl/facts/ueno.md`) and check the payout lines | The one Ueno source that can't be read automatically |
+| ☐ | Posting day: recheck every line in `cl/facts/ueno.md` and `cl/facts/ftx-v2.md`, and give Claude today's bitcoin price for FTX | FTX's "today" price is stale. Facts must be checked on the day. |
+| ☐ | Decide on FTX: Studio still shows it under "needs fixing" (an earlier "re-render" note). Is the note done, or still a content fix? | Otherwise FTX isn't in the bank |
+| ☐ | Archive any old home-fixes posts on the accounts | The new brand starts clean |
+
+### Claude: before Sunday night
+| ✓ | Task |
+| --- | --- |
+| ☐ | Bank of 5 videos: write, fact-log and render 3 more (ideas in section C below), so posting starts with 5 ready |
+| ☐ | 6 new expressions with mouth shapes (leaning in, scandalised, smug, eye-roll, whisper, shocked laugh), once Flow is signed in |
+| ☐ | Scene library, about 12 pictures (phone in hand, an unbranded bank app, a courtroom, a shop till, a bedroom with a laptop, a street at night), once Flow is signed in |
+| ☐ | Bios refreshed to the new line, "Money gossip, with receipts", if Joe prefers it to "Two broke besties…" |
+| ☐ | 5 slideshows in the new look, to test hooks cheaply |
+| ☐ | Comment replies drafted for the first posts (Joe posts them) |
+
+### The launch gate (Sun 13 Dec, evening)
+- ☐ 5 videos rendered, fact-checked and approved in Studio
+- ☐ Profile pictures, banners, bios and AI labels set on every platform
+- ☐ Email sign-up tested end to end by Joe on the live site
+- ☐ Site live in the new look
+
+---
+
 **Written 10 Dec 2026.** The goal of `ceo.md`, made into a checklist. **Joe** = only Joe can do it (sign-ups, accounts, money, legal, posting). **Claude** = Claude Code builds it, and Joe approves.
 
 ## The approach: launch lean, then build the shop while the first videos run
