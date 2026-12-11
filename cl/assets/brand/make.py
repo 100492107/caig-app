@@ -1,81 +1,96 @@
-# Builds the profile picture and banners from the two Flow stills in candidates/.
-# Run: ../../../.venv-caption/bin/python make.py   (from cl/assets/brand)
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+# Builds the profile picture and the social banners in the gossip-magazine brand (11 Dec 2026):
+# hot pink, black, white; DM Serif Display headlines, Inter labels.
+# Run from cl/assets/brand:  ../../../.venv-caption/bin/python make.py
+from PIL import Image, ImageDraw, ImageFont
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-HEAD = os.path.expanduser('~/Business/caraandlila/assets/montserrat-800.ttf')
-SMALL = '/System/Library/Fonts/Avenir Next.ttc'
-MUSTARD, BLUSH, PAPER = (242, 183, 5), (246, 190, 196), (255, 248, 236)
+CL = os.path.abspath(os.path.join(HERE, '..', '..'))
+FONTS = os.path.join(CL, 'assets', 'fonts')
+SERIF = os.path.join(FONTS, 'DMSerifDisplay-Regular.ttf')
+SERIF_I = os.path.join(FONTS, 'DMSerifDisplay-Italic.ttf')
+BLACK = os.path.join(FONTS, 'Inter-Black.ttf')
+BOLD = os.path.join(FONTS, 'Inter-ExtraBold.ttf')
+PINK, INK, WHITE, RED, GREY = (255, 46, 136), (11, 11, 11), (255, 255, 255), (255, 59, 48), (170, 170, 170)
 
-face = Image.open(os.path.join(HERE, 'candidates/flow3.jpg')).convert('RGB')
-wide = Image.open(os.path.join(HERE, 'candidates/flow0.jpg')).convert('RGB')
-
-# Profile picture: faces centred so the circle crop keeps both.
-pp = face.crop((100, 0, 940, 840)).resize((1080, 1080), Image.LANCZOS)
-pp.save(os.path.join(HERE, 'profile-1080.jpg'), quality=92)
-# Preview with the circle mask, to check the crop.
-m = Image.new('L', pp.size, 0); ImageDraw.Draw(m).ellipse((0, 0, 1080, 1080), fill=255)
-prev = Image.new('RGB', pp.size, (20, 20, 20)); prev.paste(pp, mask=m); prev.save(os.path.join(HERE, 'candidates/profile-circle-check.jpg'), quality=85)
+DUO = Image.open(os.path.join(CL, 'assets/library/both-lean-in-b.jpg')).convert('RGB')  # 768x1376
 
 
-def font(path, size, index=0):
-    return ImageFont.truetype(path, size, index=index)
+def f(path, size):
+    return ImageFont.truetype(path, size)
 
 
-def text_block(img, x, y, width, scale=1.0):
-    """Headline + label, left-aligned, at (x, y). Returns the bottom y."""
-    d = ImageDraw.Draw(img)
-    h = font(HEAD, int(84 * scale))
-    lines = ['Two broke besties', 'gossiping about money']
-    for i, line in enumerate(lines):
-        col = PAPER if i == 0 else MUSTARD
-        d.text((x, y), line, font=h, fill=col, stroke_width=int(3 * scale), stroke_fill=(30, 18, 8))
-        y += int(98 * scale)
-    y += int(14 * scale)
-    s = font(SMALL, int(34 * scale), 1)
-    d.text((x, y), 'so you finally get it.  @caraandlila', font=s, fill=PAPER)
-    y += int(50 * scale)
-    s2 = font(SMALL, int(26 * scale), 0)
-    d.text((x, y), 'AI-generated characters · Not financial advice', font=s2, fill=BLUSH)
-    return y + int(40 * scale)
-
-
-def darken_left(img, until):
-    """Soft dark fade over the left part so the text reads."""
-    w, h = img.size
-    grad = Image.new('L', (w, 1))
-    for xx in range(w):
-        a = 170 if xx < until * 0.6 else max(0, int(170 * (1 - (xx - until * 0.6) / (until * 0.5))))
-        grad.putpixel((xx, 0), a)
-    overlay = Image.new('RGB', img.size, (12, 8, 4))
-    return Image.composite(overlay, img, grad.resize(img.size))
-
-
-def fill(src, w, h, focus_y=0.42):
-    """Scale src to cover w x h, cropping around a vertical focus point."""
+def cover(src, w, h, fx=0.5, fy=0.5):
+    """Scale src to cover w x h, cropping around a focus point (0..1)."""
     s = max(w / src.width, h / src.height)
     r = src.resize((round(src.width * s), round(src.height * s)), Image.LANCZOS)
-    top = int(min(max(0, r.height * focus_y - h / 2), r.height - h))
-    left = r.width - w  # keep the girls on the right edge
+    left = int(min(max(0, r.width * fx - w / 2), r.width - w))
+    top = int(min(max(0, r.height * fy - h / 2), r.height - h))
     return r.crop((left, top, left + w, top + h))
 
 
+# ---------- profile picture: both faces, pink ring (platforms crop it to a circle) ----------
+pp = cover(DUO.crop((0, 260, 768, 1028)), 1080, 1080)
+d = ImageDraw.Draw(pp)
+d.ellipse((14, 14, 1066, 1066), outline=PINK, width=28)
+pp.save(os.path.join(HERE, 'profile-1080.jpg'), quality=92)
+m = Image.new('L', pp.size, 0); ImageDraw.Draw(m).ellipse((0, 0, 1080, 1080), fill=255)
+prev = Image.new('RGB', pp.size, (240, 240, 240)); prev.paste(pp, mask=m)
+prev.save(os.path.join(HERE, 'candidates/profile-circle-check.jpg'), quality=85)
+
+
+def headline(img, x, y, scale):
+    """Red tag, two-line serif headline with 'money.' in pink italics, handle and labels. Returns bottom y."""
+    d = ImageDraw.Draw(img)
+    tag = f(BLACK, int(26 * scale))
+    label = 'EXCLUSIVE'
+    tw = d.textlength(label, font=tag)
+    pad = int(12 * scale)
+    d.rectangle((x, y, x + tw + pad * 2, y + int(26 * scale) + pad * 2 - 4), fill=RED)
+    d.text((x + pad, y + pad - 3), label, font=tag, fill=WHITE)
+    y += int(26 * scale) + pad * 2 + int(22 * scale)
+    big = f(SERIF, int(96 * scale)); bigi = f(SERIF_I, int(96 * scale))
+    d.text((x, y), 'Two broke besties', font=big, fill=WHITE)
+    y += int(104 * scale)
+    d.text((x, y), 'gossiping about ', font=big, fill=WHITE)
+    d.text((x + d.textlength('gossiping about ', font=big), y), 'money.', font=bigi, fill=PINK)
+    y += int(126 * scale)
+    small = f(BOLD, int(30 * scale))
+    d.text((x, y), 'The money stories nobody tells you.', font=small, fill=WHITE)
+    y += int(46 * scale)
+    tiny = f(BOLD, int(22 * scale))
+    d.text((x, y), '@CARAANDLILA  ·  AI-GENERATED CHARACTERS  ·  NOT FINANCIAL ADVICE', font=tiny, fill=GREY)
+    return y + int(30 * scale)
+
+
+def framed(img, box, scale):
+    """The duo picture in a white frame with a pink offset shadow, like a magazine cover inset."""
+    x0, y0, x1, y1 = box
+    sh = int(16 * scale); bw = int(8 * scale)
+    d = ImageDraw.Draw(img)
+    d.rectangle((x0 + sh, y0 + sh, x1 + sh, y1 + sh), fill=PINK)
+    d.rectangle((x0, y0, x1, y1), fill=WHITE)
+    pic = cover(DUO, x1 - x0 - 2 * bw, y1 - y0 - 2 * bw, 0.5, 0.42)
+    img.paste(pic, (x0 + bw, y0 + bw))
+
+
+def banner(w, h, text_xy, pic_box, scale):
+    img = Image.new('RGB', (w, h), INK)
+    framed(img, pic_box, scale)
+    headline(img, *text_xy, scale)
+    return img
+
+
 # X header 1500x500. X puts the profile picture over the bottom-left, so the text sits up and in.
-x = darken_left(fill(wide, 1500, 500, 0.40), 900)
-text_block(x, 230, 70, 700, 0.62)
-x.save(os.path.join(HERE, 'banner-x-1500x500.jpg'), quality=90)
+banner(1500, 500, (90, 46), (1040, 40, 1400, 440), 0.78).save(os.path.join(HERE, 'banner-x-1500x500.jpg'), quality=92)
 
-# Facebook cover 1640x624 (phones crop the sides, so keep text inside the middle).
-f = darken_left(fill(wide, 1640, 624, 0.40), 1000)
-text_block(f, 250, 160, 800, 0.68)
-f.save(os.path.join(HERE, 'banner-facebook-1640x624.jpg'), quality=90)
+# Facebook cover 1640x624 (phones crop the sides, so keep it inside the middle).
+banner(1640, 624, (190, 96), (1080, 56, 1460, 548), 0.86).save(os.path.join(HERE, 'banner-facebook-1640x624.jpg'), quality=92)
 
-# YouTube 2560x1440. Everything important stays inside the centre 1546x423 safe area (phones see only that).
-band = darken_left(fill(wide, 1546, 423, 0.40), 930)
-yt = band.resize((2560, 1440), Image.LANCZOS).filter(ImageFilter.GaussianBlur(30))
-yt = Image.blend(yt, Image.new('RGB', yt.size, (12, 8, 4)), 0.55)
-text_block(band, 150, 70, 700, 0.56)
-yt.paste(band, ((2560 - 1546) // 2, (1440 - 423) // 2))
-yt.save(os.path.join(HERE, 'banner-youtube-2560x1440.jpg'), quality=90)
+# YouTube 2560x1440: everything important inside the centre 1546x423 safe area (phones see only that).
+yt = Image.new('RGB', (2560, 1440), INK)
+sx, sy = (2560 - 1546) // 2, (1440 - 423) // 2
+framed(yt, (sx + 1170, sy + 20, sx + 1500, sy + 403), 0.8)
+headline(yt, sx + 40, sy + 22, 0.74)
+yt.save(os.path.join(HERE, 'banner-youtube-2560x1440.jpg'), quality=92)
 print('done')
