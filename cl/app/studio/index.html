@@ -4,37 +4,45 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#22160b">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <title>Cara &amp; Lila Studio</title>
-<meta name="claude:search" content="The phone-first posting desk for the Cara and Lila money videos. Swipe through finished videos, tap to watch a light preview, save the full video to your phone, tick the posting-day checks, then open each platform (TikTok, Instagram, YouTube Shorts, Facebook, Pinterest, X) to copy its ready caption and mark it posted. Works like a TV running order or a social media scheduler's drafts tray.">
+<meta name="claude:search" content="The phone-first control room for the Cara and Lila money videos. A Today dashboard with the launch countdown, today's posting target, views, followers, email sign-ups, money earned, pounds per 1,000 views, the video bank and the goals; a Videos tab to watch a light preview, save the full video, tick the checks and copy each platform's caption (TikTok, Instagram, YouTube Shorts, Facebook, Pinterest, X) and mark it posted; and a Numbers tab to log views, likes, follows and watch-through per video and followers per platform. Works like a creator analytics dashboard plus a scheduler's drafts tray.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday work tool with the show's swagger: one thumb, no hunting, nothing between Joe and posting
-   IDEA a TV running order: each video is a slate in the strip, the open one runs top to bottom as watch, save, check, post
-   PICTURE the open video at true 9:16 with its progress ring of six platforms, preview loads only when tapped
-   COLOUR espresso band, Cara mustard for the one thing to do next, Lila blush for support, tomato for stop, green for done
-   TYPE Montserrat 800 for titles and figures, Figtree for everything else
-   LAYOUT phone: sticky bar, slate strip, video, save, checks, platform rows that open in place; wide: video sticky left, steps right */
+/* VOICE everyday work tool with the show's swagger: one thumb, no hunting, the next thing to do always on top
+   IDEA a TV control room: Today is the gallery wall of numbers, Videos is the running order, Numbers is the log book
+   PICTURE the hero card: launch countdown and today's three posting slots, with the one next post as a mustard button
+   COLOUR espresso band, Cara mustard for the next action and the data, Lila blush for support, tomato for stop, green for done
+   TYPE Montserrat 800 for titles and big figures, Figtree for everything else, tabular figures throughout
+   LAYOUT phone: sticky bar, content, iOS-style tab bar at the bottom; wide: tiles in 4 columns, video sticky left */
 :root{color-scheme:light dark;
   --bg:light-dark(#fff8ec,#140e07);--card:light-dark(#ffffff,#21170d);--ink:light-dark(#22160b,#f7ecdc);--soft:light-dark(#6b5a48,#c2ae95);
-  --line:light-dark(#eadfcc,#3a2c1c);--mustard:#f2b705;--blush:light-dark(#fbe1e3,#4a2a2e);--tomato:#e4572e;--ok:light-dark(#1d7a46,#5fd08f);--band:#22160b;
-  --l:max(16px,env(safe-area-inset-left,0px));--r:max(16px,env(safe-area-inset-right,0px))}
+  --line:light-dark(#eadfcc,#3a2c1c);--mustard:#f2b705;--data:light-dark(#c99400,#f2b705);--track:light-dark(#f3ead9,#2e2216);
+  --blush:light-dark(#fbe1e3,#4a2a2e);--tomato:#e4572e;--ok:light-dark(#1d7a46,#5fd08f);--band:#22160b;
+  --l:max(16px,env(safe-area-inset-left,0px));--r:max(16px,env(safe-area-inset-right,0px));--tabs:calc(64px + env(safe-area-inset-bottom,0px))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:var(--tabs);font-variant-numeric:tabular-nums}
 h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0}
 button,a.btn{font:700 16px Figtree,system-ui,sans-serif;min-height:48px;padding:10px 18px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;touch-action:manipulation}
 button:active,a.btn:active{transform:scale(.98)}
-button:focus-visible,a:focus-visible{outline:3px solid var(--tomato);outline-offset:2px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--tomato);outline-offset:2px}
 button:disabled{opacity:.55}
 .go{background:var(--mustard);border-color:var(--mustard);color:#22160b}
 .ok{background:var(--ok);border-color:var(--ok);color:#fff}
 .bar{position:sticky;top:0;z-index:5;background:var(--band);color:#fff8ec;padding:calc(10px + env(safe-area-inset-top,0px)) var(--r) 10px var(--l);display:flex;align-items:center;justify-content:space-between;gap:12px}
 .bar h1{font-size:20px}.bar h1 b{color:var(--mustard)}
-.bar p{margin:0;font-size:14px;color:#f6bec4;text-align:right;font-variant-numeric:tabular-nums}
+.bar p{margin:0;font-size:14px;color:#f6bec4;text-align:right}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;background:light-dark(rgba(255,248,236,.92),rgba(20,14,7,.92));backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:4px var(--r) env(safe-area-inset-bottom,0px) var(--l)}
+.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;color:var(--soft);text-decoration:none;font:700 12px Figtree,sans-serif}
+.tabs svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tabs a[aria-current=page]{color:var(--ink)}
+.tabs a[aria-current=page] svg{stroke:var(--data)}
 .strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px var(--r) 14px var(--l);scrollbar-width:none;background:var(--band)}
 .strip::-webkit-scrollbar{display:none}
+.strip[hidden]{display:none}
 .slate{flex:none;scroll-snap-align:start;width:min(260px,72vw);display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;align-items:center;text-align:left;padding:8px;border-radius:16px;background:#2f2214;border:2px solid #3e2e1c;color:#fff8ec;font-weight:400;min-height:0}
 .slate[aria-current=true]{border-color:var(--mustard)}
 .slate img{width:56px;height:100px;object-fit:cover;border-radius:10px;background:#3e2e1c}
@@ -42,7 +50,7 @@ button:disabled{opacity:.55}
 .slate small{display:block;font-size:13px;color:#d8c4a8;margin-top:4px}
 .tag{display:inline-block;font:700 13px Figtree,sans-serif;padding:2px 9px;border-radius:99px;margin-top:6px}
 .tag.ready{background:var(--mustard);color:#22160b}.tag.stop{background:var(--tomato);color:#fff}.tag.done{background:var(--ok);color:#fff}
-main{max-width:1100px;margin:0 auto;padding:18px var(--r) 40px var(--l);display:grid;gap:18px}
+main{max-width:1100px;margin:0 auto;padding:18px var(--r) 32px var(--l);display:grid;gap:16px}
 .watch{display:grid;gap:12px;justify-items:center}
 .screen{position:relative;width:min(100%,340px,calc(54svh * 9 / 16));aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line)}
 .screen img,.screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
@@ -59,7 +67,7 @@ main{max-width:1100px;margin:0 auto;padding:18px var(--r) 40px var(--l);display:
 .head p{margin:8px 0 0;color:var(--soft);font-size:15px}
 .stop{background:var(--tomato);color:#fff;border-radius:14px;padding:12px 14px;margin:12px 0 0;font-weight:600}
 .sec{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
-.sec h3{font-size:18px}.sec span{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sec h3{font-size:18px}.sec span{font-size:14px;color:var(--soft);white-space:nowrap}
 .checks{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .checks label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;padding:10px 4px;cursor:pointer;border-radius:10px}
 .checks input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--ok)}
@@ -80,16 +88,78 @@ main{max-width:1100px;margin:0 auto;padding:18px var(--r) 40px var(--l);display:
 .acts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
 .when{grid-column:1/-1;text-align:center;font-size:14px;color:var(--ok);font-weight:700;margin:0}
 .empty{padding:48px 20px;text-align:center;color:var(--soft)}
-.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:700;pointer-events:none;z-index:9}
+.dash{display:grid;gap:16px}
+.hero{background:var(--band);color:#fff8ec;border:0;padding:20px}
+.hero small{display:block;color:#f6bec4;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.hero h2{font-size:clamp(34px,9vw,52px);margin:6px 0 4px}
+.hero h2 b{color:var(--mustard)}
+.hero p{margin:0;color:#e9d8c0}
+.slots{display:flex;gap:8px;margin:16px 0}
+.slots i{flex:1;height:10px;border-radius:99px;background:#3e2e1c}
+.slots i.on{background:var(--mustard)}
+.hero button{width:100%;margin-top:4px;display:block;text-align:left;line-height:1.3}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.tile span{display:block;font-size:14px;color:var(--soft);font-weight:600}
+.tile b{display:block;font:800 clamp(28px,8vw,36px)/1.1 Montserrat,system-ui,sans-serif;letter-spacing:-.02em;margin-top:6px}
+.tile small{display:block;font-size:13px;color:var(--soft);margin-top:4px}
+.bank{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;margin-bottom:12px}
+.bank div{border-radius:14px;padding:10px 4px;background:var(--bg)}
+.bank b{display:block;font:800 28px/1.1 Montserrat,system-ui,sans-serif}
+.bank span{font-size:13px;color:var(--soft);font-weight:600}
+.meter{height:10px;border-radius:99px;background:var(--track);overflow:hidden}
+.meter i{display:block;height:100%;border-radius:99px;background:var(--data);min-width:4px}
+.meter.ok i{background:var(--ok)}
+.hint{font-size:14px;color:var(--soft);margin:8px 0 0}
+.hint a{color:var(--ink);font-weight:700}
+.goals,.bars,.todo{list-style:none;margin:0;padding:0;display:grid}
+.goals{gap:14px}.bars{gap:12px}.todo{gap:8px}
+.goals li,.bars li{display:grid;gap:6px}
+.goals .top,.bars .top{display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.goals .top b{font-weight:700}.goals .top span{color:var(--soft);white-space:nowrap;font-size:14px}
+.bars li{cursor:pointer}
+.bars .top b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bars .top span{font-weight:700;white-space:nowrap}
+.bar-track{height:14px;border-radius:4px;background:var(--track);overflow:hidden}
+.bar-track i{display:block;height:100%;background:var(--data);border-radius:0 4px 4px 0;min-width:4px}
+.flag{font:700 12px Figtree,sans-serif;background:var(--ok);color:#fff;border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.prow:first-of-type{border-top:0}
+.prow b{font-weight:700}.prow span{color:var(--soft);font-size:14px;text-align:right;white-space:nowrap}
+.prow svg{width:72px;height:24px;display:block}
+.prow svg polyline{fill:none;stroke:var(--data);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.todo button{width:100%;display:grid;gap:2px;justify-items:start;text-align:left;font-weight:700;font-size:15px;line-height:1.3;padding:12px 14px}
+.todo button em{font-style:normal;font-weight:600;font-size:13px;color:var(--soft)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;min-height:40px;padding:6px 14px;border-radius:99px;font-size:14px;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.form label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--soft)}
+.form input{font:700 18px Figtree,system-ui,sans-serif;min-height:48px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.form .wide,.form button{grid-column:1/-1}
+.ncard{border:2px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:12px}
+.ncard h4{margin:0;font:800 17px Montserrat,system-ui,sans-serif;display:flex;justify-content:space-between;gap:8px}
+.ncard h4 span{font:600 13px Figtree,sans-serif;color:var(--soft)}
+.form{align-items:end}
+.more summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center;padding:0 4px;color:var(--soft)}
+.saved{font-size:13px;color:var(--soft);margin:0;text-align:center}
+.toast{position:fixed;left:50%;bottom:calc(var(--tabs) + 12px);transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:700;pointer-events:none;z-index:9}
 .toast.show{opacity:1;transform:translate(-50%,0)}
-@media (prefers-reduced-motion:no-preference){.toast{transition:opacity .2s,transform .2s}}
-@media (min-width:860px){main{grid-template-columns:340px minmax(0,1fr);gap:28px;align-items:start}.watch{position:sticky;top:76px}.strip{padding-left:max(var(--l),calc((100vw - 1100px)/2 + 16px))}}
+@media (prefers-reduced-motion:no-preference){.toast{transition:opacity .2s,transform .2s}.meter i,.bar-track i{transition:width .4s}}
+@media (min-width:700px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.dash{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}.dash .full{grid-column:1/-1}.form{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:860px){.vids{grid-template-columns:340px minmax(0,1fr);gap:28px;align-items:start}.watch{position:sticky;top:76px}.strip{padding-left:max(var(--l),calc((100vw - 1100px)/2 + 16px))}}
 </style>
 </head>
 <body>
 <header class="bar"><h1>Cara <b>&amp;</b> Lila Studio</h1><p id="sum">Loading…</p></header>
-<nav class="strip" id="strip" aria-label="Videos"></nav>
-<main id="main"><div class="empty">Loading the videos…</div></main>
+<nav class="strip" id="strip" aria-label="Videos" hidden></nav>
+<main id="main"><div class="empty">Loading…</div></main>
+<nav class="tabs" aria-label="Sections">
+  <a href="#today" data-tab="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h4v7H4zM10 8h4v12h-4zM16 4h4v16h-4z"/></svg>Today</a>
+  <a href="#videos" data-tab="videos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 9.5v5l4-2.5z"/></svg>Videos</a>
+  <a href="#numbers" data-tab="numbers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M7 15l4-4 3 3 5-6"/></svg>Numbers</a>
+</nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 {
@@ -101,22 +171,122 @@ const PLAT = [
   ['pinterest', 'Pinterest', 'https://www.pinterest.com/pin-creation-tool/', 'Open Pinterest'],
   ['x', 'X', 'https://x.com/compose/post', 'Open X'],
 ];
+const PNAME = Object.fromEntries(PLAT.map(([k, n]) => [k, n]));
+const METRICS = [['views', 'Views'], ['likes', 'Likes'], ['comments', 'Comments'], ['shares', 'Shares'], ['saves', 'Saves'], ['follows', 'New follows'], ['watch', 'Watched to the end, %']];
+const LAUNCH = new Date(2026, 11, 14);
+const PER_DAY = 3, BANK_GOAL = 9;
+const GOALS = [
+  { label: '30 videos live', by: new Date(2026, 11, 23), val: (s) => s.live, goal: 30 },
+  { label: 'First sale', by: new Date(2027, 0, 3), val: (s) => (s.money > 0 ? 1 : 0), goal: 1, yes: true },
+  { label: '500 TikTok followers', by: new Date(2027, 0, 31), val: (s) => s.fol.tiktok, goal: 500 },
+  { label: '£500 in a month', by: new Date(2027, 2, 31), val: (s) => s.monthMoney, goal: 500, money: true },
+];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
-let posts = [], cur = null, open = store.get('cl-tab', 'tiktok'), posted = {}, db = null, downloads = null, playing = false;
+const num = (n) => { n = Number(n) || 0; return n >= 10000 ? new Intl.NumberFormat('en-GB', { notation: 'compact', maximumFractionDigits: 1 }).format(n) : n.toLocaleString('en-GB'); };
+const gbp = (n) => { n = Number(n) || 0; return '£' + n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
+const dayKey = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const days = (a, b) => Math.round((new Date(b.getFullYear(), b.getMonth(), b.getDate()) - new Date(a.getFullYear(), a.getMonth(), a.getDate())) / 864e5);
+const when = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }) + ', ' + d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }); };
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+
+let posts = [], cur = null, open = store.get('cl-tab', 'tiktok'), view = 'today', numVid = null;
+let posted = {}, stats = {}, counts = {}, db = null, downloads = null, playing = false, dirty = false;
 const isPosted = (id, k) => !!posted[id + '__' + k];
 const count = (p) => PLAT.filter(([k]) => isPosted(p.id, k)).length;
-const when = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }) + ', ' + d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }); };
 let tt;
 const toast = (msg) => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 1800); };
 
+/* ---------- figures (only ever from what Joe logged; nothing estimated) ---------- */
+function figures() {
+  const today = dayKey(new Date());
+  const list = Object.values(posted).filter((v) => v && v.video);
+  const liveSet = new Set(list.map((v) => v.video));
+  const todaySet = new Set(list.filter((v) => v.at && dayKey(new Date(v.at)) === today).map((v) => v.video));
+  const byVid = {};
+  for (const s of Object.values(stats)) {
+    if (!s || !s.video) continue;
+    const t = byVid[s.video] ??= { views: 0, follows: 0, watchSum: 0, watchN: 0 };
+    t.views += Number(s.views) || 0; t.follows += Number(s.follows) || 0;
+    if (s.watch != null) { t.watchSum += Number(s.watch) || 0; t.watchN++; }
+  }
+  const views = Object.values(byVid).reduce((n, t) => n + t.views, 0);
+  const fol = {}; for (const [k] of PLAT) fol[k] = Number(counts[k]?.n) || 0;
+  const followers = Object.values(fol).reduce((a, b) => a + b, 0);
+  const money = Number(counts.revenue?.n) || 0, signups = Number(counts.email?.n) || 0;
+  const now = new Date(), m0 = dayKey(new Date(now.getFullYear(), now.getMonth(), 1));
+  const before = (counts.revenue?.hist || []).filter((h) => h.d < m0).sort((a, b) => (a.d < b.d ? -1 : 1)).pop();
+  const monthMoney = Math.max(0, money - (before ? Number(before.n) || 0 : 0));
+  return { live: liveSet.size, todayN: todaySet.size, byVid, views, fol, followers, money, monthMoney, signups, per1k: views ? (money / views) * 1000 : null };
+}
 function sum() {
   const ready = posts.filter((p) => p.status === 'ready').length;
   const done = posts.reduce((n, p) => n + count(p), 0);
   $('#sum').textContent = posts.length ? `${ready} ready · ${done}/${posts.length * PLAT.length} posted` : 'No videos';
 }
 
+/* ---------- TODAY ---------- */
+function nextUp() {
+  const out = [];
+  for (const p of posts) { if (p.status !== 'ready') continue; for (const [k, n] of PLAT) if (!isPosted(p.id, k)) out.push({ p, k, n }); }
+  return out;
+}
+function spark(hist) {
+  const h = (hist || []).slice(-30); if (h.length < 2) return '<span></span>';
+  const ys = h.map((x) => Number(x.n) || 0), lo = Math.min(...ys), span = Math.max(...ys) - lo || 1;
+  const pts = ys.map((y, i) => `${(i / (ys.length - 1) * 70 + 1).toFixed(1)},${(22 - (y - lo) / span * 20).toFixed(1)}`).join(' ');
+  return `<svg viewBox="0 0 72 24" role="img" aria-label="From ${num(ys[0])} on ${esc(h[0].d)} to ${num(ys.at(-1))} on ${esc(h.at(-1).d)}"><title>${esc(h[0].d)}: ${num(ys[0])} → ${esc(h.at(-1).d)}: ${num(ys.at(-1))}</title><polyline points="${pts}"/></svg>`;
+}
+function today() {
+  const f = figures(), now = new Date(), d = days(now, LAUNCH), todo = nextUp();
+  const head = d > 0 ? `Launch in <b>${d}</b> day${d === 1 ? '' : 's'}` : d === 0 ? '<b>Launch</b> day' : `Day <b>${1 - d}</b> of posting`;
+  const sub = d > 0 ? `Monday 14 December. Then ${PER_DAY} videos a day.` : `${f.todayN} of ${PER_DAY} videos out today.`;
+  const ready = posts.filter((p) => p.status === 'ready' && count(p) < PLAT.length).length;
+  const fix = posts.filter((p) => p.status !== 'ready').length;
+  const done = posts.filter((p) => count(p) === PLAT.length).length;
+  const ranked = posts.map((p) => ({ p, t: f.byVid[p.id] })).filter((x) => x.t && x.t.views > 0).sort((a, b) => b.t.views - a.t.views);
+  const vs = ranked.map((x) => x.t.views).sort((a, b) => a - b), median = vs.length ? vs[Math.floor((vs.length - 1) / 2)] : 0, max = ranked[0]?.t.views || 1;
+  const need = Math.max(0, BANK_GOAL - ready), needDays = Math.ceil(need / PER_DAY);
+  const goals = GOALS.map((g) => {
+    const v = g.val(f), pct = Math.min(100, (v / g.goal) * 100), hit = v >= g.goal, left = days(now, g.by);
+    const shown = g.yes ? (hit ? 'Yes' : 'Not yet') : `${g.money ? gbp(v) : num(v)} of ${g.money ? gbp(g.goal) : num(g.goal)}`;
+    return `<li><div class="top"><b>${esc(g.label)}</b><span>${hit ? '✓ Done' : `${shown} · ${left >= 0 ? plural(left, 'day') + ' left' : 'date passed'}`}</span></div>
+      <div class="meter${hit ? ' ok' : ''}" role="img" aria-label="${esc(g.label)}: ${Math.round(pct)}%"><i style="width:${pct}%"></i></div></li>`;
+  }).join('');
+  const noNums = !f.views && !f.followers && !f.signups && !f.money;
+  $('#main').innerHTML = `<div class="dash">
+    <section class="card hero full"><small>${esc(now.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }))}</small>
+      <h2>${head}</h2><p>${esc(sub)}</p>
+      <div class="slots" role="img" aria-label="${f.todayN} of ${PER_DAY} posted today">${Array.from({ length: PER_DAY }, (_, i) => `<i class="${i < f.todayN ? 'on' : ''}"></i>`).join('')}</div>
+      ${todo[0] ? `<button class="go" data-go="${esc(todo[0].p.id)}" data-k="${todo[0].k}">Next: post “${esc(todo[0].p.title)}” to ${esc(todo[0].n)}</button>` : '<p>Nothing ready to post. Ask Claude for today’s scripts.</p>'}
+    </section>
+    <section class="tiles full" aria-label="Totals">
+      <div class="tile"><span>Views</span><b>${num(f.views)}</b><small>${plural(f.live, 'video')} live</small></div>
+      <div class="tile"><span>Followers</span><b>${num(f.followers)}</b><small>TikTok ${num(f.fol.tiktok)}</small></div>
+      <div class="tile"><span>Email sign-ups</span><b>${num(f.signups)}</b><small>${f.views ? `${(f.signups / f.views * 1000).toFixed(1)} per 1,000 views` : 'From the website form'}</small></div>
+      <div class="tile"><span>Money earned</span><b>${gbp(f.money)}</b><small>${f.per1k != null ? `${gbp(f.per1k)} per 1,000 views` : '£ per 1,000 views shows here'}</small></div>
+    </section>
+    ${noNums ? '<p class="hint full" style="margin-top:-6px">No numbers yet. After posting, add them in <a href="#numbers">Numbers</a>, or send Claude screenshots of each app’s analytics.</p>' : ''}
+    <section class="card"><div class="sec"><h3>The bank</h3><span>Goal: ${BANK_GOAL} ready</span></div>
+      <div class="bank"><div><b>${ready}</b><span>Ready</span></div><div><b style="color:var(--tomato)">${fix}</b><span>Needs fixing</span></div><div><b style="color:var(--ok)">${done}</b><span>All posted</span></div></div>
+      <div class="meter" role="img" aria-label="${ready} of ${BANK_GOAL} ready"><i style="width:${Math.min(100, ready / BANK_GOAL * 100)}%"></i></div>
+      <p class="hint">${need ? `${need} more to make: ${plural(needDays, 'day')} of posting.` : 'Bank full. Spare time goes on Pinterest and the email.'}</p></section>
+    <section class="card"><div class="sec"><h3>Goals</h3><span>from the plan</span></div><ul class="goals">${goals}</ul></section>
+    <section class="card"><div class="sec"><h3>Top videos</h3><span>by views</span></div>
+      ${ranked.length ? `<ul class="bars">${ranked.slice(0, 6).map(({ p, t }) => `<li data-open="${esc(p.id)}" title="${esc(p.title)}: ${num(t.views)} views, ${num(t.follows)} follows${t.watchN ? `, ${Math.round(t.watchSum / t.watchN)}% watched to the end` : ''}">
+        <div class="top"><b>${esc(p.title)}${vs.length >= 3 && t.views >= median * 3 ? '<span class="flag">Remake ×3</span>' : ''}</b><span>${num(t.views)}</span></div>
+        <div class="bar-track"><i style="width:${(t.views / max * 100).toFixed(1)}%"></i></div></li>`).join('')}</ul>
+        <p class="hint">${vs.length >= 3 ? `Median ${num(median)} views. Anything at 3× the median gets 3 remakes this week.` : 'The “remake” flag starts once 3 videos have views.'}</p>`
+        : '<p class="hint" style="margin:0">Views per video show here once they’re logged.</p>'}</section>
+    <section class="card"><div class="sec"><h3>Platforms</h3><span>followers · posts</span></div>
+      ${PLAT.map(([k, n]) => { const c = Object.values(posted).filter((v) => v.platform === k).length; return `<div class="prow"><b>${esc(n)}</b>${spark(counts[k]?.hist)}<span>${num(f.fol[k])} · ${plural(c, 'post')}</span></div>`; }).join('')}</section>
+    <section class="card"><div class="sec"><h3>Still to post</h3><span>${todo.length} left</span></div>
+      ${todo.length ? `<ul class="todo">${posts.map((p) => ({ p, left: todo.filter((x) => x.p === p) })).filter((x) => x.left.length).map(({ p, left }) => `<li><button data-go="${esc(p.id)}" data-k="${left[0].k}"><span>${esc(p.title)}</span><em>${esc(left.map((x) => x.n).join(' · '))}</em></button></li>`).join('')}</ul>` : '<p class="hint" style="margin:0">All caught up.</p>'}</section>
+  </div>`;
+}
+
+/* ---------- VIDEOS ---------- */
 function strip() {
   $('#strip').innerHTML = posts.map((p) => {
     const n = count(p);
@@ -124,7 +294,6 @@ function strip() {
     return `<button class="slate" data-id="${esc(p.id)}" aria-current="${cur && cur.id === p.id}"><img src="${esc(p.poster)}" alt="" loading="lazy" decoding="async"><span><b>${esc(p.title)}</b><small>${esc(p.seconds)}s · ${esc(p.rendered)}</small>${tag}</span></button>`;
   }).join('');
 }
-
 function watch() {
   const p = cur;
   return `<section class="watch" aria-label="Video">
@@ -133,14 +302,12 @@ function watch() {
     <p class="note" id="saveNote">${downloads ? 'Full quality. On iPhone, choose “Save Video” to put it in Photos.' : 'Saving works when Studio is open in claude.ai or the Claude app.'}</p></div>
   </section>`;
 }
-
 function checksHtml() {
   const p = cur, ticks = store.get('cl-checks-' + p.id, {});
   const n = p.checks.filter((c, i) => ticks[i]).length;
   return `<div class="sec"><h3>Before you post</h3><span>${n} of ${p.checks.length} done</span></div>
     <ul class="checks">${p.checks.map((c, i) => `<li><label><input type="checkbox" data-check="${i}" ${ticks[i] ? 'checked' : ''}><span>${esc(c.text)}${c.url && /^https:\/\//.test(c.url) ? ` <a href="${esc(c.url)}" target="_blank" rel="noopener">Open ↗</a>` : ''}</span></label></li>`).join('')}</ul>`;
 }
-
 function platsHtml() {
   const p = cur;
   return `<div class="sec"><h3>Post it</h3><span>${count(p)} of ${PLAT.length} posted</span></div><div class="plats">${PLAT.map(([k, name, url, openLabel]) => {
@@ -156,31 +323,78 @@ function platsHtml() {
       </div>` : ''}</div>`;
   }).join('')}</div>`;
 }
-
-function page() {
+function videos() {
   const p = cur;
   if (!p) { $('#main').innerHTML = '<div class="empty">No videos yet. Ask Claude to render one, then run <b>npm run post-studio</b>.</div>'; return; }
   playing = false;
-  $('#main').innerHTML = `${watch()}<div class="steps">
+  $('#main').innerHTML = `<div class="vids" style="display:grid;gap:18px">${watch()}<div class="steps">
     <div class="card head"><h2>${esc(p.title)}</h2><p>${esc(p.seconds)} seconds · rendered ${esc(p.rendered)}<br>Opens on “${esc(p.hook)}”</p>
       ${p.status !== 'ready' ? '<p class="stop">Don’t post this one yet. It needs a re-render first: see the checks.</p>' : ''}
       ${p.problems?.length ? `<p class="stop">Caption problems: ${esc(p.problems.join('; '))}</p>` : ''}</div>
     <div class="card" id="checks">${checksHtml()}</div>
-    <div class="card" id="plats">${platsHtml()}</div></div>`;
+    <div class="card" id="plats">${platsHtml()}</div></div></div>`;
 }
 
-const refresh = () => { strip(); sum(); if (cur) { $('#plats') && ($('#plats').innerHTML = platsHtml()); } };
-
-function select(id, scroll) {
-  cur = posts.find((p) => p.id === id) ?? posts[0] ?? null;
-  if (cur && location.hash.slice(1) !== cur.id) history.replaceState(null, '', '#' + cur.id);
-  strip(); sum(); page();
-  const s = $(`.slate[data-id="${CSS.escape(cur?.id ?? '')}"]`); if (s && scroll) s.scrollIntoView({ inline: 'nearest', block: 'nearest' });
-  if (scroll) scrollTo({ top: 0 });
+/* ---------- NUMBERS ---------- */
+const inp = (name, label, val, cls = '') => `<label class="${cls}">${esc(label)}<input name="${name}" inputmode="decimal" autocomplete="off" enterkeyhint="done" value="${val == null ? '' : esc(val)}" placeholder="0"></label>`;
+function numbers() {
+  dirty = false;
+  numVid ??= (posts.find((p) => Object.values(posted).some((v) => v.video === p.id)) || posts[0])?.id;
+  const p = posts.find((x) => x.id === numVid);
+  const lastAt = Object.values(counts).map((c) => c.at).filter(Boolean).sort().pop();
+  $('#main').innerHTML = `${db ? '' : '<p class="stop" style="background:var(--blush);color:var(--ink);margin:0">Numbers save when Studio is open in claude.ai or the Claude app.</p>'}
+    <section class="card"><div class="sec"><h3>Account totals</h3><span>${lastAt ? 'updated ' + esc(when(lastAt)) : 'not logged yet'}</span></div>
+      <form class="form" data-form="counts">
+        ${PLAT.map(([k, n]) => inp(k, `${n} followers`, counts[k]?.n)).join('')}
+        ${inp('email', 'Email sign-ups (total)', counts.email?.n)}${inp('revenue', 'Money earned, £ (total)', counts.revenue?.n)}
+        <button class="go" type="submit" ${db ? '' : 'disabled'}>Save totals</button>
+      </form>
+      <p class="hint">Log these once a day. Studio keeps the history and draws the trend lines on Today.</p></section>
+    <section class="card"><div class="sec"><h3>Per video</h3><span>from each app’s analytics</span></div>
+      <div class="chips" role="group" aria-label="Pick a video">${posts.map((x) => `<button data-num="${esc(x.id)}" aria-pressed="${x.id === numVid}">${esc(x.title)}</button>`).join('')}</div>
+      ${p ? (() => { const card = ([k, n]) => { const s = stats[p.id + '__' + k] || {};
+          return `<form class="ncard" data-form="stats" data-k="${k}"><h4>${esc(n)} <span>${isPosted(p.id, k) ? '✓ posted' : 'not posted yet'}</span></h4>
+          <div class="form">${METRICS.map(([m, l]) => inp(m, l, s[m], m === 'watch' ? 'wide' : '')).join('')}
+          <button type="submit" ${db ? '' : 'disabled'}>Save ${esc(n)}</button></div>${s.at ? `<p class="saved">Saved ${esc(when(s.at))}</p>` : ''}</form>`; };
+        const on = PLAT.filter(([k]) => isPosted(p.id, k) || stats[p.id + '__' + k]), off = PLAT.filter((x) => !on.includes(x));
+        return `<div style="display:grid;gap:10px;margin-top:12px">${on.length ? on.map(card).join('') : '<p class="hint" style="margin:0">Not posted anywhere yet. Mark it posted in Videos first, or open a platform below.</p>'}
+          ${off.length ? `<details class="more"><summary>${on.length ? 'Other platforms' : 'Platforms'} (${off.length})</summary><div style="display:grid;gap:10px;margin-top:10px">${off.map(card).join('')}</div></details>` : ''}</div>`; })() : '<p class="hint">No videos yet.</p>'}
+    </section>`;
 }
+const clean = (v) => { v = String(v ?? '').replace(/[£,%\s]/g, ''); if (v === '') return null; const n = Number(v); return isFinite(n) && n >= 0 ? n : NaN; };
 
+/* ---------- routing ---------- */
+function show(v, id) {
+  view = v;
+  document.querySelectorAll('.tabs a').forEach((a) => a.setAttribute('aria-current', a.dataset.tab === v ? 'page' : 'false'));
+  $('#strip').hidden = v !== 'videos';
+  if (v === 'videos') { cur = posts.find((p) => p.id === id) ?? cur ?? posts[0] ?? null; strip(); videos(); const s = $(`.slate[data-id="${CSS.escape(cur?.id ?? '')}"]`); if (s) s.scrollIntoView({ inline: 'nearest', block: 'nearest' }); }
+  else if (v === 'numbers') numbers();
+  else today();
+  sum();
+}
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h === 'numbers' || h === 'videos') show(h);
+  else if (h.startsWith('v/')) show('videos', h.slice(2));
+  else if (posts.some((p) => p.id === h)) show('videos', h);
+  else show('today');
+  scrollTo({ top: 0 });
+}
+const go = (hash) => { if (location.hash === hash) route(); else location.hash = hash; };
+const refresh = () => {
+  sum();
+  if (view === 'today') today();
+  else if (view === 'videos') { strip(); if (cur && $('#plats')) $('#plats').innerHTML = platsHtml(); }
+  else if (view === 'numbers' && !dirty) numbers();
+};
+
+/* ---------- events ---------- */
 document.addEventListener('click', async (e) => {
-  const sl = e.target.closest('.slate'); if (sl) { select(sl.dataset.id, true); return; }
+  const g = e.target.closest('[data-go]'); if (g) { open = g.dataset.k; store.set('cl-tab', open); go('#v/' + g.dataset.go); setTimeout(() => $(`[data-plat="${open}"]`)?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 60); return; }
+  const o = e.target.closest('[data-open]'); if (o) { go('#v/' + o.dataset.open); return; }
+  const sl = e.target.closest('.slate'); if (sl) { go('#v/' + sl.dataset.id); return; }
+  const nv = e.target.closest('[data-num]'); if (nv) { numVid = nv.dataset.num; numbers(); return; }
   if (e.target.closest('#play')) {
     if (playing) return; playing = true;
     const v = document.createElement('video');
@@ -223,25 +437,49 @@ document.addEventListener('click', async (e) => {
     } catch { mk.disabled = false; toast('Couldn’t save. Try again'); }
   }
 });
-
+document.addEventListener('input', (e) => { if (e.target.closest('[data-form]')) dirty = true; });
+document.addEventListener('submit', async (e) => {
+  const f = e.target.closest('[data-form]'); if (!f) return; e.preventDefault(); if (!db) return;
+  const vals = {}; let bad = false;
+  for (const el of f.querySelectorAll('input')) { const v = clean(el.value); if (Number.isNaN(v)) { bad = true; el.style.borderColor = 'var(--tomato)'; } else { el.style.borderColor = ''; vals[el.name] = v; } }
+  if (bad) { toast('Numbers only, please'); return; }
+  const btn = f.querySelector('button[type=submit]'); btn.disabled = true;
+  const at = new Date().toISOString(), d = dayKey(new Date());
+  try {
+    if (f.dataset.form === 'counts') {
+      for (const [k, v] of Object.entries(vals)) {
+        if (v == null || Number(counts[k]?.n) === v) continue;
+        const hist = (counts[k]?.hist || []).filter((h) => h.d !== d).concat({ d, n: v }).sort((a, b) => (a.d < b.d ? -1 : 1)).slice(-120);
+        const doc = { key: k, n: v, at, hist }; await db.doc('counts/' + k).set(doc); counts[k] = doc;
+      }
+      toast('Totals saved');
+    } else {
+      const k = f.dataset.k, key = numVid + '__' + k, doc = { video: numVid, platform: k, at };
+      for (const [m] of METRICS) doc[m] = vals[m] ?? null;
+      await db.doc('stats/' + key).set(doc); stats[key] = doc; toast(`${PNAME[k]} saved`);
+    }
+    dirty = false; numbers();
+  } catch { btn.disabled = false; toast('Couldn’t save. Try again'); }
+});
 document.addEventListener('change', (e) => {
   const c = e.target.closest('[data-check]'); if (!c || !cur) return;
   const ticks = store.get('cl-checks-' + cur.id, {}); ticks[c.dataset.check] = c.checked; store.set('cl-checks-' + cur.id, ticks);
   const span = $('#checks .sec span'); if (span) span.textContent = `${cur.checks.filter((x, i) => ticks[i]).length} of ${cur.checks.length} done`;
 });
-addEventListener('hashchange', () => { const id = location.hash.slice(1); if (id && (!cur || id !== cur.id)) select(id, true); });
+addEventListener('hashchange', route);
 
-fetch('posts.json').then((r) => r.json()).then((list) => { posts = Array.isArray(list) ? list : []; select(location.hash.slice(1)); })
+fetch('posts.json').then((r) => r.json()).then((list) => { posts = Array.isArray(list) ? list : []; route(); })
   .catch(() => { $('#sum').textContent = 'Didn’t load'; $('#main').innerHTML = '<div class="empty">The video list didn’t load. Pull down to reload.</div>'; });
 
 if (window.claude && window.claude.use) {
   claude.use('downloads').then((d) => { downloads = d; const n = $('#saveNote'); if (n) n.textContent = 'Full quality. On iPhone, choose “Save Video” to put it in Photos.'; }).catch(() => {});
   claude.use('db').then((d) => {
     if (!d) return; db = d;
-    d.collection('posted').onSnapshot((snap) => {
-      posted = {}; snap.docs.forEach((s) => { if (!s.exists) return; const v = s.data(); const k = v && v.video && v.platform ? v.video + '__' + v.platform : s.id; if (k) posted[k] = v; });
-      refresh();
-    }, () => {});
+    const watchCol = (name, keyOf, set) => d.collection(name).onSnapshot((snap) => { const out = {}; snap.docs.forEach((s) => { if (s.exists) { const v = s.data(); out[keyOf(v) || s.id] = v; } }); set(out); refresh(); }, () => {});
+    const pair = (v) => (v && v.video && v.platform ? v.video + '__' + v.platform : '');
+    watchCol('posted', pair, (o) => { posted = o; });
+    watchCol('stats', pair, (o) => { stats = o; });
+    watchCol('counts', (v) => v && v.key, (o) => { counts = o; });
     refresh();
   }).catch(() => {});
 }
