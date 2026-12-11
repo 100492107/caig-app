@@ -1,0 +1,94 @@
+{
+ "id": "m-nobody-taught",
+ "type": "D1-ranked",
+ "is_ad": false,
+ "hook": "Money things school never taught us",
+ "caption": "Which one did nobody tell you? 👇 #money #moneytok #personalfinance #financialliteracy · AI-generated characters",
+ "source": "facts/first-share.md, facts/amazon-iliad.md, facts/ostrich.md, facts/ueno.md",
+ "slides": [
+  {
+   "image": "assets/library/lila-whisper-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "Money things school\n*never* taught us",
+     "y": 140,
+     "size": 82
+    }
+   ]
+  },
+  {
+   "image": "assets/library/cara-explain-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "1. A share is a tiny\npiece of a *company*",
+     "y": 140,
+     "size": 72
+    },
+    {
+     "text": "It can go up. It can go to zero.",
+     "y": 1290,
+     "size": 46,
+     "style": "box"
+    }
+   ]
+  },
+  {
+   "image": "assets/library/cara-phone-read-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "2. Your pension might\n*already* own shares",
+     "y": 140,
+     "size": 72
+    }
+   ]
+  },
+  {
+   "image": "assets/library/cara-eyeroll-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "3. When cancelling is harder\nthan joining, it's *on purpose*",
+     "y": 140,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "image": "assets/library/lila-sit-down-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "4. Avoiding your bank app\nhas a *name*",
+     "y": 140,
+     "size": 70
+    },
+    {
+     "text": "The ostrich effect",
+     "y": 1290,
+     "size": 50,
+     "style": "box"
+    }
+   ]
+  },
+  {
+   "image": "assets/library/both-lean-in-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "5. Your savings are only\nprotected *up to a limit*",
+     "y": 140,
+     "size": 68
+    },
+    {
+     "text": "UK: £120,000 per person, per bank\nWhich one did nobody tell you?",
+     "y": 1250,
+     "size": 44,
+     "style": "box"
+    }
+   ]
+  }
+ ]
+}

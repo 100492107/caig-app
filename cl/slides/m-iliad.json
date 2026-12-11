@@ -1,0 +1,56 @@
+{
+ "id": "m-iliad",
+ "type": "D2-twist",
+ "is_ad": false,
+ "hook": "Amazon's cancel process had a secret nickname",
+ "caption": "According to the FTC, it was called Iliad. As in the poem about a 10-year war. Amazon agreed to pay $2.5 billion in 2025. Hardest thing you've ever cancelled? #money #subscriptions #moneytok #personalfinance · AI-generated characters",
+ "source": "facts/amazon-iliad.md",
+ "slides": [
+  {
+   "image": "assets/library/lila-gasp-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "Amazon's cancel process\nhad a *secret nickname*",
+     "y": 140,
+     "size": 74
+    }
+   ]
+  },
+  {
+   "image": "assets/library/cara-slow-turn-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "\"*Iliad*\"",
+     "y": 160,
+     "size": 120,
+     "who": "cara"
+    },
+    {
+     "text": "As in the poem about a war\nthat lasts 10 years (per the FTC)",
+     "y": 1270,
+     "size": 46,
+     "style": "box"
+    }
+   ]
+  },
+  {
+   "image": "assets/library/both-shock-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "Amazon agreed to pay\n*$2.5 billion* (2025)",
+     "y": 140,
+     "size": 76
+    },
+    {
+     "text": "What's the hardest thing\nyou've ever tried to cancel?",
+     "y": 1260,
+     "size": 50,
+     "style": "box"
+    }
+   ]
+  }
+ ]
+}

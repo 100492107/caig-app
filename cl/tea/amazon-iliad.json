@@ -1,0 +1,375 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-investigations.mp3",
+  "vol": 0.28
+ },
+ "credits": "Music: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+ "inset": false,
+ "gap": 0.1,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Amazon’s *cancel* process had a secret nickname inside the company.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 1.6
+    }
+   ],
+   "say": "[whispers] Amazon’s cancel process had a secret nickname inside the company.",
+   "head": "Amazon Prime"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "ILIAD",
+    "small": "what Amazon called it,\naccording to the FTC"
+   },
+   "line": "*Iliad.* As in Homer. A poem of nearly *sixteen thousand* lines about a war that lasts *ten years*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "flash"
+    }
+   ],
+   "say": "[dry] Iliad. As in Homer. A poem of nearly sixteen thousand lines about a war that lasts ten years."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Because that’s how long cancelling *felt*?!",
+   "sec": 1,
+   "fx": [],
+   "say": "[shocked laugh] Because that’s how long cancelling felt?!",
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 1.4,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "phone",
+    "app": "Cancel Prime?",
+    "rows": [
+     {
+      "text": "Are you sure?"
+     },
+     {
+      "text": "Look what you’ll lose"
+     },
+     {
+      "text": "Last chance to stay"
+     },
+     {
+      "text": "Cancel",
+      "ok": true
+     }
+    ],
+    "taps": 3,
+    "bg": "assets/library/cara-phone-read-a.jpg"
+   },
+   "line": "Page after page. Only after clicking through *all* of them could you actually cancel.",
+   "sec": 1,
+   "fx": [],
+   "say": "[deadpan] Page after page. Only after clicking through all of them could you actually cancel."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Wait, who said this?",
+   "sec": 1,
+   "fx": [],
+   "say": "[suspicious] Wait, who said this?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "The *FTC*, America’s consumer watchdog. It also accused Amazon of signing people up for Prime *without their consent*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "NO CONSENT?",
+     "color": "#FF3B30",
+     "ink": "#fff",
+     "at": 2.6,
+     "pos": "lower",
+     "sound": "wrong"
+    }
+   ],
+   "say": "[clearly] The FTC, America’s consumer watchdog. It also accused Amazon of signing people up for Prime without their consent."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "And of bosses slowing down changes that would’ve made cancelling *easier*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 1.8
+    }
+   ],
+   "say": "[dry] And of bosses slowing down changes that would’ve made cancelling easier."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-shock-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So what happened?!",
+   "sec": 1,
+   "fx": [],
+   "say": "[excited] So what happened?!"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Fine",
+     "value": "$1bn"
+    },
+    "right": {
+     "label": "Back to\ncustomers",
+     "value": "$1.5bn",
+     "color": "#30D158"
+    },
+    "bg": "assets/library/cara-laptop-a.jpg"
+   },
+   "line": "September 2025. Amazon agreed to pay *two and a half billion* dollars.",
+   "sec": 1,
+   "fx": [],
+   "say": "[building] September 2025. Amazon agreed to pay two and a half billion dollars."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "*Billion.* With a B.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "$2.5 BILLION",
+     "at": 0.3
+    }
+   ],
+   "say": "[stunned] Billion. With a B."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "A billion is a fine. One and a half billion goes back to customers. About *35 million* of them.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 35,
+     "suffix": " MILLION",
+     "at": 3.4,
+     "dur": 0.9,
+     "pos": [
+      540,
+      1200
+     ]
+    }
+   ],
+   "say": "[matter-of-fact] A billion is a fine. One and a half billion goes back to customers. About 35 million of them."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Ok, but that’s Amazon. Why should *I* care?",
+   "sec": 1,
+   "fx": [],
+   "say": "[curious] Ok, but that’s Amazon. Why should I care?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Because it’s a playbook. When *leaving* is harder than *joining*, that’s usually on purpose.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "ON PURPOSE",
+     "at": 2.4,
+     "pos": "lower",
+     "sound": "ding"
+    }
+   ],
+   "say": "[knowing] Because it’s a playbook. When leaving is harder than joining, that’s usually on purpose."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "phone",
+    "app": "Your 2-minute check",
+    "rows": [
+     {
+      "text": "Pick one subscription",
+      "ok": true
+     },
+     {
+      "text": "Find the cancel button",
+      "ok": true
+     },
+     {
+      "text": "Harder than signing up?",
+      "ok": false
+     }
+    ],
+    "bg": "assets/library/lila-phone-horror-b.jpg"
+   },
+   "line": "So today: pick *one* subscription and find the cancel button. Just *find* it.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] So today: pick one subscription and find the cancel button. Just find it."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a-crop.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "If it takes longer than signing up did… now you know *why*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[knowing] If it takes longer than signing up did… now you know why."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "What’s the *hardest* thing you’ve ever tried to cancel?",
+   "sec": 1,
+   "fx": [],
+   "say": "[playful] What’s the hardest thing you’ve ever tried to cancel?",
+   "head": "Your pick?"
+  }
+ ],
+ "end": {
+  "title": "Hardest thing\nto cancel?",
+  "sub": "Tell us below.\nNot financial advice.",
+  "sec": 2.5,
+  "bg": "assets/library/both-lean-in-a.jpg"
+ },
+ "post": {
+  "title": "Amazon named its cancel process after a 10-year war",
+  "hook": "Amazon’s cancel process had a secret nickname inside the company.",
+  "caption": "Amazon’s Prime cancel process had a nickname: Iliad, as in Homer’s poem about a ten-year war. The FTC case, the $2.5 billion settlement, and the one 2-minute check that tells you if a company is doing it to you too.",
+  "question": "What’s the hardest thing you’ve ever tried to cancel?",
+  "hashtags": [
+   "money",
+   "subscriptions",
+   "amazon",
+   "moneytok",
+   "personalfinance"
+  ],
+  "youtube_title": "Amazon called its cancel process “Iliad” (the $2.5 billion FTC case)",
+  "pinterest_title": "Why cancelling is harder than signing up (the Amazon Prime case)",
+  "pinterest_desc": "The FTC said Amazon made cancelling Prime a maze it called “Iliad”. Amazon agreed to pay $2.5 billion in 2025. Here’s the 2-minute check for your own subscriptions.",
+  "x": "Amazon’s cancel process had a nickname inside the company: “Iliad”. As in the poem about a 10-year war. Here’s what happened, and the 2-minute check for your own subscriptions 👇",
+  "checks": [
+   {
+    "text": "Check the FTC settlement release still says $1bn penalty + $1.5bn refunds (25 Sep 2025).",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon"
+   },
+   {
+    "text": "Check the FTC 2023 release for the “Iliad” wording and the ‘without consent’ allegation.",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2023/06/ftc-takes-action-against-amazon-enrolling-consumers-amazon-prime-without-consent-sabotaging-their"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}

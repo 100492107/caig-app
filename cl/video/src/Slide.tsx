@@ -33,11 +33,13 @@ export type SlideshowProps = {
   index?: number; // which slide to draw
 };
 
-const FONT = '"Proxima Nova", "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif';
+// Brand (12 Dec): 'their wardrobe'. Inter is loaded once in Tea.tsx (same bundle).
+const FONT = '"Inter", "Helvetica Neue", Helvetica, Arial, sans-serif';
+const INK = '#15302a', CREAM = '#fbf6ee', GREEN = '#1f6b4f', MUSTARD = '#F2C14E';
 
 const WHO = {
-  cara: { name: 'CARA', bg: '#E8A317', ink: '#1d1408' },
-  lila: { name: 'LILA', bg: '#F2B8C6', ink: '#2a1219' },
+  cara: { name: 'CARA', bg: '#F2C14E', ink: '#15302a' },
+  lila: { name: 'LILA', bg: '#F7DBE1', ink: '#15302a' },
 } as const;
 
 const Words: React.FC<{ t: SlideText }> = ({ t }) => {
@@ -55,10 +57,10 @@ const Words: React.FC<{ t: SlideText }> = ({ t }) => {
       <div
         style={{
           fontFamily: FONT, fontWeight: 800, fontSize: size, lineHeight: 1.22, textAlign: 'center',
-          color: box ? theme.ink : '#fff',
-          background: box ? 'rgba(255,255,255,0.96)' : 'transparent',
+          color: box ? INK : '#fff', letterSpacing: -1,
+          background: box ? CREAM : 'transparent', boxShadow: box ? `8px 8px 0 ${MUSTARD}` : undefined,
           padding: box ? '14px 26px' : 0, borderRadius: box ? 18 : 0,
-          WebkitTextStroke: box ? undefined : `${Math.round(size / 9)}px #000`,
+          WebkitTextStroke: box ? undefined : `${Math.round(size / 9)}px ${INK}`,
           paintOrder: 'stroke fill',
           textShadow: box ? undefined : '0 4px 14px rgba(0,0,0,0.35)',
           whiteSpace: 'pre-line',
@@ -66,7 +68,7 @@ const Words: React.FC<{ t: SlideText }> = ({ t }) => {
       >
         {parts.map((p, i) =>
           p.startsWith('*') ? (
-            <span key={i} style={{ color: box ? theme.red : '#FFD60A' }}>{p.slice(1, -1)}</span>
+            <span key={i} style={{ color: box ? GREEN : MUSTARD }}>{p.slice(1, -1)}</span>
           ) : (
             <span key={i}>{p}</span>
           ),

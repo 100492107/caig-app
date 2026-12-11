@@ -31,12 +31,12 @@ Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If som
 ### Claude: before Sunday night
 | ✓ | Task |
 | --- | --- |
-| ☐ | Bank of 5 videos: write, fact-log and render 3 more (ideas in section C below), so posting starts with 5 ready |
-| ☐ | 6 new expressions with mouth shapes (leaning in, scandalised, smug, eye-roll, whisper, shocked laugh), once Flow is signed in |
+| ☑ | Bank of 5 videos: Amazon "Iliad", the first share (1602) and the ostrich effect added 12 Dec, fact-logged, rendered and in Studio |
+| ☐ | 6 new expressions with mouth shapes (leaning in, scandalised, smug, eye-roll, whisper, shocked laugh), once Flow is signed in. **Blocked 12 Dec:** the Claude Chrome extension is in a profile where every Google account is signed out |
 | ☐ | Scene library, about 12 pictures (phone in hand, an unbranded bank app, a courtroom, a shop till, a bedroom with a laptop, a street at night), once Flow is signed in |
 | ☑ | New bios drafted in `cl/launch/bios.md` (11 Dec), matching the site |
-| ☐ | 5 slideshows in the new look, to test hooks cheaply |
-| ☐ | Comment replies drafted for the first posts (Joe posts them) |
+| ☑ | 5 slideshows in the new look (`cl/slides/m-*.json`, rendered to `cl/out/m-*/`), 12 Dec |
+| ☑ | Comment replies drafted in `cl/launch/comment-replies.md` (Joe posts them), 12 Dec |
 
 ### The launch gate (Sun 13 Dec, evening)
 - ☐ 5 videos rendered, fact-checked and approved in Studio

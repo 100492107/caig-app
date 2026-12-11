@@ -1,5 +1,115 @@
 [
  {
+  "id": "amazon-iliad",
+  "title": "Amazon named its cancel process after a 10-year war",
+  "hook": "Amazon’s cancel process had a secret nickname inside the company.",
+  "status": "ready",
+  "seconds": 79,
+  "rendered": "2026-12-11",
+  "video": "videos/amazon-iliad.mp4",
+  "preview": "videos/amazon-iliad.preview.mp4",
+  "mb": 31,
+  "poster": "videos/amazon-iliad.jpg",
+  "checks": [
+   {
+    "text": "Check the FTC settlement release still says $1bn penalty + $1.5bn refunds (25 Sep 2025).",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon"
+   },
+   {
+    "text": "Check the FTC 2023 release for the “Iliad” wording and the ‘without consent’ allegation.",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2023/06/ftc-takes-action-against-amazon-enrolling-consumers-amazon-prime-without-consent-sabotaging-their"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "Amazon’s Prime cancel process had a nickname: Iliad, as in Homer’s poem about a ten-year war. The FTC case, the $2.5 billion settlement, and the one 2-minute check that tells you if a company is doing it to you too.\n\nWhat’s the hardest thing you’ve ever tried to cancel?\n\nAI-generated characters. Not financial advice.\n\n#money #subscriptions #amazon #moneytok #personalfinance\n\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "Amazon’s Prime cancel process had a nickname: Iliad, as in Homer’s poem about a ten-year war. The FTC case, the $2.5 billion settlement, and the one 2-minute check that tells you if a company is doing it to you too.\n\nWhat’s the hardest thing you’ve ever tried to cancel?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #subscriptions #amazon #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Amazon called its cancel process “Iliad” (the $2.5 billion FTC case)",
+    "caption": "Amazon’s Prime cancel process had a nickname: Iliad, as in Homer’s poem about a ten-year war. The FTC case, the $2.5 billion settlement, and the one 2-minute check that tells you if a company is doing it to you too.\n\nWhat’s the hardest thing you’ve ever tried to cancel?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #subscriptions #amazon",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "Amazon’s Prime cancel process had a nickname: Iliad, as in Homer’s poem about a ten-year war. The FTC case, the $2.5 billion settlement, and the one 2-minute check that tells you if a company is doing it to you too.\n\nWhat’s the hardest thing you’ve ever tried to cancel?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Why cancelling is harder than signing up (the Amazon Prime case)",
+    "caption": "The FTC said Amazon made cancelling Prime a maze it called “Iliad”. Amazon agreed to pay $2.5 billion in 2025. Here’s the 2-minute check for your own subscriptions. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Amazon’s cancel process had a nickname inside the company: “Iliad”. As in the poem about a 10-year war. Here’s what happened, and the 2-minute check for your own subscriptions 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
+  "id": "first-share",
+  "title": "A maid bought a share in 1602 and started the stock market",
+  "hook": "In 1602, a maid in Amsterdam bought a piece of a company… and started something huge.",
+  "status": "ready",
+  "seconds": 74,
+  "rendered": "2026-12-11",
+  "video": "videos/first-share.mp4",
+  "preview": "videos/first-share.preview.mp4",
+  "mb": 31,
+  "poster": "videos/first-share.jpg",
+  "checks": [
+   {
+    "text": "Check the Euronews piece still has Article 10, the 1,143 investors and Neeltgen Cornelis’s 100 guilders.",
+    "url": "https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange"
+   },
+   {
+    "text": "Check the pension line against an official page (nidirect: pension investments such as shares change in value).",
+    "url": "https://nidirect.gov.uk/node/958"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\n#money #investing #stockmarket #moneytok #personalfinance\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #investing #stockmarket #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The first shares ever sold (and why you might already own some)",
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #investing #stockmarket",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "What a share actually is, explained with the first ever stock",
+    "caption": "In 1602 the Dutch East India Company let ordinary people buy shares, which led to the first stock market. What a share is, why it can go down, and why your pension might already own some. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "In 1602, a maid in Amsterdam bought a share in the Dutch East India Company. That’s how the stock market started. Here’s what a share actually is 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
   "id": "ftx-v2",
   "title": "They got 119% back and still lost",
   "hook": "They got all their money back… and they still lost.",
@@ -45,6 +155,57 @@
    "x": {
     "caption": "FTX customers got back 119% of what they were owed… and still lost. The twist is the date 👇\n\nAI-generated characters. Not financial advice.",
     "reply": "Credits: Music: \"Cipher\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Record scratch: \"Scratch Speed\" by Racche, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
+  "id": "ostrich",
+  "title": "Why you haven’t opened your banking app this week",
+  "hook": "Be honest. When did you last open your banking app?",
+  "status": "ready",
+  "seconds": 63,
+  "rendered": "2026-12-11",
+  "video": "videos/ostrich.mp4",
+  "preview": "videos/ostrich.preview.mp4",
+  "mb": 26,
+  "poster": "videos/ostrich.jpg",
+  "checks": [
+   {
+    "text": "Check the CMU write-up still says logins fall 9.5% after market declines, and men, older and wealthier investors do it more.",
+    "url": "https://www.cmu.edu/news/stories/archives/2015/december/ostrich-effect.html"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\n#money #moneyanxiety #psychology #moneytok #personalfinance\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #moneyanxiety #psychology #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The ostrich effect: why you avoid your banking app",
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #moneyanxiety #psychology",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Why we avoid our banking apps (the ostrich effect)",
+    "caption": "Researchers found investors log in 9.5% less after markets fall: the ostrich effect. Why it happens, who does it most, and a 10-second check to break the habit. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Be honest: when did you last open your banking app? There’s a name for avoiding it, and researchers found who does it most 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
     "settings": "Post the credits as the first reply"
    }
   }

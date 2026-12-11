@@ -1,0 +1,82 @@
+{
+ "id": "m-signs-avoiding",
+ "type": "D1-ranked",
+ "is_ad": false,
+ "hook": "Signs you're avoiding your money",
+ "caption": "Be honest, which number are you? No judgement, we're number 3 👇 #money #moneytok #moneyanxiety #relatable · AI-generated characters",
+ "source": "none (relatable jokes, no facts)",
+ "slides": [
+  {
+   "image": "assets/library/lila-phone-horror-b.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "Signs you're\n*avoiding* your money",
+     "y": 140,
+     "size": 82
+    }
+   ]
+  },
+  {
+   "image": "assets/library/cara-eyeroll-b.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "1. You know your Netflix\npassword but not your *balance*",
+     "y": 140,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "image": "assets/library/lila-gasp-b.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "2. You open the app\nwith *one eye* closed",
+     "y": 140,
+     "size": 72
+    }
+   ]
+  },
+  {
+   "image": "assets/library/both-laugh-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "3. Payday is a *holiday*.\nThe 20th is a horror film.",
+     "y": 140,
+     "size": 66
+    }
+   ]
+  },
+  {
+   "image": "assets/library/lila-notebook-b.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "4. You saved a budget template\nand *never* opened it",
+     "y": 140,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "image": "assets/library/both-lean-in-b.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "5. You're reading this\ninstead of *checking*",
+     "y": 140,
+     "size": 72
+    },
+    {
+     "text": "Which number are you?",
+     "y": 1290,
+     "size": 54,
+     "style": "box"
+    }
+   ]
+  }
+ ]
+}
