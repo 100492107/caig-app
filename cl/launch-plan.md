@@ -6,7 +6,7 @@ Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If som
 
 ### Done (11 Dec)
 - ☑ New brand, "gossip magazine": hot pink, black, white; DM Serif Display and Inter. It's on the site, Studio, the videos, the banners and the profile picture.
-- ☑ Website rebuilt as a magazine front page: the two real stories with their sources, the sign-up and a plain FAQ. **Committed, not live yet** (Joe says "push the site").
+- ☑ Website rebuilt as a magazine front page: the two real stories with their sources, the sign-up and a plain FAQ. Live 11 Dec.
 - ☑ Ueno and FTX re-rendered in the new look, and both are in Studio.
 - ☑ Studio: the dashboard, the numbers log and the posting desk, all in the new look.
 - ☑ Remote Control is on for this chat, so Joe can use it from claude.ai/code or the Claude app (the Mac has to be on).
@@ -14,7 +14,7 @@ Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If som
 ### Joe: must do before the first post
 | ✓ | Task | Why it blocks |
 | --- | --- | --- |
-| ☐ | Say "push the site", then look at caraandlila.com on your phone | The new page isn't live until you do |
+| ☐ | Look at caraandlila.com on your phone (live 11 Dec) | A last check on a real phone |
 | ☐ | Upload the new profile picture and banners (`cl/assets/brand/`) to TikTok, Instagram, YouTube, Facebook and X | The accounts still show the old look |
 | ☐ | Post the bios (`cl/launch/bios.md`), each with the link to caraandlila.com | People need to know where to sign up |
 | ☐ | Switch on the AI-generated content setting on every platform | Required: the characters are AI |
@@ -39,7 +39,7 @@ Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If som
 - ☐ 5 videos rendered, fact-checked and approved in Studio
 - ☐ Profile pictures, banners, bios and AI labels set on every platform
 - ☐ Email sign-up tested end to end by Joe on the live site
-- ☐ Site live in the new look
+- ☑ Site live in the new look
 
 ---
 
