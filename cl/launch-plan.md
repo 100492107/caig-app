@@ -1,28 +1,31 @@
 # Launch plan: the foundations before video 1
 
-## START HERE: what's left before the first post (updated Fri 11 Dec)
+## START HERE: what's left before the first post (updated Sat 12 Dec)
 
 Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If something on Claude's list slips, we launch anyway; if something on Joe's list slips, it's usually a blocker (labels, sign-in, facts).
 
-### Done (11 Dec)
-- ☑ New brand, "gossip magazine": hot pink, black, white; DM Serif Display and Inter. It's on the site, Studio, the videos, the banners and the profile picture.
-- ☑ Website rebuilt as a magazine front page: the two real stories with their sources, the sign-up and a plain FAQ. Live 11 Dec.
-- ☑ Ueno and FTX re-rendered in the new look, and both are in Studio.
-- ☑ Studio: the dashboard, the numbers log and the posting desk, all in the new look.
+### Done (11–12 Dec)
+- ☑ Purpose and persuasion playbook (`cl/purpose.md`): why people follow, trust and buy, and the purpose check every script must pass.
+- ☑ Website rebuilt in Cara and Lila's own voice: the group-chat intro, the free 10-minute money check, honest Q&A. Live 12 Dec.
+- ☑ New brand, "their wardrobe": forest green, Cara's mustard, Lila's blush and cream, in Inter. On every site page, the logo, the favicon, the share picture, banners, profile picture and video captions.
+- ☑ Old shop and watch pages taken down (they redirect to the home page).
+- ☑ Ueno and FTX endings follow the playbook (the bit for you and one small step), re-rendered in the new brand and marked ready in Studio.
+- ☑ Renders now clean up after themselves (125 GB of leftovers had filled the disk).
 - ☑ Remote Control is on for this chat, so Joe can use it from claude.ai/code or the Claude app (the Mac has to be on).
+- ☑ Joe signed back in to Google Flow (12 Dec), in the "AI creating" Chrome profile.
 
 ### Joe: must do before the first post
 | ✓ | Task | Why it blocks |
 | --- | --- | --- |
-| ☐ | Look at caraandlila.com on your phone (live 11 Dec) | A last check on a real phone |
+| ☑ | Look at caraandlila.com on your phone | Done 12 Dec: "SO GOOD" |
 | ☐ | Upload the new profile picture and banners (`cl/assets/brand/`) to TikTok, Instagram, YouTube, Facebook and X | The accounts still show the old look |
 | ☐ | Post the bios (`cl/launch/bios.md`), each with the link to caraandlila.com | People need to know where to sign up |
 | ☐ | Switch on the AI-generated content setting on every platform | Required: the characters are AI |
 | ☐ | Sign up with your own email on the live site, then confirm the checklist PDF and email 1 arrive | Proves the email funnel works end to end |
-| ☐ | Sign in to Google Flow in the browser pane, so the new expressions and scene pictures can be made (the run stopped at the sign-in page on 11 Dec) | No new faces or scenes until then |
+| ☑ | Sign in to Google Flow (done 12 Dec, "AI creating" Chrome profile) | — |
 | ☐ | Open the Central Bank of Paraguay payout notice (link in `cl/facts/ueno.md`) and check the payout lines | The one Ueno source that can't be read automatically |
 | ☐ | Posting day: recheck every line in `cl/facts/ueno.md` and `cl/facts/ftx-v2.md`, and give Claude today's bitcoin price for FTX | FTX's "today" price is stale. Facts must be checked on the day. |
-| ☐ | Decide on FTX: Studio still shows it under "needs fixing" (an earlier "re-render" note). Is the note done, or still a content fix? | Otherwise FTX isn't in the bank |
+| ☑ | FTX fixed ("everyone won" cut, new ending) and marked ready, 11 Dec | — |
 | ☐ | Archive any old home-fixes posts on the accounts | The new brand starts clean |
 
 ### Claude: before Sunday night
@@ -31,7 +34,7 @@ Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If som
 | ☐ | Bank of 5 videos: write, fact-log and render 3 more (ideas in section C below), so posting starts with 5 ready |
 | ☐ | 6 new expressions with mouth shapes (leaning in, scandalised, smug, eye-roll, whisper, shocked laugh), once Flow is signed in |
 | ☐ | Scene library, about 12 pictures (phone in hand, an unbranded bank app, a courtroom, a shop till, a bedroom with a laptop, a street at night), once Flow is signed in |
-| ☐ | Bios refreshed to the new line, "Money gossip, with receipts", if Joe prefers it to "Two broke besties…" |
+| ☑ | New bios drafted in `cl/launch/bios.md` (11 Dec), matching the site |
 | ☐ | 5 slideshows in the new look, to test hooks cheaply |
 | ☐ | Comment replies drafted for the first posts (Joe posts them) |
 
@@ -39,7 +42,7 @@ Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If som
 - ☐ 5 videos rendered, fact-checked and approved in Studio
 - ☐ Profile pictures, banners, bios and AI labels set on every platform
 - ☐ Email sign-up tested end to end by Joe on the live site
-- ☑ Site live in the new look
+- ☑ Site live in the new look (12 Dec)
 
 ---
 
