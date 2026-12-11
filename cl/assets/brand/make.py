@@ -1,5 +1,5 @@
-# Builds the profile picture and the social banners in the gossip-magazine brand (11 Dec 2026):
-# hot pink, black, white; DM Serif Display headlines, Inter labels.
+# Builds the profile picture, the social banners and the website share picture (12 Dec 2026):
+# forest green, mustard, blush and cream; Inter Black headlines, like caraandlila.com.
 # Run from cl/assets/brand:  ../../../.venv-caption/bin/python make.py
 from PIL import Image, ImageDraw, ImageFont
 import os
@@ -11,7 +11,8 @@ SERIF = os.path.join(FONTS, 'DMSerifDisplay-Regular.ttf')
 SERIF_I = os.path.join(FONTS, 'DMSerifDisplay-Italic.ttf')
 BLACK = os.path.join(FONTS, 'Inter-Black.ttf')
 BOLD = os.path.join(FONTS, 'Inter-ExtraBold.ttf')
-PINK, INK, WHITE, RED, GREY = (255, 46, 136), (11, 11, 11), (255, 255, 255), (255, 59, 48), (170, 170, 170)
+# 'Their wardrobe' palette (12 Dec): forest green, Cara's mustard, Lila's blush, cream.
+INK, MUSTARD, BLUSH, CREAM, SAGE = (21, 48, 42), (242, 193, 78), (247, 219, 225), (251, 246, 238), (163, 181, 172)
 
 DUO = Image.open(os.path.join(CL, 'assets/library/both-lean-in-b.jpg')).convert('RGB')  # 768x1376
 
@@ -29,10 +30,10 @@ def cover(src, w, h, fx=0.5, fy=0.5):
     return r.crop((left, top, left + w, top + h))
 
 
-# ---------- profile picture: both faces, pink ring (platforms crop it to a circle) ----------
+# ---------- profile picture: both faces, mustard ring (platforms crop it to a circle) ----------
 pp = cover(DUO.crop((0, 260, 768, 1028)), 1080, 1080)
 d = ImageDraw.Draw(pp)
-d.ellipse((14, 14, 1066, 1066), outline=PINK, width=28)
+d.ellipse((14, 14, 1066, 1066), outline=MUSTARD, width=28)
 pp.save(os.path.join(HERE, 'profile-1080.jpg'), quality=92)
 m = Image.new('L', pp.size, 0); ImageDraw.Draw(m).ellipse((0, 0, 1080, 1080), fill=255)
 prev = Image.new('RGB', pp.size, (240, 240, 240)); prev.paste(pp, mask=m)
@@ -40,38 +41,42 @@ prev.save(os.path.join(HERE, 'candidates/profile-circle-check.jpg'), quality=85)
 
 
 def headline(img, x, y, scale):
-    """Red tag, two-line serif headline with 'money.' in pink italics, handle and labels. Returns bottom y."""
+    """Blush tag, the site's headline in Inter Black with 'explained' in mustard, then the labels. Returns bottom y."""
     d = ImageDraw.Draw(img)
-    tag = f(BLACK, int(26 * scale))
-    label = 'EXCLUSIVE'
+    tag = f(BOLD, int(24 * scale))
+    label = 'MONEY, EXPLAINED LIKE GOSSIP'
     tw = d.textlength(label, font=tag)
-    pad = int(12 * scale)
-    d.rectangle((x, y, x + tw + pad * 2, y + int(26 * scale) + pad * 2 - 4), fill=RED)
-    d.text((x + pad, y + pad - 3), label, font=tag, fill=WHITE)
-    y += int(26 * scale) + pad * 2 + int(22 * scale)
-    big = f(SERIF, int(96 * scale)); bigi = f(SERIF_I, int(96 * scale))
-    d.text((x, y), 'Two broke besties', font=big, fill=WHITE)
-    y += int(104 * scale)
-    d.text((x, y), 'gossiping about ', font=big, fill=WHITE)
-    d.text((x + d.textlength('gossiping about ', font=big), y), 'money.', font=bigi, fill=PINK)
-    y += int(126 * scale)
+    pad = int(14 * scale); th = int(24 * scale) + pad * 2
+    d.rounded_rectangle((x, y, x + tw + pad * 2.4, y + th), radius=th // 2, fill=BLUSH)
+    d.text((x + pad * 1.2, y + pad - 2), label, font=tag, fill=INK)
+    y += th + int(24 * scale)
+    big = f(BLACK, int(88 * scale))
+    d.text((x, y), "You\u2019re not bad", font=big, fill=CREAM)
+    y += int(96 * scale)
+    d.text((x, y), "with money.", font=big, fill=CREAM)
+    y += int(96 * scale)
+    d.text((x, y), 'Nobody ', font=big, fill=CREAM)
+    w1 = d.textlength('Nobody ', font=big)
+    d.text((x + w1, y), 'explained', font=big, fill=MUSTARD)
+    d.text((x + w1 + d.textlength('explained', font=big), y), ' it.', font=big, fill=CREAM)
+    y += int(122 * scale)
     small = f(BOLD, int(30 * scale))
-    d.text((x, y), 'The money stories nobody tells you.', font=small, fill=WHITE)
+    d.text((x, y), "We\u2019re Cara and Lila. No lecture, no shame.", font=small, fill=CREAM)
     y += int(46 * scale)
     tiny = f(BOLD, int(22 * scale))
-    d.text((x, y), '@CARAANDLILA  ·  AI-GENERATED CHARACTERS  ·  NOT FINANCIAL ADVICE', font=tiny, fill=GREY)
+    d.text((x, y), '@CARAANDLILA  \u00b7  AI-GENERATED CHARACTERS  \u00b7  NOT FINANCIAL ADVICE', font=tiny, fill=SAGE)
     return y + int(30 * scale)
 
 
 def framed(img, box, scale):
-    """The duo picture in a white frame with a pink offset shadow, like a magazine cover inset."""
+    """The duo picture with rounded corners and a mustard offset block behind it."""
     x0, y0, x1, y1 = box
-    sh = int(16 * scale); bw = int(8 * scale)
+    sh = int(18 * scale); r = int(40 * scale)
     d = ImageDraw.Draw(img)
-    d.rectangle((x0 + sh, y0 + sh, x1 + sh, y1 + sh), fill=PINK)
-    d.rectangle((x0, y0, x1, y1), fill=WHITE)
-    pic = cover(DUO, x1 - x0 - 2 * bw, y1 - y0 - 2 * bw, 0.5, 0.42)
-    img.paste(pic, (x0 + bw, y0 + bw))
+    d.rounded_rectangle((x0 + sh, y0 + sh, x1 + sh, y1 + sh), radius=r, fill=MUSTARD)
+    pic = cover(DUO, x1 - x0, y1 - y0, 0.5, 0.42)
+    m = Image.new('L', pic.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, pic.width - 1, pic.height - 1), radius=r, fill=255)
+    img.paste(pic, (x0, y0), m)
 
 
 def banner(w, h, text_xy, pic_box, scale):
@@ -93,4 +98,9 @@ sx, sy = (2560 - 1546) // 2, (1440 - 423) // 2
 framed(yt, (sx + 1170, sy + 20, sx + 1500, sy + 403), 0.8)
 headline(yt, sx + 40, sy + 22, 0.74)
 yt.save(os.path.join(HERE, 'banner-youtube-2560x1440.jpg'), quality=92)
+# Website share picture 1200x630 (what shows when the link is posted).
+og = Image.new('RGB', (1200, 630), INK)
+framed(og, (790, 60, 1130, 556), 0.8)
+headline(og, 64, 92, 0.7)
+og.save(os.path.join(CL, '..', '..', 'caraandlila', 'assets', 'site', 'og-money.jpg'), quality=90)
 print('done')

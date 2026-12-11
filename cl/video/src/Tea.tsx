@@ -88,23 +88,22 @@ export type TeaProps = {
 export const teaFrames = (p: TeaProps) =>
   Math.max(1, Math.round((p.beats.reduce((n, b) => n + b.sec, 0) + (p.end ? p.end.sec ?? 2.5 : 0)) * TEA_FPS));
 
-// Brand (11 Dec): gossip magazine. Hot pink, black, white; DM Serif Display headlines, Inter captions.
+// Brand (12 Dec): 'their wardrobe', like caraandlila.com. Forest green, Cara's mustard, Lila's blush, cream; Inter throughout.
 // Fonts live in cl/assets/fonts (the public dir is cl/), loaded once before any frame renders.
 const fontWait = typeof document !== 'undefined' ? delayRender('brand fonts') : null;
 if (fontWait !== null) {
   Promise.all(([
     ['Inter', 'inter-var.woff2', '100 900', 'normal'],
-    ['DM Serif Display', 'dm-serif-display.woff2', '400', 'normal'],
-    ['DM Serif Display', 'dm-serif-display-italic.woff2', '400', 'italic'],
   ] as const).map(([fam, file, weight, style]) => new FontFace(fam, `url(${staticFile('assets/fonts/' + file)})`, { weight, style }).load().then((f) => { document.fonts.add(f); })))
     .finally(() => continueRender(fontWait));
 }
 const FONT = '"Inter", "Helvetica Neue", Helvetica, Arial, sans-serif';
-const SERIF = '"DM Serif Display", Georgia, serif';
-const YEL = '#FF2E88'; // the brand's hot pink: the highlight colour for keywords, pills and counters
+const INK = '#15302A'; // forest green
+const CREAM = '#FBF6EE';
+const YEL = '#F2C14E'; // Cara's mustard: the highlight colour for keywords, pills and counters
 const RED = '#FF3B30';
 const GRN = '#30D158';
-const RING: Record<Who, string> = { cara: '#FF2E88', lila: '#FFFFFF' };
+const RING: Record<Who, string> = { cara: '#F2C14E', lila: '#F7DBE1' };
 const xy = (p: Pos = 'mid'): [number, number] =>
   Array.isArray(p) ? p : p === 'top' ? [540, 500] : p === 'upper' ? [540, 720] : p === 'lower' ? [540, 1180] : [540, 950];
 const DEFAULT_SND: Record<Fx['type'], Snd> = {
@@ -120,7 +119,7 @@ const usePop = (delay = 0, stiff = 240, damp = 11) => {
 
 // ---------- shots ----------
 
-const Blur: React.FC<{ src?: string; color?: string }> = ({ src, color = '#1b1530' }) => {
+const Blur: React.FC<{ src?: string; color?: string }> = ({ src, color = '#15302a' }) => {
   const f = useCurrentFrame();
   return src ? (
     <Img src={staticFile(src)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(22px) brightness(0.5)', transform: `scale(${1.15 + 0.02 * Math.sin(f / 40)})` }} />
@@ -137,7 +136,7 @@ const FaceShot: React.FC<{ s: Extract<TeaShot, { type: 'face' }>; voice?: string
   const breathe = 1 + 0.008 * Math.sin((f / fps) * Math.PI * 0.9);
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color={s.who === 'cara' ? '#2a0f1c' : '#3a1a26'} />
+      <Blur src={s.bg} color={s.who === 'cara' ? '#14302a' : '#1d3a32'} />
       <AbsoluteFill style={{ alignItems: 'center' }}>
         <div style={{ marginTop: 430, width: 880, height: 880, borderRadius: 64, overflow: 'hidden', border: `14px solid ${RING[s.who]}`, boxShadow: '0 30px 80px rgba(0,0,0,0.55)', transformOrigin: '50% 90%', transform: `translateY(${(1 - pop) * 140}px) scale(${(0.84 + 0.16 * pop) * breathe}) rotate(${sway}deg)` }}>
           {voice ? <TalkingImg who={s.who} expr={s.expr} voice={voice} mouths={s.mouths !== false} /> : <Img src={staticFile(`assets/${s.who}/expressions/${s.expr}.jpg`)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />}
@@ -180,7 +179,7 @@ const Phone: React.FC<{ s: Extract<TeaShot, { type: 'phone' }> }> = ({ s }) => {
   const tapping = s.button && taps && f >= btnAt && f < btnAt + taps * 9;
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color="#16233a" />
+      <Blur src={s.bg} color="#15302a" />
       <AbsoluteFill style={{ alignItems: 'center' }}>
         <div style={{ marginTop: 400, width: 620, height: 960, borderRadius: 80, background: '#111', padding: 22, boxShadow: '0 40px 90px rgba(0,0,0,0.6)', transform: `translateY(${(1 - pop) * 300}px) rotate(${-2 + 2 * pop}deg)` }}>
           <div style={{ width: '100%', height: '100%', borderRadius: 60, background: '#f6f6f8', overflow: 'hidden', fontFamily: FONT, position: 'relative' }}>
@@ -227,7 +226,7 @@ const Split: React.FC<{ s: Extract<TeaShot, { type: 'split' }> }> = ({ s }) => {
   );
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color="#2a0f1c" />
+      <Blur src={s.bg} color="#14302a" />
       <div style={{ position: 'absolute', top: 460, left: 30, right: 30, height: 820, display: 'flex' }}>
         {panel(s.left, a, true)}
         {panel(s.right, b, false)}
@@ -242,7 +241,7 @@ const Card: React.FC<{ s: Extract<TeaShot, { type: 'card' }> }> = ({ s }) => {
   const k = usePop(0, 260, 10);
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
-      <Blur color={s.color ?? '#2a0f1c'} />
+      <Blur color={s.color ?? '#14302a'} />
       {s.big ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 150, color: YEL, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.05, transform: `scale(${1.6 - 0.6 * k}) rotate(-3deg)`, opacity: Math.min(1, k * 1.5), marginTop: -200 }}>{s.big}</div> : null}
       {s.small ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 800, fontSize: 56, color: '#fff', marginTop: 30, textAlign: 'center', whiteSpace: 'pre-line', padding: '0 80px' }}>{s.small}</div> : null}
     </AbsoluteFill>
@@ -259,7 +258,7 @@ const Boxes: React.FC<{ s: Extract<TeaShot, { type: 'boxes' }> }> = ({ s }) => {
   );
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color="#111a2e" />
+      <Blur src={s.bg} color="#122822" />
       {box(s.a, a, 470, 0)}
       <div style={{ position: 'absolute', left: 528, top: 720, width: 24, height: 300 * line, background: YEL, borderRadius: 12 }} />
       {line > 0.98 ? <div style={{ position: 'absolute', left: 500, top: 1000, width: 0, height: 0, borderLeft: '40px solid transparent', borderRight: '40px solid transparent', borderTop: `50px solid ${YEL}` }} /> : null}
@@ -359,8 +358,8 @@ const Headline: React.FC<{ head?: string; sub?: string }> = ({ head, sub }) => {
   const k = usePop(0, 240, 12);
   return (
     <div style={{ position: 'absolute', top: 200, left: 60, right: 60, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14, transform: `translateY(${(1 - k) * -60}px)`, opacity: k }}>
-      {head ? <div style={{ background: '#fff', color: '#0b0b0b', fontFamily: SERIF, fontWeight: 400, fontSize: 76, lineHeight: 1.05, padding: '14px 36px 18px', border: '5px solid #0b0b0b', textAlign: 'center', boxShadow: `12px 12px 0 ${YEL}`, whiteSpace: 'pre-line' }}>{head}</div> : null}
-      {sub ? <div style={{ background: YEL, color: '#0b0b0b', fontFamily: FONT, fontWeight: 900, fontSize: 44, letterSpacing: 1, textTransform: 'uppercase', padding: '8px 26px', border: '5px solid #0b0b0b', textAlign: 'center' }}>{sub}</div> : null}
+      {head ? <div style={{ background: CREAM, color: INK, fontFamily: FONT, fontWeight: 900, fontSize: 72, letterSpacing: -2, lineHeight: 1.02, padding: '16px 38px 20px', borderRadius: 28, border: `5px solid ${INK}`, textAlign: 'center', boxShadow: `12px 12px 0 ${YEL}`, whiteSpace: 'pre-line' }}>{head}</div> : null}
+      {sub ? <div style={{ background: YEL, color: INK, fontFamily: FONT, fontWeight: 900, fontSize: 44, letterSpacing: 1, textTransform: 'uppercase', padding: '8px 28px', borderRadius: 999, border: `5px solid ${INK}`, textAlign: 'center' }}>{sub}</div> : null}
     </div>
   );
 };
@@ -528,10 +527,10 @@ const EndCard: React.FC<{ e: NonNullable<TeaProps['end']> }> = ({ e }) => {
   const k = usePop(0, 220, 12);
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
-      <Blur src={e.bg} color="#2a0f1c" />
-      <div style={{ position: 'relative', fontFamily: SERIF, fontWeight: 400, fontSize: 112, color: '#fff', textShadow: '0 8px 24px rgba(0,0,0,0.6)', textAlign: 'center', whiteSpace: 'pre-line', padding: '0 70px', lineHeight: 1.02, transform: `scale(${0.7 + 0.3 * k})`, opacity: k }}>{e.title}</div>
+      <Blur src={e.bg} color="#0f2a23" />
+      <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 104, letterSpacing: -3, color: CREAM, textShadow: '0 8px 24px rgba(0,0,0,0.6)', textAlign: 'center', whiteSpace: 'pre-line', padding: '0 70px', lineHeight: 1.02, transform: `scale(${0.7 + 0.3 * k})`, opacity: k }}>{e.title}</div>
       {e.sub ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 800, fontSize: 50, color: '#fff', marginTop: 34, textAlign: 'center', whiteSpace: 'pre-line', padding: '0 80px' }}>{e.sub}</div> : null}
-      <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 46, color: '#0b0b0b', background: YEL, padding: '10px 30px', borderRadius: 999, marginTop: 50 }}>@caraandlila</div>
+      <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 46, color: INK, background: YEL, padding: '10px 30px', borderRadius: 999, marginTop: 50 }}>@caraandlila</div>
       <Sequence durationInFrames={20}><Audio src={staticFile(SND.ding)} volume={0.7} /></Sequence>
     </AbsoluteFill>
   );
