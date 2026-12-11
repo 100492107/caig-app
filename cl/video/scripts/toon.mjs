@@ -2,7 +2,7 @@
 // Render a cartoon episode: npm run toon -- <id>
 // Reads cl/toons/<id>.json, writes cl/out/<id>.mp4. A shot with a voiced line
 // lasts at least as long as the voice plus a short beat.
-import { bundle } from '@remotion/bundler';
+import { bundleCL } from './bundle-cl.mjs';
 import { renderMedia, selectComposition } from '@remotion/renderer';
 import { existsSync, readFileSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -29,7 +29,7 @@ if (props.music) files.push(props.music.src);
 if (props.end) files.push(props.end.set);
 const missing = [...new Set(files.filter((p) => !existsSync(path.join(CL, p))))];
 if (missing.length) { console.error('Missing files:\n  ' + missing.join('\n  ')); process.exit(1); }
-const serveUrl = await bundle({ entryPoint: path.join(VIDEO_DIR, 'src/index.ts'), publicDir: CL });
+const serveUrl = await bundleCL();
 const composition = await selectComposition({ serveUrl, id: 'Toon', inputProps: props });
 mkdirSync(path.join(CL, 'out'), { recursive: true });
 const out = path.join(CL, 'out', `${id}.mp4`);

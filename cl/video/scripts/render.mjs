@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Render one video: npm run video -- <id>
 // Reads cl/videos/<id>.json, writes cl/out/<id>.mp4, prints a checklist.
-import { bundle } from '@remotion/bundler';
+import { bundleCL } from './bundle-cl.mjs';
 import { renderMedia, selectComposition } from '@remotion/renderer';
 import { existsSync, readFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
@@ -101,7 +101,7 @@ if (problems.length) {
 
 // ---------- Render ----------
 console.log(`Rendering ${id} (Format ${props.format}, ${seconds.toFixed(1)}s)…`);
-const serveUrl = await bundle({ entryPoint: path.join(VIDEO_DIR, 'src/index.ts'), publicDir: CL });
+const serveUrl = await bundleCL();
 const composition = await selectComposition({ serveUrl, id: `Format${props.format}`, inputProps: props });
 mkdirSync(path.join(CL, 'out'), { recursive: true });
 const out = path.join(CL, 'out', `${id}.mp4`);

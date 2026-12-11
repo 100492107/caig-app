@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Render one photo carousel: npm run slides -- <id>
 // Reads cl/slides/<id>.json, writes cl/out/<id>/01.png, 02.png ... and prints a checklist.
-import { bundle } from '@remotion/bundler';
+import { bundleCL } from './bundle-cl.mjs';
 import { renderStill, selectComposition } from '@remotion/renderer';
 import { existsSync, readFileSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
 import { resolveProducts } from './products.mjs';
@@ -51,7 +51,7 @@ if (problems.length) {
 }
 
 console.log(`Rendering ${id} (${slides.length} slides)…`);
-const serveUrl = await bundle({ entryPoint: path.join(VIDEO_DIR, 'src/index.ts'), publicDir: CL });
+const serveUrl = await bundleCL();
 const outDir = path.join(CL, 'out', id);
 mkdirSync(outDir, { recursive: true });
 for (let i = 0; i < slides.length; i++) {

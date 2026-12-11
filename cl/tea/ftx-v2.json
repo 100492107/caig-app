@@ -445,7 +445,7 @@
   {
    "shot": {
     "type": "still",
-    "src": "assets/library/cara-tea-sip-a.jpg",
+    "src": "assets/library/cara-tea-sip-a-crop.jpg",
     "focus": [
      0.5,
      0.3
@@ -453,12 +453,15 @@
    },
    "who": "cara",
    "sec": 1,
-   "line": "On paper, everyone won.",
-   "sfx": [
+   "line": "So when someone says *paid back in full*… ask: in *what*? And from *when*?",
+   "say": "[knowing] So when someone says paid back in full… ask: in what? And from when?",
+   "fx": [
     {
-     "src": "rimshot",
-     "at": 1.6,
-     "vol": 0.7
+     "type": "pill",
+     "text": "IN WHAT? FROM WHEN?",
+     "at": 2.2,
+     "pos": "lower",
+     "sound": "ding"
     }
    ]
   },
@@ -510,6 +513,6 @@
     "text": "Switch on the platform's AI-content setting."
    }
   ],
-  "status": "rerender"
+  "status": "ready"
  }
 }

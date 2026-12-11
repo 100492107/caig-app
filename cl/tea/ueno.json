@@ -295,6 +295,27 @@
   {
    "who": "cara",
    "shot": {
+    "type": "phone",
+    "app": "Your 2-minute check",
+    "rows": [
+     {
+      "text": "Is it a bank, or just an app?",
+      "ok": true
+     },
+     {
+      "text": "How much of it is covered?",
+      "ok": true
+     }
+    ]
+   },
+   "line": "So today, check one thing: is your money actually in a *bank*? And how much is *covered*?",
+   "say": "[clearly] So today, check one thing: is your money actually in a bank? And how much is covered?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
     "type": "still",
     "src": "assets/library/cara-smirk-b.jpg",
     "focus": [

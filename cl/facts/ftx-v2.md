@@ -17,4 +17,6 @@ Checked 10 Dec 2026. **Recheck every line on posting day.**
 | **1 bitcoin today: ~$46,000** | Fortune daily price page, 7 Dec 2026 ($46,470). **Must be replaced with that day's price before posting.** | 10 Dec (stale) |
 | 119% of $16,000 ≈ $19,000 | Arithmetic | 10 Dec |
 
+**11 Dec change:** the line "On paper, everyone won" was cut: only about 98% of creditors were paid. It now ends on the bit for you: "when someone says paid back in full… ask: in what? And from when?" That's a general point about how refunds are measured, not a claim of fact.
+
 **Words we avoid:** "everyone" was paid (it's ~98% of creditors, in rounds); any view on whether crypto is a good investment.

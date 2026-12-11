@@ -26,4 +26,6 @@ Checked 10 Dec 2026. **Recheck every line on posting day.** The story is still m
 | EU: €100,000 per depositor, per bank | EU Deposit Guarantee Schemes Directive (well established). **Recheck on posting day** | 10 Dec (not reopened) |
 | Some money apps aren't banks, so the bank guarantee may not cover them | General rule (in the UK, e-money firms aren't FSCS-protected; their money is safeguarded instead). Keep it a "check", not a claim about any named app | 10 Dec |
 
+**11 Dec change:** a small step was added before the closing question: "check one thing: is your money actually in a bank? And how much is covered?" It rests on the money-apps row above, and it's a check, not a claim about any named app.
+
 **Words we avoid:** "fraud" or "stole" (nobody has been convicted; say "risky loans to companies linked to its owners"); any named person as guilty; any advice on which bank to use. "Split your money" is framed as a question, not a recommendation.

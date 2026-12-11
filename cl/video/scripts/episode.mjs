@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Render an animated episode: npm run episode -- <id>
 // Reads cl/episodes/<id>.json (clips in cl/assets/clips/), writes cl/out/<id>.mp4.
-import { bundle } from '@remotion/bundler';
+import { bundleCL } from './bundle-cl.mjs';
 import { renderMedia, selectComposition } from '@remotion/renderer';
 import { existsSync, readFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
@@ -18,7 +18,7 @@ const props = JSON.parse(readFileSync(f, 'utf8'));
 props.id ??= id;
 const missing = props.clips.filter((c) => !existsSync(path.join(CL, c.src))).map((c) => c.src);
 if (missing.length) { console.error('Missing clips:\n  ' + missing.join('\n  ')); process.exit(1); }
-const serveUrl = await bundle({ entryPoint: path.join(VIDEO_DIR, 'src/index.ts'), publicDir: CL });
+const serveUrl = await bundleCL();
 const composition = await selectComposition({ serveUrl, id: 'Episode', inputProps: props });
 mkdirSync(path.join(CL, 'out'), { recursive: true });
 const out = path.join(CL, 'out', `${id}.mp4`);
