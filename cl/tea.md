@@ -1,6 +1,6 @@
 # Money tea: the format (Joe, 10 Dec)
 
-**Top of the creative stack.** `CLAUDE.md` gives the plan. `fizz.md` and `anti-slop.md` still apply. `show.md` (the heist serial) is parked.
+**Top of the creative stack.** `CLAUDE.md` gives the plan. **`purpose.md` comes first: every script must pass its purpose check** (who it's for, what they get free, safe to look, a receipt, two-sided, one next step). Every video ends on **the bit for you** and **one small step**. `fizz.md` and `anti-slop.md` still apply. `show.md` (the heist serial) is parked.
 
 ## The idea
 
