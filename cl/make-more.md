@@ -2,6 +2,24 @@
 
 **Make more is 55% of all videos.** This is the playbook for that pillar: who it's for, what's proven to work, the topic bank, and the selling ladder. The rules in `tea.md` still apply (plain words, facts checked, no income promises).
 
+## THE WINNING FORMULA (from the 12 Dec research; every Make more script must pass it)
+
+The best-performing money videos we read share seven things. Ours do all seven.
+
+| # | Step | What it means | The proof |
+| --- | --- | --- | --- |
+| 1 | **The secret (0–3s)** | Open on something the viewer wants and thinks is being kept from them, or on advice everyone repeats that's wrong. Four hook types, best first: **(a) the viral advice is backwards**, **(b) un-gatekeep** ("nobody tells you…"), **(c) how X really makes money**, **(d) name the viewer's exact moment** ("when they ask your salary expectations…"). | "Never show your cards first" 7.1M (71x the creator's followers); "what the girls with their own money are gatekeeping" 6.5M and 174K saves; "millions are made in the middle" 5.6M and 74.5K shares |
+| 2 | **The receipt (by 10s)** | Cara gives one number from an official source or study, and names it. **This is our edge.** Shelby proves it with her car; gurus prove it with nothing. We can't flex, so we prove it with sources, and TikTok is one of the least trusted places to learn about money. | The trust gap (CFP Board, 2026, in `money-goldmine.md`) |
+| 3 | **The exact words** | Give the viewer something to copy: a word-for-word line, a roleplay (Lila asks, Cara plays the boss or recruiter), or a check they can do today. | The most-saved videos are how-tos with exact words: "how to sell to every type" saved by 8% of viewers; a salary-expectations script 12.8M; acted-out negotiations 36–81x the creator's followers |
+| 4 | **Make it small** | One simple shape: a countdown, three named stages, a big number broken into small ones, or a checklist that fills in. | "$20K a month = 1,000 people × $20" was saved by 7.4% of viewers, the best rate in the sample; "the cringe, the suck, the revelation" got 3.8K comments |
+| 5 | **The catch** | Always say the honest downside: half earn less, it takes four years, it's a study and not a promise. That's what makes us different from guru content, and it keeps us fair, clear and not misleading. | Our rules (`tea.md`) |
+| 6 | **Pick a side** | End on a two-sided question ("Team say it first, or team never say a number?"), not an open "thoughts?". | Shelby's top videos that aren't about her life are debates: "moms complaining" 13.7M, "who's in the wrong" 6.2M |
+| 7 | **The energy** | Lila is bold, Shelby-style ("you're allowed to ask"). Cara is dry and holds the receipts. They're chasing "the girl with her own money" too, so it's aspiration with no flexing. 60–80 seconds. | Shelby's best money videos are 65–80s, the same length as ours |
+
+**The scorecard (run it on every script before voicing):** hook type named ✓ · receipt by 10s ✓ · something to copy ✓ · one simple shape ✓ · catch said out loud ✓ · two-sided ending ✓ · 60–80s ✓.
+
+**Mindset and spirituality pieces** keep steps 1, 5 and 7. They are 9–20 second clips or slideshows built around one line and one action. In the research, those pieces travel as single lines.
+
 ## Why this is the main pillar
 
 - **Joe's model is Shelby Haas** (@shelby.sapp on Instagram, about 2M followers; @diaryofasalesgirl on TikTok, about 1.1M). She's a sales trainer in her early 20s who teaches young women to earn through sales. What she does well:
@@ -143,42 +161,37 @@ Joe wants this in, and it's huge: TikTok's #manifest hashtag had 26 billion view
 
 ## First three scripts
 
-### Script 1: "3 jobs that beat average pay, no degree" (lane 2, countdown)
+### Script 1: "The government's list of jobs that beat average pay, no degree" (lane 2)
 
-Facts are in `facts/jobs-no-degree.md` (BLS, May 2025 pay; US only, so the video says "in the US").
+**Formula:** (1) un-gatekeep hook · (2) receipt: BLS, $50,980 · (3) to copy: how to find the list for your country · (4) a countdown of 3 · (5) the catch: half earn less, the apprenticeship is 4–5 years, technical sales needs a degree · (6) pick a side · (7) Lila says "you're allowed to want more". Facts are in `facts/jobs-no-degree.md`.
 
-- **Hook, Lila:** "Three jobs in the US pay more than average, and none of them needs a degree. Number one is the one nobody wants to do."
-- **Cara:** "The middle American worker earns about fifty-one thousand a year. Half earn more, half earn less. That's the bar."
-- **#3, Cara:** "Real estate agent. About fifty-seven thousand for the middle agent. You need a licence in every state, not a degree." *Pill: $57,400 · LICENCE.*
-- **Lila:** "So selling houses. Fine."
-- **#2, Cara:** "Electrician. About sixty-three thousand. It's a four- or five-year apprenticeship, so you learn on the job and get paid while you train." *Pill: $63,190 · 4–5 YRS.*
-- **Lila:** "Paid to learn? Says who?" **Cara:** "Says the government."
-- **#1, Lila:** "Number one. Sales reps who sell to businesses. About seventy-six thousand, and for most products a high-school diploma is usually enough." *Pill: $76,460 · NO DEGREE.*
-- **Lila:** "The job nobody wants, because of rejection. That's exactly why it pays."
-- **Twist, Cara:** "Those are middle figures, so half earn less, and sales pay depends on what you sell. Reps who sell technical products earn about a hundred and five thousand, but they usually need a degree."
-- **Bit for you, Lila:** "Pick one and look up what it pays where you live. Your country has its own official pay tables."
-- **Button:** Lila: "Sales psychopath era." Cara: "Please don't call it that."
-- **Ending:** "Which one would you actually do?"
+- **Hook, Lila:** "Nobody tells you this at school. The government publishes which jobs pay more than average, with no degree."
+- **Cara (receipt):** "The US Bureau of Labor Statistics. The middle worker there earns about fifty-one thousand a year. That's the bar."
+- **#3, Cara:** "Real estate agent. About fifty-seven thousand for the middle agent. You need a licence, not a degree." *Pill: $57,400 · LICENCE.*
+- **#2, Cara:** "Electrician. About sixty-three thousand. You train for four or five years, but you're paid while you learn." *Pill: $63,190 · PAID TO TRAIN.*
+- **Lila:** "Paid to learn. Says who?" **Cara:** "Says the government."
+- **#1, Lila:** "And number one: sales reps who sell to businesses. About seventy-six thousand, and for most products a high-school diploma is usually enough." *Pill: $76,460 · NO DEGREE.*
+- **Lila:** "It's the one people avoid because of rejection. That's why it pays."
+- **Catch, Cara:** "These are middle figures, so half earn less. Sales pay depends on what you sell, and technical sales usually does need a degree."
+- **To copy, Cara:** "Search your job title plus 'Occupational Outlook Handbook'. Outside the US, your government has its own pay tables." *Phone: the search typed out.*
+- **Lila:** "You're allowed to want more than average."
+- **Pick a side, Lila:** "Team electrician or team sales?"
 
-*Plain words used:* "the middle worker" instead of "median" (with the line "half earn more, half earn less"), and "learn on the job and get paid while you train" to explain "apprenticeship".
+### Script 2: "The most viral salary advice is backwards" (lanes 1 and 3)
 
-### Script 2: "The most viral salary advice is backwards" (lane 3, ban the usual advice, then the roleplay)
-
-Facts are in `facts/first-offer.md` (Galinsky & Mussweiler, 2001, PubMed abstract). The viral advice is described, never quoted or named.
+**Formula:** (1) the viral advice is backwards · (2) receipt: the 2001 study, by about 8s · (3) to copy: the roleplay, word for word · (4) a 3-step checklist · (5) the catch: research, not a promise, plus the way to beat an anchor · (6) pick a side · (7) Lila confident, Cara dry. Facts are in `facts/first-offer.md`. The viral advice is described, never quoted or named.
 
 - **Hook, Lila:** "The most viral salary advice on here says never say a number first. A study says that's backwards."
-- **Cara:** "2001. Three experiments. Buyers and sellers negotiating."
-- **Lila:** "And?"
-- **Cara:** "Whoever made the first offer got the better deal. The first number pulls the whole conversation towards it."
-- **Lila:** "So the first number is like… an anchor." **Cara:** "That's literally what they called it." *Pill: FIRST OFFERS AS ANCHORS · 2001.*
-- **Roleplay. Cara (the recruiter):** "So, what are your salary expectations?" **Lila (the candidate):** "Based on what this job pays, I'm looking at the top of that range." *Tick.*
-- **Cara, back as herself:** "A number you've researched, said first, at the high end of fair."
-- **Twist, Cara:** "But the study found one way to beat the anchor: ignore their number and keep thinking about your own target."
-- **Roleplay. Cara (the recruiter):** "We were thinking lower." **Lila:** "I understand. Based on the role, my number is still [her number]." *Tick.*
-- **Checklist:** ✓ know your number (official pay tables) ✓ say it first ✓ if they go first, think about your number, not theirs.
-- **Caption on screen:** "Research, not a promise. Every negotiation is different."
+- **Cara (receipt):** "2001. Three experiments, buyers and sellers. Whoever made the first offer got the better deal."
+- **Lila:** "Why?" **Cara:** "The first number pulls the whole conversation towards it. They called it an anchor." *Pill: FIRST OFFERS AS ANCHORS · 2001.*
+- **Roleplay. Cara (the recruiter):** "So, what are your salary expectations?" **Lila:** "Based on what this role pays, I'm looking at the top of the range." *Tick.*
+- **Cara, as herself:** "A number you've researched, said first, at the high end of fair."
+- **Catch and twist, Cara:** "But the study found one way to beat an anchor: ignore their number and keep thinking about your own target."
+- **Roleplay. Cara (the recruiter):** "We were thinking lower." **Lila:** "I understand. Based on the role, my number is still the same." *Tick.*
+- **Checklist:** ✓ know your number ✓ say it first ✓ if they go first, think about your number, not theirs.
+- **On screen:** "Research, not a promise."
 - **Button:** Lila: "I'm anchoring my rent." Cara: "Dev will not respond to that."
-- **Ending:** "Team say it first, or team never say a number?"
+- **Pick a side, Lila:** "Team say it first, or team never say a number?"
 
 ### Script 3: "Manifesting, but with a to-do list" (lane 5)
 

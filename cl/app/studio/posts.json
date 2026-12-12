@@ -51,6 +51,57 @@
   }
  },
  {
+  "id": "first-offer",
+  "title": "The most viral salary advice is backwards (what a 2001 study found)",
+  "hook": "The most viral salary advice says never say a number first. A study says that's backwards.",
+  "status": "ready",
+  "seconds": 70,
+  "rendered": "2026-12-12",
+  "video": "videos/first-offer.mp4?v=84d2e6a3",
+  "preview": "videos/first-offer.preview.mp4?v=a7da19c2",
+  "mb": 26,
+  "poster": "videos/first-offer.jpg?v=d77a0272",
+  "checks": [
+   {
+    "text": "Check the PubMed abstract (PMID 11642352) still says: three experiments; first-offer makers got better outcomes; first offers predicted final prices; the advantage was eliminated when the other negotiator focused on their own target / the opponent's alternatives or reservation price.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11642352/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "In three experiments (Galinsky & Mussweiler, 2001), whoever made the first offer got the better deal: the first number pulls the conversation towards it, an 'anchor'. The catch: the advantage disappeared when the other side ignored the first number and focused on their own target. So: know your number, say it first, and if they go first, go back to yours. Research, not a promise.\n\nTeam say it first, or team never say a number?\n\nAI-generated characters. Not financial advice.\n\n#salarynegotiation #careertok #money #jobinterview #moneytok\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "In three experiments (Galinsky & Mussweiler, 2001), whoever made the first offer got the better deal: the first number pulls the conversation towards it, an 'anchor'. The catch: the advantage disappeared when the other side ignored the first number and focused on their own target. So: know your number, say it first, and if they go first, go back to yours. Research, not a promise.\n\nTeam say it first, or team never say a number?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#salarynegotiation #careertok #money #jobinterview #moneytok",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Should you say a salary number first? What the research says",
+    "caption": "In three experiments (Galinsky & Mussweiler, 2001), whoever made the first offer got the better deal: the first number pulls the conversation towards it, an 'anchor'. The catch: the advantage disappeared when the other side ignored the first number and focused on their own target. So: know your number, say it first, and if they go first, go back to yours. Research, not a promise.\n\nTeam say it first, or team never say a number?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#salarynegotiation #careertok #money",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "In three experiments (Galinsky & Mussweiler, 2001), whoever made the first offer got the better deal: the first number pulls the conversation towards it, an 'anchor'. The catch: the advantage disappeared when the other side ignored the first number and focused on their own target. So: know your number, say it first, and if they go first, go back to yours. Research, not a promise.\n\nTeam say it first, or team never say a number?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Salary negotiation: why the first number matters",
+    "caption": "A 2001 study found whoever makes the first offer usually gets the better deal, because the first number acts as an anchor. How to use it, and how to beat it when they go first. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "The most viral salary advice says never say a number first. A 2001 study says the opposite 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
   "id": "gamestop",
   "title": "GameStop went up 2,700%. The SEC says it wasn't the squeeze",
   "hook": "In January 2021, a dying video game shop went up 2,700%.",
@@ -96,6 +147,57 @@
    },
    "x": {
     "caption": "Everyone tells GameStop as Reddit beating Wall Street. The SEC's own report has a twist 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
+  "id": "jobs-no-degree",
+  "title": "3 jobs that beat average pay with no degree (the government's own figures)",
+  "hook": "Nobody tells you this at school. The government lists which jobs pay more than average, with no degree.",
+  "status": "ready",
+  "seconds": 76,
+  "rendered": "2026-12-12",
+  "video": "videos/jobs-no-degree.mp4?v=dda7bb95",
+  "preview": "videos/jobs-no-degree.preview.mp4?v=6810ca62",
+  "mb": 29,
+  "poster": "videos/jobs-no-degree.jpg?v=4d874192",
+  "checks": [
+   {
+    "text": "Check BLS OOH still shows: all workers $50,980; real estate $57,400 + licence; electricians $63,190 + 4–5 year apprenticeship; wholesale & manufacturing sales reps $76,460, high school 'generally sufficient' for non-technical; technical $104,920 'typically need at least a bachelor's'.",
+    "url": "https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "The US Bureau of Labor Statistics publishes what jobs pay and how you get into them. The middle US worker earns $50,980. Real estate agents: $57,400 (licence, no degree). Electricians: $63,190 (paid 4–5 year apprenticeship). Sales reps selling to businesses: $76,460 (high school usually enough for most products). The catch: these are middle figures, so half earn less, and technical sales usually needs a degree. Search your job + 'Occupational Outlook Handbook', or your own country's pay tables.\n\nTeam electrician or team sales?\n\nAI-generated characters. Not financial advice.\n\n#money #careertok #nodegree #salary #moneytok\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "The US Bureau of Labor Statistics publishes what jobs pay and how you get into them. The middle US worker earns $50,980. Real estate agents: $57,400 (licence, no degree). Electricians: $63,190 (paid 4–5 year apprenticeship). Sales reps selling to businesses: $76,460 (high school usually enough for most products). The catch: these are middle figures, so half earn less, and technical sales usually needs a degree. Search your job + 'Occupational Outlook Handbook', or your own country's pay tables.\n\nTeam electrician or team sales?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #careertok #nodegree #salary #moneytok",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Jobs that beat average pay with no degree (official US figures)",
+    "caption": "The US Bureau of Labor Statistics publishes what jobs pay and how you get into them. The middle US worker earns $50,980. Real estate agents: $57,400 (licence, no degree). Electricians: $63,190 (paid 4–5 year apprenticeship). Sales reps selling to businesses: $76,460 (high school usually enough for most products). The catch: these are middle figures, so half earn less, and technical sales usually needs a degree. Search your job + 'Occupational Outlook Handbook', or your own country's pay tables.\n\nTeam electrician or team sales?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #careertok #nodegree",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "The US Bureau of Labor Statistics publishes what jobs pay and how you get into them. The middle US worker earns $50,980. Real estate agents: $57,400 (licence, no degree). Electricians: $63,190 (paid 4–5 year apprenticeship). Sales reps selling to businesses: $76,460 (high school usually enough for most products). The catch: these are middle figures, so half earn less, and technical sales usually needs a degree. Search your job + 'Occupational Outlook Handbook', or your own country's pay tables.\n\nTeam electrician or team sales?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "3 jobs that pay above average with no degree",
+    "caption": "Official US Bureau of Labor Statistics figures (May 2025): real estate agent $57,400, electrician $63,190, business sales rep $76,460, against a $50,980 middle wage. What each takes, and the catch. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "The government publishes which jobs pay more than average with no degree. Number 1 is the one everyone avoids 👇\n\nAI-generated characters. Not financial advice.",
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }

@@ -1,0 +1,761 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-getting-it-done.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Nobody tells you this at *school*. The government lists which jobs pay more than *average*… with *no degree*.",
+   "sec": 1,
+   "say": "[whispers] Nobody tells you this at school. The government lists which jobs pay more than average… with no degree.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "school",
+     "shot": {
+      "type": "card",
+      "big": "NOBODY\nTELLS YOU"
+     }
+    },
+    {
+     "on": "average",
+     "shot": {
+      "type": "card",
+      "big": "MORE THAN\nAVERAGE PAY"
+     }
+    },
+    {
+     "on": "no",
+     "shot": {
+      "type": "card",
+      "big": "NO DEGREE"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ],
+   "head": "No degree needed"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The US *Bureau of Labor Statistics*. The middle worker there earns about *fifty-one thousand* a year.",
+   "sec": 1,
+   "say": "[flat] The US Bureau of Labor Statistics. The middle worker there earns about fifty-one thousand a year.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "bureau",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-laptop-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "BLS · US GOVERNMENT",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "fifty",
+     "shot": {
+      "type": "card",
+      "big": "$50,980",
+      "small": "the middle US worker\n(May 2025)"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "grid",
+    "n": 10,
+    "hot": 5,
+    "cols": 10,
+    "icon": "dot",
+    "title": "The middle worker"
+   },
+   "line": "Half earn *more*, half earn *less*. That's the *bar*.",
+   "sec": 1,
+   "say": "[clearly] Half earn more, half earn less. That's the bar.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "less",
+     "shot": {
+      "type": "card",
+      "big": "HALF ABOVE\nHALF BELOW"
+     }
+    },
+    {
+     "on": "bar",
+     "shot": {
+      "type": "card",
+      "big": "THE BAR",
+      "small": "$50,980"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Number *three*.",
+   "sec": 1,
+   "say": "[fast] Number three.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "three",
+     "shot": {
+      "type": "card",
+      "big": "#3"
+     },
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-city-night-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Real estate agent*. About *fifty-seven thousand*. You need a *licence*, not a degree.",
+   "sec": 1,
+   "say": "[clearly] Real estate agent. About fifty-seven thousand. You need a licence, not a degree.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "real",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-city-night-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "REAL ESTATE AGENT",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "fifty",
+     "shot": {
+      "type": "card",
+      "big": "$57,400",
+      "small": "middle pay"
+     }
+    },
+    {
+     "on": "licence",
+     "shot": {
+      "type": "card",
+      "big": "LICENCE ✓\nDEGREE ✗"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So, selling *houses*. Fine.",
+   "sec": 1,
+   "say": "[dry] So, selling houses. Fine.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "houses",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-sit-down-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Number *two*.",
+   "sec": 1,
+   "say": "[fast] Number two.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "two",
+     "shot": {
+      "type": "card",
+      "big": "#2"
+     },
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "ELECTRICIAN"
+   },
+   "line": "*Electrician*. About *sixty-three thousand*. Four or five years of *training*… but you're *paid* while you learn.",
+   "sec": 1,
+   "say": "[clearly] Electrician. About sixty-three thousand. Four or five years of training… but you're paid while you learn.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "sixty",
+     "shot": {
+      "type": "card",
+      "big": "$63,190",
+      "small": "middle pay"
+     }
+    },
+    {
+     "on": "training",
+     "shot": {
+      "type": "card",
+      "big": "4–5 YEARS",
+      "small": "an apprenticeship"
+     }
+    },
+    {
+     "on": "paid",
+     "shot": {
+      "type": "card",
+      "big": "PAID TO\nTRAIN"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Paid to learn? Says *who*?",
+   "sec": 1,
+   "say": "[suspicious] Paid to learn? Says who?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "who",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-gasp-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Says the *government*.",
+   "sec": 1,
+   "say": "[smug] Says the government.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "BLS · MAY 2025 PAY",
+     "at": 0.2,
+     "pos": "lower"
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And number *one*…",
+   "sec": 1,
+   "say": "[whispers] And number one…",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "one",
+     "shot": {
+      "type": "card",
+      "big": "#1"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ],
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Sales reps* who sell to businesses. About *seventy-six thousand*. For most products, *high school* is usually enough.",
+   "sec": 1,
+   "say": "[excited] Sales reps who sell to businesses. About seventy-six thousand. For most products, high school is usually enough.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "sales",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-phone-read-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "SALES REP",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "seventy",
+     "shot": {
+      "type": "card",
+      "big": "$76,460",
+      "small": "middle pay"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    },
+    {
+     "on": "high",
+     "shot": {
+      "type": "card",
+      "big": "HIGH SCHOOL",
+      "small": "usually enough"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "It's the one everyone avoids, because of *rejection*. That's *why* it pays.",
+   "sec": 1,
+   "say": "[gossiping] It's the one everyone avoids, because of rejection. That's why it pays.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "rejection",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-phone-horror-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "REJECTION",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "on": "why",
+     "shot": {
+      "type": "card",
+      "big": "THAT’S WHY\nIT PAYS"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The catch. These are *middle* figures, so *half* earn less.",
+   "sec": 1,
+   "say": "[dry] The catch. These are middle figures, so half earn less.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "middle",
+     "shot": {
+      "type": "card",
+      "big": "THE CATCH"
+     }
+    },
+    {
+     "on": "half",
+     "shot": {
+      "type": "grid",
+      "n": 10,
+      "hot": 5,
+      "cols": 10,
+      "icon": "dot",
+      "title": "Half earn less"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Sales pay depends on what you *sell*. And *technical* sales usually *does* need a degree.",
+   "sec": 1,
+   "say": "[clearly] Sales pay depends on what you sell. And technical sales usually does need a degree.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "sell",
+     "shot": {
+      "type": "card",
+      "big": "IT\nDEPENDS",
+      "small": "on what you sell"
+     }
+    },
+    {
+     "on": "technical",
+     "shot": {
+      "type": "card",
+      "big": "$104,920",
+      "small": "technical sales:\nusually a degree"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-laptop-bed-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "To check, search your *job title* and *Occupational Outlook Handbook*. The government's job guide.",
+   "sec": 1,
+   "say": "[warm] To check, search your job title and Occupational Outlook Handbook. The government's job guide.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "job",
+     "shot": {
+      "type": "phone",
+      "app": "Search",
+      "rows": [
+       {
+        "text": "[your job] Occupational Outlook Handbook",
+        "ok": true
+       },
+       {
+        "text": "Look for: Pay, How to become one",
+        "ok": true
+       }
+      ],
+      "bg": "assets/library/scene-laptop-bed-b.jpg"
+     }
+    },
+    {
+     "on": "government",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-laptop-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "FREE · OFFICIAL",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Not in the US? Your government has its own *pay tables*.",
+   "sec": 1,
+   "say": "[flat] Not in the US? Your government has its own pay tables.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "pay",
+     "shot": {
+      "type": "card",
+      "big": "YOUR COUNTRY\nHAS ONE TOO"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "You're allowed to want more than *average*.",
+   "sec": 1,
+   "say": "[warm] You're allowed to want more than average.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "average",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-notebook-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "punch",
+       "at": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Team",
+     "value": "Electrician"
+    },
+    "right": {
+     "label": "Team",
+     "value": "Sales"
+    }
+   },
+   "line": "So… team *electrician*, or team *sales*?",
+   "sec": 1,
+   "say": "[playful] So… team electrician, or team sales?",
+   "fx": [],
+   "head": "Pick a side"
+  }
+ ],
+ "end": {
+  "title": "Team electrician\nor team sales?",
+  "sub": "Tell us below.\nUS pay, May 2025.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-a.jpg"
+ },
+ "post": {
+  "title": "3 jobs that beat average pay with no degree (the government's own figures)",
+  "hook": "Nobody tells you this at school. The government lists which jobs pay more than average, with no degree.",
+  "caption": "The US Bureau of Labor Statistics publishes what jobs pay and how you get into them. The middle US worker earns $50,980. Real estate agents: $57,400 (licence, no degree). Electricians: $63,190 (paid 4–5 year apprenticeship). Sales reps selling to businesses: $76,460 (high school usually enough for most products). The catch: these are middle figures, so half earn less, and technical sales usually needs a degree. Search your job + 'Occupational Outlook Handbook', or your own country's pay tables.",
+  "question": "Team electrician or team sales?",
+  "hashtags": [
+   "money",
+   "careertok",
+   "nodegree",
+   "salary",
+   "moneytok"
+  ],
+  "youtube_title": "Jobs that beat average pay with no degree (official US figures)",
+  "pinterest_title": "3 jobs that pay above average with no degree",
+  "pinterest_desc": "Official US Bureau of Labor Statistics figures (May 2025): real estate agent $57,400, electrician $63,190, business sales rep $76,460, against a $50,980 middle wage. What each takes, and the catch.",
+  "x": "The government publishes which jobs pay more than average with no degree. Number 1 is the one everyone avoids 👇",
+  "checks": [
+   {
+    "text": "Check BLS OOH still shows: all workers $50,980; real estate $57,400 + licence; electricians $63,190 + 4–5 year apprenticeship; wholesale & manufacturing sales reps $76,460, high school 'generally sufficient' for non-technical; technical $104,920 'typically need at least a bachelor's'.",
+    "url": "https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}

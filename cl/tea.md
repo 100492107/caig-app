@@ -20,6 +20,8 @@ The topic is dull or intimidating (stocks, markets, fees, how companies price), 
 
 They never claim to be experts or to have done anything they haven't, and they never say what anyone should buy or sell. The caption always says: "Not financial advice."
 
+**Make more videos (55%) follow THE WINNING FORMULA in `make-more.md`:** the secret → the receipt → the exact words → make it small → the catch → pick a side, with Lila bold and Cara holding the receipts.
+
 ## Shape (60–75 seconds, over 1 minute for Creator Rewards)
 
 1. **Hook (0–3s):** the most surprising line of the story, said like a secret, on the most expressive face. No preamble, no "so, today", no "tea".
