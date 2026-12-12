@@ -1,0 +1,86 @@
+# Money tea: the format (Joe, 10 Dec)
+
+**Top of the creative stack.** `CLAUDE.md` gives the plan. **`purpose.md` comes first: every script must pass its purpose check** (who it's for, what they get free, safe to look, a receipt, two-sided, one next step). Every video ends on **the bit for you** and **one small step**. `fizz.md` and `anti-slop.md` still apply. `show.md` (the heist serial) is parked.
+
+## The idea
+
+> Two girls, 21 and 22, who know the money stories everyone else finds too boring or too serious, and tell them like gossip.
+
+The topic is dull or intimidating (stocks, markets, fees, how companies price), so nobody learns it. The *delivery* is gossip: the hook, the pace, the tone, a gasp, a twist. **We never say "tea".** You can tell it's gossip from how they talk, not from a label (Joe, 10 Dec).
+
+**Worldwide (Joe, 10 Dec):** every topic must make sense to a viewer anywhere. Use dollars for global stories (it's the default money language online), local currency only for a local story, and say the country whenever a rule is national.
+
+## Who does what
+
+| | Lila (21) | Cara (22) |
+| --- | --- | --- |
+| Job | Has the tea. Opens, builds intrigue, reacts. | Has the receipts: numbers, dates, THE LEDGER. Cuts the drama down to the fact. |
+| Rhythm | Leans in, drops her voice for the secret, speeds up for the scandal. "And nobody tells you. *Obviously.*" / "Don't be dramatic." | Opens with a number, slow and flat. Undercuts Lila with the fact. "Says you." |
+| Tone | Fast, scandalised, delighted. Talks about herself in the third person when shocked. | Flat, dry, slower. Never excited about anything except a refund. |
+
+They never claim to be experts or to have done anything they haven't, and they never say what anyone should buy or sell. The caption always says: "Not financial advice."
+
+## Shape (60–75 seconds, over 1 minute for Creator Rewards)
+
+1. **Hook (0–3s):** the most surprising line of the story, said like a secret, on the most expressive face. No preamble, no "so, today", no "tea".
+2. **Reality check:** Cara undercuts it with a number.
+3. **The scandal:** the boring fact, framed as a secret ("decided in 1991").
+4. **Proof:** something you can see: a date, a number, a gov.uk screen.
+5. **What you do:** 2–3 steps, as a checklist that fills in.
+6. **The twist:** the catch nobody mentions.
+7. **The button:** a one-line exchange between the two of them.
+8. **The ending:** a question viewers want to answer in the comments, or the line that makes them send it to a friend. No "comment X" catchphrase.
+
+## Look: copy the reference videos (the haircut and mould videos, 10 Dec)
+
+- **Few pictures, constant edits.** About 6–10 pictures a video. Something changes every 0.7–1.5 seconds.
+- **The edit kit (built once in Remotion):**
+  - word-by-word keyword captions
+  - a headline and sub-line at the top
+  - date and amount pills ("DAY 1", "1991", "£")
+  - a number badge in the corner
+  - ticks and crosses
+  - a checklist that fills in
+  - recolouring one area (a tint mask)
+  - counters that roll up
+  - a phone-screen mock-up that types
+  - punch zooms
+  - a sound on every change
+- **Faces:** Disney Cara and Lila close-ups with the aligned mouth shapes (`<expr>-m1/-m2`), so only the mouth moves.
+- **Never on the picture:** the AI label (it goes in the caption and platform settings). The "Ad" label does go on the picture for paid posts.
+
+## Rules (non-negotiable)
+
+- **Facts:** every claim is checked on gov.uk or the official source on the day, and the URL goes in the script. Never invent amounts, deadlines or outcomes. If a source doesn't say it, we don't say it.
+- **Investing and markets are in scope (Joe, 10 Dec).** Fair, clear and not misleading:
+  - explain how it works, tell the real story, and show the risk as plainly as the upside
+  - never say what to buy or sell, never promise or imply returns, no personal advice
+  - past performance is never shown as a promise
+  - paid or affiliate links to investment, trading or crypto products only through the firm's own approved promotion, with its risk warning, labelled as an ad, and only with Joe's OK
+- **Ads:** every affiliate or referral link is labelled as an ad, on the picture and in the caption.
+- **Scope:** worldwide by default. A national rule is named as one ("in the UK…").
+
+## The five pillars (Joe, 10 Dec; research in `money-goldmine.md`)
+
+People avoid money content because it makes them feel judged, not because it's boring. Gossip removes the shame. The mix:
+- **Money drama:** 20%
+- **They're getting you:** how companies take your money, 25%
+- **Nobody told us:** the basics, 25%
+- **Skint glow-up:** Cara and Lila's own tight budget, 20%
+- **The feeling:** money shame and avoidance, never judged, 10%
+
+Cara and Lila are skint too, so they're never above the viewer.
+
+## Topic bank (worldwide; each must pass the fact check before scripting)
+
+- **Money stories (drama):** the FTX collapse · GameStop and the short squeeze · Enron · the 2008 crash in 60 seconds · tulip mania · Theranos · WeWork · the Bernie Madoff scheme · Nick Leeson and Barings Bank
+- **How markets work:** what a stock actually is · why prices move · what an index fund is · compound interest (and compound *fees*) · inflation eating savings · what "the Fed raised rates" means for you · why most active funds lose to the index (with the source)
+- **How companies get your money:** decoy pricing · subscription traps · "free" trials · drip pricing and hidden fees · shrinkflation · how airlines price seats · loyalty points maths · buy now, pay later
+- **Money psychology:** why £/$9.99 works · lifestyle creep · the latte myth, with real maths
+
+## Money (per video)
+
+- **Ad revenue:** TikTok Creator Rewards, YouTube.
+- **Email list:** the link in bio, with a free guide.
+- **Sales posts (about 1 in 3), labelled as ads:** cashback sites, comparison and switching deals, bank refer-a-friend (current accounts only), money-saving products.
+- **Later:** our own digital product (a "bills reset" checklist or planner).

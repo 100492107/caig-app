@@ -1,0 +1,200 @@
+{
+  "id": "the-deposit-p3",
+  "type": "D-slides (Cara & Lila)",
+  "series": "THE DEPOSIT · Season 1",
+  "episode": "THE KIT",
+  "is_ad": false,
+  "hook": "Our landlord hasn't returned a deposit in 11 years. We have 3 days.",
+  "caption": "3 crimes. 3 days. one kit 🧰 part 3 of 4 #diy #rentalhacks #renting #ukrenters #manchester #flatshare · AI-generated characters",
+  "slides": [
+    {
+      "image": "assets/flow/the-deposit/p3-stain.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*CARA & LILA*",
+          "y": 80,
+          "size": 40
+        },
+        {
+          "text": "Our landlord hasn't returned\na deposit in 11 years.\nWe have *3 days.*",
+          "y": 1480,
+          "size": 58
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/07-kit.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "The *kit.*",
+          "y": 120,
+          "size": 100,
+          "who": "cara"
+        },
+        {
+          "text": "Filler. Gloves. Tape.\nA head torch.\nNo fear.",
+          "y": 1500,
+          "size": 64
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/08-wall.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "Spatula.",
+          "y": 1280,
+          "size": 66,
+          "who": "lila"
+        },
+        {
+          "text": "Filling knife.",
+          "y": 1440,
+          "size": 66,
+          "who": "cara"
+        },
+        {
+          "text": "*Spatula,* doctor.",
+          "y": 1600,
+          "size": 66,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p3-wall-done.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Invisible.",
+          "y": 1300,
+          "size": 62,
+          "who": "cara"
+        },
+        {
+          "text": "Like it never happened.",
+          "y": 1470,
+          "size": 62,
+          "who": "lila"
+        },
+        {
+          "text": "It *didn't.*",
+          "y": 1640,
+          "size": 66,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/09-hob.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "Lila had never\ntouched a *hob.*",
+          "y": 1440,
+          "size": 68,
+          "who": "lila"
+        },
+        {
+          "text": "We know.",
+          "y": 1680,
+          "size": 68,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p3-hob-done.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Lila has *touched*\na hob.",
+          "y": 1460,
+          "size": 74,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p3-carpet-done.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "He's *sitting* on it.",
+          "y": 1420,
+          "size": 64,
+          "who": "cara"
+        },
+        {
+          "text": "He's *guarding* it.",
+          "y": 1600,
+          "size": 70,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p3-stare.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "He's never\n*seen* the wall.",
+          "y": 1460,
+          "size": 70,
+          "who": "lila"
+        },
+        {
+          "text": "THE DEPOSIT · Part 3 of 4",
+          "y": 1720,
+          "size": 40
+        },
+        {
+          "text": "*@caraandlila*",
+          "y": 1780,
+          "size": 40
+        }
+      ],
+      "dev": "Lovely work on the wall girls x",
+      "devY": 1170
+    }
+  ],
+  "post": {
+    "tiktok": {
+      "caption": "3 crimes. 3 days. one kit 🧰 part 3 of 4",
+      "hashtags": [
+        "renting",
+        "rentalhacks",
+        "diy",
+        "ukrenters",
+        "manchester"
+      ]
+    },
+    "instagram": {
+      "caption": "Three crimes. Three days until the inspection. One kit. 🧰\n\nThe wall. The hob. The carpet. And a landlord who's never seen any of it… or has he?\n\nTHE DEPOSIT · Part 3 of 4. Swipe ➡️",
+      "hashtags": [
+        "renting",
+        "rentalhacks",
+        "diy",
+        "ukrenters",
+        "manchester"
+      ]
+    },
+    "shorts": {
+      "title": "Fixing 3 rental disasters in 3 days (Part 3 of 4)",
+      "description": "THE DEPOSIT, Part 3: The Kit. Filling the wall, cleaning the hob, rescuing the carpet before the inspection.",
+      "hashtags": [
+        "shorts",
+        "renting",
+        "rentalhacks"
+      ]
+    },
+    "pinterest": {
+      "title": "THE DEPOSIT, Part 3: 3 rental disasters, 3 days",
+      "description": "Patching a wall, cleaning a hob and saving a carpet before a move-out inspection. Cara and Lila, Flat 4B.",
+      "link": ""
+    }
+  }
+}

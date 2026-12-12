@@ -1,0 +1,412 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-investigations.mp3",
+  "vol": 0.28
+ },
+ "credits": "Music: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Record scratch: \"Scratch Speed\" by Racche, CC BY 3.0. Edited and synced to picture.",
+ "beats": [
+  {
+   "shot": {
+    "type": "face",
+    "who": "lila",
+    "expr": "surprised"
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "They got *all* their money back… and they *still* lost.",
+   "say": "[whispers] They got all their money back… [normal] and they still lost.",
+   "head": "Got it all back.",
+   "sub": "Still lost.",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "unimpressed"
+   },
+   "who": "cara",
+   "sec": 1,
+   "line": "One hundred and nineteen percent. And they lost.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "119%",
+     "at": 0.3,
+     "pos": "top",
+     "sound": "slam"
+    },
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 2.0,
+     "pos": [
+      820,
+      520
+     ],
+     "size": 220
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "card",
+    "color": "#1b2a4a",
+    "big": "NOV\n2022",
+    "small": "the biggest crypto exchange\nyou'd heard of…"
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "Okay. November 2022. The *biggest* crypto exchange you'd heard of…",
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "card",
+    "color": "#0d3b3b",
+    "big": "FTX"
+   },
+   "who": "lila",
+   "sec": 1.2,
+   "line": "…*FTX*.",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "phone",
+    "app": "News",
+    "rows": [
+     {
+      "text": "LEAKED: the trading firm's balance sheet"
+     },
+     {
+      "text": "Traders start to panic"
+     }
+    ]
+   },
+   "who": "cara",
+   "sec": 1,
+   "line": "A news site leaks the books of his *other* company.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "THE REPORT",
+     "at": 0.2,
+     "pos": [
+      540,
+      330
+     ],
+     "sound": "paper"
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "boxes",
+    "a": "ALAMEDA",
+    "b": "FTX'S COIN"
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "Billions of it? In a coin FTX *made up itself*."
+  },
+  {
+   "shot": {
+    "type": "phone",
+    "app": "Wallet",
+    "rows": [
+     {
+      "text": "Balance: pending…"
+     }
+    ],
+    "button": "WITHDRAW",
+    "taps": 6
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "So everyone tries to take their money out. At *once*.",
+   "fx": []
+  },
+  {
+   "shot": {
+    "type": "card",
+    "color": "#3a0d0d",
+    "big": "11 NOV\n2022"
+   },
+   "who": "cara",
+   "sec": 1,
+   "line": "Nine days later. Bankrupt.",
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "BANKRUPT",
+     "at": 1.0,
+     "pos": "lower"
+    }
+   ],
+   "quiet": true
+  },
+  {
+   "shot": {
+    "type": "card",
+    "color": "#2b1a0d",
+    "big": "7\nCOUNTS"
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "The founder? *Convicted*. On seven counts.",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.9,
+     "sound": "gavel"
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "neutral"
+   },
+   "who": "cara",
+   "sec": 1,
+   "line": "Twenty-five years.",
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 25,
+     "suffix": " YEARS",
+     "at": 0.1,
+     "dur": 1,
+     "pos": "top"
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "lila",
+    "expr": "surprised"
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "The judge said customers lost *eight billion* dollars.",
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 8000000000,
+     "prefix": "$",
+     "at": 1.0,
+     "dur": 1.4,
+     "pos": "top",
+     "color": "#FF3B30"
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "unimpressed"
+   },
+   "who": "cara",
+   "sec": 1,
+   "line": "Then the twist.",
+   "quiet": true,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.1,
+     "sound": "scratch"
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "card",
+    "color": "#0d3b1d",
+    "big": "~119%",
+    "small": "paid back to most customers"
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "The clean-up team found enough to pay people back. *Plus* extra.",
+   "fx": [
+    {
+     "type": "mark",
+     "ok": true,
+     "at": 1.6,
+     "pos": [
+      540,
+      1150
+     ],
+     "size": 220
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "lila",
+    "expr": "proud"
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "So… happy ending?"
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "unimpressed"
+   },
+   "who": "cara",
+   "sec": 1,
+   "line": "They paid you what it was worth… *the day it collapsed*.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "NOV 2022 PRICES",
+     "at": 1.5,
+     "pos": "top",
+     "color": "#FF3B30",
+     "ink": "#fff",
+     "sound": "wrong"
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "1 bitcoin\nNov 2022",
+     "value": "~$16,000"
+    },
+    "right": {
+     "label": "1 bitcoin\nDec 2026",
+     "value": "~$46,000",
+     "color": "#30D158"
+    }
+   },
+   "who": "cara",
+   "sec": 1,
+   "line": "One bitcoin then: about *sixteen thousand*."
+  },
+  {
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Paid back\n(119%)",
+     "value": "~$19,000"
+    },
+    "right": {
+     "label": "If you'd kept\nthe coin",
+     "value": "~$46,000",
+     "color": "#30D158"
+    }
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "And if you'd *held* it since?",
+   "fx": [
+    {
+     "type": "ring",
+     "box": [
+      0.52,
+      0.24,
+      0.45,
+      0.43
+     ],
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "lila",
+    "expr": "neutral"
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "So you got all your money back… just not your *bitcoin*.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "✓ MONEY",
+     "at": 1.0,
+     "pos": [
+      300,
+      470
+     ],
+     "color": "#30D158",
+     "sound": "ding"
+    },
+    {
+     "type": "pill",
+     "text": "✗ BITCOIN",
+     "at": 2.4,
+     "pos": [
+      780,
+      470
+     ],
+     "color": "#FF3B30",
+     "ink": "#fff",
+     "sound": "wrong"
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "neutral"
+   },
+   "who": "cara",
+   "sec": 1,
+   "line": "On paper, everyone won.",
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 1.6,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "lila",
+    "expr": "surprised"
+   },
+   "who": "lila",
+   "sec": 1,
+   "line": "Would you take the 119%… or your coins back?",
+   "head": "Your pick?"
+  }
+ ],
+ "end": {
+  "title": "119% or\nyour coins?",
+  "sub": "Tell us below.\nNot financial advice.",
+  "sec": 2.5
+ }
+}

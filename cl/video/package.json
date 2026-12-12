@@ -1,0 +1,30 @@
+{
+  "name": "cl-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "video": "node scripts/render.mjs",
+    "slides": "node scripts/slides.mjs",
+    "studio": "remotion studio src/index.ts --public-dir=..",
+    "export": "node scripts/export.mjs",
+    "episode": "node scripts/episode.mjs",
+    "cut": "node scripts/cut.mjs",
+    "tea": "node scripts/tea.mjs",
+    "post": "node scripts/post.mjs",
+    "post-studio": "node scripts/studio.mjs",
+    "voices": "node scripts/voices.mjs",
+    "toon": "node scripts/toon.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "id": "the-deposit-p1",
+  "type": "D-slides (Cara & Lila)",
+  "series": "THE DEPOSIT · Season 1",
+  "episode": "THE JOB",
+  "is_ad": false,
+  "hook": "Our landlord hasn't returned a deposit in 11 years.",
+  "caption": "our landlord knows things he shouldn't x part 1 of 4 🕵️‍♀️ #landlord #deposit #renting #ukrenters #manchester #flatshare · AI-generated characters",
+  "slides": [
+    {
+      "image": "assets/flow/the-deposit/01-hallway-torches.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "*CARA & LILA*",
+          "y": 120,
+          "size": 44
+        },
+        {
+          "text": "Our landlord hasn't\nreturned a deposit\nin *11 years.*",
+          "y": 1380,
+          "size": 80
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/02-sofa-phone.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Dev. Our landlord.\nThree years.",
+          "y": 1330,
+          "size": 60,
+          "who": "lila"
+        },
+        {
+          "text": "Never *seen* him.",
+          "y": 1560,
+          "size": 70,
+          "who": "cara"
+        }
+      ],
+      "dev": "Move-out inspection Friday 9am. I'll be thorough girls.",
+      "devY": 170
+    },
+    {
+      "image": "assets/flow/the-deposit/p1-lila-phone.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "...We never told him\nabout the *carpet.*",
+          "y": 1420,
+          "size": 68,
+          "who": "lila"
+        }
+      ],
+      "dev": "Especially the carpet x",
+      "devY": 150
+    },
+    {
+      "image": "assets/flow/the-deposit/03-ledger.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "*£1,200.*",
+          "y": 110,
+          "size": 96,
+          "who": "cara"
+        },
+        {
+          "text": "That's a lot of candles.",
+          "y": 1330,
+          "size": 62,
+          "who": "lila"
+        },
+        {
+          "text": "That's *January.*",
+          "y": 1530,
+          "size": 70,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/05-evidence.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "Three crimes.",
+          "y": 1270,
+          "size": 64,
+          "who": "lila"
+        },
+        {
+          "text": "One night.",
+          "y": 1430,
+          "size": 64,
+          "who": "cara"
+        },
+        {
+          "text": "We do *not* talk\nabout that night.",
+          "y": 1590,
+          "size": 60,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p1-plan.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "1. The wall.\n2. The hob.\n3. The carpet.",
+          "y": 110,
+          "size": 64
+        },
+        {
+          "text": "*Four* days.\nThree jobs.",
+          "y": 1380,
+          "size": 64,
+          "who": "cara"
+        },
+        {
+          "text": "And one *Lila.*",
+          "y": 1620,
+          "size": 66,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/04-title-walk.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "*THE DEPOSIT*",
+          "y": 80,
+          "size": 128
+        },
+        {
+          "text": "Lila had never\nbeen so *ready.*",
+          "y": 1450,
+          "size": 68,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/06-biscuit.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Biscuit. Next door's cat.\nLets himself in.\nNobody's *ever* met next door.",
+          "y": 110,
+          "size": 54
+        },
+        {
+          "text": "Did *you* see anything?",
+          "y": 1480,
+          "size": 64,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/wrong-flat/1-cara-text.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "*11:52pm.*",
+          "y": 150,
+          "size": 110
+        },
+        {
+          "text": "We never told him\nabout the *hob* either.",
+          "y": 1500,
+          "size": 62,
+          "who": "cara"
+        }
+      ],
+      "dev": "Ps. Mind the hob x",
+      "devY": 1250
+    },
+    {
+      "image": "assets/flow/the-deposit/p1-window.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Somebody's *talking.*",
+          "y": 1380,
+          "size": 96
+        },
+        {
+          "text": "THE DEPOSIT · Part 1 of 4",
+          "y": 1640,
+          "size": 40
+        },
+        {
+          "text": "*@caraandlila*",
+          "y": 1700,
+          "size": 40
+        }
+      ]
+    }
+  ],
+  "post": {
+    "tiktok": {
+      "caption": "our landlord knows things he shouldn't x 🕵️‍♀️ part 1 of 4",
+      "hashtags": [
+        "renting",
+        "landlord",
+        "ukrenters",
+        "flatshare",
+        "manchester"
+      ]
+    },
+    "instagram": {
+      "caption": "Our landlord hasn't returned a deposit in 11 years. We've never seen him. And he knows about the carpet. 🕵️‍♀️\n\nTHE DEPOSIT · Part 1 of 4. Swipe ➡️\nFollow so you don't miss Part 2.",
+      "hashtags": [
+        "renting",
+        "landlord",
+        "ukrenters",
+        "flatshare",
+        "manchester"
+      ]
+    },
+    "shorts": {
+      "title": "Our landlord hasn't returned a deposit in 11 years (Part 1 of 4)",
+      "description": "THE DEPOSIT, Part 1: The Job. Three years in Flat 4B, never met the landlord, and somehow he knows everything.",
+      "hashtags": [
+        "shorts",
+        "renting",
+        "landlord"
+      ]
+    },
+    "pinterest": {
+      "title": "THE DEPOSIT, Part 1: our landlord knows things he shouldn't",
+      "description": "A tiny heist about getting a rental deposit back. Cara and Lila, Flat 4B, Manchester.",
+      "link": ""
+    }
+  }
+}

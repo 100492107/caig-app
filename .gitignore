@@ -44,3 +44,14 @@ portable-ai-exports/
 .venv-qwen-vision/
 .venv-caption/
 .venv-source/
+
+# Rendered videos (large)
+cl/out/*.mp4
+cl/export/
+cl/out/*/
+
+# Sound library (250 MB, from kaomei/stickman-video-director; licences in its CREDITS.md)
+cl/assets/sounds/
+
+# Studio artifact copies of rendered videos
+cl/app/studio/videos/*.mp4

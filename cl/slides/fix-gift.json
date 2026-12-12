@@ -1,0 +1,148 @@
+{
+ "id": "fix-gift",
+ "type": "D3 £20 fix (Cara & Lila)",
+ "is_ad": true,
+ "keyword": "GIFT",
+ "hook": "Christmas list: nothing.",
+ "caption": "Ad. the friend who says she wants nothing for christmas 🎁 · Link in bio (caraandlila.com/shop), or comment GIFT on Instagram. As an Amazon Associate we earn from qualifying purchases. AI-generated characters.",
+ "slides": [
+  {
+   "image": "assets/flow/fix/fix-gift-1.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Christmas list:\n*nothing.*",
+     "y": 1420,
+     "size": 80,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-gift-2.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "She's said that\n*4 years* running.",
+     "y": 1420,
+     "size": 72,
+     "who": "lila"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-gift-3.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "I'm *not* cold.",
+     "y": 1460,
+     "size": 80,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-gift-4.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Exhibit *A.*",
+     "y": 1460,
+     "size": 84,
+     "who": "lila"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-gift-5.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Merry Christmas.\n*Don't argue.*",
+     "y": 1500,
+     "size": 74,
+     "who": "lila"
+    }
+   ],
+   "product": {
+    "asin": "B0D8VHSJWN"
+   },
+   "tag": [
+    600,
+    850
+   ],
+   "cardW": 400
+  },
+  {
+   "image": "assets/flow/fix/fix-gift-6.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Still don't\n*need* it.",
+     "y": 1380,
+     "size": 76,
+     "who": "cara"
+    },
+    {
+     "text": "Link in bio · or comment *GIFT*",
+     "y": 1640,
+     "size": 44,
+     "style": "box"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "tiktok": {
+   "caption": "the friend who says she wants nothing for christmas 🎁\n\nlink in bio 🔗 As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "christmasgifts",
+    "giftsforher",
+    "renting",
+    "ukrenters",
+    "heatedthrow"
+   ]
+  },
+  "instagram": {
+   "caption": "The friend who says she wants nothing for Christmas. Four years running. 🎁\n\nSo Lila bought her a heated throw.\n\nComment GIFT and we'll DM you the link, or it's on caraandlila.com/shop.\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "christmasgifts",
+    "giftsforher",
+    "renting",
+    "ukrenters",
+    "heatedthrow",
+    "giftideas"
+   ]
+  },
+  "shorts": {
+   "title": "The friend who says she wants nothing for Christmas",
+   "description": "The friend who says she wants nothing for Christmas. Four years running. 🎁\n\nSo Lila bought her a heated throw.\n\nThe link is on caraandlila.com/shop. As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "shorts",
+    "christmasgifts",
+    "giftsforher"
+   ]
+  },
+  "facebook": {
+   "caption": "The friend who says she wants nothing for Christmas. Four years running. 🎁\n\nSo Lila bought her a heated throw.\n\nLink: caraandlila.com/shop\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "christmasgifts",
+    "giftsforher",
+    "renting"
+   ]
+  },
+  "x": {
+   "caption": "the friend who says she wants nothing for christmas 🎁 · caraandlila.com/shop",
+   "hashtags": [
+    "christmasgifts",
+    "giftsforher"
+   ]
+  },
+  "pinterest": {
+   "title": "Gift idea for the friend who is always cold",
+   "description": "The friend who says she wants nothing for Christmas. Four years running. 🎁 As an Amazon Associate we earn from qualifying purchases.",
+   "link": "https://www.amazon.co.uk/dp/B0D8VHSJWN?tag=caraandlila0c-21"
+  }
+ }
+}

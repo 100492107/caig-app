@@ -1,0 +1,57 @@
+{
+ "id": "m-first-share",
+ "type": "D2-twist",
+ "is_ad": false,
+ "hook": "In 1602 a maid bought a share",
+ "caption": "Her name was Neeltgen Cornelis, and she was one of 1,143 people in the Dutch East India Company's first share sale. Did you know you might already own shares? #money #investing #stockmarket #history #moneytok · Not financial advice · AI-generated characters",
+ "source": "facts/first-share.md",
+ "slides": [
+  {
+   "image": "assets/library/lila-whisper-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "In 1602, a *maid* bought\na piece of a company",
+     "y": 140,
+     "size": 74
+    }
+   ]
+  },
+  {
+   "image": "assets/library/cara-explain-b.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "1,143 people bought in.\nAnyone was *allowed*.",
+     "y": 140,
+     "size": 72,
+     "who": "cara"
+    },
+    {
+     "text": "That's how the stock market started",
+     "y": 1290,
+     "size": 48,
+     "style": "box"
+    }
+   ]
+  },
+  {
+   "image": "assets/library/lila-point-b.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "A share = a tiny\npiece of a *company*",
+     "y": 140,
+     "size": 76,
+     "who": "lila"
+    },
+    {
+     "text": "It can go up. It can go to zero.\nDid you know your pension might own some?",
+     "y": 1240,
+     "size": 44,
+     "style": "box"
+    }
+   ]
+  }
+ ]
+}

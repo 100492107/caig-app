@@ -1,0 +1,194 @@
+{
+  "id": "the-deposit-p2",
+  "type": "D-slides (Cara & Lila)",
+  "series": "THE DEPOSIT · Season 1",
+  "episode": "THAT NIGHT",
+  "is_ad": false,
+  "hook": "Three weeks ago. Lila's birthday. Budget: £11.",
+  "caption": "the night we lost the deposit. budget £11. crimes 3. witnesses 1 🎂🐈 part 2 of 4 #birthday #renting #ukrenters #manchester #flatshare · AI-generated characters",
+  "slides": [
+    {
+      "image": "assets/flow/the-deposit/p2-crown.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*CARA & LILA*",
+          "y": 80,
+          "size": 40
+        },
+        {
+          "text": "*THAT NIGHT*",
+          "y": 140,
+          "size": 110
+        },
+        {
+          "text": "Three weeks ago.\nLila's birthday.\nBudget: *£11.*",
+          "y": 1380,
+          "size": 70
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p2-wine.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Who bought you\nred wine?",
+          "y": 1380,
+          "size": 62,
+          "who": "cara"
+        },
+        {
+          "text": "*Lila* bought Lila\nred wine.",
+          "y": 1600,
+          "size": 62,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p2-shelf.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "You got me\na *shelf?*",
+          "y": 1360,
+          "size": 64,
+          "who": "lila"
+        },
+        {
+          "text": "I got you *storage.*",
+          "y": 1600,
+          "size": 66,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p2-hole.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*Crime one.*",
+          "y": 110,
+          "size": 110
+        },
+        {
+          "text": "...Noted.",
+          "y": 1560,
+          "size": 80,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p2-fondue.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "It's not a fire.\nIt's *fondue.*",
+          "y": 1280,
+          "size": 60,
+          "who": "lila"
+        },
+        {
+          "text": "It's a *fire.*",
+          "y": 1480,
+          "size": 66,
+          "who": "cara"
+        },
+        {
+          "text": "*Crime two.*",
+          "y": 1640,
+          "size": 96
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p2-tail.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "*Crime three.*",
+          "y": 1450,
+          "size": 120
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p2-floor.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Best birthday *ever.*",
+          "y": 100,
+          "size": 62,
+          "who": "lila"
+        },
+        {
+          "text": "We're never seeing\nthat deposit again.",
+          "y": 270,
+          "size": 58,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/p2-leaving.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "Only one *witness.*",
+          "y": 1400,
+          "size": 96
+        },
+        {
+          "text": "THE DEPOSIT · Part 2 of 4",
+          "y": 1640,
+          "size": 40
+        },
+        {
+          "text": "*@caraandlila*",
+          "y": 1700,
+          "size": 40
+        }
+      ]
+    }
+  ],
+  "post": {
+    "tiktok": {
+      "caption": "the night we lost the deposit. budget £11. crimes 3. witnesses 1 🎂🐈 part 2 of 4",
+      "hashtags": [
+        "renting",
+        "flatshare",
+        "ukrenters",
+        "birthday",
+        "manchester"
+      ]
+    },
+    "instagram": {
+      "caption": "Three weeks ago. Lila's birthday. Budget: £11. 🎂\n\nCrime one: the wall. Crime two: the hob. Crime three: the carpet. Witnesses: one. 🐈\n\nTHE DEPOSIT · Part 2 of 4. Swipe ➡️",
+      "hashtags": [
+        "renting",
+        "flatshare",
+        "ukrenters",
+        "birthday",
+        "manchester"
+      ]
+    },
+    "shorts": {
+      "title": "The night we lost our deposit (Part 2 of 4)",
+      "description": "THE DEPOSIT, Part 2: That Night. A £11 birthday, three crimes and one witness.",
+      "hashtags": [
+        "shorts",
+        "renting",
+        "flatshare"
+      ]
+    },
+    "pinterest": {
+      "title": "THE DEPOSIT, Part 2: the night we lost the deposit",
+      "description": "Lila's £11 birthday and the three crimes that cost a deposit. Cara and Lila, Flat 4B.",
+      "link": ""
+    }
+  }
+}

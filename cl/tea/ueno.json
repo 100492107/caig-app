@@ -1,0 +1,374 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-cipher.mp3",
+  "vol": 0.3
+ },
+ "credits": "Music: \"Cipher\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Record scratch: \"Scratch Speed\" by Racche, CC BY 3.0. Edited and synced to picture.",
+ "inset": false,
+ "gap": 0.1,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "clip",
+    "src": "assets/library/lila-gasp-clip.mp4",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Three *million* people woke up… and their bank was just *gone*.",
+   "say": "[whispers] Three million people woke up… [normal] and their bank was just gone.",
+   "head": "Paraguay, Nov 2026",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 2.0
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "phone",
+    "app": "ueno",
+    "rows": [
+     {
+      "text": "Service unavailable",
+      "ok": false
+     },
+     {
+      "text": "Payments: offline",
+      "ok": false
+     }
+    ],
+    "bg": "assets/library/lila-phone-horror-a.jpg"
+   },
+   "line": "Paraguay. November. A phone bank called *Ueno* just… stops. *Overnight.*",
+   "say": "[fast, gossiping] Paraguay. November. A phone bank called Ueno just… stops. Overnight.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "By this year, *six in ten* adults in the whole country banked with it.",
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 6,
+     "suffix": " IN 10",
+     "at": 0.8,
+     "dur": 0.8,
+     "pos": [
+      540,
+      1200
+     ]
+    }
+   ],
+   "sec": 1,
+   "say": "[excited] By this year, six in ten adults in the whole country banked with it."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Safety cushion\nthe law demands",
+     "value": "12%"
+    },
+    "right": {
+     "label": "Ueno's\nreal number",
+     "value": "5.5%",
+     "color": "#FF3B30"
+    },
+    "bg": "assets/library/cara-laptop-a.jpg"
+   },
+   "line": "The central bank checks the books. Its safety cushion? *Less than half* the legal minimum.",
+   "say": "[dry] The central bank checks the books. Its safety cushion? Less than half the legal minimum.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "boxes",
+    "a": "UENO BANK",
+    "b": "ITS OWNERS' COMPANIES",
+    "bg": "assets/library/cara-explain-a.jpg"
+   },
+   "fx": [
+    {
+     "type": "pill",
+     "text": "~$146M",
+     "at": 0.3,
+     "pos": [
+      540,
+      890
+     ],
+     "sound": "cash"
+    }
+   ],
+   "line": "*146 million dollars* in risky loans… to companies linked to its *own owners*.",
+   "say": "[sarcastically] 146 million dollars in risky loans… to companies linked to its own owners.",
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Lending to your own side. *Bold.*",
+   "quiet": true,
+   "sec": 1,
+   "say": "[sarcastically] Lending to your own side. Bold.",
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 850000000,
+     "prefix": "$",
+     "at": 0.3,
+     "dur": 1.2,
+     "pos": [
+      540,
+      1200
+     ]
+    }
+   ],
+   "line": "Plus *850 million* of public money. Including *pensions*.",
+   "say": "[casually] Plus 850 million dollars of public money. Including pensions.",
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.32
+    ]
+   },
+   "line": "*Pensions?!*",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.1,
+     "sound": "scratch"
+    }
+   ],
+   "sec": 1,
+   "say": "[shocked] Pensions?!"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "color": "#2b1a0d",
+    "big": "THE\nPRESIDENT",
+    "small": "owned shares in the\nbank's group until 2025"
+   },
+   "line": "Then the twist. The *president* had owned shares in the bank's group.",
+   "say": "[dramatic] Then the twist. The president had owned shares in the bank's group.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-shock-b.jpg",
+    "focus": [
+     0.5,
+     0.32
+    ]
+   },
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "REMOVED",
+     "at": 1.2,
+     "pos": "mid"
+    }
+   ],
+   "line": "Three days later? *Impeached.* Removed. Charged, *not* convicted.",
+   "say": "[scandalised] Three days later? Impeached. Removed. Charged, not convicted.",
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So did everyone just lose *everything*?",
+   "sec": 1,
+   "say": "[worried] So did everyone just lose everything?",
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 1800000,
+     "suffix": " PAID",
+     "at": 2.6,
+     "dur": 1.0,
+     "pos": [
+      540,
+      1200
+     ],
+     "color": "#30D158"
+    }
+   ],
+   "line": "No. Paraguay *guarantees* savings, up to a limit. About *1.8 million* people have been paid.",
+   "say": "[reassuring] No. Paraguay guarantees savings, up to a limit. About 1.8 million people have been paid.",
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "phone",
+    "app": "Is my money protected?",
+    "rows": [
+     {
+      "text": "US: $250,000 per bank",
+      "ok": true
+     },
+     {
+      "text": "UK: £120,000 per bank",
+      "ok": true
+     },
+     {
+      "text": "EU: €100,000 per bank",
+      "ok": true
+     }
+    ]
+   },
+   "line": "And wherever you live, there's a limit. US: *250 thousand* dollars per bank. UK: *120 thousand* pounds.",
+   "say": "[clearly] And wherever you live, there's a limit. US: 250 thousand dollars per bank. UK: 120 thousand pounds.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "phone",
+    "app": "Your 2-minute check",
+    "rows": [
+     {
+      "text": "Is it a bank, or just an app?",
+      "ok": true
+     },
+     {
+      "text": "How much of it is covered?",
+      "ok": true
+     }
+    ]
+   },
+   "line": "So today, check one thing: is your money actually in a *bank*? And how much is *covered*?",
+   "say": "[clearly] So today, check one thing: is your money actually in a bank? And how much is covered?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Would you keep it all in *one* bank… or *split* it?",
+   "head": "Your pick?",
+   "sec": 1,
+   "say": "[playful] Would you keep it all in one bank… or split it?",
+   "fx": []
+  }
+ ],
+ "end": {
+  "title": "One bank or\nsplit it?",
+  "sub": "Tell us below.\nNot financial advice.",
+  "sec": 2.5,
+  "bg": "assets/library/both-lean-in-b.jpg"
+ },
+ "post": {
+  "title": "3 million people woke up and their bank was gone",
+  "hook": "Three million people woke up… and their bank was just gone.",
+  "caption": "Three million people woke up and their bank app just… stopped. Paraguay, November 2026: the Ueno Bank story, the president twist, and the one rule that decides whether your savings are protected.",
+  "question": "Would you keep it all in one bank, or split it?",
+  "hashtags": [
+   "money",
+   "banking",
+   "paraguay",
+   "moneytok",
+   "personalfinance"
+  ],
+  "youtube_title": "3 million people lost their bank overnight (the Ueno Bank story)",
+  "pinterest_title": "The bank that vanished overnight, and what protects your savings",
+  "pinterest_desc": "Paraguay's Ueno Bank went offline overnight in November 2026. What happened, the president twist, and how deposit protection works in the US, UK and EU.",
+  "x": "3 million people woke up and their bank was gone. Paraguay, Nov 2026. Here's what happened, and what actually protects your savings 👇",
+  "checks": [
+   {
+    "text": "Open the Central Bank of Paraguay payout page and check the payout numbers still match (1.8 million paid).",
+    "url": "https://www.bcp.gov.py/en/web/institucional/w/pago-del-anticipo-de-la-garantia-del-fondo-de-garantia-de-depositos-a-los-ahorristas-de-ueno-bank-s.a"
+   },
+   {
+    "text": "Check the US limit is still $250,000 (FDIC).",
+    "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+   },
+   {
+    "text": "Check the UK limit is still £120,000 (FSCS).",
+    "url": "https://www.fscs.org.uk/check/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}

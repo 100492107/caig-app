@@ -1,0 +1,257 @@
+{
+  "id": "the-deposit",
+  "type": "D-slides (Cara & Lila)",
+  "is_ad": false,
+  "hook": "Our landlord hasn't returned a deposit in 11 years.",
+  "caption": "11 years. 0 deposits. we did it. and then we found out about the cat x 🐈 #renting #landlord #ukrenters #deposit #manchester · AI-generated characters",
+  "slides": [
+    {
+      "image": "assets/flow/the-deposit/01-hallway-torches.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "*CARA & LILA*",
+          "y": 120,
+          "size": 44
+        },
+        {
+          "text": "Our landlord hasn't\nreturned a deposit\nin *11 years.*",
+          "y": 1380,
+          "size": 80
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/02-sofa-phone.jpg",
+      "focus": "50% 45%",
+      "dev": "Move-out inspection Friday. I'll be thorough girls.",
+      "devY": 170,
+      "texts": [
+        {
+          "text": "He's never used\na *full stop.*",
+          "who": "lila",
+          "y": 1380,
+          "size": 74
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/03-ledger.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "*£1,200.*",
+          "who": "cara",
+          "y": 110,
+          "size": 96
+        },
+        {
+          "text": "That's a lot of candles.",
+          "who": "lila",
+          "y": 1330,
+          "size": 62
+        },
+        {
+          "text": "That's *January.*",
+          "who": "cara",
+          "y": 1530,
+          "size": 70
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/04-title-walk.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "*THE DEPOSIT*",
+          "y": 80,
+          "size": 128
+        },
+        {
+          "text": "Lila had never\nbeen so *ready.*",
+          "who": "lila",
+          "y": 1450,
+          "size": 68
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/05-evidence.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "Three crimes.",
+          "who": "lila",
+          "y": 1270,
+          "size": 64
+        },
+        {
+          "text": "One night.",
+          "who": "cara",
+          "y": 1430,
+          "size": 64
+        },
+        {
+          "text": "We do *not* talk\nabout that night.",
+          "who": "lila",
+          "y": 1590,
+          "size": 60
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/06-biscuit.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Biscuit. Next door's cat.\nLets himself in.\nSees *everything.*",
+          "y": 110,
+          "size": 62
+        },
+        {
+          "text": "Did you see anything?",
+          "who": "lila",
+          "y": 1450,
+          "size": 66
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/07-kit.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "The *kit.*",
+          "who": "cara",
+          "y": 120,
+          "size": 100
+        },
+        {
+          "text": "Filler. Gloves. Tape.\nA head torch.\nNo fear.",
+          "y": 1500,
+          "size": 64
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/08-wall.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "Spatula.",
+          "who": "lila",
+          "y": 1280,
+          "size": 66
+        },
+        {
+          "text": "Filling knife.",
+          "who": "cara",
+          "y": 1440,
+          "size": 66
+        },
+        {
+          "text": "*Spatula,* doctor.",
+          "who": "lila",
+          "y": 1600,
+          "size": 66
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/09-hob.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "Lila had never\ntouched a *hob.*",
+          "who": "lila",
+          "y": 1440,
+          "size": 68
+        },
+        {
+          "text": "We know.",
+          "who": "cara",
+          "y": 1680,
+          "size": 68
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/10-silhouette.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*Friday. 8:59am.*",
+          "y": 110,
+          "size": 84
+        },
+        {
+          "text": "Act natural.",
+          "who": "lila",
+          "y": 1430,
+          "size": 64
+        },
+        {
+          "text": "I've *never* been natural.",
+          "who": "cara",
+          "y": 1590,
+          "size": 60
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/11-hug.jpg",
+      "focus": "50% 45%",
+      "dev": "Spotless. Full deposit back girls x",
+      "devY": 150,
+      "texts": [
+        {
+          "text": "...*Noted.*",
+          "who": "cara",
+          "y": 1500,
+          "size": 80
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/12-turn.jpg",
+      "focus": "50% 45%",
+      "dev": "Can you send Biscuit home for his tea x",
+      "devY": 150
+    },
+    {
+      "image": "assets/flow/the-deposit/13-biscuit-close.jpg",
+      "focus": "50% 40%",
+      "texts": [
+        {
+          "text": "Biscuit lives next door.",
+          "who": "lila",
+          "y": 1350,
+          "size": 62
+        },
+        {
+          "text": "...*Dev* lives next door.",
+          "who": "cara",
+          "y": 1530,
+          "size": 66
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/the-deposit/14-walk-away.jpg",
+      "focus": "50% 50%",
+      "texts": [
+        {
+          "text": "He's been reporting back\nfor *three years.*",
+          "y": 1380,
+          "size": 70
+        },
+        {
+          "text": "*@caraandlila*",
+          "y": 1700,
+          "size": 40
+        }
+      ]
+    }
+  ]
+}

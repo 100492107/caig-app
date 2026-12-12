@@ -1,0 +1,15 @@
+{
+  "cara": "sx8pHRzXdQfuUYPGFK7X",
+  "lila": "X8Kp4qn5wgd2ImoVCF3o",
+  "model": "eleven_v4",
+  "_names": {
+    "cara": "Anna - Aussie Social Influencer (Joe's pick, 9 Dec)",
+    "lila": "Emily - Your Socials Bestie (Joe's pick, 9 Dec)"
+  },
+  "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.1
+  }
+}

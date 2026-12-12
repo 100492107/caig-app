@@ -1,0 +1,683 @@
+{
+  "is_ad": false,
+  "ident": true,
+  "music": {
+    "src": "assets/sounds/audio/music/bgm-sneaky-snitch.mp3",
+    "vol": 0.28
+  },
+  "credits": "Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0, edited. Rimshot: \"Assorted Rimshots\" Kevin MacLeod (incompetech.com), CC BY 3.0, trimmed.",
+  "shots": [
+    {
+      "set": "assets/sets/living.jpg",
+      "sec": 2,
+      "cam": {
+        "on": "cara",
+        "zoom": 1.5
+      },
+      "camTo": {
+        "on": "cara",
+        "zoom": 1.68
+      },
+      "cast": [
+        {
+          "who": "cara",
+          "x": 330,
+          "expr": "deadpan",
+          "pose": "hips",
+          "look": [
+            0,
+            0
+          ],
+          "acts": [
+            {
+              "at": 2.4,
+              "pose": "point",
+              "expr": "serious"
+            }
+          ]
+        },
+        {
+          "who": "lila",
+          "x": 770,
+          "expr": "neutral",
+          "pose": "phone",
+          "prop": "phone",
+          "look": [
+            0,
+            0.8
+          ]
+        }
+      ],
+      "line": {
+        "who": "cara",
+        "text": "Our landlord hasn't given\na deposit back in *11 years.*",
+        "voice": "voices/the-deposit-01/01.mp3"
+      },
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/artisticdude-swishes/swish-3.wav",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/living.jpg",
+      "sec": 2.2,
+      "cam": {
+        "zoom": 1
+      },
+      "camTo": {
+        "zoom": 1.1,
+        "x": 640,
+        "y": 1000
+      },
+      "whip": true,
+      "cast": [
+        {
+          "who": "cara",
+          "x": 330,
+          "expr": "neutral",
+          "pose": "idle",
+          "look": [
+            0.8,
+            0
+          ],
+          "acts": [
+            {
+              "at": 1.3,
+              "expr": "wince"
+            }
+          ]
+        },
+        {
+          "who": "lila",
+          "x": 770,
+          "expr": "neutral",
+          "pose": "phone",
+          "prop": "phone",
+          "look": [
+            0,
+            0.8
+          ],
+          "acts": [
+            {
+              "at": 1.0,
+              "expr": "shock",
+              "look": [
+                0,
+                0.6
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Inspection tomorrow 9am. I'll be thorough girls x",
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/artisticdude-swishes/swish-7.wav",
+          "vol": 0.5
+        },
+        {
+          "src": "assets/sounds/audio/kenney-interface/confirmation_002.ogg",
+          "at": 0.2,
+          "vol": 0.9
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/living.jpg",
+      "sec": 1.6,
+      "cam": {
+        "on": "lila",
+        "zoom": 1.7
+      },
+      "camTo": {
+        "on": "lila",
+        "zoom": 1.85
+      },
+      "cast": [
+        {
+          "who": "lila",
+          "x": 770,
+          "expr": "shock",
+          "pose": "handsup",
+          "look": [
+            -0.3,
+            0
+          ]
+        },
+        {
+          "who": "cara",
+          "x": 330,
+          "expr": "neutral",
+          "pose": "idle"
+        }
+      ],
+      "line": {
+        "who": "lila",
+        "text": "He's never even\n*been inside.*",
+        "voice": "voices/the-deposit-01/03.mp3"
+      }
+    },
+    {
+      "set": "assets/sets/living.jpg",
+      "sec": 1.8,
+      "cam": {
+        "on": "cara",
+        "zoom": 1.7
+      },
+      "camTo": {
+        "on": "cara",
+        "zoom": 1.95
+      },
+      "cast": [
+        {
+          "who": "cara",
+          "x": 330,
+          "expr": "deadpan",
+          "pose": "crossed",
+          "look": [
+            0.5,
+            0
+          ],
+          "acts": [
+            {
+              "at": 0.9,
+              "look": [
+                0.6,
+                0.9
+              ]
+            },
+            {
+              "at": 2.6,
+              "look": [
+                0,
+                0
+              ],
+              "expr": "serious"
+            }
+          ]
+        },
+        {
+          "who": "lila",
+          "x": 770,
+          "expr": "shock",
+          "pose": "idle"
+        }
+      ],
+      "line": {
+        "who": "cara",
+        "text": "So he's never seen\n*the carpet.*",
+        "voice": "voices/the-deposit-01/04.mp3"
+      }
+    },
+    {
+      "set": "assets/sets/living.jpg",
+      "sec": 0.9,
+      "insert": {
+        "u": 0.53,
+        "v": 0.8,
+        "zoom": 2.2
+      },
+      "whip": true,
+      "title": "THE CARPET",
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/kenney-jingles/jingles_HIT00.ogg",
+          "vol": 0.6
+        },
+        {
+          "src": "assets/sounds/audio/artisticdude-swishes/swish-1.wav",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/wall.jpg",
+      "sec": 0.9,
+      "insert": {
+        "u": 0.46,
+        "v": 0.42,
+        "zoom": 1.6
+      },
+      "whip": true,
+      "title": "THE WALL",
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/kenney-jingles/jingles_HIT01.ogg",
+          "vol": 0.6
+        },
+        {
+          "src": "assets/sounds/audio/artisticdude-swishes/swish-2.wav",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/kitchen.jpg",
+      "sec": 0.9,
+      "insert": {
+        "u": 0.5,
+        "v": 0.58,
+        "zoom": 1.7
+      },
+      "whip": true,
+      "title": "THE HOB",
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/kenney-jingles/jingles_HIT02.ogg",
+          "vol": 0.6
+        },
+        {
+          "src": "assets/sounds/audio/artisticdude-swishes/swish-4.wav",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/living.jpg",
+      "sec": 1.6,
+      "cam": {
+        "on": "cara",
+        "zoom": 1.9
+      },
+      "camTo": {
+        "on": "cara",
+        "zoom": 2.15
+      },
+      "dim": 0.7,
+      "cast": [
+        {
+          "who": "cara",
+          "x": 330,
+          "expr": "serious",
+          "pose": "fist",
+          "look": [
+            0,
+            0
+          ]
+        },
+        {
+          "who": "lila",
+          "x": 770,
+          "expr": "serious",
+          "pose": "idle"
+        }
+      ],
+      "line": {
+        "who": "cara",
+        "text": "One night.\n*One plan.*",
+        "voice": "voices/the-deposit-01/08.mp3"
+      },
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/kenney-impact/impactBell_heavy_000.ogg",
+          "at": 1.9,
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/kitchen.jpg",
+      "sec": 1.3,
+      "cam": {
+        "zoom": 1
+      },
+      "camTo": {
+        "zoom": 1.08
+      },
+      "whip": true,
+      "scrub": true,
+      "sparkle": true,
+      "clock": "1:07 AM",
+      "cast": [
+        {
+          "who": "cara",
+          "x": 230,
+          "expr": "serious",
+          "pose": "scrub",
+          "prop": "sponge",
+          "scale": 0.74
+        },
+        {
+          "who": "lila",
+          "x": 860,
+          "expr": "tired",
+          "pose": "scrub",
+          "prop": "sponge",
+          "flip": true,
+          "scale": 0.74
+        }
+      ],
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/owlish-home-202/Cloth/Cloth_02.wav",
+          "vol": 0.8
+        },
+        {
+          "src": "assets/sounds/audio/owlish-home-202/Cloth/Cloth_05.wav",
+          "at": 0.6,
+          "vol": 0.8
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/wall.jpg",
+      "sec": 1.1,
+      "cam": {
+        "zoom": 1
+      },
+      "camTo": {
+        "zoom": 1.06
+      },
+      "whip": true,
+      "scrub": true,
+      "sparkle": true,
+      "clock": "3:22 AM",
+      "cast": [
+        {
+          "who": "cara",
+          "x": 560,
+          "expr": "tired",
+          "pose": "scrub",
+          "prop": "sponge",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/owlish-home-202/Cloth/Cloth_03.wav",
+          "vol": 0.8
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/living.jpg",
+      "sec": 1.3,
+      "cam": {
+        "zoom": 1
+      },
+      "camTo": {
+        "zoom": 1.08
+      },
+      "whip": true,
+      "scrub": true,
+      "sparkle": true,
+      "clock": "5:48 AM",
+      "cast": [
+        {
+          "who": "cara",
+          "x": 330,
+          "expr": "tired",
+          "pose": "scrub",
+          "prop": "sponge"
+        },
+        {
+          "who": "lila",
+          "x": 770,
+          "expr": "tired",
+          "pose": "scrub",
+          "prop": "sponge",
+          "flip": true
+        }
+      ],
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/owlish-home-202/Cloth/Cloth_06.wav",
+          "vol": 0.8
+        },
+        {
+          "src": "assets/sounds/audio/owlish-home-202/Cloth/Cloth_01.wav",
+          "at": 0.6,
+          "vol": 0.8
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/door.jpg",
+      "sec": 2.0,
+      "cam": {
+        "zoom": 1
+      },
+      "camTo": {
+        "on": "lila",
+        "zoom": 1.5
+      },
+      "whip": true,
+      "cast": [
+        {
+          "who": "cara",
+          "x": 250,
+          "expr": "tired",
+          "pose": "idle",
+          "tilt": -6
+        },
+        {
+          "who": "lila",
+          "x": 830,
+          "expr": "tired",
+          "pose": "idle",
+          "tilt": 7
+        }
+      ],
+      "line": {
+        "who": "lila",
+        "text": "I have never been\n*so clean.*",
+        "voice": "voices/the-deposit-01/13.mp3"
+      }
+    },
+    {
+      "set": "assets/sets/door.jpg",
+      "sec": 1.3,
+      "cam": {
+        "zoom": 1.05
+      },
+      "shake": 0.5,
+      "title": "KNOCK KNOCK",
+      "cast": [
+        {
+          "who": "cara",
+          "x": 250,
+          "expr": "shock",
+          "pose": "handsup",
+          "look": [
+            0.7,
+            -0.2
+          ]
+        },
+        {
+          "who": "lila",
+          "x": 830,
+          "expr": "shock",
+          "pose": "handsup",
+          "look": [
+            -0.7,
+            -0.2
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/kenney-impact/impactWood_heavy_000.ogg",
+          "vol": 1
+        },
+        {
+          "src": "assets/sounds/audio/kenney-impact/impactWood_heavy_001.ogg",
+          "at": 0.28,
+          "vol": 1
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/door.jpg",
+      "sec": 2.4,
+      "cam": {
+        "zoom": 1.1,
+        "x": 540,
+        "y": 1100
+      },
+      "camTo": {
+        "on": "lila",
+        "zoom": 1.45
+      },
+      "cast": [
+        {
+          "who": "cara",
+          "x": 250,
+          "expr": "neutral",
+          "pose": "idle",
+          "look": [
+            0.8,
+            0.3
+          ]
+        },
+        {
+          "who": "lila",
+          "x": 830,
+          "expr": "neutral",
+          "pose": "phone",
+          "prop": "phone",
+          "look": [
+            0,
+            0.8
+          ],
+          "acts": [
+            {
+              "at": 1.7,
+              "expr": "shock",
+              "look": [
+                0,
+                0.5
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Spotless. Shame about the wine stain though. Biscuit told me x",
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/kenney-interface/confirmation_002.ogg",
+          "at": 0.2,
+          "vol": 0.9
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/door.jpg",
+      "sec": 1.2,
+      "cam": {
+        "on": "lila",
+        "zoom": 1.85
+      },
+      "camTo": {
+        "on": "lila",
+        "zoom": 2.05
+      },
+      "shake": 0.3,
+      "cast": [
+        {
+          "who": "lila",
+          "x": 830,
+          "expr": "shock",
+          "pose": "handsup",
+          "look": [
+            0,
+            0
+          ]
+        },
+        {
+          "who": "cara",
+          "x": 250,
+          "expr": "shock",
+          "pose": "idle"
+        }
+      ],
+      "line": {
+        "who": "lila",
+        "text": "Biscuit's *HIS?!*",
+        "voice": "voices/the-deposit-01/16.mp3"
+      },
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/record-scratch/160909__raccoonanimator__scratch-speed.wav",
+          "vol": 0.6,
+          "len": 0.8
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/door.jpg",
+      "sec": 1.4,
+      "cam": {
+        "on": "cara",
+        "zoom": 1.85
+      },
+      "camTo": {
+        "on": "cara",
+        "zoom": 1.98
+      },
+      "pad": 0.6,
+      "cast": [
+        {
+          "who": "cara",
+          "x": 250,
+          "expr": "deadpan",
+          "pose": "crossed",
+          "look": [
+            0,
+            0
+          ]
+        },
+        {
+          "who": "lila",
+          "x": 830,
+          "expr": "shock",
+          "pose": "handsup"
+        }
+      ],
+      "line": {
+        "who": "cara",
+        "text": "Biscuit's *a grass.*",
+        "voice": "voices/the-deposit-01/17.mp3"
+      },
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/kevin-rimshot/bah-dum.wav",
+          "at": 1.5,
+          "vol": 0.8
+        }
+      ]
+    },
+    {
+      "set": "assets/sets/living.jpg",
+      "sec": 1.5,
+      "cam": {
+        "on": "cat",
+        "zoom": 1.5
+      },
+      "camTo": {
+        "on": "cat",
+        "zoom": 1.9
+      },
+      "whip": true,
+      "cat": {
+        "x": 600,
+        "smug": 1,
+        "scale": 0.7
+      },
+      "sfx": [
+        {
+          "src": "assets/sounds/audio/kerzoven-cat/cat_softmew.wav",
+          "at": 0.5,
+          "vol": 0.8
+        }
+      ]
+    }
+  ],
+  "end": {
+    "title": "THE DEPOSIT",
+    "sub": "Biscuit always knows.",
+    "set": "assets/sets/living.jpg",
+    "sec": 1.7
+  }
+}

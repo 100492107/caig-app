@@ -1,0 +1,358 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-sneaky-snitch.mp3",
+  "vol": 0.26
+ },
+ "credits": "Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+ "inset": false,
+ "gap": 0.1,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "In 1602, a *maid* in Amsterdam bought a piece of a company… and started something huge.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 2.2
+    }
+   ],
+   "say": "[whispers] In 1602, a maid in Amsterdam bought a piece of a company… [normal] and started something huge.",
+   "head": "Amsterdam, 1602"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "The Dutch East India Company. Ships. Spices. Trade with Asia.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "1602",
+     "at": 0.4,
+     "pos": "upper",
+     "sound": "pop"
+    }
+   ],
+   "say": "[dry] The Dutch East India Company. Ships. Spices. Trade with Asia."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "And they let *anyone* buy in?",
+   "sec": 1,
+   "fx": [],
+   "say": "[surprised] And they let anyone buy in?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "ANYONE\nCAN BUY",
+    "small": "“All the residents of these lands\nmay buy shares” (the 1602 charter)"
+   },
+   "line": "Their rules literally said: *all* the residents may buy shares. No minimum.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] Their rules literally said: all the residents may buy shares. No minimum."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "*One thousand one hundred and forty-three* people bought in.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 1143,
+     "suffix": "",
+     "at": 0.3,
+     "dur": 1.4,
+     "pos": [
+      540,
+      1200
+     ]
+    }
+   ],
+   "say": "[building] One thousand one hundred and forty-three people bought in."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Including a maid called *Neeltgen Cornelis*. She put in a hundred guilders.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "100 GUILDERS",
+     "at": 3.2,
+     "pos": "lower",
+     "sound": "coins"
+    }
+   ],
+   "say": "[gossiping] Including a maid called Neeltgen Cornelis. She put in a hundred guilders."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Then the clever bit. You could *sell* your share to someone else.",
+   "sec": 1,
+   "fx": [],
+   "say": "[knowing] Then the clever bit. You could sell your share to someone else."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So people just… started trading them?",
+   "sec": 1,
+   "fx": [],
+   "say": "[intrigued] So people just… started trading them?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "And *that*, babe, is a stock market.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 1.2
+    }
+   ],
+   "say": "[smug] And that, babe, is a stock market.",
+   "sfx": [
+    {
+     "src": "bell",
+     "at": 1.3,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Ok but what *is* a share, actually?",
+   "sec": 1,
+   "fx": [],
+   "say": "[honest] Ok but what is a share, actually?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "boxes",
+    "a": "The company",
+    "b": "A tiny piece\n= yours",
+    "bg": "assets/library/cara-explain-a.jpg"
+   },
+   "line": "A tiny piece of a company. If the company does well, your piece *can* be worth more.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] A tiny piece of a company. If the company does well, your piece can be worth more."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "And if it *doesn’t*?",
+   "sec": 1,
+   "fx": [],
+   "say": "[worried] And if it doesn’t?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "It can be worth less. Sometimes *nothing*. That part’s never optional.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "CAN GO DOWN",
+     "at": 1.2,
+     "color": "#FF3B30"
+    }
+   ],
+   "say": "[serious] It can be worth less. Sometimes nothing. That part’s never optional."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Here’s what nobody tells you. If you have a pension, it’s *often* invested in shares.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "YOU MIGHT OWN SOME",
+     "at": 3.0,
+     "pos": "lower",
+     "sound": "ding"
+    }
+   ],
+   "say": "[leaning in] Here’s what nobody tells you. If you have a pension, it’s often invested in shares."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "phone",
+    "app": "Your 2-minute check",
+    "rows": [
+     {
+      "text": "Log in to your pension",
+      "ok": true
+     },
+     {
+      "text": "Find “how it’s invested”",
+      "ok": true
+     },
+     {
+      "text": "Look for “shares” or “equities”",
+      "ok": true
+     }
+    ],
+    "bg": "assets/library/lila-phone-horror-a.jpg"
+   },
+   "line": "So today: look up what your pension is invested in. Just *look*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] So today: look up what your pension is invested in. Just look."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Did *you* know you might already own shares?",
+   "sec": 1,
+   "fx": [],
+   "say": "[playful] Did you know you might already own shares?",
+   "head": "Your pick?"
+  }
+ ],
+ "end": {
+  "title": "Did you\nknow?",
+  "sub": "Tell us below.\nNot financial advice.",
+  "sec": 2.5,
+  "bg": "assets/library/both-lean-in-b.jpg"
+ },
+ "post": {
+  "title": "A maid bought a share in 1602 and started the stock market",
+  "hook": "In 1602, a maid in Amsterdam bought a piece of a company… and started something huge.",
+  "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.",
+  "question": "Did you know you might already own shares?",
+  "hashtags": [
+   "money",
+   "investing",
+   "stockmarket",
+   "moneytok",
+   "personalfinance"
+  ],
+  "youtube_title": "The first shares ever sold (and why you might already own some)",
+  "pinterest_title": "What a share actually is, explained with the first ever stock",
+  "pinterest_desc": "In 1602 the Dutch East India Company let ordinary people buy shares, which led to the first stock market. What a share is, why it can go down, and why your pension might already own some.",
+  "x": "In 1602, a maid in Amsterdam bought a share in the Dutch East India Company. That’s how the stock market started. Here’s what a share actually is 👇",
+  "checks": [
+   {
+    "text": "Check the Euronews piece still has Article 10, the 1,143 investors and Neeltgen Cornelis’s 100 guilders.",
+    "url": "https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange"
+   },
+   {
+    "text": "Check the pension line against an official page (nidirect: pension investments such as shares change in value).",
+    "url": "https://nidirect.gov.uk/node/958"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}

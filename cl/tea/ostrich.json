@@ -1,0 +1,319 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-fluffing-a-duck.mp3",
+  "vol": 0.22
+ },
+ "credits": "Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+ "inset": false,
+ "gap": 0.1,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Be honest. When did you last open your *banking app*?",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 1.8
+    }
+   ],
+   "say": "[whispers] Be honest. When did you last open your banking app?",
+   "head": "Be honest"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "If you had to *think* about it… you’re not alone.",
+   "sec": 1,
+   "fx": [],
+   "say": "[dry] If you had to think about it… you’re not alone."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "There’s literally a *name* for it. The ostrich effect.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "THE OSTRICH EFFECT",
+     "at": 2.0,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[excited] There’s literally a name for it. The ostrich effect."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "9.5%",
+    "small": "fewer logins after\nthe market fell"
+   },
+   "line": "Researchers looked at real retirement accounts. After the market fell, people logged in *nine and a half percent* less.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] Researchers looked at real retirement accounts. After the market fell, people logged in nine and a half percent less."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So when the news is bad… people just don’t *look*?",
+   "sec": 1,
+   "fx": [],
+   "say": "[slowly] So when the news is bad… people just don’t look?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Head in the sand. It’s a normal reaction to bad news, not a flaw in *you*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[warm] Head in the sand. It’s a normal reaction to bad news, not a flaw in you."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-lean-in-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Ok, but who does it *most*?",
+   "sec": 1,
+   "fx": [],
+   "say": "[gossiping] Ok, but who does it most?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Men. Older investors. And *wealthier* ones.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "MEN",
+     "at": 0.3,
+     "pos": [
+      300,
+      1150
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "OLDER",
+     "at": 0.9,
+     "pos": [
+      780,
+      1150
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "WEALTHIER",
+     "at": 1.6,
+     "pos": [
+      540,
+      1330
+     ],
+     "sound": "ding"
+    }
+   ],
+   "say": "[smug] Men. Older investors. And wealthier ones."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So even *rich men* hide from their bank app.",
+   "sec": 1,
+   "fx": [],
+   "say": "[delighted] So even rich men hide from their bank app.",
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 2.0,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a-crop.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Apparently.",
+   "sec": 1,
+   "fx": [],
+   "say": "[deadpan] Apparently."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "But here’s the catch. A charge you don’t *see* is a charge you don’t *stop*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 2.6
+    }
+   ],
+   "say": "[serious] But here’s the catch. A charge you don’t see is a charge you don’t stop."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "phone",
+    "app": "Your 10-second check",
+    "rows": [
+     {
+      "text": "Open your banking app",
+      "ok": true
+     },
+     {
+      "text": "Look at the balance",
+      "ok": true
+     },
+     {
+      "text": "Close it. That’s it.",
+      "ok": true
+     }
+    ],
+    "bg": "assets/library/lila-phone-horror-b.jpg"
+   },
+   "line": "So today: open the app, look at the number for *ten seconds*, and close it.",
+   "sec": 1,
+   "fx": [],
+   "say": "[gently] So today: open the app, look at the number for ten seconds, and close it."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "No budget. No spreadsheet. Just *look*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[warm] No budget. No spreadsheet. Just look."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Be honest… how long has it *been*?",
+   "sec": 1,
+   "fx": [],
+   "say": "[playful] Be honest… how long has it been?",
+   "head": "Your pick?"
+  }
+ ],
+ "end": {
+  "title": "How long\nhas it been?",
+  "sub": "Tell us below.\nNo judgement.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-a.jpg"
+ },
+ "post": {
+  "title": "Why you haven’t opened your banking app this week",
+  "hook": "Be honest. When did you last open your banking app?",
+  "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.",
+  "question": "Be honest: how long since you opened your banking app?",
+  "hashtags": [
+   "money",
+   "moneyanxiety",
+   "psychology",
+   "moneytok",
+   "personalfinance"
+  ],
+  "youtube_title": "The ostrich effect: why you avoid your banking app",
+  "pinterest_title": "Why we avoid our banking apps (the ostrich effect)",
+  "pinterest_desc": "Researchers found investors log in 9.5% less after markets fall: the ostrich effect. Why it happens, who does it most, and a 10-second check to break the habit.",
+  "x": "Be honest: when did you last open your banking app? There’s a name for avoiding it, and researchers found who does it most 👇",
+  "checks": [
+   {
+    "text": "Check the CMU write-up still says logins fall 9.5% after market declines, and men, older and wealthier investors do it more.",
+    "url": "https://www.cmu.edu/news/stories/archives/2015/december/ostrich-effect.html"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}

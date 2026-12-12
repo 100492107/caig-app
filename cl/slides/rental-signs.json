@@ -1,0 +1,21 @@
+{
+  "id": "rental-signs",
+  "type": "D1-ranked",
+  "is_ad": false,
+  "hook": "Signs you're renting in the UK",
+  "caption": "Which number are you on? Comment it 👇 #renting #ukrenters #manchester #flatshare #renterslife · AI-generated characters",
+  "slides": [
+    { "image": "assets/flow/damp-ceiling.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "Signs you're renting\nin the *UK*", "y": 130, "size": 84 }] },
+    { "image": "assets/flow/cara-door-gap.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "1. The draught has\nits own *postcode*", "y": 130, "size": 74 }] },
+    { "image": "assets/flow/radiator-cold.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "2. The radiator is\n*decorative*", "y": 130, "size": 74 }] },
+    { "image": "assets/flow/biscuit-judging.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "3. The neighbour's cat\nhas *opinions* about you", "y": 130, "size": 70 }] },
+    { "image": "assets/flow/lila-candle.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "4. Candles aren't for vibes.\nThey're *for heat.*", "y": 130, "size": 70 }] },
+    { "image": "assets/flow/cheers.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "5. It's still *home*", "y": 130, "size": 80 }, { "text": "Which number are you on?", "y": 1270, "style": "box", "size": 58 }] }
+  ]
+}

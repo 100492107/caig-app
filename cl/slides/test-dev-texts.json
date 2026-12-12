@@ -1,0 +1,27 @@
+{
+  "id": "test-dev-texts",
+  "type": "D1-ranked",
+  "is_ad": false,
+  "hook": "Texts from our landlord, ranked",
+  "caption": "Dev, we love you, but no x 🫠 What's the worst text your landlord's ever sent? #renting #landlord #flatshare #manchester #renterslife · AI-generated characters",
+  "slides": [
+    { "image": "assets/flow/cara-text-wince.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "Texts from our landlord,\n*ranked*", "y": 150, "size": 84 }],
+      "dev": "Hiya girls, quick one x", "devY": 1230 },
+    { "image": "assets/flow/radiator-cold.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "5.", "y": 120, "size": 120 }],
+      "dev": "The boiler isn't broken, it's resting x", "devY": 1230 },
+    { "image": "assets/flow/duvet-freezing.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "4.", "y": 120, "size": 120 }],
+      "dev": "Rent's going up, but so is the area x", "devY": 1230 },
+    { "image": "assets/flow/damp-ceiling.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "3.", "y": 300, "size": 120 }],
+      "dev": "That damp patch is just the flat breathing x", "devY": 1230 },
+    { "image": "assets/flow/lila-text-horror.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "2.", "y": 120, "size": 120 }],
+      "dev": "Popping round Sunday 8am, won't be a minute x", "devY": 1230 },
+    { "image": "assets/flow/biscuit-judging.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "1.", "y": 120, "size": 120 }, { "text": "Biscuit isn't even *ours.*", "y": 290, "style": "box", "size": 62 }],
+      "dev": "Is that a cat?? No pets in the lease x", "devY": 1230 }
+  ]
+}

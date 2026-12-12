@@ -1,0 +1,182 @@
+{
+  "id": "winter-is-here-p2",
+  "type": "D-slides (Cara & Lila)",
+  "series": "WINTER IS HERE",
+  "episode": "THE SUPPLY LINE",
+  "is_ad": false,
+  "hook": "Our boiler died 4 days ago. Budget: £60. Three weapons.",
+  "caption": "day 4 without the boiler. £60. three weapons 🛡️ part 2 of 3 #renting #ukrenters #winter #flatshare #manchester · AI-generated characters",
+  "slides": [
+    {
+      "image": "assets/flow/winter/w2-diary.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*CARA & LILA*",
+          "y": 80,
+          "size": 40
+        },
+        {
+          "text": "Our boiler died\n*4 days ago.*",
+          "y": 1340,
+          "size": 76
+        },
+        {
+          "text": "War diary. Day 4.\nRations are low.",
+          "y": 1580,
+          "size": 58,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w2-warroom.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Budget: *£60.*",
+          "y": 1380,
+          "size": 80,
+          "who": "cara"
+        },
+        {
+          "text": "Three weapons.",
+          "y": 1580,
+          "size": 66,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w2-crate.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "The supply *drop.*",
+          "y": 1450,
+          "size": 80
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w2-foil.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*One.* Foil behind\nthe radiator.",
+          "y": 110,
+          "size": 62
+        },
+        {
+          "text": "Bounces the heat\nback *in.*",
+          "y": 1480,
+          "size": 64,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w2-curtain.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*Two.* Thermal curtains.",
+          "y": 110,
+          "size": 62
+        },
+        {
+          "text": "It's not a curtain.\nIt's a *wall.*",
+          "y": 1480,
+          "size": 64,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w2-throw.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "*Three.* A heated throw.",
+          "y": 110,
+          "size": 62
+        },
+        {
+          "text": "Lila will *not* be\ntaking questions.",
+          "y": 1480,
+          "size": 64,
+          "who": "lila"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w2-sock.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Whose *sock*\nis this?",
+          "y": 1460,
+          "size": 76,
+          "who": "cara"
+        }
+      ]
+    },
+    {
+      "image": "assets/flow/winter/w2-cheers.jpg",
+      "focus": "50% 45%",
+      "texts": [
+        {
+          "text": "Day 4. We took\nback the *sofa.*",
+          "y": 1380,
+          "size": 76
+        },
+        {
+          "text": "WINTER IS HERE · Part 2 of 3",
+          "y": 1640,
+          "size": 40
+        },
+        {
+          "text": "*@caraandlila*",
+          "y": 1700,
+          "size": 40
+        }
+      ]
+    }
+  ],
+  "post": {
+    "tiktok": {
+      "caption": "day 4 without the boiler. £60. three weapons 🛡️ part 2 of 3",
+      "hashtags": [
+        "renting",
+        "ukrenters",
+        "winter",
+        "flatshare",
+        "manchester"
+      ]
+    },
+    "instagram": {
+      "caption": "Day 4 without the boiler. £60. Three weapons. 🛡️\n\nWINTER IS HERE · Part 2 of 3. Swipe ➡️\nWhose sock is that?",
+      "hashtags": [
+        "renting",
+        "ukrenters",
+        "winter",
+        "flatshare",
+        "manchester"
+      ]
+    },
+    "shorts": {
+      "title": "No heating for 4 days: three weapons for £60 (Part 2 of 3)",
+      "description": "WINTER IS HERE, Part 2: The Supply Line. Radiator foil, thermal curtains and a heated throw.",
+      "hashtags": [
+        "shorts",
+        "renting",
+        "winter"
+      ]
+    },
+    "pinterest": {
+      "title": "WINTER IS HERE, Part 2: three ways to warm a cold rented flat",
+      "description": "Radiator foil, thermal curtains and a heated throw, war-film style. Cara and Lila, Flat 4B, Manchester.",
+      "link": ""
+    }
+  }
+}

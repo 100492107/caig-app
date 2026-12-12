@@ -1,0 +1,57 @@
+{
+ "id": "m-ostrich",
+ "type": "D2-twist",
+ "is_ad": false,
+ "hook": "Me not opening my banking app since payday",
+ "caption": "There's a real name for it 🙈 Researchers found people log in 9.5% less after markets fall. How long has it been for you? #money #moneytok #personalfinance #moneyanxiety · AI-generated characters",
+ "source": "facts/ostrich.md",
+ "slides": [
+  {
+   "image": "assets/library/lila-phone-horror-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "Me not opening my\nbanking app\nsince *payday*",
+     "y": 140,
+     "size": 82
+    }
+   ]
+  },
+  {
+   "image": "assets/library/cara-smirk-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "There's a name for it:\nthe *ostrich effect*",
+     "y": 140,
+     "size": 74,
+     "who": "cara"
+    },
+    {
+     "text": "After markets fall, people log in\n9.5% less (real study)",
+     "y": 1280,
+     "size": 46,
+     "style": "box"
+    }
+   ]
+  },
+  {
+   "image": "assets/library/lila-point-a.jpg",
+   "focus": "50% 30%",
+   "texts": [
+    {
+     "text": "The fix takes\n*10 seconds*",
+     "y": 140,
+     "size": 80,
+     "who": "lila"
+    },
+    {
+     "text": "Open it. Look. Close it.\nHow long has it been?",
+     "y": 1260,
+     "size": 52,
+     "style": "box"
+    }
+   ]
+  }
+ ]
+}

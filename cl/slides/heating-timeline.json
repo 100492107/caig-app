@@ -1,0 +1,23 @@
+{
+  "id": "heating-timeline",
+  "type": "C-slides",
+  "is_ad": false,
+  "hook": "Our heating broke. A timeline.",
+  "caption": "Dev says Monday. Dev has said Monday for 12 days x 🥶 How long did your landlord take? #renting #manchester #ukrenters #flatshare #winter · AI-generated characters",
+  "slides": [
+    { "image": "assets/flow/radiator-cold.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "Our heating broke.\n*A timeline.*", "y": 130, "size": 84 }],
+      "dev": "Someone will be round Monday x", "devY": 1230 },
+    { "image": "assets/flow/cara-text-wince.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "Day 3", "y": 130, "size": 96 }],
+      "dev": "Which Monday is a great question x", "devY": 1230 },
+    { "image": "assets/flow/duvet-freezing.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "Day 6", "y": 130, "size": 96 }, { "text": "The neighbour's cat has moved in.\nHe says it's warmer here.", "y": 1250, "style": "box", "size": 50 }] },
+    { "image": "assets/flow/lila-candle.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "Day 9", "y": 130, "size": 96 }, { "text": "Lila is calling it *\"ambience\"*", "y": 1270, "style": "box", "size": 54 }] },
+    { "image": "assets/flow/laughing.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "Day 12", "y": 130, "size": 96 }, { "text": "We are no longer cold.\nWe *are* the cold.", "y": 1250, "style": "box", "size": 56 }] },
+    { "image": "assets/flow/cheers.jpg", "focus": "50% 40%",
+      "texts": [{ "text": "How long did\n*yours* take?", "y": 130, "size": 84 }] }
+  ]
+}

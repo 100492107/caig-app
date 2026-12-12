@@ -1,0 +1,153 @@
+{
+ "id": "fix-glow",
+ "type": "D3 £20 fix (Cara & Lila)",
+ "is_ad": true,
+ "keyword": "GLOW",
+ "hook": "Candle budget: £0. Dev says no naked flames.",
+ "caption": "Ad. no naked flames, dev said. technically… 🕯️ · Link in bio (caraandlila.com/shop), or comment GLOW on Instagram. As an Amazon Associate we earn from qualifying purchases. AI-generated characters.",
+ "slides": [
+  {
+   "image": "assets/flow/fix/fix-glow-1.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "9:40pm, Flat 4B",
+     "y": 110,
+     "size": 44
+    },
+    {
+     "text": "Candle budget: *£0.*",
+     "y": 1420,
+     "size": 80,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-glow-2.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "I can *still smell it.*",
+     "y": 1440,
+     "size": 76,
+     "who": "lila"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-glow-3.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "That's the *damp*, Lila.",
+     "y": 1440,
+     "size": 76,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-glow-4.jpg",
+   "focus": "50% 40%",
+   "dev": "Reminder no naked flames in the flat as per tenancy x",
+   "devY": 1300
+  },
+  {
+   "image": "assets/flow/fix/fix-glow-5.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Technically…\n*not a flame.*",
+     "y": 1480,
+     "size": 74,
+     "who": "cara"
+    }
+   ],
+   "product": {
+    "asin": "B0CTJGJL2T"
+   },
+   "tag": [
+    600,
+    850
+   ],
+   "cardW": 400
+  },
+  {
+   "image": "assets/flow/fix/fix-glow-6.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "It's not a lamp.\nIt's an *atmosphere.*",
+     "y": 1180,
+     "size": 64,
+     "who": "lila"
+    },
+    {
+     "text": "It's a loophole.",
+     "y": 1420,
+     "size": 64,
+     "who": "cara"
+    },
+    {
+     "text": "Link in bio · or comment *GLOW*",
+     "y": 1640,
+     "size": 44,
+     "style": "box"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "tiktok": {
+   "caption": "no naked flames, dev said. technically… 🕯️\n\nlink in bio 🔗 As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "candlewarmer",
+    "cosyhome",
+    "flatshare"
+   ]
+  },
+  "instagram": {
+   "caption": "No naked flames, Dev said. Technically, this isn't one. 🕯️\n\nThe candle warmer lamp Cara called a loophole.\n\nComment GLOW and we'll DM you the link, or it's on caraandlila.com/shop.\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "candlewarmer",
+    "cosyhome",
+    "flatshare",
+    "giftsunder20"
+   ]
+  },
+  "shorts": {
+   "title": "Our landlord banned candles. Technically this isn't one.",
+   "description": "No naked flames, Dev said. Technically, this isn't one. 🕯️\n\nThe candle warmer lamp Cara called a loophole.\n\nThe link is on caraandlila.com/shop. As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "shorts",
+    "renting",
+    "ukrenters"
+   ]
+  },
+  "facebook": {
+   "caption": "No naked flames, Dev said. Technically, this isn't one. 🕯️\n\nThe candle warmer lamp Cara called a loophole.\n\nLink: caraandlila.com/shop\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "candlewarmer"
+   ]
+  },
+  "x": {
+   "caption": "no naked flames, dev said. technically… 🕯️ · caraandlila.com/shop",
+   "hashtags": [
+    "renting",
+    "ukrenters"
+   ]
+  },
+  "pinterest": {
+   "title": "Candle warmer lamp for renters: the glow without a flame",
+   "description": "No naked flames, Dev said. Technically, this isn't one. 🕯️ As an Amazon Associate we earn from qualifying purchases.",
+   "link": "https://www.amazon.co.uk/dp/B0CTJGJL2T?tag=caraandlila0c-21"
+  }
+ }
+}

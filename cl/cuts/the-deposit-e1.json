@@ -1,0 +1,488 @@
+{
+ "id": "the-deposit-e1",
+ "is_ad": false,
+ "ident": true,
+ "note": "THE DEPOSIT Season 1, Episode 1: THE TEXT. Script: cl/scripts/the-deposit-season-1.md. Voices: cl/voices/the-deposit-e1/NN.mp3 by beat number.",
+ "credits": "Music: \"Hitman\" and \"Darkest Child\" Kevin MacLeod (incompetech.com), CC BY 4.0.",
+ "cues": [
+  {
+   "src": "assets/sounds/audio/music/bgm-hitman.mp3",
+   "beat": 6,
+   "until": 19,
+   "vol": 0.32
+  },
+  {
+   "src": "assets/sounds/audio/music/bgm-darkest-child.mp3",
+   "beat": 21,
+   "vol": 0.4
+  }
+ ],
+ "beats": [
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/p1-lila-phone.jpg"
+   },
+   "sec": 2.6,
+   "move": "push",
+   "text": "Inspection tomorrow 9am. I'll be thorough girls x",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/owlish-home-202/Phone/Phone1.wav",
+     "at": 0,
+     "vol": 0.9
+    }
+   ],
+   "stamp": "11:52PM"
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "lila",
+    "expr": "surprised",
+    "bg": "assets/flow/the-deposit/p1-lila-phone.jpg",
+    "mouths": true
+   },
+   "sec": 1.2,
+   "move": "punch",
+   "who": "lila",
+   "line": "Lila has never been\n*so betrayed.*",
+   "say": "[whispering] Lila has never been so betrayed.",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/artisticdude-swishes/swish-7.wav",
+     "at": 0,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "unimpressed",
+    "bg": "assets/flow/the-deposit/02-sofa-phone.jpg",
+    "mouths": true
+   },
+   "sec": 1.2,
+   "move": "push",
+   "who": "cara",
+   "line": "*Twelve hundred pounds.*\nEleven years.",
+   "say": "[deadpan] Twelve hundred pounds. Eleven years."
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "unimpressed",
+    "bg": "assets/flow/the-deposit/02-sofa-phone.jpg",
+    "mouths": true
+   },
+   "sec": 1.2,
+   "move": "none",
+   "who": "cara",
+   "line": "Nobody's ever got\ntheir deposit back.",
+   "say": "[deadpan] Nobody's ever got their deposit back."
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "lila",
+    "expr": "proud",
+    "bg": "assets/flow/the-deposit/02-sofa-phone.jpg",
+    "mouths": true
+   },
+   "sec": 1.2,
+   "move": "punch",
+   "who": "lila",
+   "line": "Nobody's ever been *us.*",
+   "say": "[confident, slow] Nobody's ever been us.",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/artisticdude-swishes/swish-7.wav",
+     "at": 0,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/01-hallway-torches.jpg"
+   },
+   "sec": 2.6,
+   "move": "push",
+   "title": "THE DEPOSIT",
+   "sub": "Episode 1: The Text",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactBell_heavy_000.ogg",
+     "at": 0,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/p2-crown.jpg"
+   },
+   "sec": 1.6,
+   "move": "left",
+   "stamp": "3 weeks earlier",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/record-scratch/160909__raccoonanimator__scratch-speed.wav",
+     "at": 0,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/p2-tail.jpg"
+   },
+   "sec": 0.8,
+   "move": "punch"
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/p2-floor.jpg"
+   },
+   "sec": 1.1,
+   "move": "shake",
+   "title": "THE CARPET",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactGlass_heavy_000.ogg",
+     "at": 0,
+     "vol": 0.9
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/p2-fondue.jpg"
+   },
+   "sec": 1.1,
+   "move": "shake",
+   "title": "THE HOB",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/antum-fire/fire-1.wav",
+     "at": 0,
+     "vol": 0.8,
+     "len": 1.1
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/p2-shelf.jpg"
+   },
+   "sec": 1.1,
+   "move": "shake",
+   "title": "THE WALL",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactWood_heavy_001.ogg",
+     "at": 0,
+     "vol": 0.9
+    },
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactPlate_heavy_000.ogg",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "lila",
+    "expr": "proud",
+    "bg": "assets/flow/the-deposit/05-evidence.jpg",
+    "mouths": true
+   },
+   "sec": 1.2,
+   "move": "push",
+   "who": "lila",
+   "line": "It's not damage.\nIt's *history.*",
+   "say": "[calm, certain] It's not damage. It's history.",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/artisticdude-swishes/swish-7.wav",
+     "at": 0,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "unimpressed",
+    "bg": "assets/flow/the-deposit/05-evidence.jpg",
+    "mouths": true
+   },
+   "sec": 1.2,
+   "move": "none",
+   "who": "cara",
+   "line": "It's twelve hundred pounds\n*of history.*",
+   "say": "[flat] It's twelve hundred pounds of history."
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/03-ledger.jpg"
+   },
+   "sec": 1.2,
+   "move": "push",
+   "who": "cara",
+   "line": "Nine hours. Three crimes.\n*One ledger.*",
+   "say": "[low, focused] Nine hours. Three crimes. One ledger.",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/owlish-home-202/Paper & Stationery/Stationery_01.wav",
+     "at": 0,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/e1-ledger.jpg",
+    "focus": [
+     0.47,
+     0.5
+    ]
+   },
+   "sec": 0.2,
+   "move": "none"
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/07-kit.jpg"
+   },
+   "sec": 1.9,
+   "move": "pull",
+   "title": "THE KIT",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactPlate_medium_000.ogg",
+     "at": 0.1,
+     "vol": 0.6
+    },
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactMetal_light_000.ogg",
+     "at": 0.4,
+     "vol": 0.6
+    },
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactPlate_light_000.ogg",
+     "at": 0.7,
+     "vol": 0.6
+    },
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactMetal_medium_000.ogg",
+     "at": 1.0,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "lila",
+    "expr": "neutral",
+    "bg": "assets/flow/the-deposit/07-kit.jpg",
+    "mouths": true
+   },
+   "sec": 1.2,
+   "move": "push",
+   "who": "lila",
+   "line": "And a candle.\n*For morale.*",
+   "say": "[deadly serious] And a candle. For morale."
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "unimpressed",
+    "bg": "assets/flow/the-deposit/07-kit.jpg",
+    "mouths": true
+   },
+   "sec": 0.9,
+   "move": "punch",
+   "who": "cara",
+   "line": "No.",
+   "say": "[flat] No."
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/08-wall.jpg"
+   },
+   "sec": 1.5,
+   "move": "push",
+   "stamp": "1:07AM",
+   "who": "cara",
+   "line": "Not now, *Graham.*",
+   "say": "[not looking up, tired] Not now, Graham.",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactMetal_heavy_000.ogg",
+     "at": 0,
+     "vol": 0.8
+    },
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactMetal_heavy_002.ogg",
+     "at": 0.25,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/08-wall.jpg"
+   },
+   "sec": 1.0,
+   "move": "punch",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/kenney-impact/impactMetal_light_002.ogg",
+     "at": 0.3,
+     "vol": 1.0
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/e1-key.jpg",
+    "focus": [
+     0.43,
+     0.5
+    ]
+   },
+   "sec": 2.2,
+   "move": "push",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/owlish-home-202/Keys, Locks, Door/Key_Lock_Door_03.wav",
+     "at": 0.2,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "lila",
+    "expr": "surprised",
+    "bg": "assets/flow/the-deposit/08-wall.jpg",
+    "mouths": true
+   },
+   "sec": 1.2,
+   "move": "push",
+   "who": "lila",
+   "line": "Nobody lives in *4A.*",
+   "say": "[whispering] Nobody lives in 4A."
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "neutral",
+    "bg": "assets/flow/the-deposit/08-wall.jpg",
+    "mouths": true
+   },
+   "sec": 1.2,
+   "move": "none",
+   "who": "cara",
+   "line": "Nobody's lived in 4A\nfor *three years.*",
+   "say": "[quiet, flat] Nobody's lived in 4A for three years."
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/e1-biscuit-4a.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "sec": 2.4,
+   "move": "push",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/owlish-home-202/Cloth/Cloth_06.wav",
+     "at": 0.4,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/e1-door-light.jpg",
+    "focus": [
+     0.38,
+     0.6
+    ]
+   },
+   "sec": 2.0,
+   "move": "push",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/owlish-home-202/Keys, Locks, Door/Key_Lock_Door_12.wav",
+     "at": 0.6,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "still",
+    "src": "assets/flow/the-deposit/p1-lila-phone.jpg"
+   },
+   "sec": 2.4,
+   "move": "push",
+   "text": "Don't go in 4A girls x",
+   "sfx": [
+    {
+     "src": "assets/sounds/audio/owlish-home-202/Phone/Phone1.wav",
+     "at": 0,
+     "vol": 0.9
+    }
+   ]
+  },
+  {
+   "shot": {
+    "type": "face",
+    "who": "cara",
+    "expr": "neutral",
+    "bg": "assets/flow/the-deposit/08-wall.jpg",
+    "mouths": true
+   },
+   "sec": 2.0,
+   "move": "push",
+   "who": "cara",
+   "line": "…How does *he* know?",
+   "say": "[very quiet, unreadable] ...How does he know?"
+  }
+ ],
+ "end": {
+  "title": "EPISODE 2\nTHE CLEAN",
+  "sub": "Follow so you\ndon’t miss it",
+  "bg": "assets/flow/the-deposit/e1-biscuit-4a.jpg",
+  "sec": 2.2
+ }
+}

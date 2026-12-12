@@ -1,0 +1,232 @@
+{
+  "id": "test-a",
+  "format": "A",
+  "date": "2026-12-08",
+  "is_ad": true,
+  "keyword": "FIX",
+  "title": "The hallway is breathing",
+  "products": [
+    {
+      "name": "TEST, not a real product",
+      "price_gbp": 0,
+      "date_checked": "2026-12-08",
+      "retailer": "none",
+      "link": ""
+    }
+  ],
+  "beats": [
+    {
+      "scene": "hallway",
+      "light": "night",
+      "fx": [
+        "draught"
+      ],
+      "seconds": 3.2,
+      "camera": {
+        "zoom": [
+          1,
+          1.22
+        ],
+        "focus": [
+          540,
+          1200
+        ]
+      },
+      "speaker": "lila",
+      "cast": [],
+      "line": "Two a.m. Something in our hallway is breathing.",
+      "caption": "2am. Something in our hallway is *breathing.*"
+    },
+    {
+      "scene": "hallway",
+      "light": "night",
+      "fx": [
+        "draught",
+        "candleOut"
+      ],
+      "seconds": 3.4,
+      "camera": {
+        "zoom": [
+          1.15,
+          1.05
+        ],
+        "focus": [
+          200,
+          1000
+        ]
+      },
+      "speaker": "lila",
+      "enter": [
+        "lila"
+      ],
+      "line": "It just blew my candle out. That was my atmosphere.",
+      "caption": "It just blew my *candle* out. That was my *atmosphere.*",
+      "face": "wince"
+    },
+    {
+      "scene": "hallway",
+      "light": "night",
+      "fx": [
+        "draught",
+        "candleDark",
+        "measure"
+      ],
+      "seconds": 3.6,
+      "camera": {
+        "zoom": [
+          1.1,
+          1.75
+        ],
+        "focus": [
+          540,
+          1345
+        ]
+      },
+      "speaker": "cara",
+      "enter": [
+        "cara"
+      ],
+      "cast": [
+        "cara"
+      ],
+      "line": "It's not a ghost. It's a two centimetre gap.",
+      "caption": "It's not a ghost. It's a *2cm gap.*",
+      "face": "talk"
+    },
+    {
+      "scene": "hallway",
+      "light": "night",
+      "fx": [
+        "draught",
+        "candleDark"
+      ],
+      "seconds": 3.2,
+      "kind": "text",
+      "from": "Dev (landlord)",
+      "text": "Draughts give a place character x",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.08
+        ]
+      },
+      "shake": true,
+      "speaker": "lila",
+      "cast": [
+        "cara",
+        "lila"
+      ],
+      "line": "Character.",
+      "caption": "*Character.*"
+    },
+    {
+      "scene": "hallway",
+      "light": "night>warm",
+      "fx": [
+        "stopperIn",
+        "candleDark"
+      ],
+      "seconds": 4.2,
+      "camera": {
+        "zoom": [
+          1.35,
+          1.1
+        ],
+        "focus": [
+          540,
+          1340
+        ]
+      },
+      "speaker": "cara",
+      "cast": [
+        "cara"
+      ],
+      "showProduct": true,
+      "tag": [
+        600,
+        1090
+      ],
+      "line": "Slides under. No tools. Comes off when we move out.",
+      "caption": "Slides under. *No tools.* Comes off when we move out.",
+      "captionY": 520,
+      "face": "talk"
+    },
+    {
+      "scene": "hallway",
+      "light": "warm",
+      "fx": [
+        "stopper",
+        "biscuitIn"
+      ],
+      "seconds": 2.6,
+      "camera": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "focus": [
+          540,
+          1300
+        ]
+      },
+      "speaker": "lila",
+      "cast": [
+        "cara",
+        "lila"
+      ],
+      "line": "Now that's an atmosphere.",
+      "caption": "Now *that's* an atmosphere.",
+      "face": "proud"
+    },
+    {
+      "scene": "hallway",
+      "light": "warm",
+      "fx": [
+        "stopper",
+        "biscuit"
+      ],
+      "seconds": 2.2,
+      "camera": {
+        "zoom": [
+          1.06,
+          1.1
+        ],
+        "focus": [
+          540,
+          1300
+        ]
+      },
+      "speaker": "cara",
+      "cast": [
+        "cara",
+        "lila"
+      ],
+      "line": "It's a draught stopper.",
+      "caption": "It's a *draught stopper.*",
+      "face": "unimpressed"
+    },
+    {
+      "scene": "hallway",
+      "light": "warm",
+      "fx": [
+        "stopper",
+        "biscuit"
+      ],
+      "seconds": 2.6,
+      "kind": "keyword",
+      "camera": {
+        "zoom": [
+          1.1,
+          1.14
+        ],
+        "focus": [
+          540,
+          1300
+        ]
+      },
+      "cast": [],
+      "cta": "Door breathing too?",
+      "line": "Comment FIX for the link."
+    }
+  ]
+}

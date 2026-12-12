@@ -1,0 +1,154 @@
+{
+ "id": "fix-mop",
+ "type": "D3 £20 fix (Cara & Lila)",
+ "is_ad": true,
+ "keyword": "MOP",
+ "hook": "Hit count today: 3.",
+ "caption": "Ad. the mop has hit her 3 times today. it's personal now 🧹 · Link in bio (caraandlila.com/shop), or comment MOP on Instagram. As an Amazon Associate we earn from qualifying purchases. AI-generated characters.",
+ "slides": [
+  {
+   "image": "assets/flow/fix/fix-mop-1.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Hit count today: *3.*",
+     "y": 1440,
+     "size": 80,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-mop-2.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Don't open it.\n*Problem solved.*",
+     "y": 1420,
+     "size": 74,
+     "who": "lila"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-mop-3.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "It's *personal* now.",
+     "y": 1460,
+     "size": 78,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-mop-4.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Okay. *That* one\nwas personal.",
+     "y": 1420,
+     "size": 74,
+     "who": "lila"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-mop-5.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Four clips.\n*Zero* attacks.",
+     "y": 1500,
+     "size": 76,
+     "who": "cara"
+    }
+   ],
+   "product": {
+    "asin": "B09WYLX5XC"
+   },
+   "tag": [
+    600,
+    850
+   ],
+   "cardW": 400
+  },
+  {
+   "image": "assets/flow/fix/fix-mop-6.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Biscuit's *moved in.*",
+     "y": 1200,
+     "size": 68,
+     "who": "lila"
+    },
+    {
+     "text": "Rent's due Friday.",
+     "y": 1420,
+     "size": 68,
+     "who": "cara"
+    },
+    {
+     "text": "Link in bio · or comment *MOP*",
+     "y": 1640,
+     "size": 44,
+     "style": "box"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "tiktok": {
+   "caption": "the mop has hit her 3 times today. it's personal now 🧹\n\nlink in bio 🔗 As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "organisation",
+    "cupboard",
+    "flatshare"
+   ]
+  },
+  "instagram": {
+   "caption": "The mop has hit Cara three times today. It's personal now. 🧹\n\nSelf-adhesive mop and broom clips. Four of them. Zero attacks since.\n\nComment MOP and we'll DM you the link, or it's on caraandlila.com/shop.\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "organisation",
+    "cupboard",
+    "flatshare",
+    "cleaninghacks"
+   ]
+  },
+  "shorts": {
+   "title": "The cupboard that kept attacking us",
+   "description": "The mop has hit Cara three times today. It's personal now. 🧹\n\nSelf-adhesive mop and broom clips. Four of them. Zero attacks since.\n\nThe link is on caraandlila.com/shop. As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "shorts",
+    "renting",
+    "ukrenters"
+   ]
+  },
+  "facebook": {
+   "caption": "The mop has hit Cara three times today. It's personal now. 🧹\n\nSelf-adhesive mop and broom clips. Four of them. Zero attacks since.\n\nLink: caraandlila.com/shop\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "organisation"
+   ]
+  },
+  "x": {
+   "caption": "the mop has hit her 3 times today. it's personal now 🧹 · caraandlila.com/shop",
+   "hashtags": [
+    "renting",
+    "ukrenters"
+   ]
+  },
+  "pinterest": {
+   "title": "Self-adhesive mop and broom holder for a small cupboard",
+   "description": "The mop has hit Cara three times today. It's personal now. 🧹 As an Amazon Associate we earn from qualifying purchases.",
+   "link": "https://www.amazon.co.uk/dp/B09WYLX5XC?tag=caraandlila0c-21"
+  }
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "id": "fix-throw",
+ "type": "D3 £20 fix (Cara & Lila)",
+ "is_ad": true,
+ "keyword": "THROW",
+ "hook": "14 degrees. Heating stays off.",
+ "caption": "Ad. 14 degrees. heating stays off. she has a plan 🧣 · Link in bio (caraandlila.com/shop), or comment THROW on Instagram. As an Amazon Associate we earn from qualifying purchases. AI-generated characters.",
+ "slides": [
+  {
+   "image": "assets/flow/fix/fix-throw-1.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "*14 degrees.*\nHeating stays off.",
+     "y": 1400,
+     "size": 76,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-throw-2.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "It's not cold.\nIt's *hygge.*",
+     "y": 1420,
+     "size": 76,
+     "who": "lila"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-throw-3.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Your lips are *blue.*",
+     "y": 1460,
+     "size": 76,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-throw-4.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Can you *bend?*",
+     "y": 1380,
+     "size": 70,
+     "who": "lila"
+    },
+    {
+     "text": "No.",
+     "y": 1580,
+     "size": 70,
+     "who": "cara"
+    }
+   ]
+  },
+  {
+   "image": "assets/flow/fix/fix-throw-5.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "Fine. *It's warm.*",
+     "y": 1520,
+     "size": 76,
+     "who": "cara"
+    }
+   ],
+   "product": {
+    "asin": "B0DHSTV89M"
+   },
+   "tag": [
+    600,
+    850
+   ],
+   "cardW": 400
+  },
+  {
+   "image": "assets/flow/fix/fix-throw-6.jpg",
+   "focus": "50% 40%",
+   "texts": [
+    {
+     "text": "He's had it *since 6.*",
+     "y": 1400,
+     "size": 72,
+     "who": "cara"
+    },
+    {
+     "text": "Link in bio · or comment *THROW*",
+     "y": 1640,
+     "size": 44,
+     "style": "box"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "tiktok": {
+   "caption": "14 degrees. heating stays off. she has a plan 🧣\n\nlink in bio 🔗 As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "heatedthrow",
+    "winter",
+    "flatshare"
+   ]
+  },
+  "instagram": {
+   "caption": "14 degrees. Heating stays off. Cara has a plan.\n\nThe heated throw that ended the argument (until Biscuit got there).\n\nComment THROW and we'll DM you the link, or it's on caraandlila.com/shop.\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "heatedthrow",
+    "winter",
+    "flatshare",
+    "manchester"
+   ]
+  },
+  "shorts": {
+   "title": "14 degrees with the heating off: the heated throw that ended the argument",
+   "description": "14 degrees. Heating stays off. Cara has a plan.\n\nThe heated throw that ended the argument (until Biscuit got there).\n\nThe link is on caraandlila.com/shop. As an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "shorts",
+    "renting",
+    "ukrenters"
+   ]
+  },
+  "facebook": {
+   "caption": "14 degrees. Heating stays off. Cara has a plan.\n\nThe heated throw that ended the argument (until Biscuit got there).\n\nLink: caraandlila.com/shop\nAs an Amazon Associate we earn from qualifying purchases.",
+   "hashtags": [
+    "renting",
+    "ukrenters",
+    "heatedthrow"
+   ]
+  },
+  "x": {
+   "caption": "14 degrees. heating stays off. she has a plan 🧣 · caraandlila.com/shop",
+   "hashtags": [
+    "renting",
+    "ukrenters"
+   ]
+  },
+  "pinterest": {
+   "title": "Heated throw for a cold rented flat",
+   "description": "14 degrees. Heating stays off. Cara has a plan. As an Amazon Associate we earn from qualifying purchases.",
+   "link": "https://www.amazon.co.uk/dp/B0DHSTV89M?tag=caraandlila0c-21"
+  }
+ }
+}
