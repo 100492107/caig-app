@@ -17,6 +17,17 @@ mkdirSync(path.join(OUT, 'videos'), { recursive: true });
 // gets a new link and phones fetch it instead of showing the copy they saved before.
 const v = (rel) => `${rel}?v=${createHash('md5').update(readFileSync(path.join(OUT, rel))).digest('hex').slice(0, 8)}`;
 const posts = [];
+// The script with start times, from the voice files (the render uses the same lengths), so the Studio can show what plays in the first 10 seconds.
+const scriptOf = (id, props) => {
+  let t = 0;
+  return props.beats.map((b, i) => {
+    const f = path.join(CL, 'voices', id, `${String(i + 1).padStart(2, '0')}.mp3`);
+    const d = existsSync(f) ? Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString().trim()) : (b.sec || 1);
+    const row = { at: Math.round(t * 10) / 10, who: b.who, line: String(b.line || '').replace(/\*/g, '') };
+    t += Math.max(d + (props.gap ?? 0.05), b.sec || 0);
+    return row;
+  });
+};
 for (const f of readdirSync(path.join(CL, 'tea')).filter((n) => n.endsWith('.json'))) {
   const id = f.replace(/\.json$/, '');
   const props = JSON.parse(readFileSync(path.join(CL, 'tea', f), 'utf8'));
@@ -49,6 +60,13 @@ for (const f of readdirSync(path.join(CL, 'tea')).filter((n) => n.endsWith('.jso
     mb: Math.round(statSync(mp4).size / 1e6),
     poster: v(`videos/${id}.jpg`),
     checks: props.post.checks ?? [],
+    pillar: props.post.pillar ?? '',
+    why: props.post.why ?? '',
+    question: props.post.question ?? '',
+    formula: props.post.formula ?? null,
+    funnel: props.post.funnel ?? null,
+    script: scriptOf(id, props),
+    facts: existsSync(path.join(CL, 'facts', `${id}.md`)) ? readFileSync(path.join(CL, 'facts', `${id}.md`), 'utf8') : '',
     problems: pack.problems,
     platforms: {
       tiktok: { caption: post.tiktok.caption, settings: post.tiktok.settings },

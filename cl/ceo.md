@@ -248,3 +248,4 @@ And the work means something. Millions of young people feel stupid about money. 
 6. **Plain words (12 Dec):** every bit of jargon is explained in everyday words or swapped out, so anyone understands every line first time (rule in `tea.md`).
 7. **Wider topics (12 Dec):** saving money, using money, making money and high-income skills are all in scope (pillar "Make more" in `tea.md`).
 8. **Make more is 55% of videos (12 Dec).** Modelled on how Shelby Haas sells: earning skills, blunt and personal, with mindset and spirituality done honestly. The playbook is `make-more.md`.
+9. **Every post holds, earns and leads somewhere (12 Dec).** The target is 90% of viewers still watching at 10 seconds; every video is over 60 seconds; every video has one next step (newsletter, affiliate or product). The rules are in `tea.md` ("The money post"), and the Studio shows each video's money path.

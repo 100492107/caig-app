@@ -499,6 +499,21 @@
     "text": "Switch on the platform's AI-content setting."
    }
   ],
-  "status": "ready"
+  "status": "ready",
+  "pillar": "Make more",
+  "why": "Turns a salary into an hourly number, the most shared money trick in our research. Leads into pricing purchases and asking for a raise.",
+  "formula": {
+   "hook": "A secret",
+   "receipt": "US Bureau of Labor Statistics: $50,980 a year, $24.51 an hour",
+   "loop": "Your own number",
+   "catch": "Before tax; take-home is smaller"
+  },
+  "funnel": {
+   "next": "affiliate",
+   "pinned": "Your hourly = yearly pay ÷ 2,080. Want the 10-minute money reset that goes with it? Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
+   "email": "Your salary is hiding a smaller number",
+   "affiliate": "Best fit: a budgeting app (YNAB is on the list to apply for; labelled as an ad, only once approved).",
+   "product": "The Money Reset, once it's on sale"
+  }
  }
 }

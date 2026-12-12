@@ -791,6 +791,21 @@
    }
   ],
   "status": "ready",
-  "poster_at": 3.4
+  "poster_at": 3.4,
+  "pillar": "They're getting you",
+  "why": "A hidden cost, shown with a regulator's own worked example. It gets saves (people check their own fee) and shows we're careful with investing.",
+  "formula": {
+   "hook": "A number",
+   "receipt": "SEC investor bulletin: $100,000, 20 years, 1% vs 0.25%",
+   "loop": "Where to find your own fee",
+   "catch": "Returns aren't guaranteed; fees can sometimes be negotiated"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Most people have never once looked at their fee. If that's you, start with our free 10-minute money reset. Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
+   "email": "The 1% you've never looked at",
+   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
+   "product": "The Money Reset, once it's on sale"
+  }
  }
 }

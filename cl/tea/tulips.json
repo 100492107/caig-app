@@ -795,6 +795,21 @@
    }
   ],
   "status": "ready",
-  "poster_at": 1.2
+  "poster_at": 1.2,
+  "pillar": "Money drama",
+  "why": "A money myth busted from a historian's archive work. Pure follow-bait: surprising and shareable.",
+  "formula": {
+   "hook": "A secret",
+   "receipt": "Historian Anne Goldgar's archive research",
+   "loop": "Where the legend came from",
+   "catch": "Bubbles are real, just not this version"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Turns out most of the tulip story was made up later. More money myths, checked properly: Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
+   "email": "The tulip crash that (mostly) didn't happen",
+   "affiliate": "None",
+   "product": "None: this one is for follows"
+  }
  }
 }
