@@ -52,6 +52,42 @@ Joe wants this in, and it's huge: TikTok's #manifest hashtag had 26 billion view
 6. **A scoreboard that fills in as they talk:** this is already in our edit kit (checklist, counters). (About 28x.)
 7. **A hook tied to a date:** January raise season, review time, New Year. (About 31x.)
 
+## TikTok research, 12 Dec (read straight off TikTok in the browser)
+
+**Shelby's own top videos (@diaryofasalesgirl, 1.1M followers, 55.1M likes), sorted by Popular:**
+- **Her biggest hits are her life, not lessons:** the pink cars, the proposal, the wedding (8–15M each). There are also debate bait posts: "moms complaining" (13.7M), "who's in the wrong" (6.2M), "my man is not playing GTA 6" (8.9M). We can't copy the lifestyle part, because Cara and Lila have no money to show off. The debate part we can copy.
+- **Her best money videos, all 65–80 seconds** (the same length as ours):
+  - **"Millions are made in the middle"**: 5.6M views, 142K saves, 74.5K shares. Uber owns no cars, DoorDash owns no restaurants, Spotify owns no music, and the money sits with whoever connects buyer and seller. **A business model explained in one line is her most-shared money format.**
+  - **"What the hot girls with their own money are gatekeeping"**: 6.5M views, 174K saves. The open is "if you don't know what you want to do in life, learn sales". She **"un-gatekeeps"** a secret the viewer has wondered about ("how does she afford that?").
+  - **"You don't need a degree or experience"**: 3.4M views, 124K saves.
+  - **"How to sell to every type of person"**: 1.7M views, but 140K saves (8%, very high). It's a how-to list: young people buy the dream, older people need the risk taken away, confused people don't buy.
+  - **"The 3 stages: the cringe, the suck, the revelation"**: 1.7M views, 3.8K comments. A mindset framework with three named stages.
+  - **"Don't limit yourself in a universe that's limitless"**: 2.6M views in **9 seconds**. Her spiritual one is a short, single line.
+- **Her funnel:** the bio says "get into remote high ticket sales, free training" and links to a masterclass page.
+
+**Hashtag outliers** (top 30 videos from #highincomeskills, #salarynegotiation and #moneymindset; views compared with the creator's followers). TikTok started refusing repeated requests after 80 videos, so the other four tags weren't read.
+- **Salary negotiation is a huge, proven topic.**
+  - "What are your salary expectations? Use this script": 12.8M (@anna..papalia).
+  - "How to ask your boss for a raise": 9.6M.
+  - "Never show your cards first" (push the range back to the recruiter): 7.1M, 71x the creator's followers.
+  - "Never accept an offer without negotiating": 6.2M.
+  - **The most-viewed advice says never give a number first. The 2001 study (`facts/first-offer.md`) says whoever names the first number usually gets the better deal.** That's a ready-made argument we can settle with a source.
+- **Acted-out negotiations work.** A recruiter call played out with the counter-offer landing reached 2.5M (36x) and 1.9M (81x). Both are app ads in disguise; the format is what counts. **We have two characters, so Lila can be the candidate and Cara the recruiter.**
+- **The "my story" career switch:** "broke at 21 to rich at 23 by teaching myself cybersecurity" got 19.6M views (46x).
+- **Break the big number down:** "$20,000 a month is 1,000 people paying $20…" got 1.2M views (83x) with **7.4% saves**, the highest save rate in the sample.
+- **High-ticket and remote closing is pushed hard.** For example, "text leads for a guru, keep 5% of a $5,000 course = $250" got 2.0M views. These jobs are often selling courses to people, so **our honest version ("remote closing: what it actually pays and the catch") belongs in lane 4.** We never promote it.
+- **#moneymindset is mostly faceless luxury-motivation edits.**
+  - They're 11–25 seconds long, with huge reach compared with follower counts (100–300x), but low saves.
+  - "God and your bank balance" got 2.0M views from an account with 8K followers.
+  - Spirituality plus money clearly travels, but as **short, single-line pieces**. Our version is a short mindset slideshow or 15-second clip that ends on one real action. It's never a luxury flex.
+
+**What this changes:**
+1. Script 2 now opens on the argument: viral advice against the research.
+2. New format: **the roleplay**, with Lila as the candidate and Cara as the recruiter, acting out the exact words.
+3. New format: **"how X really makes money"** in one line (Shelby's "middle" video), for example how Uber, Spotify or Klarna make money.
+4. New format: **un-gatekeep**: "the girl who [enviable thing] isn't lucky, she's doing this", with real pay figures.
+5. Mindset and spirituality pieces are **short (9–20 seconds) slideshows or clips**, used to test hooks cheaply, each ending on one action.
+
 ## The selling ladder (Shelby's model, our version)
 
 1. **Free videos** (Creator Rewards, YouTube) → 2. **Free guide for an email** → 3. **Paid digital product** → 4. later, a course or membership.
@@ -59,6 +95,15 @@ Joe wants this in, and it's huge: TikTok's #manifest hashtag had 26 billion view
 **Product idea for Joe to decide:** "The Ask", a pack of word-for-word scripts for raises, first offers and side-gig pricing, with a one-page "know your number" worksheet. It's priced at $12 so it fits our existing $12 / $29 / $49 ladder. It would sit next to "The Money Reset", not replace it. Every script in it must be backed by the sources we cite.
 
 ## Topic bank: Make more (each fact checked on the day before scripting)
+
+**New formats from the 12 Dec research**
+- How Uber / Spotify / Klarna actually make money, each in one line ("millions are made in the middle", our version).
+- Un-gatekeep: "the girl with the nice flat isn't lucky", with real pay data.
+- Roleplay: the raise conversation, with Cara as the boss and Lila asking.
+- Roleplay: the job offer, from "thank you" to a counter-offer.
+- Remote closing and "high-ticket sales": what it actually pays, and the catch.
+- Break the number down: what $50K a year really is, by month, by week and by hour.
+- The 3 stages of learning any skill (our version of naming the hard parts).
 
 **Sales and persuasion**
 - Whoever says a number first usually wins (first offers as anchors), and how to beat it when they go first. *(Script 2 below.)*
@@ -117,22 +162,23 @@ Facts are in `facts/jobs-no-degree.md` (BLS, May 2025 pay; US only, so the video
 
 *Plain words used:* "the middle worker" instead of "median" (with the line "half earn more, half earn less"), and "learn on the job and get paid while you train" to explain "apprenticeship".
 
-### Script 2: "Whoever says a number first usually wins" (lane 1 / 3, ban the usual advice)
+### Script 2: "The most viral salary advice is backwards" (lane 3, ban the usual advice, then the roleplay)
 
-Facts are in `facts/first-offer.md` (Galinsky & Mussweiler, 2001, PubMed abstract).
+Facts are in `facts/first-offer.md` (Galinsky & Mussweiler, 2001, PubMed abstract). The viral advice is described, never quoted or named.
 
-- **Hook, Lila:** "Everyone says never say a number first. A study says the opposite."
+- **Hook, Lila:** "The most viral salary advice on here says never say a number first. A study says that's backwards."
 - **Cara:** "2001. Three experiments. Buyers and sellers negotiating."
 - **Lila:** "And?"
 - **Cara:** "Whoever made the first offer got the better deal. The first number pulls the whole conversation towards it."
-- **Lila:** "So the first number is like… an anchor." **Cara:** "That's literally what they called it."
-- **Lila:** "So when they ask what salary I want…" **Cara:** "A number you've researched, said first, and on the high side of fair."
-- **Twist, Cara:** "But it stopped working in one case: when the other person ignored the first number and focused on their own target."
-- **Lila:** "So if they go first, I think about my number, not theirs."
-- **Checklist:** ✓ know your number (official pay tables) ✓ say it first ✓ if they go first, go back to your own number.
+- **Lila:** "So the first number is like… an anchor." **Cara:** "That's literally what they called it." *Pill: FIRST OFFERS AS ANCHORS · 2001.*
+- **Roleplay. Cara (the recruiter):** "So, what are your salary expectations?" **Lila (the candidate):** "Based on what this job pays, I'm looking at the top of that range." *Tick.*
+- **Cara, back as herself:** "A number you've researched, said first, at the high end of fair."
+- **Twist, Cara:** "But the study found one way to beat the anchor: ignore their number and keep thinking about your own target."
+- **Roleplay. Cara (the recruiter):** "We were thinking lower." **Lila:** "I understand. Based on the role, my number is still [her number]." *Tick.*
+- **Checklist:** ✓ know your number (official pay tables) ✓ say it first ✓ if they go first, think about your number, not theirs.
 - **Caption on screen:** "Research, not a promise. Every negotiation is different."
 - **Button:** Lila: "I'm anchoring my rent." Cara: "Dev will not respond to that."
-- **Ending:** "Have you ever said a number first?"
+- **Ending:** "Team say it first, or team never say a number?"
 
 ### Script 3: "Manifesting, but with a to-do list" (lane 5)
 
