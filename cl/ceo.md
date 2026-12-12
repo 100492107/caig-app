@@ -244,3 +244,5 @@ And the work means something. Millions of young people feel stupid about money. 
 3. **Business setup:** register as a sole trader with HMRC when income starts (see `business.md`).
 4. **The product is called "The Money Reset".** It grows into "The 30-Day Money Reset".
 5. **Pinterest:** yes. Create @caraandlila for the slideshows and the product.
+6. **Plain words (12 Dec):** every bit of jargon is explained in everyday words or swapped out, so anyone understands every line first time (rule in `tea.md`).
+7. **Wider topics (12 Dec):** saving money, using money, making money and high-income skills are all in scope (pillar "Make more" in `tea.md`).
