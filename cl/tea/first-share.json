@@ -353,6 +353,7 @@
     "text": "Switch on the platform's AI-content setting."
    }
   ],
-  "status": "ready"
+  "status": "ready",
+  "studio": false
  }
 }

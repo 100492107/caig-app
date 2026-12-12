@@ -21,7 +21,7 @@ for (const f of readdirSync(path.join(CL, 'tea')).filter((n) => n.endsWith('.jso
   const id = f.replace(/\.json$/, '');
   const props = JSON.parse(readFileSync(path.join(CL, 'tea', f), 'utf8'));
   const mp4 = path.join(CL, 'out', `${id}.mp4`);
-  if (!props.post || !existsSync(mp4)) continue;
+  if (!props.post || props.post.studio === false || !existsSync(mp4)) continue; // post.studio: false keeps a video out of the Studio
   const pack = buildPost(id);
   const post = JSON.parse(readFileSync(path.join(CL, 'out', `${id}.post.json`), 'utf8'));
   const secs = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4]).toString().trim());
