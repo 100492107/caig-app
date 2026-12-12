@@ -144,6 +144,7 @@ main{max-width:1100px;margin:0 auto;padding:18px var(--r) 32px var(--l);display:
 .form{align-items:end}
 .more summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center;padding:0 4px;color:var(--soft)}
 .saved{font-size:13px;color:var(--soft);margin:0;text-align:center}
+#built{padding:20px 16px 12px}
 .toast{position:fixed;left:50%;bottom:calc(var(--tabs) + 12px);transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:700;pointer-events:none;z-index:9}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:no-preference){.toast{transition:opacity .2s,transform .2s}.meter i,.bar-track i{transition:width .4s}}
@@ -155,6 +156,7 @@ main{max-width:1100px;margin:0 auto;padding:18px var(--r) 32px var(--l);display:
 <header class="bar"><h1>Cara <b>&amp;</b> Lila Studio</h1><p id="sum">Loading…</p></header>
 <nav class="strip" id="strip" aria-label="Videos" hidden></nav>
 <main id="main"><div class="empty">Loading…</div></main>
+<p class="saved" id="built"></p>
 <nav class="tabs" aria-label="Sections">
   <a href="#today" data-tab="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h4v7H4zM10 8h4v12h-4zM16 4h4v16h-4z"/></svg>Today</a>
   <a href="#videos" data-tab="videos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 9.5v5l4-2.5z"/></svg>Videos</a>
@@ -183,6 +185,7 @@ const GOALS = [
 ];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
+const BUILT = '12 Dec, 00:37';
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const num = (n) => { n = Number(n) || 0; return n >= 10000 ? new Intl.NumberFormat('en-GB', { notation: 'compact', maximumFractionDigits: 1 }).format(n) : n.toLocaleString('en-GB'); };
 const gbp = (n) => { n = Number(n) || 0; return '£' + n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
@@ -468,8 +471,16 @@ document.addEventListener('change', (e) => {
 });
 addEventListener('hashchange', route);
 
-fetch('posts.json').then((r) => r.json()).then((list) => { posts = Array.isArray(list) ? list : []; route(); })
-  .catch(() => { $('#sum').textContent = 'Didn’t load'; $('#main').innerHTML = '<div class="empty">The video list didn’t load. Pull down to reload.</div>'; });
+// Always ask for the newest list (phones otherwise keep an old copy), and check again whenever Studio comes back on screen.
+let postsText = '', postsAt = 0;
+const loadPosts = (first) => { postsAt = Date.now();
+  return fetch('posts.json?t=' + postsAt, { cache: 'no-store' }).then((r) => r.text()).then((t) => {
+    if (t === postsText) return; postsText = t; const list = JSON.parse(t); posts = Array.isArray(list) ? list : [];
+    route(); if (!first) toast('Videos updated');
+  }).catch(() => { if (!first) return; $('#sum').textContent = 'Didn’t load'; $('#main').innerHTML = '<div class="empty">The video list didn’t load. Pull down to reload.</div>'; }); };
+loadPosts(true);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - postsAt > 20000) loadPosts(false); });
+{ const b = $('#built'); if (b) b.textContent = 'Studio version ' + BUILT; }
 
 if (window.claude && window.claude.use) {
   claude.use('downloads').then((d) => { downloads = d; const n = $('#saveNote'); if (n) n.textContent = 'Full quality. On iPhone, choose “Save Video” to put it in Photos.'; }).catch(() => {});

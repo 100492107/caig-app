@@ -6,10 +6,10 @@
   "status": "ready",
   "seconds": 79,
   "rendered": "2026-12-11",
-  "video": "videos/amazon-iliad.mp4",
-  "preview": "videos/amazon-iliad.preview.mp4",
+  "video": "videos/amazon-iliad.mp4?v=238eb619",
+  "preview": "videos/amazon-iliad.preview.mp4?v=bda2e32f",
   "mb": 31,
-  "poster": "videos/amazon-iliad.jpg",
+  "poster": "videos/amazon-iliad.jpg?v=bf02675a",
   "checks": [
    {
     "text": "Check the FTC settlement release still says $1bn penalty + $1.5bn refunds (25 Sep 2025).",
@@ -61,10 +61,10 @@
   "status": "ready",
   "seconds": 74,
   "rendered": "2026-12-11",
-  "video": "videos/first-share.mp4",
-  "preview": "videos/first-share.preview.mp4",
+  "video": "videos/first-share.mp4?v=a6d78f44",
+  "preview": "videos/first-share.preview.mp4?v=aeefe0f1",
   "mb": 31,
-  "poster": "videos/first-share.jpg",
+  "poster": "videos/first-share.jpg?v=d0e3c0cf",
   "checks": [
    {
     "text": "Check the Euronews piece still has Article 10, the 1,143 investors and Neeltgen Cornelis’s 100 guilders.",
@@ -116,10 +116,10 @@
   "status": "ready",
   "seconds": 70,
   "rendered": "2026-12-11",
-  "video": "videos/ftx-v2.mp4",
-  "preview": "videos/ftx-v2.preview.mp4",
+  "video": "videos/ftx-v2.mp4?v=2727aa37",
+  "preview": "videos/ftx-v2.preview.mp4?v=9a6c2343",
   "mb": 30,
-  "poster": "videos/ftx-v2.jpg",
+  "poster": "videos/ftx-v2.jpg?v=5ae21d1b",
   "checks": [
    {
     "text": "The video shows 1 bitcoin at about $46,000 (7 Dec). Ask Claude to re-render with today's price before posting."
@@ -166,10 +166,10 @@
   "status": "ready",
   "seconds": 63,
   "rendered": "2026-12-11",
-  "video": "videos/ostrich.mp4",
-  "preview": "videos/ostrich.preview.mp4",
+  "video": "videos/ostrich.mp4?v=17166355",
+  "preview": "videos/ostrich.preview.mp4?v=463af5f0",
   "mb": 26,
-  "poster": "videos/ostrich.jpg",
+  "poster": "videos/ostrich.jpg?v=281dab8a",
   "checks": [
    {
     "text": "Check the CMU write-up still says logins fall 9.5% after market declines, and men, older and wealthier investors do it more.",
@@ -217,10 +217,10 @@
   "status": "ready",
   "seconds": 81,
   "rendered": "2026-12-11",
-  "video": "videos/ueno.mp4",
-  "preview": "videos/ueno.preview.mp4",
+  "video": "videos/ueno.mp4?v=08582777",
+  "preview": "videos/ueno.preview.mp4?v=eec454e1",
   "mb": 29,
-  "poster": "videos/ueno.jpg",
+  "poster": "videos/ueno.jpg?v=d7f22b38",
   "checks": [
    {
     "text": "Open the Central Bank of Paraguay payout page and check the payout numbers still match (1.8 million paid).",
