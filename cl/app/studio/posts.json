@@ -1,12 +1,224 @@
 [
  {
+  "id": "fees",
+  "title": "A 1% fee can cost nearly $30,000 (the SEC's own example)",
+  "hook": "One percent sounds tiny. It can cost you nearly $30,000.",
+  "status": "ready",
+  "seconds": 72,
+  "rendered": "2026-12-12",
+  "video": "videos/fees.mp4?v=5b1e9c90",
+  "preview": "videos/fees.preview.mp4?v=1132124d",
+  "mb": 26,
+  "poster": "videos/fees.jpg?v=c0458746",
+  "checks": [
+   {
+    "text": "Check the SEC bulletin (Pub. No. 164, 2/14) still says: $100,000, 4% a year, 20 years; 1% vs 0.25% nearly $30,000 less; 1% fee totals almost $28,000; invested it would have earned an additional $12,000; fees can be negotiable.",
+    "url": "https://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "The SEC's own example: $100,000 growing 4% a year for 20 years. With a 1% fee instead of 0.25%, it ends up nearly $30,000 smaller. Fees come out every year, and money paid in fees can't grow. Where to find your fee (expense ratio / ongoing charge) and what to ask. Returns aren't guaranteed. Not financial advice.\n\nDo you actually know your fee?\n\nAI-generated characters. Not financial advice.\n\n#money #investing #pension #moneytok #personalfinance\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "The SEC's own example: $100,000 growing 4% a year for 20 years. With a 1% fee instead of 0.25%, it ends up nearly $30,000 smaller. Fees come out every year, and money paid in fees can't grow. Where to find your fee (expense ratio / ongoing charge) and what to ask. Returns aren't guaranteed. Not financial advice.\n\nDo you actually know your fee?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #investing #pension #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Why a 1% fee can cost nearly $30,000 (SEC example)",
+    "caption": "The SEC's own example: $100,000 growing 4% a year for 20 years. With a 1% fee instead of 0.25%, it ends up nearly $30,000 smaller. Fees come out every year, and money paid in fees can't grow. Where to find your fee (expense ratio / ongoing charge) and what to ask. Returns aren't guaranteed. Not financial advice.\n\nDo you actually know your fee?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #investing #pension",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "The SEC's own example: $100,000 growing 4% a year for 20 years. With a 1% fee instead of 0.25%, it ends up nearly $30,000 smaller. Fees come out every year, and money paid in fees can't grow. Where to find your fee (expense ratio / ongoing charge) and what to ask. Returns aren't guaranteed. Not financial advice.\n\nDo you actually know your fee?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "How a 1% fee eats your investments (SEC example)",
+    "caption": "In the SEC's example, $100,000 at 4% a year for 20 years ends up nearly $30,000 smaller with a 1% fee than a 0.25% fee. Where to find your fee and the questions to ask. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "1% sounds tiny. In the SEC's own example it costs nearly $30,000 over 20 years. Here's why 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
+  "id": "gamestop",
+  "title": "GameStop went up 2,700%. The SEC says it wasn't the squeeze",
+  "hook": "In January 2021, a dying video game shop went up 2,700%.",
+  "status": "ready",
+  "seconds": 74,
+  "rendered": "2026-12-12",
+  "video": "videos/gamestop.mp4?v=163b4ece",
+  "preview": "videos/gamestop.preview.mp4?v=6462edbb",
+  "mb": 30,
+  "poster": "videos/gamestop.jpg?v=8e549479",
+  "checks": [
+   {
+    "text": "Check the SEC staff report still says: ~2,700% rise (8 to 28 Jan), $483 intraday high, 122.97% short interest, $6.9bn NSCC margin calls on 27 Jan, 'positive sentiment, not the buying-to-cover', down over 86% by the end of the first week of February.",
+    "url": "https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. What shorting and a short squeeze actually are, and why the price fell more than 86% in a week. Not financial advice.\n\nWould you have held GameStop?\n\nAI-generated characters. Not financial advice.\n\n#money #investing #gamestop #stockmarket #moneytok\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. What shorting and a short squeeze actually are, and why the price fell more than 86% in a week. Not financial advice.\n\nWould you have held GameStop?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #investing #gamestop #stockmarket #moneytok",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "GameStop's 2,700% rise: the twist in the SEC report",
+    "caption": "Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. What shorting and a short squeeze actually are, and why the price fell more than 86% in a week. Not financial advice.\n\nWould you have held GameStop?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #investing #gamestop",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. What shorting and a short squeeze actually are, and why the price fell more than 86% in a week. Not financial advice.\n\nWould you have held GameStop?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "What a short squeeze is, explained with GameStop",
+    "caption": "GameStop rose about 2,700% in January 2021. What shorting and a short squeeze are, why some apps restricted buying, and what the SEC concluded actually kept the price up. Not financial advice. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Everyone tells GameStop as Reddit beating Wall Street. The SEC's own report has a twist 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
+  "id": "shrinkflation",
+  "title": "Your chocolate bar got smaller. The price didn't",
+  "hook": "Your chocolate bar is getting smaller. The price isn't.",
+  "status": "ready",
+  "seconds": 67,
+  "rendered": "2026-12-12",
+  "video": "videos/shrinkflation.mp4?v=3e6d4584",
+  "preview": "videos/shrinkflation.preview.mp4?v=d65b716b",
+  "mb": 26,
+  "poster": "videos/shrinkflation.jpg?v=652612ff",
+  "checks": [
+   {
+    "text": "Check the ONS article still says 206 shrank and 79 grew (Sep 2015 to Jun 2017), food and drink 70% of reductions, and that a smaller size at the same price counts as inflation.",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/theimpactofshrinkflationoncpihuk/howmanyofourproductsaregettingsmaller"
+   },
+   {
+    "text": "Check the 85g to 80g, about 6% more example in the 2017 ONS article.",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/theimpactofshrinkflationoncpihuk/january2012tojune2017"
+   },
+   {
+    "text": "Check the Price Marking Order 2004 still requires unit prices (small shops under 280 m² have exceptions).",
+    "url": "https://www.legislation.gov.uk/uksi/2004/102"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017, 70% of the shrinking in food and drink. 85g to 80g at the same price is about 6% more. How to catch it: the unit price on the shelf label.\n\nWhich snack do you swear got smaller?\n\nAI-generated characters. Not financial advice.\n\n#money #shrinkflation #savemoney #moneytok #ukmoney\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017, 70% of the shrinking in food and drink. 85g to 80g at the same price is about 6% more. How to catch it: the unit price on the shelf label.\n\nWhich snack do you swear got smaller?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #shrinkflation #savemoney #moneytok #ukmoney",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Shrinkflation: how to catch products getting smaller",
+    "caption": "Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017, 70% of the shrinking in food and drink. 85g to 80g at the same price is about 6% more. How to catch it: the unit price on the shelf label.\n\nWhich snack do you swear got smaller?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #shrinkflation #savemoney",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017, 70% of the shrinking in food and drink. 85g to 80g at the same price is about 6% more. How to catch it: the unit price on the shelf label.\n\nWhich snack do you swear got smaller?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Shrinkflation: how to spot it with the unit price",
+    "caption": "The ONS found 206 products shrank and 79 grew in two years, mostly food and drink. A smaller pack at the same price is a price rise. Compare the price per kg on the shelf label. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Your chocolate bar is getting smaller and the price isn't. The UK's statistics office counted it 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
+  "id": "tulips",
+  "title": "Tulip mania: the famous crash that mostly didn't happen",
+  "hook": "A sailor ate a tulip bulb and got thrown in prison.",
+  "status": "ready",
+  "seconds": 71,
+  "rendered": "2026-12-12",
+  "video": "videos/tulips.mp4?v=c53b4c77",
+  "preview": "videos/tulips.preview.mp4?v=952ec2e0",
+  "mb": 32,
+  "poster": "videos/tulips.jpg?v=1d45f67f",
+  "checks": [
+   {
+    "text": "Check the Smithsonian piece still has: the sailor and mansion stories as legend, the February 1637 crash, Goldgar's 'I couldn't find anybody that went bankrupt', 'pretty minor', Calvinist pamphlets, Mackay 1841.",
+    "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from, and the bit for you.\n\nWhat money 'fact' did you grow up believing?\n\nAI-generated characters. Not financial advice.\n\n#money #history #tulipmania #moneytok #personalfinance\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from, and the bit for you.\n\nWhat money 'fact' did you grow up believing?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #history #tulipmania #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Tulip mania mostly didn't happen (what historians found)",
+    "caption": "Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from, and the bit for you.\n\nWhat money 'fact' did you grow up believing?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #history #tulipmania",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from, and the bit for you.\n\nWhat money 'fact' did you grow up believing?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Tulip mania: the bubble story that's mostly a myth",
+    "caption": "The famous 1637 tulip crash supposedly ruined everyone. Historian Anne Goldgar found no bankruptcies in the archives. How propaganda pamphlets and an 1841 book made the legend. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "The 'first financial bubble' you learned about at school? A historian checked the archives and couldn't find anyone who went bankrupt 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
   "id": "amazon-iliad",
   "title": "Amazon named its cancel process after a 10-year war",
   "hook": "Amazon’s cancel process had a secret nickname inside the company.",
   "status": "ready",
   "seconds": 79,
   "rendered": "2026-12-11",
-  "video": "videos/amazon-iliad.mp4?v=238eb619",
+  "video": "videos/amazon-iliad.mp4?v=6c149cf6",
   "preview": "videos/amazon-iliad.preview.mp4?v=bda2e32f",
   "mb": 31,
   "poster": "videos/amazon-iliad.jpg?v=bf02675a",
@@ -61,7 +273,7 @@
   "status": "ready",
   "seconds": 74,
   "rendered": "2026-12-11",
-  "video": "videos/first-share.mp4?v=a6d78f44",
+  "video": "videos/first-share.mp4?v=6bf0a186",
   "preview": "videos/first-share.preview.mp4?v=aeefe0f1",
   "mb": 31,
   "poster": "videos/first-share.jpg?v=d0e3c0cf",
@@ -116,7 +328,7 @@
   "status": "ready",
   "seconds": 70,
   "rendered": "2026-12-11",
-  "video": "videos/ftx-v2.mp4?v=2727aa37",
+  "video": "videos/ftx-v2.mp4?v=532e74ab",
   "preview": "videos/ftx-v2.preview.mp4?v=9a6c2343",
   "mb": 30,
   "poster": "videos/ftx-v2.jpg?v=5ae21d1b",
@@ -166,7 +378,7 @@
   "status": "ready",
   "seconds": 63,
   "rendered": "2026-12-11",
-  "video": "videos/ostrich.mp4?v=17166355",
+  "video": "videos/ostrich.mp4?v=8e88b44a",
   "preview": "videos/ostrich.preview.mp4?v=463af5f0",
   "mb": 26,
   "poster": "videos/ostrich.jpg?v=281dab8a",
@@ -217,7 +429,7 @@
   "status": "ready",
   "seconds": 81,
   "rendered": "2026-12-11",
-  "video": "videos/ueno.mp4?v=08582777",
+  "video": "videos/ueno.mp4?v=5d5af476",
   "preview": "videos/ueno.preview.mp4?v=eec454e1",
   "mb": 29,
   "poster": "videos/ueno.jpg?v=d7f22b38",

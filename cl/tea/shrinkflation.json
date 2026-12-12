@@ -1,0 +1,817 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-scheming-weasel-faster.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Your chocolate bar is getting *smaller*. The price? *Isn't*.",
+   "sec": 1,
+   "say": "[whispers] Your chocolate bar is getting smaller. The price? Isn't.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "chocolate",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-supermarket-aisle-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "smaller",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "Before",
+       "value": "85g"
+      },
+      "right": {
+       "label": "After",
+       "value": "80g",
+       "color": "#c4291f"
+      }
+     }
+    },
+    {
+     "on": "price",
+     "shot": {
+      "type": "card",
+      "big": "SAME\nPRICE"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "head": "Shrinkflation"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a-crop.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "It's called *shrinkflation*. And the UK's statistics office actually *counted* it.",
+   "sec": 1,
+   "say": "[flat] It's called shrinkflation. And the UK's statistics office actually counted it.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "shrinkflation",
+     "shot": {
+      "type": "card",
+      "big": "SHRINK-\nFLATION"
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "REAL WORD",
+       "at": 0.4,
+       "pos": [
+        540,
+        1170
+       ]
+      }
+     ]
+    },
+    {
+     "on": "statistics",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-laptop-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "ONS · UK",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "counted",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-laptop-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "2015–2017",
+    "small": "tracked products, UK"
+   },
+   "line": "Between twenty fifteen and twenty seventeen, *two hundred and six* products shrank.",
+   "sec": 1,
+   "say": "[clearly] Between twenty fifteen and twenty seventeen, two hundred and six products shrank.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "two",
+     "shot": {
+      "type": "card",
+      "big": " "
+     },
+     "fx": [
+      {
+       "type": "count",
+       "from": 0,
+       "to": 206,
+       "dur": 0.8,
+       "pos": "mid"
+      },
+      {
+       "type": "pill",
+       "text": "SHRANK",
+       "at": 0.9,
+       "pos": "lower"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And how many got *bigger*?",
+   "sec": 1,
+   "say": "[curious] And how many got bigger?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "bigger",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-sit-down-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Shrank",
+     "value": "206",
+     "color": "#c4291f"
+    },
+    "right": {
+     "label": "Grew",
+     "value": "79",
+     "color": "#1f6b4f"
+    }
+   },
+   "line": "*Seventy-nine.*",
+   "sec": 1,
+   "say": "[deadpan] Seventy-nine.",
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So for every one that grew, more than *two and a half* shrank.",
+   "sec": 1,
+   "say": "[scandalised] So for every one that grew, more than two and a half shrank.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "every",
+     "shot": {
+      "type": "grid",
+      "n": 7,
+      "hot": 5,
+      "cols": 7,
+      "icon": "dot",
+      "title": "For every 2 that grew,\n5 shrank"
+     }
+    },
+    {
+     "on": "two",
+     "shot": {
+      "type": "card",
+      "big": "2.6×"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-supermarket-aisle-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Mostly food and drink. *Seventy percent* of the shrinking.",
+   "sec": 1,
+   "say": "[clearly] Mostly food and drink. Seventy percent of the shrinking.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "seventy",
+     "shot": {
+      "type": "grid",
+      "n": 10,
+      "hot": 7,
+      "cols": 10,
+      "icon": "dot",
+      "title": "Food and drink:\n70% of the shrinking"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-supermarket-aisle-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Bread. *Chocolate*. Cereal. Even *loo roll*.",
+   "sec": 1,
+   "say": "[fast] Bread. Chocolate. Cereal. Even loo roll.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "chocolate",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-supermarket-aisle-a.jpg",
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "CHOCOLATE",
+       "at": 0.02,
+       "pos": [
+        300,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "on": "cereal",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-supermarket-aisle-b.jpg",
+      "focus": [
+       0.7,
+       0.5
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "CEREAL",
+       "at": 0.02,
+       "pos": [
+        780,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "on": "loo",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-shocked-laugh-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "LOO ROLL",
+       "at": 0.02,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "But why not just put the *price* up?",
+   "sec": 1,
+   "say": "[confused] But why not just put the price up?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "price",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-shop-till-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "You'd notice a price going up. Would you notice *five grams*?",
+   "sec": 1,
+   "say": "[dry] You'd notice a price going up. Would you notice five grams?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "price",
+     "shot": {
+      "type": "card",
+      "big": "+10p",
+      "small": "you notice"
+     }
+    },
+    {
+     "on": "five",
+     "shot": {
+      "type": "card",
+      "big": "-5g",
+      "small": "you don’t"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "receipt",
+    "title": "One chocolate bar",
+    "rows": [
+     {
+      "text": "Before",
+      "amount": "85g"
+     },
+     {
+      "text": "After",
+      "amount": "80g",
+      "hot": true
+     },
+     {
+      "text": "Price",
+      "amount": "same"
+     }
+    ]
+   },
+   "line": "Here's the maths. Eighty-five grams down to *eighty*, same price…",
+   "sec": 1,
+   "say": "[clearly] Here's the maths. Eighty-five grams down to eighty, same price…",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "eighty",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-explain-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "85g → 80g",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": " "
+   },
+   "line": "…you're paying about *six percent more*.",
+   "sec": 1,
+   "say": "[flat] …you're paying about six percent more.",
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 6,
+     "suffix": "% MORE",
+     "dur": 0.7,
+     "pos": "mid"
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Sneaky.*",
+   "sec": 1,
+   "say": "[delighted] Sneaky.",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 0.45,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And the statistics office counts that as *inflation*. Same money, less stuff.",
+   "sec": 1,
+   "say": "[clearly] And the statistics office counts that as inflation. Same money, less stuff.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "inflation",
+     "shot": {
+      "type": "card",
+      "big": "= INFLATION"
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "PRICE RISE",
+       "at": 0.4,
+       "pos": [
+        540,
+        1170
+       ]
+      }
+     ]
+    },
+    {
+     "on": "same",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-supermarket-aisle-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shopping-bags-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Ok, so how do I *catch* it?",
+   "sec": 1,
+   "say": "[curious] Ok, so how do I catch it?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "catch",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-shopping-bags-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-supermarket-aisle-b.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "cuts": false
+   },
+   "line": "The small number on the shelf label. The *price per kilo*. Or per hundred grams.",
+   "sec": 1,
+   "say": "[warm] The small number on the shelf label. The price per kilo. Or per hundred grams.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "shelf",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-supermarket-aisle-a.jpg",
+      "focus": [
+       0.5,
+       0.65
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "THE SMALL PRINT",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "price",
+     "shot": {
+      "type": "card",
+      "big": "PRICE\nPER KG",
+      "small": "the unit price"
+     }
+    },
+    {
+     "on": "hundred",
+     "shot": {
+      "type": "card",
+      "big": "PER 100g"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "In the UK, bigger shops *have* to show it. It's the law.",
+   "sec": 1,
+   "say": "[excited] In the UK, bigger shops have to show it. It's the law.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "have",
+     "shot": {
+      "type": "card",
+      "big": "THE LAW",
+      "small": "Price Marking Order 2004"
+     }
+    },
+    {
+     "on": "law",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-courtroom-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the bit for you: compare the *unit price*, not the pack.",
+   "sec": 1,
+   "say": "[calm] So the bit for you: compare the unit price, not the pack.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "unit",
+     "shot": {
+      "type": "phone",
+      "app": "Shopping check",
+      "rows": [
+       {
+        "text": "Find the price per kg",
+        "ok": true
+       },
+       {
+        "text": "Compare two packs",
+        "ok": true
+       },
+       {
+        "text": "Ignore the box size",
+        "ok": true
+       }
+      ],
+      "bg": "assets/library/scene-supermarket-aisle-a.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Which snack do you *swear* got smaller?",
+   "sec": 1,
+   "say": "[playful] Which snack do you swear got smaller?",
+   "fx": [],
+   "head": "Which one?"
+  }
+ ],
+ "end": {
+  "title": "Which snack\ngot smaller?",
+  "sub": "Name it below.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-a.jpg"
+ },
+ "post": {
+  "title": "Your chocolate bar got smaller. The price didn't",
+  "hook": "Your chocolate bar is getting smaller. The price isn't.",
+  "caption": "Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017, 70% of the shrinking in food and drink. 85g to 80g at the same price is about 6% more. How to catch it: the unit price on the shelf label.",
+  "question": "Which snack do you swear got smaller?",
+  "hashtags": [
+   "money",
+   "shrinkflation",
+   "savemoney",
+   "moneytok",
+   "ukmoney"
+  ],
+  "youtube_title": "Shrinkflation: how to catch products getting smaller",
+  "pinterest_title": "Shrinkflation: how to spot it with the unit price",
+  "pinterest_desc": "The ONS found 206 products shrank and 79 grew in two years, mostly food and drink. A smaller pack at the same price is a price rise. Compare the price per kg on the shelf label.",
+  "x": "Your chocolate bar is getting smaller and the price isn't. The UK's statistics office counted it 👇",
+  "checks": [
+   {
+    "text": "Check the ONS article still says 206 shrank and 79 grew (Sep 2015 to Jun 2017), food and drink 70% of reductions, and that a smaller size at the same price counts as inflation.",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/theimpactofshrinkflationoncpihuk/howmanyofourproductsaregettingsmaller"
+   },
+   {
+    "text": "Check the 85g to 80g, about 6% more example in the 2017 ONS article.",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/theimpactofshrinkflationoncpihuk/january2012tojune2017"
+   },
+   {
+    "text": "Check the Price Marking Order 2004 still requires unit prices (small shops under 280 m² have exceptions).",
+    "url": "https://www.legislation.gov.uk/uksi/2004/102"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready",
+  "poster_at": 2.2
+ }
+}

@@ -1,0 +1,796 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-investigations.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "One percent sounds *tiny*, right? It can cost you nearly *thirty thousand dollars*.",
+   "sec": 1,
+   "say": "[whispers] One percent sounds tiny, right? It can cost you nearly thirty thousand dollars.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "tiny",
+     "shot": {
+      "type": "card",
+      "big": "1%",
+      "small": "sounds tiny"
+     }
+    },
+    {
+     "on": "thirty",
+     "shot": {
+      "type": "card",
+      "big": "-$30,000"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ],
+   "head": "The 1% fee"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's not us. That's the *SEC's* own example. America's markets regulator.",
+   "sec": 1,
+   "say": "[flat] That's not us. That's the SEC's own example. America's markets regulator.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "sec",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-courtroom-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "SEC INVESTOR BULLETIN",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "america",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-city-night-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "regulator",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-smirk-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-bank-vault-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "A *hundred thousand dollars*, growing *four percent* a year, for *twenty years*.",
+   "sec": 1,
+   "say": "[clearly] A hundred thousand dollars, growing four percent a year, for twenty years.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "hundred",
+     "shot": {
+      "type": "card",
+      "big": "$100,000"
+     }
+    },
+    {
+     "on": "four",
+     "shot": {
+      "type": "card",
+      "big": "4%",
+      "small": "a year (their example)"
+     }
+    },
+    {
+     "on": "twenty",
+     "shot": {
+      "type": "chart",
+      "points": [
+       100,
+       108,
+       117,
+       127,
+       137,
+       148,
+       160,
+       173,
+       187,
+       200
+      ],
+      "title": "20 years",
+      "labels": [
+       {
+        "i": 0,
+        "text": "2013"
+       },
+       {
+        "i": 9,
+        "text": "2033"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Fee",
+     "value": "0.25%",
+     "color": "#1f6b4f"
+    },
+    "right": {
+     "label": "Fee",
+     "value": "1%",
+     "color": "#c4291f"
+    }
+   },
+   "line": "Same pot. One with a *quarter percent* fee. One with *one percent*.",
+   "sec": 1,
+   "say": "[clearly] Same pot. One with a quarter percent fee. One with one percent.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "quarter",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-explain-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "0.25%",
+       "at": 0.05,
+       "pos": [
+        300,
+        1150
+       ],
+       "color": "#1f6b4f",
+       "ink": "#fff"
+      }
+     ]
+    },
+    {
+     "on": "one",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-explain-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "1%",
+       "at": 0.05,
+       "pos": [
+        780,
+        1150
+       ],
+       "color": "#c4291f",
+       "ink": "#fff"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "chart",
+    "points": [
+     100,
+     106,
+     113,
+     120,
+     128,
+     136,
+     145,
+     154,
+     164,
+     179
+    ],
+    "color": "#c4291f",
+    "title": "The 1% pot"
+   },
+   "line": "After twenty years, the one percent pot is nearly *thirty thousand dollars* smaller.",
+   "sec": 1,
+   "say": "[flat] After twenty years, the one percent pot is nearly thirty thousand dollars smaller.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "thirty",
+     "shot": {
+      "type": "card",
+      "big": " "
+     },
+     "fx": [
+      {
+       "type": "count",
+       "from": 0,
+       "to": 30000,
+       "prefix": "-$",
+       "dur": 0.8,
+       "pos": "mid"
+      },
+      {
+       "type": "pill",
+       "text": "NEARLY",
+       "at": 0.9,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "From *three quarters* of a percent?!",
+   "sec": 1,
+   "say": "[shocked] From three quarters of a percent?!",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.6
+    }
+   ],
+   "cuts": [
+    {
+     "on": "three",
+     "shot": {
+      "type": "card",
+      "big": "0.75%"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Because the fee comes out *every year*. And money paid in fees can't *grow*.",
+   "sec": 1,
+   "say": "[patient] Because the fee comes out every year. And money paid in fees can't grow.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "every",
+     "shot": {
+      "type": "card",
+      "big": "EVERY\nYEAR"
+     }
+    },
+    {
+     "on": "money",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-piggy-bank-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "grow",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-piggy-bank-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "In their example, the one percent fee adds up to almost *twenty-eight thousand*.",
+   "sec": 1,
+   "say": "[clearly] In their example, the one percent fee adds up to almost twenty-eight thousand.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "one",
+     "shot": {
+      "type": "receipt",
+      "title": "20 years of a 1% fee",
+      "rows": [
+       {
+        "text": "Years 1–5",
+        "amount": "paid"
+       },
+       {
+        "text": "Years 6–10",
+        "amount": "paid"
+       },
+       {
+        "text": "Years 11–20",
+        "amount": "paid"
+       }
+      ],
+      "total": {
+       "text": "Fees",
+       "amount": "~$28k"
+      }
+     }
+    },
+    {
+     "on": "twenty",
+     "shot": {
+      "type": "card",
+      "big": "~$28,000",
+      "small": "in fees, over 20 years"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-piggy-bank-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And if that money had stayed invested? About *twelve thousand* more.",
+   "sec": 1,
+   "say": "[flat] And if that money had stayed invested? About twelve thousand more.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "invested",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-piggy-bank-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "twelve",
+     "shot": {
+      "type": "card",
+      "big": "+$12,000",
+      "small": "it could have earned"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So you lose the fee *and* what it would have *made*.",
+   "sec": 1,
+   "say": "[scandalised] So you lose the fee and what it would have made.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "and",
+     "shot": {
+      "type": "card",
+      "big": "FEE"
+     }
+    },
+    {
+     "on": "made",
+     "shot": {
+      "type": "card",
+      "big": "FEE +\nLOST GROWTH"
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "DOUBLE HIT",
+       "at": 0.3,
+       "pos": [
+        540,
+        1170
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Exactly. Small fees *compound*, just like returns do.",
+   "sec": 1,
+   "say": "[warm] Exactly. Small fees compound, just like returns do.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "compound",
+     "shot": {
+      "type": "chart",
+      "points": [
+       0,
+       1,
+       3,
+       6,
+       10,
+       15,
+       21,
+       28
+      ],
+      "color": "#c4291f",
+      "title": "Fees paid, adding up"
+     }
+    },
+    {
+     "on": "returns",
+     "shot": {
+      "type": "card",
+      "big": "FEES\nCOMPOUND\nTOO"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Ok, where would I even *see* my fee?",
+   "sec": 1,
+   "say": "[curious] Ok, where would I even see my fee?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "see",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-phone-horror-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-laptop-bed-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "On your fund or pension paperwork. In the US it's the *expense ratio*. In the UK, the *ongoing charge*.",
+   "sec": 1,
+   "say": "[clearly] On your fund or pension paperwork. In the US it's the expense ratio. In the UK, the ongoing charge.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "us",
+     "shot": {
+      "type": "card",
+      "big": "EXPENSE\nRATIO",
+      "small": "US"
+     }
+    },
+    {
+     "on": "uk",
+     "shot": {
+      "type": "card",
+      "big": "ONGOING\nCHARGE",
+      "small": "UK"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And the SEC's tip? *Ask*. What are all the fees? Can I pay *less*?",
+   "sec": 1,
+   "say": "[smug] And the SEC's tip? Ask. What are all the fees? Can I pay less?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "ask",
+     "shot": {
+      "type": "card",
+      "big": " "
+     },
+     "fx": [
+      {
+       "type": "check",
+       "items": [
+        "What are all the fees?",
+        "Will they show on my statement?",
+        "Can I pay lower fees?"
+       ],
+       "every": 0.5,
+       "title": "Questions the SEC suggests"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Oh, and four percent is just their example. Returns go *up* and *down*.",
+   "sec": 1,
+   "say": "[serious] Oh, and four percent is just their example. Returns go up and down.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "four",
+     "shot": {
+      "type": "card",
+      "big": "4% = AN\nEXAMPLE"
+     }
+    },
+    {
+     "on": "up",
+     "shot": {
+      "type": "chart",
+      "points": [
+       10,
+       14,
+       9,
+       15,
+       12,
+       18,
+       13
+      ],
+      "color": "#F2C14E",
+      "title": "Not a straight line"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the bit for you: find your fee *today*. It's one number.",
+   "sec": 1,
+   "say": "[warm] So the bit for you: find your fee today. It's one number.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "today",
+     "shot": {
+      "type": "phone",
+      "app": "Your 2-minute check",
+      "rows": [
+       {
+        "text": "Open your pension or fund",
+        "ok": true
+       },
+       {
+        "text": "Find the fee %",
+        "ok": true
+       },
+       {
+        "text": "Write it down",
+        "ok": true
+       }
+      ],
+      "bg": "assets/library/scene-laptop-bed-b.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Be honest… do you actually know *your* fee?",
+   "sec": 1,
+   "say": "[playful] Be honest… do you actually know your fee?",
+   "fx": [],
+   "head": "Do you know?"
+  }
+ ],
+ "end": {
+  "title": "Do you know\nyour fee?",
+  "sub": "Be honest below.\nNot financial advice.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-b.jpg"
+ },
+ "post": {
+  "title": "A 1% fee can cost nearly $30,000 (the SEC's own example)",
+  "hook": "One percent sounds tiny. It can cost you nearly $30,000.",
+  "caption": "The SEC's own example: $100,000 growing 4% a year for 20 years. With a 1% fee instead of 0.25%, it ends up nearly $30,000 smaller. Fees come out every year, and money paid in fees can't grow. Where to find your fee (expense ratio / ongoing charge) and what to ask. Returns aren't guaranteed. Not financial advice.",
+  "question": "Do you actually know your fee?",
+  "hashtags": [
+   "money",
+   "investing",
+   "pension",
+   "moneytok",
+   "personalfinance"
+  ],
+  "youtube_title": "Why a 1% fee can cost nearly $30,000 (SEC example)",
+  "pinterest_title": "How a 1% fee eats your investments (SEC example)",
+  "pinterest_desc": "In the SEC's example, $100,000 at 4% a year for 20 years ends up nearly $30,000 smaller with a 1% fee than a 0.25% fee. Where to find your fee and the questions to ask.",
+  "x": "1% sounds tiny. In the SEC's own example it costs nearly $30,000 over 20 years. Here's why 👇",
+  "checks": [
+   {
+    "text": "Check the SEC bulletin (Pub. No. 164, 2/14) still says: $100,000, 4% a year, 20 years; 1% vs 0.25% nearly $30,000 less; 1% fee totals almost $28,000; invested it would have earned an additional $12,000; fees can be negotiable.",
+    "url": "https://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready",
+  "poster_at": 3.4
+ }
+}
