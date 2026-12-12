@@ -1,0 +1,504 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-jaunty-gumption.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Your salary is hiding a *smaller* number. And once you see it, you can't *unsee* it.",
+   "sec": 1,
+   "say": "[whispers] Your salary is hiding a smaller number. And once you see it, you can't unsee it.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "smaller",
+     "shot": {
+      "type": "card",
+      "big": "$51,000\na year"
+     }
+    },
+    {
+     "on": "unsee",
+     "shot": {
+      "type": "card",
+      "big": "$24.51\nan hour"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ],
+   "head": "Your real number"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The middle American worker earns about *fifty-one thousand* a year. *Bureau of Labor Statistics*.",
+   "sec": 1,
+   "say": "[flat] The middle American worker earns about fifty-one thousand a year. Bureau of Labor Statistics.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "fifty",
+     "shot": {
+      "type": "card",
+      "big": "$50,980",
+      "small": "a year, the middle US worker"
+     }
+    },
+    {
+     "on": "bureau",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-laptop-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "BLS · MAY 2025",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "÷ 12"
+   },
+   "line": "Divide by *twelve*: about *four thousand two hundred* a month.",
+   "sec": 1,
+   "say": "[clearly] Divide by twelve: about four thousand two hundred a month.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "four",
+     "shot": {
+      "type": "card",
+      "big": "$4,248",
+      "small": "a month"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "÷ 52"
+   },
+   "line": "By *fifty-two*: about *nine hundred and eighty* a week.",
+   "sec": 1,
+   "say": "[clearly] By fifty-two: about nine hundred and eighty a week.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "nine",
+     "shot": {
+      "type": "card",
+      "big": "$980",
+      "small": "a week"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "PER HOUR"
+   },
+   "line": "And by the hour? *Twenty-four fifty-one*.",
+   "sec": 1,
+   "say": "[clearly] And by the hour? Twenty-four fifty-one.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "twenty",
+     "shot": {
+      "type": "card",
+      "big": "$24.51",
+      "small": "an hour (BLS)"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ],
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Wait. That's *it*?",
+   "sec": 1,
+   "say": "[shocked] Wait. That's it?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "it",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-gasp-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And that's *before* tax.",
+   "sec": 1,
+   "say": "[dry] And that's before tax.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "BEFORE TAX",
+     "at": 0.2,
+     "pos": "lower"
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shopping-bags-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So my *ninety-eight* dollar jacket…",
+   "sec": 1,
+   "say": "[gossiping] So my ninety-eight dollar jacket…",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "ninety",
+     "shot": {
+      "type": "card",
+      "big": "$98",
+      "small": "one jacket"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "receipt",
+    "title": "One jacket",
+    "rows": [
+     {
+      "text": "Price",
+      "amount": "$98"
+     },
+     {
+      "text": "At $24.51 an hour",
+      "amount": "4 hours",
+      "hot": true
+     }
+    ]
+   },
+   "line": "Is *four hours* of work.",
+   "sec": 1,
+   "say": "[deadpan] Is four hours of work.",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "I wore it *twice*.",
+   "sec": 1,
+   "say": "[dramatic] I wore it twice.",
+   "fx": [],
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Here's yours. Salary divided by *two thousand and eighty*. That's forty hours, fifty-two *weeks*.",
+   "sec": 1,
+   "say": "[clearly] Here's yours. Salary divided by two thousand and eighty. That's forty hours, fifty-two weeks.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "two",
+     "shot": {
+      "type": "phone",
+      "app": "Your number",
+      "rows": [
+       {
+        "text": "Your yearly pay",
+        "ok": true
+       },
+       {
+        "text": "÷ 2,080 (40 hrs × 52 weeks)",
+        "ok": true
+       },
+       {
+        "text": "= your hourly",
+        "ok": true
+       }
+      ],
+      "bg": "assets/library/scene-laptop-bed-a.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And it works the *other* way. A *two-dollar*-an-hour raise?",
+   "sec": 1,
+   "say": "[excited] And it works the other way. A two-dollar-an-hour raise?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "two",
+     "shot": {
+      "type": "card",
+      "big": "+$2",
+      "small": "an hour"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "+$4,160",
+    "small": "a year (× 2,080)"
+   },
+   "line": "About *four thousand one hundred and sixty* a year.",
+   "sec": 1,
+   "say": "[clearly] About four thousand one hundred and sixty a year.",
+   "fx": [
+    {
+     "type": "flash"
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So when you *ask* for more, ask in hours *and* in years.",
+   "sec": 1,
+   "say": "[warm] So when you ask for more, ask in hours and in years.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "ask",
+     "shot": {
+      "type": "card",
+      "big": "ASK IN\nHOURS"
+     }
+    },
+    {
+     "on": "years",
+     "shot": {
+      "type": "card",
+      "big": "AND IN\nYEARS"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The catch: tax depends on *where* you live. Your take-home is *smaller*.",
+   "sec": 1,
+   "say": "[calm] The catch: tax depends on where you live. Your take-home is smaller.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "where",
+     "shot": {
+      "type": "card",
+      "big": "TAX DEPENDS\nWHERE YOU LIVE"
+     }
+    },
+    {
+     "on": "smaller",
+     "shot": {
+      "type": "card",
+      "big": "TAKE-HOME\nIS LESS"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Team",
+     "value": "Hours"
+    },
+    "right": {
+     "label": "Team",
+     "value": "Too scary"
+    }
+   },
+   "line": "So… will you price things in *hours* now, or is that too *scary*?",
+   "sec": 1,
+   "say": "[playful] So… will you price things in hours now, or is that too scary?",
+   "fx": [],
+   "head": "Pick a side"
+  }
+ ],
+ "end": {
+  "title": "Price it in hours,\nor too scary?",
+  "sub": "Pick a side below.\nUS figures, before tax.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-b.jpg"
+ },
+ "post": {
+  "title": "$51,000 a year is $24.51 an hour (and why that changes everything)",
+  "hook": "Your salary is hiding a smaller number.",
+  "caption": "The middle US worker earns $50,980 a year (Bureau of Labor Statistics, May 2025). That's about $4,248 a month, $980 a week, and $24.51 an hour, before tax. A $98 jacket is 4 hours of work. Your own number: yearly pay ÷ 2,080 (40 hours × 52 weeks). It works the other way too: a $2-an-hour raise is about $4,160 a year. Tax depends where you live, so take-home is smaller.",
+  "question": "Will you price things in hours now?",
+  "hashtags": [
+   "money",
+   "salary",
+   "budgeting",
+   "careertok",
+   "moneytok"
+  ],
+  "youtube_title": "Your salary broken down: $51,000 a year is $24.51 an hour",
+  "pinterest_title": "Turn your salary into an hourly number",
+  "pinterest_desc": "Divide your yearly pay by 2,080 to find your hourly rate. The middle US worker: $50,980 a year, $24.51 an hour. Use it to price purchases and to ask for a raise.",
+  "x": "$51,000 a year sounds like a lot. It's $24.51 an hour, before tax 👇",
+  "checks": [
+   {
+    "text": "Check BLS: OOH 'median annual wage for all workers was $50,980' (May 2025) and OEWS Table 1 All occupations median hourly $24.51.",
+    "url": "https://www.bls.gov/news.release/ocwage.t01.htm"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}

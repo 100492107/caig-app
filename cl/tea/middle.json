@@ -1,0 +1,635 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-sneaky-snitch.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Uber doesn't drive you *anywhere*. Its own *annual report* says so.",
+   "sec": 1,
+   "say": "[whispers] Uber doesn't drive you anywhere. Its own annual report says so.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "anywhere",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-city-night-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "NOT UBER",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "on": "annual",
+     "shot": {
+      "type": "card",
+      "big": "UBER’S\nOWN REPORT",
+      "small": "2025 annual report"
+     }
+    }
+   ],
+   "head": "Who makes the money?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "It connects riders with *independent* drivers. And calls itself the *agent*.",
+   "sec": 1,
+   "say": "[flat] It connects riders with independent drivers. And calls itself the agent.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "independent",
+     "shot": {
+      "type": "card",
+      "big": "INDEPENDENT\nDRIVERS"
+     }
+    },
+    {
+     "on": "agent",
+     "shot": {
+      "type": "card",
+      "big": "“WE ARE\nAN AGENT”",
+      "small": "Uber 10-K, 2025"
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "SEC FILING",
+       "at": 0.05,
+       "pos": "top"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "An *agent*? Like a *footballer's* agent?",
+   "sec": 1,
+   "say": "[confused] An agent? Like a footballer's agent?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "footballer",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-gasp-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Basically. It *arranges* the trip. Someone else *drives*. Uber's money is the *fee*.",
+   "sec": 1,
+   "say": "[clearly] Basically. It arranges the trip. Someone else drives. Uber's money is the fee.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "arranges",
+     "shot": {
+      "type": "card",
+      "big": "UBER:\nARRANGES"
+     }
+    },
+    {
+     "on": "drives",
+     "shot": {
+      "type": "card",
+      "big": "DRIVER:\nDRIVES"
+     }
+    },
+    {
+     "on": "fee",
+     "shot": {
+      "type": "card",
+      "big": "UBER:\nKEEPS A FEE"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Ok. *Airbnb*?",
+   "sec": 1,
+   "say": "[suspicious] Ok. Airbnb?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "airbnb",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-city-night-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "A *marketplace*. Hosts have the places. Airbnb's money is *service fees*.",
+   "sec": 1,
+   "say": "[dry] A marketplace. Hosts have the places. Airbnb's money is service fees.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "marketplace",
+     "shot": {
+      "type": "card",
+      "big": "MARKET-\nPLACE"
+     }
+    },
+    {
+     "on": "hosts",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-city-night-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "HOSTS",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "service",
+     "shot": {
+      "type": "receipt",
+      "title": "One booking",
+      "rows": [
+       {
+        "text": "The stay",
+        "amount": "host"
+       },
+       {
+        "text": "Service fees",
+        "amount": "Airbnb",
+        "hot": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Spotify?* Please say Spotify owns the music.",
+   "sec": 1,
+   "say": "[shocked] Spotify? Please say Spotify owns the music.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "spotify",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-phone-horror-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a-crop.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "It gets *licences* from the people who do. And pays them *royalties*.",
+   "sec": 1,
+   "say": "[deadpan] It gets licences from the people who do. And pays them royalties.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "licences",
+     "shot": {
+      "type": "card",
+      "big": "LICENCES",
+      "small": "from labels, artists,\npublishers"
+     }
+    },
+    {
+     "on": "royalties",
+     "shot": {
+      "type": "card",
+      "big": "ROYALTIES",
+      "small": "paid to the owners"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the money isn't in *owning* it. It's in the *middle*.",
+   "sec": 1,
+   "say": "[gossiping] So the money isn't in owning it. It's in the middle.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "owning",
+     "shot": {
+      "type": "card",
+      "big": "OWNING IT"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    },
+    {
+     "on": "middle",
+     "shot": {
+      "type": "card",
+      "big": "BUYER ← YOU → SELLER",
+      "small": "the middle"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "WANTS IT"
+   },
+   "line": "Connecting the person who *wants* something with the person who *has* it.",
+   "sec": 1,
+   "say": "[clearly] Connecting the person who wants something with the person who has it.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "has",
+     "shot": {
+      "type": "card",
+      "big": "HAS IT"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And people do this as a *job*. Real estate *agents*. *Sales* reps.",
+   "sec": 1,
+   "say": "[excited] And people do this as a job. Real estate agents. Sales reps.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "job",
+     "shot": {
+      "type": "card",
+      "big": "A MIDDLE\nJOB"
+     }
+    },
+    {
+     "on": "agents",
+     "shot": {
+      "type": "card",
+      "big": "$57,400",
+      "small": "real estate agents\n(middle pay)"
+     }
+    },
+    {
+     "on": "sales",
+     "shot": {
+      "type": "card",
+      "big": "$76,460",
+      "small": "sales reps\n(middle pay)"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The catch. Agents earn mostly from *commission*. The government says some go *weeks or months* without a sale.",
+   "sec": 1,
+   "say": "[dry] The catch. Agents earn mostly from commission. The government says some go weeks or months without a sale.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "commission",
+     "shot": {
+      "type": "card",
+      "big": "THE CATCH",
+      "small": "mostly commission"
+     }
+    },
+    {
+     "on": "weeks",
+     "shot": {
+      "type": "card",
+      "big": "WEEKS OR\nMONTHS",
+      "small": "without a sale"
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "BLS",
+       "at": 0.05,
+       "pos": "top"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Sales reps usually get a *salary* plus commission. Safer. Less *upside*.",
+   "sec": 1,
+   "say": "[calm] Sales reps usually get a salary plus commission. Safer. Less upside.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "salary",
+     "shot": {
+      "type": "card",
+      "big": "SALARY +\nCOMMISSION"
+     }
+    },
+    {
+     "on": "upside",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-slow-turn-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So next time you tap an app, ask: who's the *buyer*, who's the *seller*… and who's in the *middle*?",
+   "sec": 1,
+   "say": "[warm] So next time you tap an app, ask: who's the buyer, who's the seller… and who's in the middle?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "buyer",
+     "shot": {
+      "type": "card",
+      "big": "BUYER?"
+     }
+    },
+    {
+     "on": "seller",
+     "shot": {
+      "type": "card",
+      "big": "SELLER?"
+     }
+    },
+    {
+     "on": "middle",
+     "shot": {
+      "type": "card",
+      "big": "MIDDLE?"
+     },
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Dev is in the middle of us and our deposit.",
+   "sec": 1,
+   "say": "[deadpan] Dev is in the middle of us and our deposit.",
+   "fx": [],
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 0.9,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Team",
+     "value": "Own it"
+    },
+    "right": {
+     "label": "Team",
+     "value": "The middle"
+    }
+   },
+   "line": "So… would you rather *own* the thing, or be the *middle*?",
+   "sec": 1,
+   "say": "[playful] So… would you rather own the thing, or be the middle?",
+   "fx": [],
+   "head": "Pick a side"
+  }
+ ],
+ "end": {
+  "title": "Own it,\nor be the middle?",
+  "sub": "Pick a side below.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-a.jpg"
+ },
+ "post": {
+  "title": "Uber doesn't drive you anywhere (its own report says so)",
+  "hook": "Uber doesn't drive you anywhere. Its own annual report says so.",
+  "caption": "From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle, and real estate agents and sales reps do it as a job. The catch (US government figures): agents earn mostly from commission and some go weeks or months without a sale.",
+  "question": "Would you rather own the thing, or be the middle?",
+  "hashtags": [
+   "money",
+   "business",
+   "uber",
+   "careertok",
+   "moneytok"
+  ],
+  "youtube_title": "How Uber, Airbnb and Spotify really make money (their own reports)",
+  "pinterest_title": "The money is in the middle: how Uber and Airbnb earn",
+  "pinterest_desc": "Uber calls itself an agent, Airbnb earns service fees, Spotify pays royalties for music it licenses. What that means, the jobs that work the same way, and the catch.",
+  "x": "Uber doesn't drive you anywhere. Its own annual report says so 👇",
+  "checks": [
+   {
+    "text": "Check Uber 10-K FY2025 ('independent providers of ride services', 'we are an agent', 'revenue from fees'), Airbnb 10-K ('global marketplace', 'revenue consists of service fees'), Spotify 20-F ('obtaining licenses from, and paying royalties'), BLS real estate Pay tab ('weeks or months without a sale').",
+    "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}

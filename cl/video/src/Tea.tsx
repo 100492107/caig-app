@@ -248,7 +248,7 @@ const Card: React.FC<{ s: Extract<TeaShot, { type: 'card' }> }> = ({ s }) => {
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
       <Blur color={s.color ?? '#14302a'} />
-      {s.big ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: Math.min(150, Math.round(1500 / Math.max(1, ...s.big.split('\n').map((l) => l.length)))), color: YEL, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.05, transform: `scale(${1.6 - 0.6 * k}) rotate(-3deg)`, opacity: Math.min(1, k * 1.5), marginTop: -200 }}>{s.big}</div> : null}
+      {s.big ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: Math.min(150, Math.round(1300 / Math.max(1, ...s.big.split('\n').map((l) => l.length)))), color: YEL, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.05, transform: `scale(${1.6 - 0.6 * k}) rotate(-3deg)`, opacity: Math.min(1, k * 1.5), marginTop: -200 }}>{s.big}</div> : null}
       {s.small ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 800, fontSize: 56, color: '#fff', marginTop: 30, textAlign: 'center', whiteSpace: 'pre-line', padding: '0 80px' }}>{s.small}</div> : null}
     </AbsoluteFill>
   );

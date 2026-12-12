@@ -29,7 +29,7 @@ for (const f of readdirSync(path.join(CL, 'tea')).filter((n) => n.endsWith('.jso
   // The master in cl/out is untouched. Only redone when the master is newer.
   const studioMp4 = path.join(OUT, 'videos', `${id}.mp4`);
   if (!existsSync(studioMp4) || statSync(studioMp4).mtimeMs < statSync(mp4).mtimeMs || statSync(studioMp4).size >= statSync(mp4).size) {
-    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', mp4, '-c:v', 'libx264', '-preset', 'slow', '-crf', '22', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', studioMp4]);
+    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', mp4, '-c:v', 'libx264', '-preset', 'slow', '-crf', '25', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', studioMp4]);
   }
   execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-ss', String(props.post.poster_at ?? 1.2), '-i', mp4, '-frames:v', '1', '-vf', 'scale=720:-2', '-q:v', '5', path.join(OUT, 'videos', `${id}.jpg`)]);
   // A small copy to watch in the Studio (the full file is only fetched when Joe saves it).

@@ -57,7 +57,7 @@
   "status": "ready",
   "seconds": 70,
   "rendered": "2026-12-12",
-  "video": "videos/first-offer.mp4?v=84d2e6a3",
+  "video": "videos/first-offer.mp4?v=a10f0eea",
   "preview": "videos/first-offer.preview.mp4?v=a7da19c2",
   "mb": 26,
   "poster": "videos/first-offer.jpg?v=d77a0272",
@@ -153,13 +153,64 @@
   }
  },
  {
+  "id": "hourly",
+  "title": "$51,000 a year is $24.51 an hour (and why that changes everything)",
+  "hook": "Your salary is hiding a smaller number.",
+  "status": "ready",
+  "seconds": 66,
+  "rendered": "2026-12-12",
+  "video": "videos/hourly.mp4?v=122b7b5c",
+  "preview": "videos/hourly.preview.mp4?v=81b1fc7c",
+  "mb": 19,
+  "poster": "videos/hourly.jpg?v=f4cbbefc",
+  "checks": [
+   {
+    "text": "Check BLS: OOH 'median annual wage for all workers was $50,980' (May 2025) and OEWS Table 1 All occupations median hourly $24.51.",
+    "url": "https://www.bls.gov/news.release/ocwage.t01.htm"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "The middle US worker earns $50,980 a year (Bureau of Labor Statistics, May 2025). That's about $4,248 a month, $980 a week, and $24.51 an hour, before tax. A $98 jacket is 4 hours of work. Your own number: yearly pay ÷ 2,080 (40 hours × 52 weeks). It works the other way too: a $2-an-hour raise is about $4,160 a year. Tax depends where you live, so take-home is smaller.\n\nWill you price things in hours now?\n\nAI-generated characters. Not financial advice.\n\n#money #salary #budgeting #careertok #moneytok\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "The middle US worker earns $50,980 a year (Bureau of Labor Statistics, May 2025). That's about $4,248 a month, $980 a week, and $24.51 an hour, before tax. A $98 jacket is 4 hours of work. Your own number: yearly pay ÷ 2,080 (40 hours × 52 weeks). It works the other way too: a $2-an-hour raise is about $4,160 a year. Tax depends where you live, so take-home is smaller.\n\nWill you price things in hours now?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #salary #budgeting #careertok #moneytok",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Your salary broken down: $51,000 a year is $24.51 an hour",
+    "caption": "The middle US worker earns $50,980 a year (Bureau of Labor Statistics, May 2025). That's about $4,248 a month, $980 a week, and $24.51 an hour, before tax. A $98 jacket is 4 hours of work. Your own number: yearly pay ÷ 2,080 (40 hours × 52 weeks). It works the other way too: a $2-an-hour raise is about $4,160 a year. Tax depends where you live, so take-home is smaller.\n\nWill you price things in hours now?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #salary #budgeting",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "The middle US worker earns $50,980 a year (Bureau of Labor Statistics, May 2025). That's about $4,248 a month, $980 a week, and $24.51 an hour, before tax. A $98 jacket is 4 hours of work. Your own number: yearly pay ÷ 2,080 (40 hours × 52 weeks). It works the other way too: a $2-an-hour raise is about $4,160 a year. Tax depends where you live, so take-home is smaller.\n\nWill you price things in hours now?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Turn your salary into an hourly number",
+    "caption": "Divide your yearly pay by 2,080 to find your hourly rate. The middle US worker: $50,980 a year, $24.51 an hour. Use it to price purchases and to ask for a raise. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "$51,000 a year sounds like a lot. It's $24.51 an hour, before tax 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
   "id": "jobs-no-degree",
   "title": "3 jobs that beat average pay with no degree (the government's own figures)",
   "hook": "Nobody tells you this at school. The government lists which jobs pay more than average, with no degree.",
   "status": "ready",
   "seconds": 76,
   "rendered": "2026-12-12",
-  "video": "videos/jobs-no-degree.mp4?v=dda7bb95",
+  "video": "videos/jobs-no-degree.mp4?v=e89ffa4a",
   "preview": "videos/jobs-no-degree.preview.mp4?v=6810ca62",
   "mb": 29,
   "poster": "videos/jobs-no-degree.jpg?v=4d874192",
@@ -198,6 +249,57 @@
    },
    "x": {
     "caption": "The government publishes which jobs pay more than average with no degree. Number 1 is the one everyone avoids 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
+  "id": "middle",
+  "title": "Uber doesn't drive you anywhere (its own report says so)",
+  "hook": "Uber doesn't drive you anywhere. Its own annual report says so.",
+  "status": "ready",
+  "seconds": 73,
+  "rendered": "2026-12-12",
+  "video": "videos/middle.mp4?v=9712f3d4",
+  "preview": "videos/middle.preview.mp4?v=4fa327d2",
+  "mb": 27,
+  "poster": "videos/middle.jpg?v=81b11386",
+  "checks": [
+   {
+    "text": "Check Uber 10-K FY2025 ('independent providers of ride services', 'we are an agent', 'revenue from fees'), Airbnb 10-K ('global marketplace', 'revenue consists of service fees'), Spotify 20-F ('obtaining licenses from, and paying royalties'), BLS real estate Pay tab ('weeks or months without a sale').",
+    "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle, and real estate agents and sales reps do it as a job. The catch (US government figures): agents earn mostly from commission and some go weeks or months without a sale.\n\nWould you rather own the thing, or be the middle?\n\nAI-generated characters. Not financial advice.\n\n#money #business #uber #careertok #moneytok\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle, and real estate agents and sales reps do it as a job. The catch (US government figures): agents earn mostly from commission and some go weeks or months without a sale.\n\nWould you rather own the thing, or be the middle?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #business #uber #careertok #moneytok",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "How Uber, Airbnb and Spotify really make money (their own reports)",
+    "caption": "From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle, and real estate agents and sales reps do it as a job. The catch (US government figures): agents earn mostly from commission and some go weeks or months without a sale.\n\nWould you rather own the thing, or be the middle?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #business #uber",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle, and real estate agents and sales reps do it as a job. The catch (US government figures): agents earn mostly from commission and some go weeks or months without a sale.\n\nWould you rather own the thing, or be the middle?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "The money is in the middle: how Uber and Airbnb earn",
+    "caption": "Uber calls itself an agent, Airbnb earns service fees, Spotify pays royalties for music it licenses. What that means, the jobs that work the same way, and the catch. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Uber doesn't drive you anywhere. Its own annual report says so 👇\n\nAI-generated characters. Not financial advice.",
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }

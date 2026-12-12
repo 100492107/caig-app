@@ -193,6 +193,14 @@ Joe wants this in, and it's huge: TikTok's #manifest hashtag had 26 billion view
 - **Button:** Lila: "I'm anchoring my rent." Cara: "Dev will not respond to that."
 - **Pick a side, Lila:** "Team say it first, or team never say a number?"
 
+### Script 4: "Uber doesn't drive you anywhere" (lane 1, how X really makes money)
+
+**Formula:** (1) the secret: how X really makes money · (2) receipt: the companies' own 2025 annual reports · (3) to copy: the buyer / seller / middle question · (4) one shape: buyer ← middle → seller · (5) the catch: middle jobs are often paid on commission, so no deal can mean no pay · (6) pick a side: own it or be the middle · (7) Lila is the "wait, what?", Cara reads the report. Facts are in `facts/middle.md`.
+
+### Script 5: "$51,000 a year is $24.51 an hour" (lanes 3 and 6, make it small)
+
+**Formula:** (1) the secret: your salary is hiding a smaller number · (2) receipt: BLS May 2025 · (3) to copy: salary ÷ 2,080 · (4) one shape: year → month → week → hour · (5) the catch: before tax · (6) pick a side: price things in hours or not · (7) Lila: "a $2 raise is four grand". Facts are in `facts/hourly.md`.
+
 ### Script 3: "Manifesting, but with a to-do list" (lane 5)
 
 **Hold: research still to confirm.** It needs the research on positive fantasies and "mental contrasting" (Gabriele Oettingen's work) checked on the papers themselves before writing lines. The shape:
