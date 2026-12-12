@@ -203,7 +203,7 @@ Joe wants this in, and it's huge: TikTok's #manifest hashtag had 26 billion view
 
 ### Script 3: "Manifesting, but with a to-do list" (lane 5)
 
-**Hold: research still to confirm.** It needs the research on positive fantasies and "mental contrasting" (Gabriele Oettingen's work) checked on the papers themselves before writing lines. The shape:
+**Made, 12 Dec, as `cl/tea/manifest.json`.** Research confirmed on the PubMed abstracts (Oettingen & Mayer 2002, PMID 12416922; Duckworth et al. 2013, PMID 25068007); see `cl/facts/manifest.md`. It runs full length (76s) because it's study-led, not a one-line mindset clip. The original shape:
 
 - Lila manifests a raise.
 - Cara reads out what the studies say daydreaming alone does.

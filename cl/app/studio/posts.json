@@ -204,6 +204,57 @@
   }
  },
  {
+  "id": "job-scam",
+  "title": "Four lines that mean the job is fake (US government advice)",
+  "hook": "Four lines that mean the job is fake. Straight from the US government.",
+  "status": "ready",
+  "seconds": 73,
+  "rendered": "2026-12-12",
+  "video": "videos/job-scam.mp4?v=93e127c9",
+  "preview": "videos/job-scam.preview.mp4?v=38b378f1",
+  "mb": 23,
+  "poster": "videos/job-scam.jpg?v=88eb4a13",
+  "checks": [
+   {
+    "text": "Check the FTC Job Scams page ('never ask you to pay to get a job', 'Never bank on a cleared check', 'a lot of money in a short period of time', 'Reshipping goods is never a real job', 'immediately contact the company you used to send the money') and the coaching-scam page ('guaranteed income … proven system').",
+    "url": "https://consumer.ftc.gov/articles/job-scams"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "From the US Federal Trade Commission: honest employers will never ask you to pay to get a job. Never bank on a 'cleared' check, and a real employer will never ask you to deposit one and send money back. 'A lot of money, fast, with little work' is almost certainly a scam, and so is anything promising guaranteed income or a 'proven system'. Reshipping goods is never a real job. Already paid? Contact the company you used to send the money now, then report it (US: ReportFraud.ftc.gov; elsewhere, your country's fraud service).\n\nHave you been sent one of these yet?\n\nAI-generated characters. Not financial advice.\n\n#scam #jobsearch #sidehustle #moneytok #careertok\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "From the US Federal Trade Commission: honest employers will never ask you to pay to get a job. Never bank on a 'cleared' check, and a real employer will never ask you to deposit one and send money back. 'A lot of money, fast, with little work' is almost certainly a scam, and so is anything promising guaranteed income or a 'proven system'. Reshipping goods is never a real job. Already paid? Contact the company you used to send the money now, then report it (US: ReportFraud.ftc.gov; elsewhere, your country's fraud service).\n\nHave you been sent one of these yet?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#scam #jobsearch #sidehustle #moneytok #careertok",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "4 signs a job is a scam (straight from the US government)",
+    "caption": "From the US Federal Trade Commission: honest employers will never ask you to pay to get a job. Never bank on a 'cleared' check, and a real employer will never ask you to deposit one and send money back. 'A lot of money, fast, with little work' is almost certainly a scam, and so is anything promising guaranteed income or a 'proven system'. Reshipping goods is never a real job. Already paid? Contact the company you used to send the money now, then report it (US: ReportFraud.ftc.gov; elsewhere, your country's fraud service).\n\nHave you been sent one of these yet?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#scam #jobsearch #sidehustle",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "From the US Federal Trade Commission: honest employers will never ask you to pay to get a job. Never bank on a 'cleared' check, and a real employer will never ask you to deposit one and send money back. 'A lot of money, fast, with little work' is almost certainly a scam, and so is anything promising guaranteed income or a 'proven system'. Reshipping goods is never a real job. Already paid? Contact the company you used to send the money now, then report it (US: ReportFraud.ftc.gov; elsewhere, your country's fraud service).\n\nHave you been sent one of these yet?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "4 signs a job offer is a scam",
+    "caption": "Pay a fee to start, deposit a check and send some back, a lot of money fast, reshipping parcels: the FTC's job-scam red flags, and what to do if you've already paid. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Four lines that mean the job is fake. Straight from the US government 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
   "id": "jobs-no-degree",
   "title": "3 jobs that beat average pay with no degree (the government's own figures)",
   "hook": "Nobody tells you this at school. The government lists which jobs pay more than average, with no degree.",
@@ -255,6 +306,57 @@
   }
  },
  {
+  "id": "manifest",
+  "title": "Manifesting, but with a to-do list (what the research says)",
+  "hook": "Daydreaming about your dream job might make you less likely to get it. There's a study.",
+  "status": "ready",
+  "seconds": 76,
+  "rendered": "2026-12-12",
+  "video": "videos/manifest.mp4?v=6921949c",
+  "preview": "videos/manifest.preview.mp4?v=c6b0b6d9",
+  "mb": 25,
+  "poster": "videos/manifest.jpg?v=c54e5bce",
+  "checks": [
+   {
+    "text": "Check PubMed abstracts: PMID 12416922 (Oettingen & Mayer 2002: positive fantasies predicted lower effort and performance; positive expectations the opposite; Study 1 graduates looking for a job) and PMID 25068007 (Duckworth et al. 2013: 77 fifth graders, MCII vs positive thinking, better grades).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12416922/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "In a 2002 study by Gabriele Oettingen and Doris Mayer, job-hunting graduates who fantasised most positively put in less effort and did worse, while expecting success predicted more effort and better results. The fix from the same lab: wish, picture the outcome, name the obstacle, then make an if-then plan. In a 2013 trial of 77 children, those taught it got better grades than those taught positive thinking. Small studies, not a promise: it helps you act.\n\nTeam vision board, or team to-do list?\n\nAI-generated characters. Not financial advice.\n\n#manifesting #mindset #money #careertok #moneytok\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "In a 2002 study by Gabriele Oettingen and Doris Mayer, job-hunting graduates who fantasised most positively put in less effort and did worse, while expecting success predicted more effort and better results. The fix from the same lab: wish, picture the outcome, name the obstacle, then make an if-then plan. In a 2013 trial of 77 children, those taught it got better grades than those taught positive thinking. Small studies, not a promise: it helps you act.\n\nTeam vision board, or team to-do list?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#manifesting #mindset #money #careertok #moneytok",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Manifesting, but with a to-do list (what the research actually says)",
+    "caption": "In a 2002 study by Gabriele Oettingen and Doris Mayer, job-hunting graduates who fantasised most positively put in less effort and did worse, while expecting success predicted more effort and better results. The fix from the same lab: wish, picture the outcome, name the obstacle, then make an if-then plan. In a 2013 trial of 77 children, those taught it got better grades than those taught positive thinking. Small studies, not a promise: it helps you act.\n\nTeam vision board, or team to-do list?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#manifesting #mindset #money",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "In a 2002 study by Gabriele Oettingen and Doris Mayer, job-hunting graduates who fantasised most positively put in less effort and did worse, while expecting success predicted more effort and better results. The fix from the same lab: wish, picture the outcome, name the obstacle, then make an if-then plan. In a 2013 trial of 77 children, those taught it got better grades than those taught positive thinking. Small studies, not a promise: it helps you act.\n\nTeam vision board, or team to-do list?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Manifesting, but with a to-do list",
+    "caption": "Wish, outcome, obstacle, plan. The research on positive fantasies vs expectations, and the four-step if-then plan that helped kids get better grades. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Daydreaming about your dream job might make you less likely to get it. There's a study 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
   "id": "middle",
   "title": "Uber doesn't drive you anywhere (its own report says so)",
   "hook": "Uber doesn't drive you anywhere. Its own annual report says so.",
@@ -300,6 +402,57 @@
    },
    "x": {
     "caption": "Uber doesn't drive you anywhere. Its own annual report says so 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  }
+ },
+ {
+  "id": "mlm",
+  "title": "The US government's one line on MLMs",
+  "hook": "The US government has a page on MLMs. And one line ruins the whole pitch.",
+  "status": "ready",
+  "seconds": 74,
+  "rendered": "2026-12-12",
+  "video": "videos/mlm.mp4?v=ec1d8f67",
+  "preview": "videos/mlm.preview.mp4?v=b40d46ba",
+  "mb": 27,
+  "poster": "videos/mlm.jpg?v=8be0049e",
+  "checks": [
+   {
+    "text": "Check the FTC page still says 'Most people who join legitimate MLMs make little or no money', 'Pyramid schemes are scams', the recruiting vs retail-sales test and the listed questions and warning signs.",
+    "url": "https://consumer.ftc.gov/articles/multi-level-marketing-businesses-and-pyramid-schemes"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "From the US Federal Trade Commission's consumer advice: most people who join legitimate MLMs make little or no money, and it calls pyramid schemes scams. The test: a real one pays you for selling to customers; a pyramid pays you mostly for recruiting. Ask the FTC's question: how much did you make last year, after expenses? Warning signs: big earnings promises, recruiting sold as the real way to make money, buying more stock than you can use or resell.\n\nReal side hustle, or hard pass?\n\nAI-generated characters. Not financial advice.\n\n#money #sidehustle #mlm #moneytok #careertok\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "From the US Federal Trade Commission's consumer advice: most people who join legitimate MLMs make little or no money, and it calls pyramid schemes scams. The test: a real one pays you for selling to customers; a pyramid pays you mostly for recruiting. Ask the FTC's question: how much did you make last year, after expenses? Warning signs: big earnings promises, recruiting sold as the real way to make money, buying more stock than you can use or resell.\n\nReal side hustle, or hard pass?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #sidehustle #mlm #moneytok #careertok",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "MLM or pyramid scheme? The US government's 10-second test",
+    "caption": "From the US Federal Trade Commission's consumer advice: most people who join legitimate MLMs make little or no money, and it calls pyramid schemes scams. The test: a real one pays you for selling to customers; a pyramid pays you mostly for recruiting. Ask the FTC's question: how much did you make last year, after expenses? Warning signs: big earnings promises, recruiting sold as the real way to make money, buying more stock than you can use or resell.\n\nReal side hustle, or hard pass?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #sidehustle #mlm",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "From the US Federal Trade Commission's consumer advice: most people who join legitimate MLMs make little or no money, and it calls pyramid schemes scams. The test: a real one pays you for selling to customers; a pyramid pays you mostly for recruiting. Ask the FTC's question: how much did you make last year, after expenses? Warning signs: big earnings promises, recruiting sold as the real way to make money, buying more stock than you can use or resell.\n\nReal side hustle, or hard pass?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "MLM or pyramid scheme: the 10-second test",
+    "caption": "The FTC says most people in legitimate MLMs make little or no money. Who pays you, and for what? Sales to customers, or recruiting? Plus the question to ask before you join. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "The US government has a page on MLMs. One line ruins the whole pitch 👇\n\nAI-generated characters. Not financial advice.",
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }

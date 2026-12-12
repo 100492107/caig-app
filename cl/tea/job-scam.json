@@ -1,0 +1,560 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-investigations.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Four lines that mean the job is *fake*. Straight from the US *government*.",
+   "sec": 1,
+   "say": "[whispers] Four lines that mean the job is fake. Straight from the US government.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "fake",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-phone-bank-app-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "FAKE",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "on": "government",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-courtroom-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "FTC · US GOVERNMENT",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    }
+   ],
+   "head": "Is it a scam?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "“PAY A FEE\nTO START”"
+   },
+   "line": "One. 'Pay a small fee to *start*.'",
+   "sec": 1,
+   "say": "[flat] One. 'Pay a small fee to start.'",
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.3,
+     "pos": [
+      540,
+      1240
+     ],
+     "size": 200
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The FTC: honest employers will *never* ask you to pay to get a job.",
+   "sec": 1,
+   "say": "[clearly] The FTC: honest employers will never ask you to pay to get a job.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "never",
+     "shot": {
+      "type": "card",
+      "big": "NEVER PAY\nFOR A JOB",
+      "small": "FTC"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Even if it's only *fifty* dollars?",
+   "sec": 1,
+   "say": "[confused] Even if it's only fifty dollars?",
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Even then. Pay to get a job? *Scam*.",
+   "sec": 1,
+   "say": "[dry] Even then. Pay to get a job? Scam.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "scam",
+     "shot": {
+      "type": "card",
+      "big": "SCAM"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "“DEPOSIT\nTHIS CHECK”"
+   },
+   "line": "Two. 'We'll send you a *check*. Deposit it, and send some *back*.'",
+   "sec": 1,
+   "say": "[flat] Two. 'We'll send you a check. Deposit it, and send some back.'",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "back",
+     "shot": {
+      "type": "card",
+      "big": "“SEND\nSOME BACK”"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "But it *cleared*!",
+   "sec": 1,
+   "say": "[shocked] But it cleared!",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "cleared",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-phone-horror-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "NEVER BANK\nON “CLEARED”",
+    "small": "FTC"
+   },
+   "line": "Never bank on a 'cleared' check. A real employer will *never* ask you to do that.",
+   "sec": 1,
+   "say": "[deadpan] Never bank on a 'cleared' check. A real employer will never ask you to do that.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "never",
+     "shot": {
+      "type": "card",
+      "big": "REAL EMPLOYERS\nDON’T ASK"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "“A LOT\nOF MONEY”"
+   },
+   "line": "Three. 'Make *a lot* of money, *fast*, with little work.' The FTC: almost certainly a *scam*.",
+   "sec": 1,
+   "say": "[flat] Three. 'Make a lot of money, fast, with little work.' The FTC: almost certainly a scam.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "fast",
+     "shot": {
+      "type": "card",
+      "big": "“FAST”"
+     }
+    },
+    {
+     "on": "scam",
+     "shot": {
+      "type": "card",
+      "big": "ALMOST\nCERTAINLY\nA SCAM"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And the 'earn five grand a week from your *phone*' guy?",
+   "sec": 1,
+   "say": "[gossiping] And the 'earn five grand a week from your phone' guy?",
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Another FTC page: *guaranteed* income, or a '*proven system*'? Likely a scam.",
+   "sec": 1,
+   "say": "[dry] Another FTC page: guaranteed income, or a 'proven system'? Likely a scam.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "guaranteed",
+     "shot": {
+      "type": "card",
+      "big": "“GUARANTEED\nINCOME”"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    },
+    {
+     "on": "proven",
+     "shot": {
+      "type": "card",
+      "big": "“PROVEN\nSYSTEM”"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "“RESHIP\nTHESE PARCELS”"
+   },
+   "line": "Four. A job *reshipping* parcels. Their words: *never* a real job.",
+   "sec": 1,
+   "say": "[flat] Four. A job reshipping parcels. Their words: never a real job.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "never",
+     "shot": {
+      "type": "card",
+      "big": "NEVER\nA REAL JOB",
+      "small": "FTC"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the rule: a real job *pays you*. A scam asks *you* to pay.",
+   "sec": 1,
+   "say": "[warm] So the rule: a real job pays you. A scam asks you to pay.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "pays",
+     "shot": {
+      "type": "card",
+      "big": "REAL JOB:\nPAYS YOU"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    },
+    {
+     "on": "you",
+     "shot": {
+      "type": "card",
+      "big": "SCAM:\nYOU PAY"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Already paid? Contact the company you used to *send* the money, *now*. Then *report* it.",
+   "sec": 1,
+   "say": "[calm] Already paid? Contact the company you used to send the money, now. Then report it.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "send",
+     "shot": {
+      "type": "card",
+      "big": "CALL YOUR BANK\nOR APP, NOW"
+     }
+    },
+    {
+     "on": "report",
+     "shot": {
+      "type": "card",
+      "big": "REPORT IT",
+      "small": "US: ReportFraud.ftc.gov"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Dev once charged us an 'admin fee' to read our *email*.",
+   "sec": 1,
+   "say": "[deadpan] Dev once charged us an 'admin fee' to read our email.",
+   "fx": [],
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 0.9,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Team",
+     "value": "Had one"
+    },
+    "right": {
+     "label": "Team",
+     "value": "Not yet"
+    }
+   },
+   "line": "So… have you been sent one of these *yet*?",
+   "sec": 1,
+   "say": "[playful] So… have you been sent one of these yet?",
+   "fx": [],
+   "head": "Pick a side"
+  }
+ ],
+ "end": {
+  "title": "Had one,\nor not yet?",
+  "sub": "Tell us below.\nUS (FTC) advice. Elsewhere, report\nto your country's fraud service.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-b.jpg"
+ },
+ "post": {
+  "title": "Four lines that mean the job is fake (US government advice)",
+  "hook": "Four lines that mean the job is fake. Straight from the US government.",
+  "caption": "From the US Federal Trade Commission: honest employers will never ask you to pay to get a job. Never bank on a 'cleared' check, and a real employer will never ask you to deposit one and send money back. 'A lot of money, fast, with little work' is almost certainly a scam, and so is anything promising guaranteed income or a 'proven system'. Reshipping goods is never a real job. Already paid? Contact the company you used to send the money now, then report it (US: ReportFraud.ftc.gov; elsewhere, your country's fraud service).",
+  "question": "Have you been sent one of these yet?",
+  "hashtags": [
+   "scam",
+   "jobsearch",
+   "sidehustle",
+   "moneytok",
+   "careertok"
+  ],
+  "youtube_title": "4 signs a job is a scam (straight from the US government)",
+  "pinterest_title": "4 signs a job offer is a scam",
+  "pinterest_desc": "Pay a fee to start, deposit a check and send some back, a lot of money fast, reshipping parcels: the FTC's job-scam red flags, and what to do if you've already paid.",
+  "x": "Four lines that mean the job is fake. Straight from the US government 👇",
+  "checks": [
+   {
+    "text": "Check the FTC Job Scams page ('never ask you to pay to get a job', 'Never bank on a cleared check', 'a lot of money in a short period of time', 'Reshipping goods is never a real job', 'immediately contact the company you used to send the money') and the coaching-scam page ('guaranteed income … proven system').",
+    "url": "https://consumer.ftc.gov/articles/job-scams"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}
