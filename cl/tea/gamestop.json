@@ -1,0 +1,849 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-volatile-reaction.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "In January 2021, a dying video game shop went up *two thousand seven hundred percent*.",
+   "sec": 1,
+   "say": "[whispers] In January 2021, a dying video game shop went up two thousand seven hundred percent.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "video",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-shop-till-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "two",
+     "shot": {
+      "type": "chart",
+      "points": [
+       20,
+       19,
+       31,
+       43,
+       72,
+       147,
+       347,
+       483
+      ],
+      "labels": [
+       {
+        "i": 0,
+        "text": "$20"
+       },
+       {
+        "i": 7,
+        "text": "$483"
+       }
+      ]
+     }
+    }
+   ],
+   "head": "GameStop, 2021"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "$20.65",
+    "small": "11 Jan 2021"
+   },
+   "line": "From about *twenty dollars*… to *four hundred and eighty three*. In three weeks.",
+   "sec": 1,
+   "say": "[flat] From about twenty dollars… to four hundred and eighty three. In three weeks.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "four",
+     "shot": {
+      "type": "card",
+      "big": "$483",
+      "small": "28 Jan 2021"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    },
+    {
+     "on": "three",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-scandalised-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "3 WEEKS",
+       "at": 0.1,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The story everyone tells? *Reddit* took on *Wall Street*… and won.",
+   "sec": 1,
+   "say": "[gossiping] The story everyone tells? Reddit took on Wall Street… and won.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "reddit",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-laptop-bed-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "REDDIT",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "wall",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-trading-floor-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "WALL STREET",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "won",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/both-cheers-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Here's what actually happened. Some big investors had bet the price would *fall*.",
+   "sec": 1,
+   "say": "[dry] Here's what actually happened. Some big investors had bet the price would fall.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "big",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-trading-floor-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "fall",
+     "shot": {
+      "type": "chart",
+      "points": [
+       60,
+       55,
+       48,
+       40,
+       30,
+       22
+      ],
+      "title": "What they bet on"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "SHORTING"
+   },
+   "line": "It's called *shorting*. Borrow shares, *sell* them, buy them back *cheaper*, keep the difference.",
+   "sec": 1,
+   "say": "[clearly] It's called shorting. Borrow shares, sell them, buy them back cheaper, keep the difference.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "borrow",
+     "shot": {
+      "type": "card",
+      "big": "1. BORROW"
+     }
+    },
+    {
+     "on": "sell",
+     "shot": {
+      "type": "card",
+      "big": "2. SELL"
+     }
+    },
+    {
+     "on": "cheaper",
+     "shot": {
+      "type": "card",
+      "big": "3. BUY BACK\nCHEAPER"
+     }
+    },
+    {
+     "on": "keep",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-smirk-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "KEEP THE GAP",
+       "at": 0.1,
+       "pos": "lower"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And GameStop was shorted more than *one hundred percent*.",
+   "sec": 1,
+   "say": "[shocked] And GameStop was shorted more than one hundred percent.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "one",
+     "shot": {
+      "type": "card",
+      "big": "122.97%",
+      "small": "short interest, % of float\n(January 2021)"
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "OVER 100%",
+       "at": 0.5,
+       "pos": [
+        540,
+        1170
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "chart",
+    "points": [
+     20,
+     31,
+     43,
+     72,
+     147,
+     347
+    ],
+    "title": "Buying back pushes it up"
+   },
+   "line": "So when the price jumped, they had to *buy back*… and that pushed it up *even more*.",
+   "sec": 1,
+   "say": "[fast] So when the price jumped, they had to buy back… and that pushed it up even more.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "buy",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-trading-floor-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "BUY BACK",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "even",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-trading-floor-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "punch",
+       "at": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a-crop.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's a *short squeeze*.",
+   "sec": 1,
+   "say": "[deadpan] That's a short squeeze.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "short",
+     "shot": {
+      "type": "card",
+      "big": "SHORT\nSQUEEZE"
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "SQUEEZE",
+       "at": 0.3,
+       "pos": [
+        540,
+        1170
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-phone-bank-app-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Then on *January twenty-eighth*, some apps *stopped* people buying.",
+   "sec": 1,
+   "say": "[scandalised] Then on January twenty-eighth, some apps stopped people buying.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "january",
+     "shot": {
+      "type": "card",
+      "big": "28 JAN",
+      "small": "2021"
+     }
+    },
+    {
+     "on": "stopped",
+     "shot": {
+      "type": "phone",
+      "app": "Trade",
+      "rows": [
+       {
+        "text": "GME: buying restricted",
+        "ok": false
+       },
+       {
+        "text": "Selling: still allowed",
+        "ok": true
+       }
+      ],
+      "bg": "assets/library/lila-phone-horror-a.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-bank-vault-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The clearing house had called for *six point nine billion dollars* of extra deposits the day before.",
+   "sec": 1,
+   "say": "[clearly] The clearing house had called for six point nine billion dollars of extra deposits the day before.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "six",
+     "shot": {
+      "type": "card",
+      "big": "$6.9bn",
+      "small": "extra deposits called\n27 Jan 2021"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    },
+    {
+     "on": "day",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-bank-vault-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "THE DAY BEFORE",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Ok, but Reddit won because of the *squeeze*… right?",
+   "sec": 1,
+   "say": "[gossiping] Ok, but Reddit won because of the squeeze… right?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "squeeze",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-lean-in-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's the twist. The *SEC* looked at the data. The short sellers' buying was a *small fraction*.",
+   "sec": 1,
+   "say": "[smug] That's the twist. The SEC looked at the data. The short sellers' buying was a small fraction.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "sec",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-courtroom-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "SEC REPORT · OCT 2021",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "small",
+     "shot": {
+      "type": "card",
+      "big": "A SMALL\nFRACTION",
+      "small": "of all the buying"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-city-night-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "What kept it up for weeks was buyers who stayed *excited*. They called it *positive sentiment*.",
+   "sec": 1,
+   "say": "[clearly] What kept it up for weeks was buyers who stayed excited. They called it positive sentiment.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "excited",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/both-shock-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "positive",
+     "shot": {
+      "type": "card",
+      "big": "POSITIVE\nSENTIMENT"
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "REAL REASON",
+       "at": 0.4,
+       "pos": [
+        540,
+        1170
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And then?",
+   "sec": 1,
+   "say": "[curious] And then?",
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "chart",
+    "points": [
+     20,
+     147,
+     347,
+     483,
+     225,
+     90,
+     66
+    ],
+    "title": "Then the drop",
+    "labels": [
+     {
+      "i": 3,
+      "text": "$483"
+     }
+    ]
+   },
+   "line": "Within a week, it was down more than *eighty-six percent*.",
+   "sec": 1,
+   "say": "[flat] Within a week, it was down more than eighty-six percent.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "eighty",
+     "shot": {
+      "type": "card",
+      "big": "-86%",
+      "small": "in about a week"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the bit for you: a price can fly on *hype*… and fall just as *fast*.",
+   "sec": 1,
+   "say": "[serious] So the bit for you: a price can fly on hype… and fall just as fast.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "hype",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-trading-floor-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "HYPE",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "fast",
+     "shot": {
+      "type": "chart",
+      "points": [
+       10,
+       30,
+       70,
+       100,
+       40,
+       12
+      ],
+      "title": "Up fast, down fast"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "If one stock is all over your feed, that's *attention*. It's not a *promise*.",
+   "sec": 1,
+   "say": "[warm] If one stock is all over your feed, that's attention. It's not a promise.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "attention",
+     "shot": {
+      "type": "card",
+      "big": "ATTENTION"
+     }
+    },
+    {
+     "on": "promise",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-slow-turn-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Be honest… would *you* have held?",
+   "sec": 1,
+   "say": "[playful] Be honest… would you have held?",
+   "fx": [],
+   "head": "Would you?"
+  }
+ ],
+ "end": {
+  "title": "Would you\nhave held?",
+  "sub": "Tell us below.\nNot financial advice.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-a.jpg"
+ },
+ "post": {
+  "title": "GameStop went up 2,700%. The SEC says it wasn't the squeeze",
+  "hook": "In January 2021, a dying video game shop went up 2,700%.",
+  "caption": "Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. What shorting and a short squeeze actually are, and why the price fell more than 86% in a week. Not financial advice.",
+  "question": "Would you have held GameStop?",
+  "hashtags": [
+   "money",
+   "investing",
+   "gamestop",
+   "stockmarket",
+   "moneytok"
+  ],
+  "youtube_title": "GameStop's 2,700% rise: the twist in the SEC report",
+  "pinterest_title": "What a short squeeze is, explained with GameStop",
+  "pinterest_desc": "GameStop rose about 2,700% in January 2021. What shorting and a short squeeze are, why some apps restricted buying, and what the SEC concluded actually kept the price up. Not financial advice.",
+  "x": "Everyone tells GameStop as Reddit beating Wall Street. The SEC's own report has a twist 👇",
+  "checks": [
+   {
+    "text": "Check the SEC staff report still says: ~2,700% rise (8 to 28 Jan), $483 intraday high, 122.97% short interest, $6.9bn NSCC margin calls on 27 Jan, 'positive sentiment, not the buying-to-cover', down over 86% by the end of the first week of February.",
+    "url": "https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready",
+  "poster_at": 1.2
+ }
+}

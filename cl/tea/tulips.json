@@ -1,0 +1,800 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-teller-of-the-tales.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "A sailor ate a *tulip bulb*… and got thrown in *prison*.",
+   "sec": 1,
+   "say": "[whispers] A sailor ate a tulip bulb… and got thrown in prison.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "tulip",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-dutch-harbour-1602-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "prison",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-courtroom-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "PRISON",
+       "at": 0.1
+      }
+     ]
+    }
+   ],
+   "head": "Tulip mania"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Allegedly. Holland, the *sixteen thirties*.",
+   "sec": 1,
+   "say": "[flat] Allegedly. Holland, the sixteen thirties.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "holland",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-dutch-harbour-1602-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "sixteen",
+     "shot": {
+      "type": "card",
+      "big": "1630s",
+      "small": "the Dutch Republic"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The story goes, one bulb sold for more than a *mansion* in Amsterdam.",
+   "sec": 1,
+   "say": "[gossiping] The story goes, one bulb sold for more than a mansion in Amsterdam.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "bulb",
+     "shot": {
+      "type": "card",
+      "big": "1 BULB"
+     }
+    },
+    {
+     "on": "mansion",
+     "shot": {
+      "type": "card",
+      "big": "1 BULB =\n1 MANSION"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Then in *February sixteen thirty-seven*, the market crashed… and everyone was *ruined*.",
+   "sec": 1,
+   "say": "[dramatic] Then in February sixteen thirty-seven, the market crashed… and everyone was ruined.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "february",
+     "shot": {
+      "type": "card",
+      "big": "FEB 1637"
+     }
+    },
+    {
+     "on": "crashed",
+     "shot": {
+      "type": "chart",
+      "points": [
+       10,
+       25,
+       60,
+       100,
+       95,
+       20,
+       8
+      ],
+      "title": "The legend"
+     }
+    },
+    {
+     "on": "ruined",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-doormat-bills-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "RUINED",
+       "at": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a-crop.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's the warning every *economics* class tells. The first bubble.",
+   "sec": 1,
+   "say": "[dry] That's the warning every economics class tells. The first bubble.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "economics",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-trading-floor-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "THE FIRST BUBBLE",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "first",
+     "shot": {
+      "type": "card",
+      "big": "BUBBLE"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "One problem. A historian went through the *archives*.",
+   "sec": 1,
+   "say": "[smug] One problem. A historian went through the archives.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "historian",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-notebook-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "archives",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-notebook-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "ANNE GOLDGAR",
+       "at": 0.05,
+       "pos": "upper",
+       "ink": "#15302a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Anne Goldgar couldn't find *anybody* who went bankrupt.",
+   "sec": 1,
+   "say": "[clearly] Anne Goldgar couldn't find anybody who went bankrupt.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "anybody",
+     "shot": {
+      "type": "card",
+      "big": "0",
+      "small": "bankruptcies she found"
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "ZERO",
+       "at": 0.5,
+       "pos": [
+        540,
+        1170
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Zero?!*",
+   "sec": 1,
+   "say": "[shocked] Zero?!",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-dutch-harbour-1602-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Not that many people were even *involved*. And the damage was *pretty minor*.",
+   "sec": 1,
+   "say": "[calm] Not that many people were even involved. And the damage was pretty minor.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "involved",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-dutch-harbour-1602-a.jpg",
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "NOT MANY PEOPLE",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "pretty",
+     "shot": {
+      "type": "card",
+      "big": "“PRETTY\nMINOR”"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So who made up the *sailor*?",
+   "sec": 1,
+   "say": "[suspicious] So who made up the sailor?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "sailor",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-sit-down-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Religious *pamphlets*. Dutch Calvinists worried all that money would make people *ungodly*.",
+   "sec": 1,
+   "say": "[gossiping] Religious pamphlets. Dutch Calvinists worried all that money would make people ungodly.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "pamphlets",
+     "shot": {
+      "type": "card",
+      "big": "PAMPHLETS",
+      "small": "propaganda, 1630s"
+     },
+     "fx": [
+      {
+       "type": "sepia",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "on": "calvinists",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-courtroom-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "ungodly",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-scandalised-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "UNGODLY",
+       "at": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And then a writer put it all in a *popular book*. Two hundred years later.",
+   "sec": 1,
+   "say": "[excited] And then a writer put it all in a popular book. Two hundred years later.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "popular",
+     "shot": {
+      "type": "card",
+      "big": "1841",
+      "small": "Extraordinary Popular Delusions\nand the Madness of Crowds"
+     }
+    },
+    {
+     "on": "two",
+     "shot": {
+      "type": "card",
+      "big": "200 YEARS\nLATER"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Charles *Mackay*. And we've been repeating it *ever since*.",
+   "sec": 1,
+   "say": "[dry] Charles Mackay. And we've been repeating it ever since.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "mackay",
+     "shot": {
+      "type": "card",
+      "big": "CHARLES\nMACKAY",
+      "small": "1841"
+     }
+    },
+    {
+     "on": "ever",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-trading-floor-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Ok, but did *anything* actually happen?",
+   "sec": 1,
+   "say": "[curious] Ok, but did anything actually happen?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "anything",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-lean-in-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-dutch-harbour-1602-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Yes. Some bulbs really went for *crazy money*. Then buyers just… *refused to pay*.",
+   "sec": 1,
+   "say": "[flat] Yes. Some bulbs really went for crazy money. Then buyers just… refused to pay.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "crazy",
+     "shot": {
+      "type": "card",
+      "big": "CRAZY\nPRICES"
+     }
+    },
+    {
+     "on": "refused",
+     "shot": {
+      "type": "receipt",
+      "title": "One tulip bulb",
+      "rows": [
+       {
+        "text": "Price agreed",
+        "amount": "✓"
+       },
+       {
+        "text": "Bulb wanted",
+        "amount": "✗",
+        "hot": true
+       }
+      ],
+      "total": {
+       "text": "Paid",
+       "amount": "0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Petty.*",
+   "sec": 1,
+   "say": "[delighted] Petty.",
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the bit for you: a money story you've heard a *hundred times* can still be *wrong*.",
+   "sec": 1,
+   "say": "[warm] So the bit for you: a money story you've heard a hundred times can still be wrong.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "hundred",
+     "shot": {
+      "type": "card",
+      "big": "100×"
+     }
+    },
+    {
+     "on": "wrong",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-slow-turn-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Check *who's* telling it… and what they want you to *feel*.",
+   "sec": 1,
+   "say": "[serious] Check who's telling it… and what they want you to feel.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "who",
+     "shot": {
+      "type": "card",
+      "big": "WHO?"
+     }
+    },
+    {
+     "on": "feel",
+     "shot": {
+      "type": "card",
+      "big": "WHY?"
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "FEAR SELLS",
+       "at": 0.2,
+       "pos": "lower"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "What money *fact* did you grow up believing?",
+   "sec": 1,
+   "say": "[playful] What money fact did you grow up believing?",
+   "fx": [],
+   "head": "Your myth?"
+  }
+ ],
+ "end": {
+  "title": "What money myth\ndid you believe?",
+  "sub": "Tell us below.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-b.jpg"
+ },
+ "post": {
+  "title": "Tulip mania: the famous crash that mostly didn't happen",
+  "hook": "A sailor ate a tulip bulb and got thrown in prison.",
+  "caption": "Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from, and the bit for you.",
+  "question": "What money 'fact' did you grow up believing?",
+  "hashtags": [
+   "money",
+   "history",
+   "tulipmania",
+   "moneytok",
+   "personalfinance"
+  ],
+  "youtube_title": "Tulip mania mostly didn't happen (what historians found)",
+  "pinterest_title": "Tulip mania: the bubble story that's mostly a myth",
+  "pinterest_desc": "The famous 1637 tulip crash supposedly ruined everyone. Historian Anne Goldgar found no bankruptcies in the archives. How propaganda pamphlets and an 1841 book made the legend.",
+  "x": "The 'first financial bubble' you learned about at school? A historian checked the archives and couldn't find anyone who went bankrupt 👇",
+  "checks": [
+   {
+    "text": "Check the Smithsonian piece still has: the sailor and mansion stories as legend, the February 1637 crash, Goldgar's 'I couldn't find anybody that went bankrupt', 'pretty minor', Calvinist pamphlets, Mackay 1841.",
+    "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready",
+  "poster_at": 1.2
+ }
+}

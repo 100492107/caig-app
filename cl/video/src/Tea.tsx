@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, Easing, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { useVoice, mouthFor } from './Cut';
 
 // THE TEA: the money-gossip format. A few pictures, edited every second.
@@ -55,7 +55,10 @@ export type TeaShot =
   | { type: 'phone'; app?: string; query?: string; rows?: { text: string; ok?: boolean }[]; button?: string; taps?: number; bg?: string }
   | { type: 'split'; left: { label: string; value: string; color?: string }; right: { label: string; value: string; color?: string }; bg?: string }
   | { type: 'card'; color?: string; big?: string; small?: string }
-  | { type: 'boxes'; a: string; b: string; bg?: string };
+  | { type: 'boxes'; a: string; b: string; bg?: string }
+  | { type: 'chart'; points: number[]; title?: string; labels?: { i: number; text: string }[]; color?: string; bg?: string; prefix?: string; suffix?: string }
+  | { type: 'grid'; n: number; hot: number; cols?: number; icon?: 'person' | 'dot' | 'coin'; hotColor?: string; title?: string; bg?: string }
+  | { type: 'receipt'; title?: string; rows: { text: string; amount: string; hot?: boolean }[]; total?: { text: string; amount: string }; bg?: string };
 
 export type Word = { w: string; s: number; e: number };
 export type TeaBeat = {
@@ -72,6 +75,9 @@ export type TeaBeat = {
   quiet?: boolean; // music cuts out on this beat
   fx?: Fx[];
   sfx?: { src: string; at?: number; vol?: number }[];
+  // Cuts inside a line (13 Dec): the picture changes on the word being said. `on` = the first word
+  // (after the previous cut) that starts with this text; `at` = seconds into the beat if there is no `on`.
+  cuts?: { on?: string; at?: number; shot: TeaShot; fx?: Fx[]; sound?: Snd | 'none' }[];
 };
 export type TeaProps = {
   id: string;
@@ -242,7 +248,7 @@ const Card: React.FC<{ s: Extract<TeaShot, { type: 'card' }> }> = ({ s }) => {
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
       <Blur color={s.color ?? '#14302a'} />
-      {s.big ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 150, color: YEL, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.05, transform: `scale(${1.6 - 0.6 * k}) rotate(-3deg)`, opacity: Math.min(1, k * 1.5), marginTop: -200 }}>{s.big}</div> : null}
+      {s.big ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: Math.min(150, Math.round(1500 / Math.max(1, ...s.big.split('\n').map((l) => l.length)))), color: YEL, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.05, transform: `scale(${1.6 - 0.6 * k}) rotate(-3deg)`, opacity: Math.min(1, k * 1.5), marginTop: -200 }}>{s.big}</div> : null}
       {s.small ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 800, fontSize: 56, color: '#fff', marginTop: 30, textAlign: 'center', whiteSpace: 'pre-line', padding: '0 80px' }}>{s.small}</div> : null}
     </AbsoluteFill>
   );
@@ -419,6 +425,168 @@ const Reframe: React.FC<{ focus?: [number, number]; every?: number | false; dur:
   );
 };
 
+// ---------- cuts inside a line ----------
+
+type Seg = { from: number; to: number; shot: TeaShot; fx?: Fx[]; sound?: Snd | 'none' };
+const clean = (w: string) => w.replace(/[^a-z0-9%$£€]/gi, '').toLowerCase();
+const cutSegments = (b: TeaBeat, dur: number, fps: number): Seg[] => {
+  const cuts = b.cuts ?? [];
+  const words = b.words ?? [];
+  let wi = 0;
+  const starts = cuts.map((c, k) => {
+    if (c.on && words.length) {
+      const want = clean(c.on);
+      for (let i = wi; i < words.length; i++) if (clean(words[i].w).startsWith(want)) { wi = i + 1; return Math.max(1, Math.round((words[i].s - 0.06) * fps)); }
+    }
+    if (c.at !== undefined) return Math.round(c.at * fps);
+    return Math.round(((k + 1) * dur) / (cuts.length + 1));
+  });
+  const segs: Seg[] = [{ from: 0, to: dur, shot: b.shot }];
+  cuts.forEach((c, k) => {
+    const from = Math.min(dur - 1, Math.max(segs[segs.length - 1].from + 6, starts[k]));
+    segs[segs.length - 1].to = from;
+    segs.push({ from, to: dur, shot: c.shot, fx: c.fx, sound: c.sound });
+  });
+  return segs;
+};
+
+// Every cut lands with a snap: a quick zoom settle and a tiny jolt.
+const CutIn: React.FC<{ first: boolean; children: React.ReactNode }> = ({ first, children }) => {
+  const f = useCurrentFrame();
+  if (first) return <>{children}</>;
+  const k = interpolate(f, [0, 6], [1, 0], { extrapolateRight: 'clamp' });
+  return <AbsoluteFill style={{ transform: `scale(${1 + 0.07 * k}) translateY(${-12 * k}px)` }}>{children}</AbsoluteFill>;
+};
+
+const ShotView: React.FC<{ s: TeaShot; dur: number; b: TeaBeat }> = ({ s, dur, b }) => {
+  const { fps } = useVideoConfig();
+  const talkingFace = s.type === 'face' && b.voice && b.who === s.who;
+  return s.type === 'still' ? (
+    <Reframe focus={s.focus} every={s.cuts ?? (b.cuts?.length ? false : undefined)} dur={dur}>
+      <Img src={staticFile(s.src)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+    </Reframe>
+  ) : s.type === 'clip' ? (
+    <OffthreadVideo src={staticFile(s.src)} startFrom={Math.round((s.from ?? 0) * fps)} volume={s.vol ?? 0} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+  ) : s.type === 'face' ? (
+    <FaceShot s={s} voice={talkingFace ? b.voice : undefined} />
+  ) : s.type === 'phone' ? <Phone s={s} />
+    : s.type === 'split' ? <Split s={s} />
+    : s.type === 'boxes' ? <Boxes s={s} />
+    : s.type === 'chart' ? <Chart s={s} />
+    : s.type === 'grid' ? <Grid s={s} />
+    : s.type === 'receipt' ? <Receipt s={s} />
+    : <Card s={s} />;
+};
+
+const Title: React.FC<{ t?: string; top?: number }> = ({ t, top = 400 }) => {
+  const k = usePop(0, 260, 12);
+  return t ? <div style={{ position: 'absolute', top, left: 60, right: 60, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 70, lineHeight: 1.05, color: CREAM, whiteSpace: 'pre-line', textShadow: '0 6px 20px rgba(0,0,0,0.5)', transform: `scale(${0.8 + 0.2 * k})`, opacity: k }}>{t}</div> : null;
+};
+
+// A line chart that draws itself; red if it ends lower than it starts.
+const Chart: React.FC<{ s: Extract<TeaShot, { type: 'chart' }> }> = ({ s }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const W = 900, H = 640, X = 90, Y = 560;
+  const pts = s.points;
+  const lo = Math.min(...pts), hi = Math.max(...pts);
+  const px = (i: number) => (i / Math.max(1, pts.length - 1)) * W;
+  const py = (v: number) => H - ((v - lo) / Math.max(1e-9, hi - lo)) * (H - 60) - 30;
+  const draw = interpolate(f, [4, Math.round(1.1 * fps)], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic) });
+  const color = s.color ?? (pts[pts.length - 1] < pts[0] ? RED : GRN);
+  const d = pts.map((v, i) => `${i ? 'L' : 'M'}${px(i).toFixed(1)},${py(v).toFixed(1)}`).join(' ');
+  const len = pts.reduce((n, v, i) => (i ? n + Math.hypot(px(i) - px(i - 1), py(v) - py(pts[i - 1])) : 0), 0);
+  const last = Math.min(pts.length - 1, Math.floor(draw * (pts.length - 1)));
+  return (
+    <AbsoluteFill>
+      <Blur src={s.bg} color="#122822" />
+      <Title t={s.title} top={330} />
+      <div style={{ position: 'absolute', left: X - 20, top: Y - 20, width: W + 40, height: H + 40, borderRadius: 40, background: 'rgba(251,246,238,0.96)', boxShadow: '0 30px 70px rgba(0,0,0,0.5)' }} />
+      <svg width={W} height={H} style={{ position: 'absolute', left: X, top: Y, overflow: 'visible' }}>
+        {[0.25, 0.5, 0.75].map((g) => <line key={g} x1={0} x2={W} y1={H * g} y2={H * g} stroke="#e6dccb" strokeWidth={3} />)}
+        <path d={d} fill="none" stroke={color} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={len} strokeDashoffset={len * (1 - draw)} />
+        <circle cx={px(last)} cy={py(pts[last])} r={draw > 0 ? 20 : 0} fill={color} stroke="#fff" strokeWidth={6} />
+        {(s.labels ?? []).map((l, i) => draw * (pts.length - 1) >= l.i - 0.01 ? (
+          <text key={i} x={Math.min(W - 10, Math.max(10, px(l.i)))} y={py(pts[l.i]) - 40} textAnchor={l.i === 0 ? 'start' : l.i === pts.length - 1 ? 'end' : 'middle'} style={{ fontFamily: FONT, fontWeight: 900, fontSize: 48, fill: INK }}>{l.text}</text>
+        ) : null)}
+      </svg>
+      <Sequence durationInFrames={Math.round(1.1 * fps)}><Audio src={staticFile(SND.whoosh)} volume={0.45} /></Sequence>
+    </AbsoluteFill>
+  );
+};
+
+// A grid of people, dots or coins popping in, with the "hot" ones recoloured (e.g. 99 of 100).
+const Grid: React.FC<{ s: Extract<TeaShot, { type: 'grid' }> }> = ({ s }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const cols = s.cols ?? 10;
+  const rows = Math.ceil(s.n / cols);
+  const cell = Math.min(90, 900 / cols);
+  const popEnd = Math.round(0.7 * fps);
+  const hotAt = popEnd + 6;
+  const icon = s.icon ?? 'person';
+  return (
+    <AbsoluteFill>
+      <Blur src={s.bg} color="#122822" />
+      <Title t={s.title} top={330} />
+      <div style={{ position: 'absolute', top: 560, left: (1080 - cols * cell) / 2, width: cols * cell, display: 'flex', flexWrap: 'wrap' }}>
+        {Array.from({ length: s.n }, (_, i) => {
+          const at = Math.round((i / s.n) * popEnd);
+          const k = spring({ frame: f - at, fps, config: { damping: 12, stiffness: 300 } });
+          const hot = i >= s.n - s.hot && f >= hotAt + Math.round(((i - (s.n - s.hot)) / Math.max(1, s.hot)) * 8);
+          const c = hot ? s.hotColor ?? RED : icon === 'coin' ? YEL : CREAM;
+          return (
+            <div key={i} style={{ width: cell, height: cell, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${k * (hot ? 1.08 : 1)})` }}>
+              {icon === 'person' ? (
+                <svg width={cell * 0.78} height={cell * 0.78} viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.5" fill={c} /><path d="M3 23c0-5.5 4-9 9-9s9 3.5 9 9z" fill={c} /></svg>
+              ) : (
+                <div style={{ width: cell * 0.7, height: cell * 0.7, borderRadius: '50%', background: c, border: icon === 'coin' ? '5px solid #b8862b' : 'none' }} />
+              )}
+            </div>
+          );
+        })}
+      </div>
+      {rows ? <Sequence durationInFrames={popEnd}><Audio src={staticFile(SND.coins)} volume={0.35} /></Sequence> : null}
+      {s.hot ? <Sequence from={hotAt} durationInFrames={20}><Audio src={staticFile(SND.ding)} volume={0.7} /></Sequence> : null}
+    </AbsoluteFill>
+  );
+};
+
+// A receipt that prints line by line, with an optional total stamped at the bottom.
+const Receipt: React.FC<{ s: Extract<TeaShot, { type: 'receipt' }> }> = ({ s }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = usePop(0, 200, 13);
+  const step = Math.round(0.32 * fps);
+  const rowAt = (i: number) => 8 + i * step;
+  const totAt = rowAt(s.rows.length) + 4;
+  const tk = spring({ frame: f - totAt, fps, config: { damping: 10, stiffness: 300 } });
+  return (
+    <AbsoluteFill>
+      <Blur src={s.bg} color="#122822" />
+      <div style={{ position: 'absolute', top: 380, left: 150, right: 150, background: '#fffdf8', borderRadius: 18, padding: '50px 54px 60px', fontFamily: FONT, color: INK, boxShadow: '0 40px 90px rgba(0,0,0,0.55)', transform: `translateY(${(1 - pop) * 400}px) rotate(${-2 + pop}deg)` }}>
+        {s.title ? <div style={{ fontWeight: 900, fontSize: 52, textAlign: 'center', marginBottom: 26, letterSpacing: -1 }}>{s.title}</div> : null}
+        <div style={{ borderTop: '5px dashed #c9bfae', marginBottom: 14 }} />
+        {s.rows.map((r, i) => (
+          <div key={i} style={{ display: 'flex', justifyContent: 'space-between', gap: 20, fontSize: 44, fontWeight: r.hot ? 900 : 600, color: r.hot ? '#c4291f' : INK, padding: '14px 0', opacity: f >= rowAt(i) ? 1 : 0 }}>
+            <span>{r.text}</span><span>{r.amount}</span>
+          </div>
+        ))}
+        {s.total ? (
+          <>
+            <div style={{ borderTop: '5px dashed #c9bfae', margin: '14px 0' }} />
+            <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 60, fontWeight: 900, opacity: f >= totAt ? 1 : 0, transform: `scale(${f >= totAt ? 1.25 - 0.25 * tk : 1})`, transformOrigin: '50% 50%' }}>
+              <span>{s.total.text}</span><span style={{ color: '#c4291f' }}>{s.total.amount}</span>
+            </div>
+          </>
+        ) : null}
+      </div>
+      {s.rows.map((_, i) => <Sequence key={i} from={rowAt(i)} durationInFrames={8}><Audio src={staticFile(SND.tick)} volume={0.55} /></Sequence>)}
+      {s.total ? <Sequence from={totAt} durationInFrames={20}><Audio src={staticFile(SND.cash)} volume={0.7} /></Sequence> : null}
+    </AbsoluteFill>
+  );
+};
+
 // ---------- a beat ----------
 
 const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean }> = ({ b, dur, inset }) => {
@@ -426,9 +594,12 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean }> = ({ b, du
   const { fps } = useVideoConfig();
   const s = b.shot;
   const fx = b.fx ?? [];
+  const segs = cutSegments(b, dur, fps);
+  // A cut's effects belong to that cut: they end when the next picture starts.
+  const allFx: (Fx & { end?: number })[] = [...fx, ...segs.flatMap((g) => (g.fx ?? []).map((x) => ({ ...x, at: g.from / fps + (x.at ?? 0), end: g.to })))];
   const t = Math.min(1, f / Math.max(1, dur));
   // Punch zooms and sepia from the fx list act on the picture.
-  const punch = fx.filter((x) => x.type === 'punch').reduce((acc, x) => {
+  const punch = allFx.filter((x) => x.type === 'punch').reduce((acc, x) => {
     const at = Math.round((x.at ?? 0) * fps);
     if (f < at) return acc;
     const k = spring({ frame: f - at, fps, config: { damping: 12, stiffness: 300 } });
@@ -440,38 +611,29 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean }> = ({ b, du
   const base = mv === 'push' ? 1.03 + 0.1 * t : mv === 'pull' ? 1.14 - 0.1 * t : mv === 'left' ? 1.12 : mv === 'right' ? 1.12 : 1;
   const tx = mv === 'left' ? 30 - 60 * t : mv === 'right' ? -30 + 60 * t : 0;
   const talkingFace = s.type === 'face' && b.voice && b.who === s.who;
+  const pictureNow = (segs.find((g) => f >= g.from && f < g.to) ?? segs[0]).shot;
   return (
     <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
       <AbsoluteFill style={{ transform: `scale(${base + punch}) translateX(${tx}px)`, filter: sepia ? `sepia(${sepia}) contrast(${1 + 0.1 * sepia})` : undefined }}>
-        {s.type === 'still' ? (
-          <Reframe focus={s.focus} every={s.cuts} dur={dur}>
-            <Img src={staticFile(s.src)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-          </Reframe>
-        ) : s.type === 'clip' ? (
-          <Reframe focus={s.focus} every={false} dur={dur}>
-            <OffthreadVideo src={staticFile(s.src)} startFrom={Math.round((s.from ?? 0) * fps)} volume={s.vol ?? 0} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-          </Reframe>
-        ) : s.type === 'face' ? (
-          <FaceShot s={s} voice={talkingFace ? b.voice : undefined} />
-        ) : s.type === 'phone' ? (
-          <Phone s={s} />
-        ) : s.type === 'split' ? (
-          <Split s={s} />
-        ) : s.type === 'boxes' ? (
-          <Boxes s={s} />
-        ) : (
-          <Card s={s} />
-        )}
+        {segs.map((g, k) => (
+          <Sequence key={k} from={g.from} durationInFrames={Math.max(1, g.to - g.from)}>
+            <CutIn first={k === 0}><ShotView s={g.shot} dur={g.to - g.from} b={b} /></CutIn>
+          </Sequence>
+        ))}
       </AbsoluteFill>
-      {s.type === 'still' || s.type === 'clip' ? <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.55) 100%)' }} /> : null}
-      {fx.map((x, i) => {
+      {pictureNow.type === 'still' || pictureNow.type === 'clip' ? <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.55) 100%)' }} /> : null}
+      {segs.slice(1).map((g, k) => g.sound === 'none' ? null : (
+        <Sequence key={`c${k}`} from={g.from} durationInFrames={14}><Audio src={staticFile(SND[g.sound ?? 'whoosh'])} volume={g.sound ? 0.7 : 0.4} /></Sequence>
+      ))}
+      {allFx.map((x, i) => {
         const at = Math.round((x.at ?? 0) * fps);
         const snd = sndOf(x);
+        const end = Math.min(dur, x.end ?? dur);
         return (
-          <Sequence key={i} from={at} durationInFrames={Math.max(1, dur - at)}>
-            <FxView x={x} len={dur - at} />
-            {snd !== 'none' ? <Audio src={staticFile(SND[snd])} volume={x.vol ?? 0.75} /> : null}
-          </Sequence>
+          <React.Fragment key={i}>
+            {end > at ? <Sequence from={at} durationInFrames={end - at}><FxView x={x} len={end - at} /></Sequence> : null}
+            {snd !== 'none' ? <Sequence from={at} durationInFrames={Math.max(1, dur - at)}><Audio src={staticFile(SND[snd])} volume={x.vol ?? 0.75} /></Sequence> : null}
+          </React.Fragment>
         );
       })}
       {inset && b.voice && b.who && !talkingFace ? <Inset who={b.who} voice={b.voice} /> : null}

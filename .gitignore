@@ -55,3 +55,4 @@ cl/assets/sounds/
 
 # Studio artifact copies of rendered videos
 cl/app/studio/videos/*.mp4
+cl/voices/*/raw/
