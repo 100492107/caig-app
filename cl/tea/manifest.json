@@ -1,0 +1,581 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-carefree.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Daydreaming about your *dream job* might make you *less* likely to get it. There's a *study*.",
+   "sec": 1,
+   "say": "[whispers] Daydreaming about your dream job might make you less likely to get it. There's a study.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "dream",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-notebook-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "less",
+     "shot": {
+      "type": "card",
+      "big": "LESS\nLIKELY?"
+     }
+    },
+    {
+     "on": "study",
+     "shot": {
+      "type": "card",
+      "big": "THE STUDY · 2002"
+     }
+    }
+   ],
+   "head": "Manifesting, but…"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "OETTINGEN\n& MAYER",
+    "small": "2002, psychology journal"
+   },
+   "line": "Psychologist Gabriele *Oettingen*. Graduates *looking* for jobs.",
+   "sec": 1,
+   "say": "[flat] Psychologist Gabriele Oettingen. Graduates looking for jobs.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "looking",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-laptop-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "JOB-HUNTING GRADS",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "POSITIVE\nFANTASIES"
+   },
+   "line": "The ones who *fantasised* most positively about it put in *less* effort. And did *worse*.",
+   "sec": 1,
+   "say": "[clearly] The ones who fantasised most positively about it put in less effort. And did worse.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "less",
+     "shot": {
+      "type": "card",
+      "big": "LESS\nEFFORT"
+     }
+    },
+    {
+     "on": "worse",
+     "shot": {
+      "type": "card",
+      "big": "WORSE\nRESULTS"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So manifesting *doesn't* work?",
+   "sec": 1,
+   "say": "[shocked] So manifesting doesn't work?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "doesn",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-gasp-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Not quite. *Expecting* success helped. Daydreaming it as already *done* didn't.",
+   "sec": 1,
+   "say": "[calm] Not quite. Expecting success helped. Daydreaming it as already done didn't.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "expecting",
+     "shot": {
+      "type": "card",
+      "big": "EXPECTING IT",
+      "small": "more effort, better results"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    },
+    {
+     "on": "done",
+     "shot": {
+      "type": "card",
+      "big": "DREAMING IT\nAS DONE"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's so rude. My vision board *trusted* me.",
+   "sec": 1,
+   "say": "[dramatic] That's so rude. My vision board trusted me.",
+   "fx": [],
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 0.9,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The fix, from the same lab. *Wish*. Picture the *outcome*. Then the *obstacle*. Then a *plan*.",
+   "sec": 1,
+   "say": "[clearly] The fix, from the same lab. Wish. Picture the outcome. Then the obstacle. Then a plan.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "wish",
+     "shot": {
+      "type": "card",
+      "big": "1. WISH"
+     }
+    },
+    {
+     "on": "outcome",
+     "shot": {
+      "type": "card",
+      "big": "2. OUTCOME"
+     }
+    },
+    {
+     "on": "obstacle",
+     "shot": {
+      "type": "card",
+      "big": "3. OBSTACLE"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    },
+    {
+     "on": "plan",
+     "shot": {
+      "type": "card",
+      "big": "4. PLAN"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The *obstacle*? That's the bit I skip.",
+   "sec": 1,
+   "say": "[gossiping] The obstacle? That's the bit I skip.",
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's the bit that *works*. And the plan is one line: *if* this happens, *then* I do that.",
+   "sec": 1,
+   "say": "[dry] That's the bit that works. And the plan is one line: if this happens, then I do that.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "works",
+     "shot": {
+      "type": "card",
+      "big": "THE OBSTACLE\nIS THE POINT"
+     }
+    },
+    {
+     "on": "if",
+     "shot": {
+      "type": "card",
+      "big": "IF ___\nTHEN ___"
+     },
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "In one trial, kids taught this got *better grades* than kids taught *positive thinking*.",
+   "sec": 1,
+   "say": "[flat] In one trial, kids taught this got better grades than kids taught positive thinking.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "better",
+     "shot": {
+      "type": "card",
+      "big": "BETTER\nGRADES",
+      "small": "77 kids, 2013 trial"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    },
+    {
+     "on": "positive",
+     "shot": {
+      "type": "card",
+      "big": "VS POSITIVE\nTHINKING"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Ok. Do mine. I want a *raise*.",
+   "sec": 1,
+   "say": "[excited] Ok. Do mine. I want a raise.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "raise",
+     "shot": {
+      "type": "card",
+      "big": "WISH:\nA RAISE"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "phone",
+    "app": "My plan",
+    "rows": [
+     {
+      "text": "Wish: a raise",
+      "ok": true
+     },
+     {
+      "text": "Obstacle: scared to ask",
+      "ok": true
+     },
+     {
+      "text": "If it's Friday, then I send the email",
+      "ok": true
+     }
+    ],
+    "bg": "assets/library/scene-laptop-bed-a.jpg"
+   },
+   "line": "Obstacle: you're *scared* to ask. Plan: *if* it's Friday, *then* I send the email.",
+   "sec": 1,
+   "say": "[clearly] Obstacle: you're scared to ask. Plan: if it's Friday, then I send the email.",
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So it's manifesting, but with a *to-do* list.",
+   "sec": 1,
+   "say": "[warm] So it's manifesting, but with a to-do list.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "to",
+     "shot": {
+      "type": "card",
+      "big": "MANIFESTING\n+ A TO-DO LIST"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The catch: these are *small* studies, not a promise. It helps you *act*. You still do the thing.",
+   "sec": 1,
+   "say": "[calm] The catch: these are small studies, not a promise. It helps you act. You still do the thing.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "small",
+     "shot": {
+      "type": "card",
+      "big": "SMALL STUDIES",
+      "small": "not a promise"
+     }
+    },
+    {
+     "on": "act",
+     "shot": {
+      "type": "card",
+      "big": "IT HELPS\nYOU ACT"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Wish: Dev fixes the boiler. Obstacle: *Dev*.",
+   "sec": 1,
+   "say": "[deadpan] Wish: Dev fixes the boiler. Obstacle: Dev.",
+   "fx": [],
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 0.9,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Team",
+     "value": "Vision board"
+    },
+    "right": {
+     "label": "Team",
+     "value": "To-do list"
+    }
+   },
+   "line": "So… are you team vision board, or team *to-do* list?",
+   "sec": 1,
+   "say": "[playful] So… are you team vision board, or team to-do list?",
+   "fx": [],
+   "head": "Pick a side"
+  }
+ ],
+ "end": {
+  "title": "Vision board,\nor to-do list?",
+  "sub": "Pick a side below.\nResearch, not a promise.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-a.jpg"
+ },
+ "post": {
+  "title": "Manifesting, but with a to-do list (what the research says)",
+  "hook": "Daydreaming about your dream job might make you less likely to get it. There's a study.",
+  "caption": "In a 2002 study by Gabriele Oettingen and Doris Mayer, job-hunting graduates who fantasised most positively put in less effort and did worse, while expecting success predicted more effort and better results. The fix from the same lab: wish, picture the outcome, name the obstacle, then make an if-then plan. In a 2013 trial of 77 children, those taught it got better grades than those taught positive thinking. Small studies, not a promise: it helps you act.",
+  "question": "Team vision board, or team to-do list?",
+  "hashtags": [
+   "manifesting",
+   "mindset",
+   "money",
+   "careertok",
+   "moneytok"
+  ],
+  "youtube_title": "Manifesting, but with a to-do list (what the research actually says)",
+  "pinterest_title": "Manifesting, but with a to-do list",
+  "pinterest_desc": "Wish, outcome, obstacle, plan. The research on positive fantasies vs expectations, and the four-step if-then plan that helped kids get better grades.",
+  "x": "Daydreaming about your dream job might make you less likely to get it. There's a study 👇",
+  "checks": [
+   {
+    "text": "Check PubMed abstracts: PMID 12416922 (Oettingen & Mayer 2002: positive fantasies predicted lower effort and performance; positive expectations the opposite; Study 1 graduates looking for a job) and PMID 25068007 (Duckworth et al. 2013: 77 fifth graders, MCII vs positive thinking, better grades).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12416922/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}

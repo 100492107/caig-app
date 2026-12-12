@@ -1,0 +1,590 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-scheming-weasel-faster.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The US *government* has a page on MLMs. And one line *ruins* the whole pitch.",
+   "sec": 1,
+   "say": "[whispers] The US government has a page on MLMs. And one line ruins the whole pitch.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "government",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-courtroom-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "FTC · US GOVERNMENT",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    },
+    {
+     "on": "ruins",
+     "shot": {
+      "type": "card",
+      "big": "ONE LINE"
+     }
+    }
+   ],
+   "head": "Before you join"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Most people who join legitimate MLMs make *little or no money*.",
+   "sec": 1,
+   "say": "[flat] Most people who join legitimate MLMs make little or no money.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "little",
+     "shot": {
+      "type": "card",
+      "big": "LITTLE OR\nNO MONEY",
+      "small": "FTC consumer advice"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The *legitimate* ones?",
+   "sec": 1,
+   "say": "[shocked] The legitimate ones?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "legitimate",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-gasp-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The legit ones. *Pyramid* schemes are worse. The FTC just calls those *scams*.",
+   "sec": 1,
+   "say": "[dry] The legit ones. Pyramid schemes are worse. The FTC just calls those scams.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "pyramid",
+     "shot": {
+      "type": "card",
+      "big": "PYRAMID\nSCHEMES"
+     }
+    },
+    {
+     "on": "scams",
+     "shot": {
+      "type": "card",
+      "big": "“SCAMS”",
+      "small": "the FTC"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So how do I tell which one I'm *looking* at?",
+   "sec": 1,
+   "say": "[confused] So how do I tell which one I'm looking at?",
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Follow the *money*. A real one pays you for selling to *customers*.",
+   "sec": 1,
+   "say": "[clearly] Follow the money. A real one pays you for selling to customers.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "money",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-cash-machine-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "customers",
+     "shot": {
+      "type": "card",
+      "big": "PAID FOR\nSALES",
+      "small": "to real customers"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "PAID FOR\nRECRUITING"
+   },
+   "line": "A pyramid pays you mostly for *recruiting*. Bringing in your *friends*.",
+   "sec": 1,
+   "say": "[clearly] A pyramid pays you mostly for recruiting. Bringing in your friends.",
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.3,
+     "pos": [
+      540,
+      1240
+     ],
+     "size": 200
+    }
+   ],
+   "cuts": [
+    {
+     "on": "friends",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/both-lean-in-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So when the girl from school DMs me about being my *own boss*…",
+   "sec": 1,
+   "say": "[gossiping] So when the girl from school DMs me about being my own boss…",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "own",
+     "shot": {
+      "type": "card",
+      "big": "“BE YOUR\nOWN BOSS”"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a-crop.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Ask her the FTC's question. How much did you make last year, *after expenses*?",
+   "sec": 1,
+   "say": "[deadpan] Ask her the FTC's question. How much did you make last year, after expenses?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "after",
+     "shot": {
+      "type": "phone",
+      "app": "Ask her this",
+      "rows": [
+       {
+        "text": "How much did you make last year?",
+        "ok": true
+       },
+       {
+        "text": "After expenses?",
+        "ok": true
+       }
+      ],
+      "bg": "assets/library/scene-laptop-bed-a.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And the boxes of stock in her *spare room*?",
+   "sec": 1,
+   "say": "[gossiping] And the boxes of stock in her spare room?",
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "FTC warning sign. Buying more product than you can *use or resell*.",
+   "sec": 1,
+   "say": "[dry] FTC warning sign. Buying more product than you can use or resell.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "use",
+     "shot": {
+      "type": "card",
+      "big": "MORE STOCK\nTHAN YOU NEED"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "TWO MORE"
+   },
+   "line": "Two more. *Big* promises about earnings. And *recruiting* sold as the real way to make money.",
+   "sec": 1,
+   "say": "[clearly] Two more. Big promises about earnings. And recruiting sold as the real way to make money.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "big",
+     "shot": {
+      "type": "card",
+      "big": "BIG EARNINGS\nPROMISES"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    },
+    {
+     "on": "recruiting",
+     "shot": {
+      "type": "card",
+      "big": "“JUST RECRUIT\nMORE PEOPLE”"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the ten-second test. Who *pays* you, and for *what*?",
+   "sec": 1,
+   "say": "[warm] So the ten-second test. Who pays you, and for what?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "pays",
+     "shot": {
+      "type": "card",
+      "big": "WHO\nPAYS YOU?"
+     }
+    },
+    {
+     "on": "what",
+     "shot": {
+      "type": "card",
+      "big": "FOR WHAT?"
+     },
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The catch: some people *do* earn. Just not *most*. Get the numbers before you *pay* anything.",
+   "sec": 1,
+   "say": "[calm] The catch: some people do earn. Just not most. Get the numbers before you pay anything.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "do",
+     "shot": {
+      "type": "card",
+      "big": "SOME DO"
+     }
+    },
+    {
+     "on": "most",
+     "shot": {
+      "type": "card",
+      "big": "NOT MOST"
+     }
+    },
+    {
+     "on": "pay",
+     "shot": {
+      "type": "card",
+      "big": "NUMBERS\nFIRST"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Dev says he's 'building a team' too. It's called *tenants*.",
+   "sec": 1,
+   "say": "[deadpan] Dev says he's 'building a team' too. It's called tenants.",
+   "fx": [],
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 0.9,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Team",
+     "value": "Side hustle"
+    },
+    "right": {
+     "label": "Team",
+     "value": "Hard pass"
+    }
+   },
+   "line": "So… real side hustle, or a pyramid with nicer *branding*?",
+   "sec": 1,
+   "say": "[playful] So… real side hustle, or a pyramid with nicer branding?",
+   "fx": [],
+   "head": "Pick a side"
+  }
+ ],
+ "end": {
+  "title": "Side hustle,\nor hard pass?",
+  "sub": "Pick a side below.\nUS government (FTC) advice.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-a.jpg"
+ },
+ "post": {
+  "title": "The US government's one line on MLMs",
+  "hook": "The US government has a page on MLMs. And one line ruins the whole pitch.",
+  "caption": "From the US Federal Trade Commission's consumer advice: most people who join legitimate MLMs make little or no money, and it calls pyramid schemes scams. The test: a real one pays you for selling to customers; a pyramid pays you mostly for recruiting. Ask the FTC's question: how much did you make last year, after expenses? Warning signs: big earnings promises, recruiting sold as the real way to make money, buying more stock than you can use or resell.",
+  "question": "Real side hustle, or hard pass?",
+  "hashtags": [
+   "money",
+   "sidehustle",
+   "mlm",
+   "moneytok",
+   "careertok"
+  ],
+  "youtube_title": "MLM or pyramid scheme? The US government's 10-second test",
+  "pinterest_title": "MLM or pyramid scheme: the 10-second test",
+  "pinterest_desc": "The FTC says most people in legitimate MLMs make little or no money. Who pays you, and for what? Sales to customers, or recruiting? Plus the question to ask before you join.",
+  "x": "The US government has a page on MLMs. One line ruins the whole pitch 👇",
+  "checks": [
+   {
+    "text": "Check the FTC page still says 'Most people who join legitimate MLMs make little or no money', 'Pyramid schemes are scams', the recruiting vs retail-sales test and the listed questions and warning signs.",
+    "url": "https://consumer.ftc.gov/articles/multi-level-marketing-businesses-and-pyramid-schemes"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}
