@@ -74,15 +74,16 @@ They complain about money constantly, yet they scroll straight past money conten
 
 The faces are the Disney-style Cara and Lila with real mouth movement.
 
-**The five pillars (the mix):**
+**The pillars (the mix; Joe, 12 Dec):**
 
 | Pillar | Examples | Job | Share |
 | --- | --- | --- | --- |
-| Money drama | FTX, GameStop, Enron, Theranos | Reach | 20% |
-| They're getting you | Free trials, £9.99 pricing, subscriptions, BNPL, shrinkflation | Shares | 25% |
-| Nobody told us | Compound interest, emergency fund, how a budget works, credit scores | Saves | 25% |
-| Skint glow-up | Cara and Lila's no-buy week, their money audit, a £20 week | Bond and follows | 20% |
-| The feeling | Money shame, bank-app avoidance, comparing yourself to others | Comments and sales | 10% |
+| **Make more** | Sales skills, jobs that pay without a degree, asking for a raise, real side income vs scams, money mindset (`make-more.md`) | Follows, email sign-ups and sales | **55%** |
+| They're getting you | Free trials, £9.99 pricing, subscriptions, BNPL, shrinkflation | Shares | 12% |
+| Nobody told us | Compound interest, emergency fund, how a budget works, credit scores | Saves | 12% |
+| Money drama | FTX, GameStop, Enron, Theranos | Reach | 8% |
+| Skint glow-up | Cara and Lila's no-buy week, their money audit, a £20 week | Bond and follows | 8% |
+| The feeling | Money shame, bank-app avoidance, comparing yourself to others | Comments | 5% |
 
 **Also:** slideshows (carousels), which cost almost nothing, to test hooks and topics cheaply.
 
@@ -246,3 +247,4 @@ And the work means something. Millions of young people feel stupid about money. 
 5. **Pinterest:** yes. Create @caraandlila for the slideshows and the product.
 6. **Plain words (12 Dec):** every bit of jargon is explained in everyday words or swapped out, so anyone understands every line first time (rule in `tea.md`).
 7. **Wider topics (12 Dec):** saving money, using money, making money and high-income skills are all in scope (pillar "Make more" in `tea.md`).
+8. **Make more is 55% of videos (12 Dec).** Modelled on how Shelby Haas sells: earning skills, blunt and personal, with mindset and spirituality done honestly. The playbook is `make-more.md`.
