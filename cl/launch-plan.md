@@ -32,8 +32,8 @@ Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If som
 | ✓ | Task |
 | --- | --- |
 | ☑ | Bank of 5 videos: Amazon "Iliad", the first share (1602) and the ostrich effect added 12 Dec, fact-logged, rendered and in Studio |
-| ☐ | 6 new expressions with mouth shapes (leaning in, scandalised, smug, eye-roll, whisper, shocked laugh), once Flow is signed in. **Blocked 12 Dec:** the Claude Chrome extension is in a profile where every Google account is signed out |
-| ☐ | Scene library, about 12 pictures (phone in hand, an unbranded bank app, a courtroom, a shop till, a bedroom with a laptop, a street at night), once Flow is signed in |
+| ☑ | New expressions, 12 Dec: Cara scandalised, Lila shocked laugh, Cara smug, Lila lean-in (2 of the 6 failed; the library already covers eye-roll and whisper). Mouth shapes dropped: videos use still faces |
+| ☑ | Scene library, 12 Dec: 12 scenes x 2 in `cl/assets/library/scene-*` (trading floor, courtroom, vault, till, bills, city, piggy bank, bank app, laptop, cash machine, supermarket, 1602 harbour) |
 | ☑ | New bios drafted in `cl/launch/bios.md` (11 Dec), matching the site |
 | ☑ | 5 slideshows in the new look (`cl/slides/m-*.json`, rendered to `cl/out/m-*/`), 12 Dec |
 | ☑ | Comment replies drafted in `cl/launch/comment-replies.md` (Joe posts them), 12 Dec |

@@ -87,3 +87,14 @@ Batch 1 is done: all 20 reaction stills, 2 takes each, in `cl/assets/library/` a
 Reaction clip 1 is done: `lila-gasp-clip.mp4` (Veo 3.1 Lite, 720x1280, 8s, from lila-gasp-a). She gasps, leans in towards the camera and keeps her hand over her mouth, so no lip-sync is needed. After it, Flow said the free credits were used up for the day; clips 2–5 (Cara's eye-roll, both laughing, Cara's slow turn, Lila collapsing onto the sofa) come next, after the credits refresh.
 
 **11 Dec (scheduled run):** no clips made. The built-in browser was signed out of Google, and Flow sent it to the Google sign-in page, so the run stopped. Clips 2–5 still to do once Joe signs in to Flow in the browser pane.
+
+## Batch 3 (12 Dec): new reactions and the money scenes
+
+Made in the same Flow project with Nano Banana 2.1 (free), 9:16, characters attached from the + menu's Characters filter. Saved to `assets/library/` as `-a` / `-b` pairs.
+
+- **Reactions (4):** `cara-scandalised` (frozen mid-sip), `lila-shocked-laugh` (hands on cheeks), `cara-smug` (hands behind head), `lila-lean-in` (finger on lips, "you didn't hear this from me").
+- **Not usable:** Lila eye-roll came back as a 2x2 collage, and Cara whispering never generated. The library already has `cara-eyeroll` and `lila-whisper`, so these weren't redone.
+- **Scenes (12, no people):** `scene-trading-floor`, `scene-courtroom`, `scene-bank-vault`, `scene-shop-till`, `scene-doormat-bills`, `scene-city-night`, `scene-piggy-bank`, `scene-phone-bank-app`, `scene-laptop-bed`, `scene-cash-machine`, `scene-supermarket-aisle`, `scene-dutch-harbour-1602`.
+- **Mouth shapes:** not made. Videos use still reaction faces with no mouth movement (see `pace.md`), so they aren't needed.
+
+**How to save from Flow (the download button does nothing in the app's browser pane):** in the page, fetch each tile's image URL with `=s0`, draw it to a canvas at 756 wide, and return it as base64 between `IMG<n>START…IMGEND` markers; the oversized result is saved to a tool-results file, which a short Python script decodes into JPEGs.
