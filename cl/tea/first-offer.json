@@ -1,0 +1,694 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-marty-gots-a-plan.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The most viral salary advice on here says never say a number *first*. A study says that's *backwards*.",
+   "sec": 1,
+   "say": "[whispers] The most viral salary advice on here says never say a number first. A study says that's backwards.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "first",
+     "shot": {
+      "type": "card",
+      "big": "“NEVER SAY\nA NUMBER FIRST”"
+     }
+    },
+    {
+     "on": "backwards",
+     "shot": {
+      "type": "card",
+      "big": "A STUDY SAYS:\nBACKWARDS"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ],
+   "head": "Salary advice"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a-crop.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Two thousand and one*. *Three* experiments. Buyers and sellers.",
+   "sec": 1,
+   "say": "[flat] Two thousand and one. Three experiments. Buyers and sellers.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "two",
+     "shot": {
+      "type": "card",
+      "big": "2001"
+     }
+    },
+    {
+     "on": "three",
+     "shot": {
+      "type": "card",
+      "big": "3 EXPERIMENTS",
+      "small": "buyers vs sellers"
+     }
+    },
+    {
+     "on": "buyers",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/both-lean-in-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Whoever made the *first offer* got the *better deal*.",
+   "sec": 1,
+   "say": "[clearly] Whoever made the first offer got the better deal.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "first",
+     "shot": {
+      "type": "card",
+      "big": "FIRST OFFER"
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "THE STUDY · 2001",
+       "at": 0.05,
+       "pos": "top"
+      }
+     ]
+    },
+    {
+     "on": "better",
+     "shot": {
+      "type": "card",
+      "big": "BETTER DEAL"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Why*?",
+   "sec": 1,
+   "say": "[curious] Why?",
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The first number *pulls* the whole conversation *towards* it. They called it an *anchor*.",
+   "sec": 1,
+   "say": "[clearly] The first number pulls the whole conversation towards it. They called it an anchor.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "pulls",
+     "shot": {
+      "type": "chart",
+      "points": [
+       40,
+       48,
+       58,
+       70,
+       80,
+       85
+      ],
+      "title": "Pulled towards the first number"
+     }
+    },
+    {
+     "on": "anchor",
+     "shot": {
+      "type": "card",
+      "big": "ANCHOR",
+      "small": "“First offers as anchors”"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Ok, show me. *You're* the recruiter.",
+   "sec": 1,
+   "say": "[excited] Ok, show me. You're the recruiter.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "recruiter",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-smirk-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "ROLEPLAY",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So. What are your *salary* expectations?",
+   "sec": 1,
+   "say": "[deadpan] So. What are your salary expectations?",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "salary",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-laptop-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "CARA, AS THE RECRUITER",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Based on what this role pays, I'm looking at the *top* of the range.",
+   "sec": 1,
+   "say": "[confident] Based on what this role pays, I'm looking at the top of the range.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "LILA, AS YOU",
+     "at": 0.05,
+     "pos": "upper"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "top",
+     "shot": {
+      "type": "card",
+      "big": "THE TOP OF\nTHE RANGE"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ],
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "1. RESEARCH IT"
+   },
+   "line": "A number you've *researched*. Said *first*. At the high end of *fair*.",
+   "sec": 1,
+   "say": "[clearly] A number you've researched. Said first. At the high end of fair.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "first",
+     "shot": {
+      "type": "card",
+      "big": "2. SAY IT FIRST"
+     }
+    },
+    {
+     "on": "fair",
+     "shot": {
+      "type": "card",
+      "big": "3. HIGH END\nOF FAIR"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "But here's the *catch*. The study found one way to *beat* an anchor.",
+   "sec": 1,
+   "say": "[dry] But here's the catch. The study found one way to beat an anchor.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "catch",
+     "shot": {
+      "type": "card",
+      "big": "THE CATCH"
+     }
+    },
+    {
+     "on": "beat",
+     "shot": {
+      "type": "card",
+      "big": "HOW TO BEAT\nAN ANCHOR"
+     },
+     "fx": [
+      {
+       "type": "flash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Ignore *their* number. Keep thinking about *your own* target.",
+   "sec": 1,
+   "say": "[clearly] Ignore their number. Keep thinking about your own target.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "their",
+     "shot": {
+      "type": "card",
+      "big": "THEIR NUMBER"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": false,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    },
+    {
+     "on": "your",
+     "shot": {
+      "type": "card",
+      "big": "YOUR NUMBER"
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.3,
+       "pos": [
+        540,
+        1240
+       ],
+       "size": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Recruiter again. We were thinking *lower*.",
+   "sec": 1,
+   "say": "[deadpan] Recruiter again. We were thinking lower.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "RECRUITER",
+     "at": 0.05,
+     "pos": "upper"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "lower",
+     "shot": {
+      "type": "card",
+      "big": "“WE WERE\nTHINKING LOWER”"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "I understand. Based on the role, my number is still the *same*.",
+   "sec": 1,
+   "say": "[confident] I understand. Based on the role, my number is still the same.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "same",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-point-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.2
+      },
+      {
+       "type": "punch",
+       "at": 0.1
+      }
+     ],
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So. Know your *number*. Say it *first*. If they go first, go back to *yours*.",
+   "sec": 1,
+   "say": "[warm] So. Know your number. Say it first. If they go first, go back to yours.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "number",
+     "shot": {
+      "type": "phone",
+      "app": "Before the call",
+      "rows": [
+       {
+        "text": "Know your number",
+        "ok": true
+       },
+       {
+        "text": "Say it first",
+        "ok": true
+       },
+       {
+        "text": "They go first? Back to yours",
+        "ok": true
+       }
+      ],
+      "bg": "assets/library/scene-laptop-bed-a.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "It's research, not a *promise*. Every negotiation is *different*.",
+   "sec": 1,
+   "say": "[flat] It's research, not a promise. Every negotiation is different.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "promise",
+     "shot": {
+      "type": "card",
+      "big": "RESEARCH,\nNOT A PROMISE"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "I'm anchoring my *rent*.",
+   "sec": 1,
+   "say": "[delighted] I'm anchoring my rent.",
+   "fx": [],
+   "cuts": [
+    {
+     "on": "rent",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-doormat-bills-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Dev will not *respond* to that.",
+   "sec": 1,
+   "say": "[deadpan] Dev will not respond to that.",
+   "fx": [],
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 0.6,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Team",
+     "value": "Say it first"
+    },
+    "right": {
+     "label": "Team",
+     "value": "Never"
+    }
+   },
+   "line": "So… team say it *first*, or team *never*?",
+   "sec": 1,
+   "say": "[playful] So… team say it first, or team never?",
+   "fx": [],
+   "head": "Pick a side"
+  }
+ ],
+ "end": {
+  "title": "Say it first,\nor never?",
+  "sub": "Pick a side below.\nResearch, not a promise.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-b.jpg"
+ },
+ "post": {
+  "title": "The most viral salary advice is backwards (what a 2001 study found)",
+  "hook": "The most viral salary advice says never say a number first. A study says that's backwards.",
+  "caption": "In three experiments (Galinsky & Mussweiler, 2001), whoever made the first offer got the better deal: the first number pulls the conversation towards it, an 'anchor'. The catch: the advantage disappeared when the other side ignored the first number and focused on their own target. So: know your number, say it first, and if they go first, go back to yours. Research, not a promise.",
+  "question": "Team say it first, or team never say a number?",
+  "hashtags": [
+   "salarynegotiation",
+   "careertok",
+   "money",
+   "jobinterview",
+   "moneytok"
+  ],
+  "youtube_title": "Should you say a salary number first? What the research says",
+  "pinterest_title": "Salary negotiation: why the first number matters",
+  "pinterest_desc": "A 2001 study found whoever makes the first offer usually gets the better deal, because the first number acts as an anchor. How to use it, and how to beat it when they go first.",
+  "x": "The most viral salary advice says never say a number first. A 2001 study says the opposite 👇",
+  "checks": [
+   {
+    "text": "Check the PubMed abstract (PMID 11642352) still says: three experiments; first-offer makers got better outcomes; first offers predicted final prices; the advantage was eliminated when the other negotiator focused on their own target / the opponent's alternatives or reservation price.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11642352/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready"
+ }
+}

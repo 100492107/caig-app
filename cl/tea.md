@@ -20,6 +20,8 @@ The topic is dull or intimidating (stocks, markets, fees, how companies price), 
 
 They never claim to be experts or to have done anything they haven't, and they never say what anyone should buy or sell. The caption always says: "Not financial advice."
 
+**Make more videos (55%) follow THE WINNING FORMULA in `make-more.md`:** the secret → the receipt → the exact words → make it small → the catch → pick a side, with Lila bold and Cara holding the receipts.
+
 ## Shape (60–75 seconds, over 1 minute for Creator Rewards)
 
 1. **Hook (0–3s):** the most surprising line of the story, said like a secret, on the most expressive face. No preamble, no "so, today", no "tea".
@@ -59,15 +61,22 @@ They never claim to be experts or to have done anything they haven't, and they n
   - paid or affiliate links to investment, trading or crypto products only through the firm's own approved promotion, with its risk warning, labelled as an ad, and only with Joe's OK
 - **Ads:** every affiliate or referral link is labelled as an ad, on the picture and in the caption.
 - **Scope:** worldwide by default. A national rule is named as one ("in the UK…").
+- **Plain words, always (Joe, 12 Dec).** Everyone must understand every line, first time, with no money knowledge. Every bit of jargon is explained in everyday words the moment it comes up, or swapped for the everyday word. Examples: "shorting" → "betting the price will fall"; "expense ratio" → "the yearly fee, as a percentage"; "float" → "the shares anyone can trade"; "clearing house" → "the middleman that makes sure trades actually happen". Test: would a 14-year-old get it from the line alone? If not, rewrite it. The caption on screen uses the simple word, not the jargon.
+- **Making-money videos (Joe, 12 Dec):** no get-rich-quick, no income promises or "I made $X" claims, no typical-earnings figures we can't source. Show the real skill, the real effort, the real time it takes, and what people in that job actually earn from an official source (e.g. the US Bureau of Labor Statistics or the UK ONS). Courses or tools we link to are ads, labelled, and only ones that pass the product rules.
 
-## The five pillars (Joe, 10 Dec; research in `money-goldmine.md`)
+## The pillars (Joe, 12 Dec: Make more is 55%; research in `money-goldmine.md` and `make-more.md`)
 
 People avoid money content because it makes them feel judged, not because it's boring. Gossip removes the shame. The mix:
-- **Money drama:** 20%
-- **They're getting you:** how companies take your money, 25%
-- **Nobody told us:** the basics, 25%
-- **Skint glow-up:** Cara and Lila's own tight budget, 20%
-- **The feeling:** money shame and avoidance, never judged, 10%
+- **Make more:** 55%. How to earn more: sales and persuasion, jobs that pay, asking for more, real side income vs scams, money mindset and spirituality (done honestly), starting out. The playbook, lanes, proven formats and topic bank are in **`make-more.md`**.
+- **They're getting you:** how companies take your money, 12%
+- **Nobody told us:** the basics, 12%
+- **Money drama:** 8%
+- **Skint glow-up:** Cara and Lila's own tight budget, 8%
+- **The feeling:** money shame and avoidance, never judged, 5%
+
+Change the mix only on the numbers (the Sunday rules in `ceo.md`).
+
+**The whole money picture (Joe, 12 Dec):** Cara and Lila talk about **saving money, using money well, and making money**, including high-income skills. All of it serves the business (followers, the email list, sales), so every topic should leave the viewer able to keep, spend or earn more.
 
 Cara and Lila are skint too, so they're never above the viewer.
 
@@ -77,6 +86,9 @@ Cara and Lila are skint too, so they're never above the viewer.
 - **How markets work:** what a stock actually is · why prices move · what an index fund is · compound interest (and compound *fees*) · inflation eating savings · what "the Fed raised rates" means for you · why most active funds lose to the index (with the source)
 - **How companies get your money:** decoy pricing · subscription traps · "free" trials · drip pricing and hidden fees · shrinkflation · how airlines price seats · loyalty points maths · buy now, pay later
 - **Money psychology:** why £/$9.99 works · lifestyle creep · the latte myth, with real maths
+- **Saving money:** the 24-hour rule for buys · cancelling subscriptions you forgot · switching bills · unit prices · cashback, honestly · an emergency fund, and why it comes first
+- **Using money well:** paying off the most expensive debt first · what a credit score really is · interest on credit cards vs savings · budgeting that isn't miserable
+- **Making money (55% of videos, full bank in `make-more.md`):** high-income skills (what they are, how long they take to learn, what the jobs pay from an official source) · asking for a raise, with what research says works · side income that's real vs the scams · why "passive income" is rarely passive
 
 ## Money (per video)
 

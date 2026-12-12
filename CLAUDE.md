@@ -11,6 +11,8 @@
 Joe showed THE DEPOSIT to 20 people he knows. They said "I don't care about that." What did land: **Cara and Lila look and sound like elite gossipers.** So they tell the tea, but about something useful.
 
 - **Niche: money tea, worldwide.** Money stuff everyone *should* know but finds too boring or too serious to learn: how investing, stocks and markets actually work, the drama behind money stories (collapses, scandals, billionaires, bubbles), how companies price and trick you, inflation, interest, fees, subscriptions. **Topics must work for a viewer anywhere** (Joe, 10 Dec); country-specific rules (UK council tax and the like) only when a video says which country. The format and rules are in `cl/tea.md`.
+- **Saving, using and making money (Joe, 12 Dec):** also in scope: saving money, using money well, how to make more, high-income skills. **Plain words:** every bit of jargon is explained or swapped for an everyday word, so anyone understands it first time (`cl/tea.md`).
+- **Make more is 55% of videos (Joe, 12 Dec):** earning more (sales skills, jobs that pay, asking for more, real side income, money mindset and spirituality done honestly) is the main pillar. The playbook is `cl/make-more.md`.
 - **No catchphrases about "tea"** (Joe, 10 Dec). Never "I have tea" or "Comment TEA". The tone, the pace and the hook make it gossip.
 - **Their ages:** Lila is 21, Cara is 22. They're not advisers; they're two girls who know the story and tell it well.
 - **Length:** 60–75 seconds (TikTok Creator Rewards only pays on videos over 1 minute). Every video stands alone. THE DEPOSIT serial is **parked**.

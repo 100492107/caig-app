@@ -21,7 +21,7 @@ for (const f of readdirSync(path.join(CL, 'tea')).filter((n) => n.endsWith('.jso
   const id = f.replace(/\.json$/, '');
   const props = JSON.parse(readFileSync(path.join(CL, 'tea', f), 'utf8'));
   const mp4 = path.join(CL, 'out', `${id}.mp4`);
-  if (!props.post || !existsSync(mp4)) continue;
+  if (!props.post || props.post.studio === false || !existsSync(mp4)) continue; // post.studio: false keeps a video out of the Studio
   const pack = buildPost(id);
   const post = JSON.parse(readFileSync(path.join(CL, 'out', `${id}.post.json`), 'utf8'));
   const secs = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4]).toString().trim());
@@ -29,7 +29,7 @@ for (const f of readdirSync(path.join(CL, 'tea')).filter((n) => n.endsWith('.jso
   // The master in cl/out is untouched. Only redone when the master is newer.
   const studioMp4 = path.join(OUT, 'videos', `${id}.mp4`);
   if (!existsSync(studioMp4) || statSync(studioMp4).mtimeMs < statSync(mp4).mtimeMs || statSync(studioMp4).size >= statSync(mp4).size) {
-    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', mp4, '-c:v', 'libx264', '-preset', 'slow', '-crf', '22', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', studioMp4]);
+    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', mp4, '-c:v', 'libx264', '-preset', 'slow', '-crf', '25', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', studioMp4]);
   }
   execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-ss', String(props.post.poster_at ?? 1.2), '-i', mp4, '-frames:v', '1', '-vf', 'scale=720:-2', '-q:v', '5', path.join(OUT, 'videos', `${id}.jpg`)]);
   // A small copy to watch in the Studio (the full file is only fetched when Joe saves it).
