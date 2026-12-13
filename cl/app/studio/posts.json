@@ -1,5 +1,329 @@
 [
  {
+  "id": "fifty-thirty-twenty",
+  "title": "We tried the 50/30/20 budget on our flat. It didn't fit.",
+  "hook": "There's a budget rule so simple it fits on a sticky note.",
+  "status": "ready",
+  "seconds": 76,
+  "rendered": "2026-12-13",
+  "video": "videos/fifty-thirty-twenty.mp4?v=89bb474f",
+  "preview": "videos/fifty-thirty-twenty.preview.mp4?v=7dedb292",
+  "mb": 28,
+  "poster": "videos/fifty-thirty-twenty.jpg?v=3ac18a28",
+  "checks": [
+   {
+    "text": "Check the publisher page still describes All Your Worth by Elizabeth Warren and Amelia Warren Tyagi (mother and daughter) and the three parts: Must-Haves, Wants, Savings.",
+    "url": "https://www.simonandschuster.com/books/All-Your-Worth/Elizabeth-Warren/A-Guide-to-Personal-Finances/9780743269889"
+   },
+   {
+    "text": "Check Prudential's page still says 50% of after-tax income on needs, 30% wants, 20% goals, and credits Elizabeth Warren's All Your Worth.",
+    "url": "https://www.prudential.com/financial-education/budgeting-50-30-20-rule"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "pillar": "Skint glow-up",
+  "why": "Their own tight budget meets the most famous budget rule, and the rule loses. It makes skint viewers feel normal, not judged, and the homework is one number, so it gets comments and saves.",
+  "question": "Are your needs over 50%?",
+  "formula": {
+   "hook": "A secret rule",
+   "receipt": "Warren and Tyagi's All Your Worth (publisher page); Prudential's explainer for the split",
+   "loop": "Does it fit our flat?",
+   "catch": "When rent takes most of your pay, 50% won't fit, and that isn't failure"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "If your needs are over half, you're not bad with money: you're short on room. Our free 10-minute money reset helps you find some. Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
+   "email": "Over 50%? Read this",
+   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
+   "product": "The Money Reset, once it's on sale"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "There's a budget rule so simple it fits on a sticky note."
+   },
+   {
+    "at": 4,
+    "who": "cara",
+    "line": "Fifty, thirty, twenty. Of your pay after tax."
+   },
+   {
+    "at": 8.8,
+    "who": "cara",
+    "line": "Half goes on needs. Rent, bills, food."
+   },
+   {
+    "at": 13.1,
+    "who": "cara",
+    "line": "Thirty percent on wants. The fun stuff."
+   },
+   {
+    "at": 16.4,
+    "who": "cara",
+    "line": "And twenty on savings, or paying off debt."
+   },
+   {
+    "at": 20.6,
+    "who": "lila",
+    "line": "Ok, and who came up with that?"
+   },
+   {
+    "at": 23.6,
+    "who": "cara",
+    "line": "It was made popular by Elizabeth Warren, now a US senator. And her daughter."
+   },
+   {
+    "at": 29.3,
+    "who": "cara",
+    "line": "Their book's called All Your Worth. Must-haves, wants, savings."
+   },
+   {
+    "at": 34.5,
+    "who": "lila",
+    "line": "So obviously, we tried it on our flat."
+   },
+   {
+    "at": 37.6,
+    "who": "cara",
+    "line": "Say you take home two thousand a month. Needs get one thousand."
+   },
+   {
+    "at": 41.7,
+    "who": "lila",
+    "line": "Babe. Our rent alone eats that."
+   },
+   {
+    "at": 44.6,
+    "who": "cara",
+    "line": "Which is the bit nobody tells you."
+   },
+   {
+    "at": 47.2,
+    "who": "cara",
+    "line": "When rent takes most of your pay, the fifty won't fit. That doesn't mean you've failed."
+   },
+   {
+    "at": 53,
+    "who": "lila",
+    "line": "So the rule's useless?"
+   },
+   {
+    "at": 55.3,
+    "who": "cara",
+    "line": "No. It's a check, not a test you pass. It shows you where the pressure is."
+   },
+   {
+    "at": 61.2,
+    "who": "lila",
+    "line": "So the bit for you: add up your needs, and work out what percent of your pay they take."
+   },
+   {
+    "at": 66.7,
+    "who": "cara",
+    "line": "One number. That's the whole homework."
+   },
+   {
+    "at": 69.9,
+    "who": "lila",
+    "line": "Be honest… is yours over fifty?"
+   }
+  ],
+  "facts": "# Fact log: fifty-thirty-twenty (\"We tried the 50/30/20 budget on our flat\")\n\nChecked 13 Dec 2026. **Recheck on posting day.**\n\n| Claim in the video | Source | Checked |\n| --- | --- | --- |\n| The 50/30/20 split: 50% of after-tax pay on needs, 30% on wants, 20% on savings or paying off debt | Prudential, \"The 50/30/20 Rule and Budget\": \"50% of your after-tax income pays for your needs, 30% pays for 'wants,' and 20% covers goals.\" https://www.prudential.com/financial-education/budgeting-50-30-20-rule | 13 Dec |\n| Made popular by Elizabeth Warren, now a US senator, and her daughter | Prudential (same page) credits Warren's All Your Worth. Publisher: \"mother/daughter team Elizabeth Warren and Amelia Warren Tyagi\"; \"Massachusetts senator Elizabeth Warren\". https://www.simonandschuster.com/books/All-Your-Worth/Elizabeth-Warren/A-Guide-to-Personal-Finances/9780743269889 | 13 Dec |\n| The book is called All Your Worth; Must-Haves, Wants, Savings | Publisher page: \"balance your money into three essential parts: the Must-Haves… the Wants… and your Savings\" | 13 Dec |\n| \"Say you take home two thousand a month. Needs get one thousand.\" | Worked example (50% of 2,000), said as \"say\", no currency, not a statistic | 13 Dec |\n| \"Our rent alone eats that\" | Cara and Lila's story world (the flat), not a claim about real rents | 13 Dec |\n| When rent takes most of your pay, the 50 won't fit; it's a check, not a test | Opinion and arithmetic, not a research claim | 13 Dec |\n\n**Careful:** the book itself couldn't be read online. The percentages come from Prudential's explainer, which matches the publisher's three-part description. Not said: the publication year (only secondary sources give 2005), any savings outcome, or what to invest in.\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\n#money #budgeting #budget #moneytok #personalfinance\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #budgeting #budget #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The 50/30/20 budget rule, tried on a skint budget",
+    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #budgeting #budget",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "The 50/30/20 budget rule, explained simply",
+    "caption": "50% needs, 30% wants, 20% savings or debt. What to do when your needs take more than half your pay: use it as a check, not a test. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "50/30/20: the budget rule that fits on a sticky note. We tried it on our flat. Rent said no 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
+  "id": "ostrich",
+  "title": "Why you haven’t opened your banking app this week",
+  "hook": "Be honest. When did you last open your banking app?",
+  "status": "ready",
+  "seconds": 63,
+  "rendered": "2026-12-13",
+  "video": "videos/ostrich.mp4?v=9e33c589",
+  "preview": "videos/ostrich.preview.mp4?v=4420ed21",
+  "mb": 26,
+  "poster": "videos/ostrich.jpg?v=281dab8a",
+  "checks": [
+   {
+    "text": "Check the CMU write-up still says logins fall 9.5% after market declines, and men, older and wealthier investors do it more.",
+    "url": "https://www.cmu.edu/news/stories/archives/2015/december/ostrich-effect.html"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "pillar": "The feeling",
+  "why": "It names the thing people are ashamed of (not looking) and tells them it's normal, with a real study. It gets confessions in the comments and a ten-second step anyone can do today.",
+  "question": "Be honest: how long since you opened your banking app?",
+  "formula": {
+   "hook": "A confession question",
+   "receipt": "Sicherman, Loewenstein, Seppi and Utkus: 1.1 million investors, logins fell 9.5% after market falls (CMU write-up)",
+   "loop": "Who does it most?",
+   "catch": "A charge you don't see is a charge you don't stop"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "If you haven't looked in a while, you're not bad with money. Start small: our free 10-minute money reset is ten one-minute checks, no judgement. Plus one money trick a week: link in bio 💌",
+   "email": "When did you last look?",
+   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
+   "product": "The Money Reset, once it's on sale"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "Be honest. When did you last open your banking app?"
+   },
+   {
+    "at": 3.7,
+    "who": "cara",
+    "line": "If you had to think about it… you’re not alone."
+   },
+   {
+    "at": 7.2,
+    "who": "lila",
+    "line": "There’s literally a name for it. The ostrich effect."
+   },
+   {
+    "at": 10.9,
+    "who": "cara",
+    "line": "Researchers looked at over a million real investors. After the market fell, they logged in nine and a half percent less."
+   },
+   {
+    "at": 20.6,
+    "who": "lila",
+    "line": "So when the news is bad… people just don’t look?"
+   },
+   {
+    "at": 25.5,
+    "who": "cara",
+    "line": "Head in the sand. It’s a normal reaction to bad news, not a flaw in you."
+   },
+   {
+    "at": 31.1,
+    "who": "lila",
+    "line": "Ok, but who does it most?"
+   },
+   {
+    "at": 33.9,
+    "who": "cara",
+    "line": "Men. Older investors. And wealthier ones."
+   },
+   {
+    "at": 38.3,
+    "who": "lila",
+    "line": "So even rich men hide from their bank app."
+   },
+   {
+    "at": 41.6,
+    "who": "cara",
+    "line": "Apparently."
+   },
+   {
+    "at": 43.1,
+    "who": "cara",
+    "line": "But here’s the catch. A charge you don’t see is a charge you don’t stop."
+   },
+   {
+    "at": 48.1,
+    "who": "lila",
+    "line": "So today: open the app, look at the number for ten seconds, and close it."
+   },
+   {
+    "at": 53.8,
+    "who": "cara",
+    "line": "No budget. No spreadsheet. Just look."
+   },
+   {
+    "at": 57.2,
+    "who": "lila",
+    "line": "Be honest… how long has it been?"
+   }
+  ],
+  "facts": "# Fact log: ostrich (\"Why you haven't opened your banking app this week\")\n\nChecked 12 Dec 2026; rechecked 13 Dec 2026 (CMU page read in full). **Recheck on posting day.**\n\n| Claim in the video | Source | Checked |\n| --- | --- | --- |\n| It's called the ostrich effect | Karlsson, Loewenstein and Seppi (2009); CMU news, Dec 2015. https://www.cmu.edu/news/stories/archives/2015/december/ostrich-effect.html | 12 Dec |\n| Researchers looked at over a million real investors; after the market fell, logins fell 9.5% | CMU news (17 Dec 2015) on Sicherman, Loewenstein, Seppi and Utkus: \"1.1 million investors\"; \"account logins fell by 9.5 percent after a decline in the previous day's stock market\" | 13 Dec |\n| Men, older investors and wealthier investors do it more | CMU: \"ostrich behavior [is] more common in men, older investors and wealthier investors\" | 13 Dec |\n| \"So even rich men hide from their bank app\" | Joke built on the line above. The study is about investment-account logins, not bank apps; the joke is Lila's, and the line before it says what was studied | 12 Dec |\n| A charge you don't see is a charge you don't stop | Common-sense line, not a research claim | 12 Dec |\n\n**Careful:** the study measured investment-account logins, not bank apps. The script now says \"over a million real investors\" (13 Dec: the CMU page doesn't say retirement accounts) and uses the banking app only for the viewer's own habit and the 10-second check. Not said: that avoiding is good or bad for returns (the study suggests it may stop overreacting; we leave it out).\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\n#money #moneyanxiety #psychology #moneytok #personalfinance\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #moneyanxiety #psychology #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The ostrich effect: why you avoid your banking app",
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #moneyanxiety #psychology",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Why we avoid our banking apps (the ostrich effect)",
+    "caption": "Researchers found investors log in 9.5% less after markets fall: the ostrich effect. Why it happens, who does it most, and a 10-second check to break the habit. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Be honest: when did you last open your banking app? There’s a name for avoiding it, and researchers found who does it most 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
   "id": "fees",
   "title": "A 1% fee can cost nearly $30,000 (the SEC's own example)",
   "hook": "One percent sounds tiny. It can cost you nearly $30,000.",
@@ -1823,6 +2147,170 @@
    "x": {
     "caption": "The 'first financial bubble' you learned about at school? A historian checked the archives and couldn't find anyone who went bankrupt 👇\n\nAI-generated characters. Not financial advice.",
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
+  "id": "first-share",
+  "title": "A maid bought a share in 1602 and started the stock market",
+  "hook": "In 1602, a maid in Amsterdam bought a piece of a company… and started something huge.",
+  "status": "ready",
+  "seconds": 74,
+  "rendered": "2026-12-11",
+  "video": "videos/first-share.mp4?v=2b355b50",
+  "preview": "videos/first-share.preview.mp4?v=aeefe0f1",
+  "mb": 31,
+  "poster": "videos/first-share.jpg?v=d0e3c0cf",
+  "checks": [
+   {
+    "text": "Check the Euronews piece still has Article 10, the 1,143 investors and Neeltgen Cornelis’s 100 guilders.",
+    "url": "https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange"
+   },
+   {
+    "text": "Check the pension line against an official page (nidirect: pension investments such as shares change in value).",
+    "url": "https://nidirect.gov.uk/node/958"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "pillar": "Nobody told us",
+  "why": "Explains what a share actually is through a true 1602 story with a named maid, so a scary word becomes a person. The twist (your pension may already own shares) makes it personal and saveable.",
+  "question": "Did you know you might already own shares?",
+  "formula": {
+   "hook": "A secret from 1602",
+   "receipt": "Euronews on the VOC charter: open to all residents, no minimum, 1,143 investors, Neeltgen Cornelis put in 100 guilders",
+   "loop": "What is a share, actually?",
+   "catch": "It can be worth less, sometimes nothing"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Most people never look at what their pension is invested in. Our free 10-minute money reset has that as one of its one-minute checks. Plus one money trick a week: link in bio 💌",
+   "email": "You might already own shares",
+   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
+   "product": "The Money Reset, once it's on sale"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "In 1602, a maid in Amsterdam bought a piece of a company… and started something huge."
+   },
+   {
+    "at": 6.9,
+    "who": "cara",
+    "line": "The Dutch East India Company. Ships. Spices. Trade with Asia."
+   },
+   {
+    "at": 12.4,
+    "who": "lila",
+    "line": "And they let anyone buy in?"
+   },
+   {
+    "at": 14.5,
+    "who": "cara",
+    "line": "Their rules literally said: all the residents may buy shares. No minimum."
+   },
+   {
+    "at": 20.2,
+    "who": "cara",
+    "line": "One thousand one hundred and forty-three people bought in."
+   },
+   {
+    "at": 24.3,
+    "who": "lila",
+    "line": "Including a maid called Neeltgen Cornelis. She put in a hundred guilders."
+   },
+   {
+    "at": 29.5,
+    "who": "cara",
+    "line": "Then the clever bit. You could sell your share to someone else."
+   },
+   {
+    "at": 33.8,
+    "who": "lila",
+    "line": "So people just… started trading them?"
+   },
+   {
+    "at": 37.4,
+    "who": "cara",
+    "line": "And that, babe, is a stock market."
+   },
+   {
+    "at": 40.4,
+    "who": "lila",
+    "line": "Ok but what is a share, actually?"
+   },
+   {
+    "at": 43.6,
+    "who": "cara",
+    "line": "A tiny piece of a company. If the company does well, your piece can be worth more."
+   },
+   {
+    "at": 49.3,
+    "who": "lila",
+    "line": "And if it doesn’t?"
+   },
+   {
+    "at": 51,
+    "who": "cara",
+    "line": "It can be worth less. Sometimes nothing. That part’s never optional."
+   },
+   {
+    "at": 57,
+    "who": "cara",
+    "line": "Here’s what nobody tells you. If you have a pension, it’s often invested in shares."
+   },
+   {
+    "at": 63.2,
+    "who": "lila",
+    "line": "So today: look up what your pension is invested in. Just look."
+   },
+   {
+    "at": 68,
+    "who": "lila",
+    "line": "Did you know you might already own shares?"
+   }
+  ],
+  "facts": "# Fact log: first-share (\"A maid bought a share in 1602 and started the stock market\")\n\nChecked 12 Dec 2026; rechecked 13 Dec 2026 (Euronews read in full, every line still matches). **Recheck on posting day.**\n\n| Claim in the video | Source | Checked |\n| --- | --- | --- |\n| 1602, the Dutch East India Company sold shares | Euronews, \"How a Dutch trading company started the world's first stock exchange\" (2025): \"On 20 March 1602, the Dutch East India Company… announced the first initial public offering\". https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange | 12 Dec |\n| Ships, spices, trade with Asia | General history of the VOC (Euronews; Britannica) | 12 Dec |\n| Charter said \"all the residents of these lands may buy shares\"; no minimum | Euronews quoting Article 10 of the charter; \"open to all without any set minimum investment amount\" | 12 Dec |\n| 1,143 people bought in | Euronews: \"1,143 initial investors\" (popular and secondary sources agree; scholarly figure not reopened) | 12 Dec |\n| A maid, Neeltgen Cornelis, put in 100 guilders | Euronews: \"Neeltgen Cornelis, who worked as a maid for one of the owners of the VOC. She invested 100 guilders\" | 12 Dec |\n| You could sell your share to someone else; people started trading them | Euronews: shares were tradable, transfer through the bookkeeper, \"paved the way for a secondary market\"; Petram (Columbia UP), *The World's First Stock Exchange* | 12 Dec |\n| A share is a tiny piece of a company; can be worth more, less, or nothing | Basic definition; risk stated as plainly as the upside (tea.md rule) | 12 Dec |\n| A pension is often invested in shares | nidirect (NI government): pension investments such as shares change in value. https://nidirect.gov.uk/node/958. Said as \"often\", never \"always\" | 12 Dec |\n\n**Not said:** that the maid made money, any returns, or any advice to buy shares. The ending is \"look\", not \"buy\". \"Started the stock market\" is the popular framing (Euronews headline: \"world's first stock exchange\").\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\n#money #investing #stockmarket #moneytok #personalfinance\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #investing #stockmarket #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The first shares ever sold (and why you might already own some)",
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #investing #stockmarket",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "What a share actually is, explained with the first ever stock",
+    "caption": "In 1602 the Dutch East India Company let ordinary people buy shares, which led to the first stock market. What a share is, why it can go down, and why your pension might already own some. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "In 1602, a maid in Amsterdam bought a share in the Dutch East India Company. That’s how the stock market started. Here’s what a share actually is 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
     "settings": "Post the credits as the first reply"
    }
   },

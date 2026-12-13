@@ -1,0 +1,348 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-fluffing-a-duck.mp3",
+  "vol": 0.22
+ },
+ "credits": "Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+ "inset": false,
+ "gap": 0.1,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "There's a budget rule so simple it fits on a *sticky note*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 1.4
+    }
+   ],
+   "say": "[whispers] There's a budget rule so simple it fits on a sticky note.",
+   "head": "50/30/20"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "50/30/20",
+    "small": "of your pay after tax"
+   },
+   "line": "*Fifty, thirty, twenty.* Of your pay after tax.",
+   "sec": 1,
+   "fx": [],
+   "say": "[flat] Fifty, thirty, twenty. Of your pay after tax."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "50%",
+    "small": "needs: rent, bills, food"
+   },
+   "line": "*Half* goes on needs. Rent, bills, food.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] Half goes on needs. Rent, bills, food."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "30%",
+    "small": "wants: the fun stuff"
+   },
+   "line": "*Thirty percent* on wants. The fun stuff.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] Thirty percent on wants. The fun stuff."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "20%",
+    "small": "savings, or paying off debt"
+   },
+   "line": "And *twenty* on savings, or paying off debt.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] And twenty on savings, or paying off debt."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Ok, and who came up with *that*?",
+   "sec": 1,
+   "fx": [],
+   "say": "[gossiping] Ok, and who came up with that?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "It was made popular by *Elizabeth Warren*, now a US senator. And her *daughter*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "MUM AND DAUGHTER",
+     "at": 2.2,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[smug] It was made popular by Elizabeth Warren, now a US senator. And her daughter."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Their book's called *All Your Worth*. Must-haves, wants, savings.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "ALL YOUR WORTH",
+     "at": 1.2,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[dry] Their book's called All Your Worth. Must-haves, wants, savings."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So obviously, we tried it on *our* flat.",
+   "sec": 1,
+   "fx": [],
+   "say": "[excited] So obviously, we tried it on our flat."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "2,000",
+    "small": "a month after tax (an example)"
+   },
+   "line": "Say you take home *two thousand* a month. Needs get *one thousand*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[flat] Say you take home two thousand a month. Needs get one thousand."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Babe. Our *rent* alone eats that.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.8
+    }
+   ],
+   "say": "[shocked] Babe. Our rent alone eats that."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Which is the bit *nobody tells you*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[deadpan] Which is the bit nobody tells you."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "When rent takes most of your pay, the fifty *won't fit*. That doesn't mean you've *failed*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[warm] When rent takes most of your pay, the fifty won't fit. That doesn't mean you've failed."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So the rule's *useless*?",
+   "sec": 1,
+   "fx": [],
+   "say": "[honest] So the rule's useless?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "No. It's a *check*, not a test you pass. It shows you where the pressure is.",
+   "sec": 1,
+   "fx": [],
+   "say": "[patient] No. It's a check, not a test you pass. It shows you where the pressure is."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So the bit for you: add up your needs, and work out what *percent* of your pay they take.",
+   "sec": 1,
+   "fx": [],
+   "say": "[warm] So the bit for you: add up your needs, and work out what percent of your pay they take."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "*One number.* That's the whole homework.",
+   "sec": 1,
+   "fx": [],
+   "say": "[dry] One number. That's the whole homework."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Be honest… is yours over *fifty*?",
+   "sec": 1,
+   "fx": [],
+   "say": "[playful] Be honest… is yours over fifty?",
+   "head": "Over fifty?"
+  }
+ ],
+ "end": {
+  "title": "Over fifty?",
+  "sub": "Tell us below.\nNo judgement.",
+  "sec": 2.5,
+  "bg": "assets/library/both-laugh-a.jpg"
+ },
+ "post": {
+  "title": "We tried the 50/30/20 budget on our flat. It didn't fit.",
+  "hook": "There's a budget rule so simple it fits on a sticky note.",
+  "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.",
+  "question": "Are your needs over 50%?",
+  "hashtags": [
+   "money",
+   "budgeting",
+   "budget",
+   "moneytok",
+   "personalfinance"
+  ],
+  "youtube_title": "The 50/30/20 budget rule, tried on a skint budget",
+  "pinterest_title": "The 50/30/20 budget rule, explained simply",
+  "pinterest_desc": "50% needs, 30% wants, 20% savings or debt. What to do when your needs take more than half your pay: use it as a check, not a test.",
+  "x": "50/30/20: the budget rule that fits on a sticky note. We tried it on our flat. Rent said no 👇",
+  "checks": [
+   {
+    "text": "Check the publisher page still describes All Your Worth by Elizabeth Warren and Amelia Warren Tyagi (mother and daughter) and the three parts: Must-Haves, Wants, Savings.",
+    "url": "https://www.simonandschuster.com/books/All-Your-Worth/Elizabeth-Warren/A-Guide-to-Personal-Finances/9780743269889"
+   },
+   {
+    "text": "Check Prudential's page still says 50% of after-tax income on needs, 30% wants, 20% goals, and credits Elizabeth Warren's All Your Worth.",
+    "url": "https://www.prudential.com/financial-education/budgeting-50-30-20-rule"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "status": "ready",
+  "poster_at": 2.0,
+  "pillar": "Skint glow-up",
+  "why": "Their own tight budget meets the most famous budget rule, and the rule loses. It makes skint viewers feel normal, not judged, and the homework is one number, so it gets comments and saves.",
+  "formula": {
+   "hook": "A secret rule",
+   "receipt": "Warren and Tyagi's All Your Worth (publisher page); Prudential's explainer for the split",
+   "loop": "Does it fit our flat?",
+   "catch": "When rent takes most of your pay, 50% won't fit, and that isn't failure"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "If your needs are over half, you're not bad with money: you're short on room. Our free 10-minute money reset helps you find some. Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
+   "email": "Over 50%? Read this",
+   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
+   "product": "The Money Reset, once it's on sale"
+  }
+ }
+}

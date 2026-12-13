@@ -1,6 +1,6 @@
 # Fact log: first-share ("A maid bought a share in 1602 and started the stock market")
 
-Checked 12 Dec 2026. **Recheck on posting day.**
+Checked 12 Dec 2026; rechecked 13 Dec 2026 (Euronews read in full, every line still matches). **Recheck on posting day.**
 
 | Claim in the video | Source | Checked |
 | --- | --- | --- |

@@ -74,10 +74,10 @@
     "big": "9.5%",
     "small": "fewer logins after\nthe market fell"
    },
-   "line": "Researchers looked at real retirement accounts. After the market fell, people logged in *nine and a half percent* less.",
+   "line": "Researchers looked at over a *million* real investors. After the market fell, they logged in *nine and a half percent* less.",
    "sec": 1,
    "fx": [],
-   "say": "[clearly] Researchers looked at real retirement accounts. After the market fell, people logged in nine and a half percent less."
+   "say": "[clearly] Researchers looked at over a million real investors. After the market fell, they logged in nine and a half percent less."
   },
   {
    "who": "lila",
@@ -315,6 +315,20 @@
    }
   ],
   "status": "ready",
-  "studio": false
+  "pillar": "The feeling",
+  "why": "It names the thing people are ashamed of (not looking) and tells them it's normal, with a real study. It gets confessions in the comments and a ten-second step anyone can do today.",
+  "formula": {
+   "hook": "A confession question",
+   "receipt": "Sicherman, Loewenstein, Seppi and Utkus: 1.1 million investors, logins fell 9.5% after market falls (CMU write-up)",
+   "loop": "Who does it most?",
+   "catch": "A charge you don't see is a charge you don't stop"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "If you haven't looked in a while, you're not bad with money. Start small: our free 10-minute money reset is ten one-minute checks, no judgement. Plus one money trick a week: link in bio 💌",
+   "email": "When did you last look?",
+   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
+   "product": "The Money Reset, once it's on sale"
+  }
  }
 }

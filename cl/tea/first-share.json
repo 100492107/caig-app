@@ -354,6 +354,20 @@
    }
   ],
   "status": "ready",
-  "studio": false
+  "pillar": "Nobody told us",
+  "why": "Explains what a share actually is through a true 1602 story with a named maid, so a scary word becomes a person. The twist (your pension may already own shares) makes it personal and saveable.",
+  "formula": {
+   "hook": "A secret from 1602",
+   "receipt": "Euronews on the VOC charter: open to all residents, no minimum, 1,143 investors, Neeltgen Cornelis put in 100 guilders",
+   "loop": "What is a share, actually?",
+   "catch": "It can be worth less, sometimes nothing"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Most people never look at what their pension is invested in. Our free 10-minute money reset has that as one of its one-minute checks. Plus one money trick a week: link in bio 💌",
+   "email": "You might already own shares",
+   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
+   "product": "The Money Reset, once it's on sale"
+  }
  }
 }
