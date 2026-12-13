@@ -314,7 +314,7 @@ const KILL = ['Any video at 3× the median views gets 3 remakes with new topics 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
 const REPO = '100492107/caraandlila-studio', WEB = 'https://100492107.github.io/caraandlila-studio/'; // the public copy of Studio, and where batch requests go when it's opened outside Claude
-const BUILT = '13 Dec, 08:49';
+const BUILT = '13 Dec, 09:01';
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const num = (n) => { n = Number(n) || 0; return n >= 10000 ? new Intl.NumberFormat('en-GB', { notation: 'compact', maximumFractionDigits: 1 }).format(n) : n.toLocaleString('en-GB'); };
 const gbp = (n) => { n = Number(n) || 0; return '£' + n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
@@ -331,6 +331,10 @@ const isPosted = (id, k) => !!posted[id + '__' + k];
 // Which files this copy holds (the Claude copy and the GitHub copy have different space; see studio.mjs). Older lists have no flags: assume all.
 const HERE = window.claude && window.claude.use ? 'app' : 'web';
 const has = (p, kind) => !p[HERE] || !!p[HERE][kind];
+// A file this copy doesn't hold may be in Claude's asset store: the db collection "files" maps its name to a /_blob/ url.
+let assetMap = {};
+const REL = { poster: 'poster', preview: 'preview', full: 'video' };
+const src = (p, kind) => { const rel = p[REL[kind]]; if (has(p, kind)) return rel; const a = assetMap[String(rel).split('?')[0]]; return a && /^\/_blob\/[\w-]+$/.test(a.url) ? a.url : null; };
 const count = (p) => PLAT.filter(([k]) => isPosted(p.id, k)).length;
 let tt;
 const toast = (msg) => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 1800); };
@@ -509,17 +513,17 @@ function strip() {
   $('#strip').innerHTML = shown().map((p) => {
     const n = count(p);
     const tag = n === PLAT.length ? '<span class="tag done">All posted</span>' : p.status !== 'ready' ? '<span class="tag stop">Re-render first</span>' : n ? `<span class="tag ready">${n} of ${PLAT.length} posted</span>` : '<span class="tag ready">Ready</span>';
-    return `<button class="slate" data-id="${esc(p.id)}" aria-current="${cur && cur.id === p.id}">${has(p, 'poster') ? `<img src="${esc(p.poster)}" alt="" loading="lazy" decoding="async">` : '<i class="noimg"></i>'}<span><b>${esc(p.title)}</b><small>${esc(p.pillar || '')} · ${esc(p.seconds)}s</small>${tag}</span></button>`;
+    return `<button class="slate" data-id="${esc(p.id)}" aria-current="${cur && cur.id === p.id}">${src(p, 'poster') ? `<img src="${esc(src(p, 'poster'))}" alt="" loading="lazy" decoding="async">` : '<i class="noimg"></i>'}<span><b>${esc(p.title)}</b><small>${esc(p.pillar || '')} · ${esc(p.seconds)}s</small>${tag}</span></button>`;
   }).join('');
 }
 function watch() {
   const p = cur;
   return `<section class="watch" aria-label="Video">
-    <div class="screen" id="screen">${has(p, 'poster') ? `<img src="${esc(p.poster)}" alt="" decoding="async">` : ''}${has(p, 'preview') || has(p, 'full') ? `<button class="play" id="play" aria-label="Play preview of ${esc(p.title)}"><i></i><span>Tap to watch the preview</span></button>` : (HERE === 'app' && p.web && p.web.preview ? `<a class="archived" href="${esc(WEB + '#' + p.id)}" target="_blank" rel="noopener">Older video: watch it in the GitHub copy</a>` : '<p class="archived">Older video. The full copy is on the Mac.</p>')}</div>
-    <div class="save">${has(p, 'full') ? `<button class="go" id="save">Save video to phone${p.mb ? ` · ${esc(p.mb)} MB` : ''}</button>`
+    <div class="screen" id="screen">${src(p, 'poster') ? `<img src="${esc(src(p, 'poster'))}" alt="" decoding="async">` : ''}${src(p, 'preview') || src(p, 'full') ? `<button class="play" id="play" aria-label="Play preview of ${esc(p.title)}"><i></i><span>Tap to watch the preview</span></button>` : (HERE === 'app' && p.web && p.web.preview ? `<a class="archived" href="${esc(WEB + '#' + p.id)}" target="_blank" rel="noopener">Older video: watch it in the GitHub copy</a>` : '<p class="archived">Older video. The full copy is on the Mac.</p>')}</div>
+    <div class="save">${src(p, 'full') ? `<button class="go" id="save">Save video to phone${p.mb ? ` · ${esc(p.mb)} MB` : ''}</button>`
       : HERE === 'app' && p.web && p.web.full ? `<a class="go btn" href="${esc(WEB + p.video)}" target="_blank" rel="noopener">Open full video (GitHub copy)${p.mb ? ` · ${esc(p.mb)} MB` : ''}</a>`
       : `<p class="note">The full video is kept on the Mac (cl/out/${esc(p.id)}.mp4). Ask Claude if you need it.</p>`}
-    <p class="note" id="saveNote"${has(p, 'full') ? '' : ' hidden'}>${downloads ? 'Full quality. On iPhone, choose “Save Video” to put it in Photos.' : 'Full quality. On iPhone, the video opens: tap Share, then “Save Video”.'}</p></div>
+    <p class="note" id="saveNote"${src(p, 'full') ? '' : ' hidden'}>${downloads ? 'Full quality. On iPhone, choose “Save Video” to put it in Photos.' : 'Full quality. On iPhone, the video opens: tap Share, then “Save Video”.'}</p></div>
   </section>`;
 }
 function whyHtml() {
@@ -694,7 +698,7 @@ document.addEventListener('click', async (e) => {
   if (e.target.closest('#play')) {
     if (playing) return; playing = true;
     const v = document.createElement('video');
-    v.src = has(cur, 'preview') ? cur.preview : cur.video; v.poster = cur.poster; v.controls = true; v.playsInline = true; v.preload = 'auto';
+    v.src = src(cur, 'preview') || src(cur, 'full'); v.poster = cur.poster; v.controls = true; v.playsInline = true; v.preload = 'auto';
     v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
     const sc = $('#screen'); sc.innerHTML = ''; sc.appendChild(v);
     v.play().catch(() => {}); return;
@@ -710,10 +714,10 @@ document.addEventListener('click', async (e) => {
   }
   if (e.target.closest('#save')) {
     const b = $('#save'), note = $('#saveNote'), label = b.textContent;
-    if (!downloads) { const a = document.createElement('a'); a.href = cur.video; a.download = `cara-lila-${cur.id}.mp4`; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); note.textContent = 'Opened the full video. On iPhone, tap Share, then “Save Video”.'; return; }
+    if (!downloads) { const a = document.createElement('a'); a.href = src(cur, 'full'); a.download = `cara-lila-${cur.id}.mp4`; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); note.textContent = 'Opened the full video. On iPhone, tap Share, then “Save Video”.'; return; }
     b.disabled = true; b.textContent = 'Getting the video…';
     try {
-      const res = await fetch(cur.video); if (!res.ok) throw new Error('fetch');
+      const res = await fetch(src(cur, 'full')); if (!res.ok) throw new Error('fetch');
       const blob = await res.blob(); b.textContent = 'Saving…';
       await downloads.save({ filename: `cara-lila-${cur.id}.mp4`, data: blob });
       note.textContent = 'Saved. Now copy the caption, post, and pin the comment.'; toast('Video saved');
@@ -803,6 +807,7 @@ if (window.claude && window.claude.use) {
     watchCol('stats', pair, (o) => { stats = o; });
     watchCol('counts', (v) => v && v.key, (o) => { counts = o; });
     watchCol('batches', (v) => v && v.at, (o) => { batches = o; });
+    watchCol('files', (v) => v && v.name, (o) => { assetMap = o; });
     refresh();
   }).catch(() => useLocal());
 } else useLocal();

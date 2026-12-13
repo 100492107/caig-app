@@ -23,6 +23,7 @@ Pressing the button is Joe's go-ahead to write, voice and render that many video
 7. **Ship to the Studio:**
    - Run `npm run post-studio`. It decides what fits in each copy: every poster, the full video of the newest 10, every preview, then older full videos. Nothing is deleted; whatever doesn't fit in a copy is left out of that copy only.
    - Run `node scripts/studio-sync.mjs`. Send each batch it prints to the Studio artifact with `publish_files` in patch mode (`shared_live: "public"`, `artifact_title: "Cara & Lila Studio"`), chaining `base_version`, with `remove` on the last call. Then run `node scripts/studio-sync.mjs --done`.
+   - If `uploadGroups` isn't empty, those files didn't fit in the artifact's own files. Upload each group with `upload_asset` (same `shared_live` and `artifact_title`). For each file, run `node scripts/studio-sync.mjs --asset <as> <url>` and send the op it prints with `db_write`. The Studio then plays those files from Claude's asset store (1 GiB more).
    - Run `npm run studio-export` to update the GitHub copy.
 8. **Close it.** Set the doc to `done` with a note like "3 added", or comment on the issue with the video titles and close it.
 9. **Commit and push to main** (Joe, 13 Dec: main is always the live, working version). Work on `main`, commit the new `cl/tea`, `cl/facts` and Studio files, and push.
