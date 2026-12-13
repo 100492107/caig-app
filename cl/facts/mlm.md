@@ -16,3 +16,11 @@ Checked 12 Dec 2026 on the US Federal Trade Commission's consumer advice page "M
 **Careful:**
 - No company is named. "The girl from school" and her DM are a joke setup, not a claim about anyone.
 - This is US government advice. The video says "the FTC" and "US government".
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| "Little or no money", word for word, the FTC | FTC quote above |
+| Customers fine, recruits red flag | FTC: paid on sales to retail customers vs "based mostly on how many people you recruit" |

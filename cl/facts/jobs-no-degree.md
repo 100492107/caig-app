@@ -16,3 +16,12 @@ Checked 12 Dec 2026 against the US Bureau of Labor Statistics Occupational Outlo
 - Sales pay varies with the product and with commission, and the video says so.
 - No earnings are promised.
 - The electrician licence rule is "most states". The script doesn't mention it, so this is not a problem.
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| Most states need a licence for electricians | BLS electricians page: most states require a licence |
+| Technical sales about $105,000 but usually needs a degree | BLS: $104,920, "typically need at least a bachelor's degree" |
+| "Paid to learn instead of paying to learn" | Lila's reaction to the paid apprenticeship |

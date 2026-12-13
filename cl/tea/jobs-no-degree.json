@@ -12,46 +12,32 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/lila-point-a.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
-   "line": "Nobody tells you this at *school*. The government lists which jobs pay more than *average*… with *no degree*.",
+   "line": "These three jobs pay *more* than the US average. And none of them need a *degree*.",
    "sec": 1,
-   "say": "[whispers] Nobody tells you this at school. The government lists which jobs pay more than average… with no degree.",
-   "fx": [],
-   "cuts": [
+   "fx": [
     {
-     "on": "school",
-     "shot": {
-      "type": "card",
-      "big": "NOBODY\nTELLS YOU"
-     }
-    },
-    {
-     "on": "average",
-     "shot": {
-      "type": "card",
-      "big": "MORE THAN\nAVERAGE PAY"
-     }
-    },
-    {
-     "on": "no",
-     "shot": {
-      "type": "card",
-      "big": "NO DEGREE"
-     },
-     "fx": [
-      {
-       "type": "flash"
-      }
-     ]
+     "type": "punch",
+     "at": 0.2
     }
    ],
-   "head": "No degree needed"
+   "say": "[excited] These three jobs pay more than the US average. And none of them need a degree.",
+   "head": "Above-average pay,\nno degree",
+   "cuts": [
+    {
+     "on": "none",
+     "shot": {
+      "type": "card",
+      "big": "NO DEGREE",
+      "small": "3 jobs, US figures"
+     }
+    }
+   ]
   },
   {
    "who": "cara",
@@ -373,10 +359,48 @@
    ]
   },
   {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "And most states need a *licence* for that one too.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "LICENCE",
+     "at": 0.9,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[clearly] And most states need a licence for that one too."
+  },
+  {
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-b.jpg",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So I'd get *paid* to learn a job? Instead of *paying* to learn one?",
+   "sec": 1,
+   "fx": [],
+   "say": "[delighted] So I'd get paid to learn a job? Instead of paying to learn one?"
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
     "focus": [
      0.5,
      0.3
@@ -385,7 +409,7 @@
    },
    "line": "And number *one*…",
    "sec": 1,
-   "say": "[whispers] And number one…",
+   "say": "[upbeat] And number one…",
    "fx": [],
    "cuts": [
     {
@@ -478,7 +502,7 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-whisper-a.jpg",
+    "src": "assets/library/lila-point-b.jpg",
     "focus": [
      0.5,
      0.3
@@ -565,9 +589,9 @@
     ],
     "cuts": false
    },
-   "line": "Sales pay depends on what you *sell*. And *technical* sales usually *does* need a degree.",
+   "line": "Sales pay depends on what you *sell*. Technical sales pays about *a hundred and five thousand*, but usually *does* need a degree.",
    "sec": 1,
-   "say": "[clearly] Sales pay depends on what you sell. And technical sales usually does need a degree.",
+   "say": "[clearly] Sales pay depends on what you sell. Technical sales pays about a hundred and five thousand, but usually does need a degree.",
    "fx": [],
    "cuts": [
     {

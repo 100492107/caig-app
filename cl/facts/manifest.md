@@ -19,3 +19,11 @@ Checked 12 Dec 2026 on the PubMed records and abstracts:
 - We don't mock belief. The joke is on Lila's vision board and on Dev, and the point is "do both: dream, then plan".
 - Not used: any claim about job offers or salary in paper 1 (not in the abstract).
 - "Wish, outcome, obstacle, plan" is our plain-words version of the abstract's "desired future, obstacles, if-then plans".
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| Measured weeks to months later | Paper 1 abstract |
+| 77 kids, split at random; better attendance and conduct too | Paper 2: 77 fifth graders randomly assigned; MCII improved grades, attendance and conduct |

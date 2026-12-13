@@ -12,16 +12,15 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/lila-point-b.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
    "line": "The most viral salary advice on here says never say a number *first*. A study says that's *backwards*.",
    "sec": 1,
-   "say": "[whispers] The most viral salary advice on here says never say a number first. A study says that's backwards.",
+   "say": "[excited] The most viral salary advice on here says never say a number first. A study says that's backwards.",
    "fx": [],
    "cuts": [
     {
@@ -44,7 +43,7 @@
      ]
     }
    ],
-   "head": "Salary advice"
+   "head": "\"Never say a\nnumber first\"?"
   },
   {
    "who": "cara",
@@ -90,6 +89,29 @@
      }
     }
    ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Face to face, *and* by email.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "IN PERSON + EMAIL",
+     "at": 0.5,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[clearly] Face to face, and by email."
   },
   {
    "who": "cara",
@@ -142,6 +164,42 @@
      ]
     }
    ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Wait. *Whoever* went first? Buyer *or* seller?",
+   "sec": 1,
+   "fx": [],
+   "say": "[curious] Wait. Whoever went first? Buyer or seller?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Either side. Going first *helped*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "mark",
+     "ok": true,
+     "at": 0.6
+    }
+   ],
+   "say": "[flat] Either side. Going first helped."
   },
   {
    "who": "lila",
@@ -204,6 +262,46 @@
      ]
     }
    ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shopping-bags-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Like a dress *crossed out* from two hundred to eighty. Suddenly eighty feels *cheap*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[gossiping] Like a dress crossed out from two hundred to eighty. Suddenly eighty feels cheap.",
+   "cuts": [
+    {
+     "on": "suddenly",
+     "shot": {
+      "type": "card",
+      "big": "$200 → $80",
+      "small": "the first number does the work"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Same trick. *Different* room.",
+   "sec": 1,
+   "fx": [],
+   "say": "[dry] Same trick. Different room."
   },
   {
    "who": "lila",

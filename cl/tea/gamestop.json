@@ -12,16 +12,15 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/both-shock-a.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
    "line": "In January 2021, a dying video game shop went up *two thousand seven hundred percent*.",
    "sec": 1,
-   "say": "[whispers] In January 2021, a dying video game shop went up two thousand seven hundred percent.",
+   "say": "[excited] In January 2021, a dying video game shop went up two thousand seven hundred percent.",
    "fx": [],
    "cuts": [
     {
@@ -63,7 +62,7 @@
      }
     }
    ],
-   "head": "GameStop, 2021"
+   "head": "Up 2,700%\nin 3 weeks"
   },
   {
    "who": "cara",
@@ -116,7 +115,7 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-whisper-a.jpg",
+    "src": "assets/library/lila-point-b.jpg",
     "focus": [
      0.5,
      0.3
@@ -529,7 +528,7 @@
      "on": "squeeze",
      "shot": {
       "type": "still",
-      "src": "assets/library/lila-lean-in-b.jpg",
+      "src": "assets/library/lila-point-b.jpg",
       "focus": [
        0.5,
        0.3

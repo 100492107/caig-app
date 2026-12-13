@@ -12,3 +12,12 @@ Checked 13 Dec 2026. **Recheck on posting day.**
 | When rent takes most of your pay, the 50 won't fit; it's a check, not a test | Opinion and arithmetic, not a research claim | 13 Dec |
 
 **Careful:** the book itself couldn't be read online. The percentages come from Prudential's explainer, which matches the publisher's three-part description. Not said: the publication year (only secondary sources give 2005), any savings outcome, or what to invest in.
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| No tracking every penny, three buckets | Publisher: "No complicated budgets, no keeping track of every penny" |
+| Wants 600, savings 400 on 2,000 | Arithmetic: 30% and 20% of 2,000 |
+| If needs take 70%, that's the squeeze | Illustration, not a statistic |

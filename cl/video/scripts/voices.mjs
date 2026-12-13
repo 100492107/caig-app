@@ -2,13 +2,19 @@
 // Make the voices for a cut with ElevenLabs: npm run voices -- <id> [--force]
 // Needs ELEVENLABS_API_KEY in cl/.env or the repo-root .env (never commit it, never paste it in chat)
 // and the two chosen voice IDs in cl/voices.json: {"cara": "...", "lila": "..."}.
-// Writes cl/voices/<id>/NN.mp3 (beat number). Existing files are kept unless --force.
+// Writes cl/voices/<id>/<who>-<hash>.mp3, named from the words said (voiceName), so a changed or
+// inserted line only makes that line again. Existing files are kept unless --force.
 import { existsSync, readFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// One file per spoken line: who says it and the exact words (audio tags included).
+export const voiceName = (b) => `${b.who}-${createHash('sha1').update(`${b.who}|${(b.say ?? b.line).trim()}`).digest('hex').slice(0, 10)}.mp3`;
 const CL = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
-const [id, flag] = process.argv.slice(2);
+const main = import.meta.url === `file://${process.argv[1]}`;
+const [id, flag] = main ? process.argv.slice(2) : [];
+if (!main) { /* imported for voiceName */ } else {
 if (!id) { console.error('Usage: npm run voices -- <id> [--force]'); process.exit(1); }
 // cl/.env first, then the repo-root .env that `elevenlabs onboard init` writes.
 const readEnv = (f) => existsSync(f) ? Object.fromEntries(readFileSync(f, 'utf8').split('\n').filter((l) => l.includes('=') && !l.startsWith('#')).map((l) => [l.slice(0, l.indexOf('=')).trim(), l.slice(l.indexOf('=') + 1).trim().replace(/^["']|["']$/g, '')])) : {};
@@ -26,7 +32,7 @@ mkdirSync(dir, { recursive: true });
 let made = 0, chars = 0;
 for (const [i, b] of cut.beats.entries()) {
   if (!b.line || !b.who) continue;
-  const out = path.join(dir, `${String(i + 1).padStart(2, '0')}.mp3`);
+  const out = path.join(dir, voiceName(b));
   if (existsSync(out) && flag !== '--force') continue;
   const voice = voices[b.who];
   if (!voice) { console.error(`No voice ID for ${b.who} in cl/voices.json`); process.exit(1); }
@@ -41,4 +47,5 @@ for (const [i, b] of cut.beats.entries()) {
   made++; chars += text.length;
   console.log(`  ${path.basename(out)} ${b.who}: ${text}`);
 }
-console.log(`Made ${made} voice files (${chars} characters used). Now: npm run cut -- ${id}`);
+console.log(`Made ${made} voice files (${chars} characters used). Now: npm run tea -- ${id}`);
+}

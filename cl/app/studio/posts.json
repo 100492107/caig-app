@@ -1,339 +1,15 @@
 [
  {
-  "id": "fifty-thirty-twenty",
-  "title": "We tried the 50/30/20 budget on our flat. It didn't fit.",
-  "hook": "There's a budget rule so simple it fits on a sticky note.",
-  "status": "ready",
-  "seconds": 76,
-  "rendered": "2026-12-13",
-  "video": "videos/fifty-thirty-twenty.mp4?v=89bb474f",
-  "preview": "videos/fifty-thirty-twenty.preview.mp4?v=7dedb292",
-  "mb": 28,
-  "poster": "videos/fifty-thirty-twenty.jpg?v=3ac18a28",
-  "checks": [
-   {
-    "text": "Check the publisher page still describes All Your Worth by Elizabeth Warren and Amelia Warren Tyagi (mother and daughter) and the three parts: Must-Haves, Wants, Savings.",
-    "url": "https://www.simonandschuster.com/books/All-Your-Worth/Elizabeth-Warren/A-Guide-to-Personal-Finances/9780743269889"
-   },
-   {
-    "text": "Check Prudential's page still says 50% of after-tax income on needs, 30% wants, 20% goals, and credits Elizabeth Warren's All Your Worth.",
-    "url": "https://www.prudential.com/financial-education/budgeting-50-30-20-rule"
-   },
-   {
-    "text": "Switch on the platform's AI-content setting."
-   }
-  ],
-  "pillar": "Skint glow-up",
-  "why": "Their own tight budget meets the most famous budget rule, and the rule loses. It makes skint viewers feel normal, not judged, and the homework is one number, so it gets comments and saves.",
-  "question": "Are your needs over 50%?",
-  "formula": {
-   "hook": "A secret rule",
-   "receipt": "Warren and Tyagi's All Your Worth (publisher page); Prudential's explainer for the split",
-   "loop": "Does it fit our flat?",
-   "catch": "When rent takes most of your pay, 50% won't fit, and that isn't failure"
-  },
-  "funnel": {
-   "next": "newsletter",
-   "pinned": "If your needs are over half, you're not bad with money: you're short on room. Our free 10-minute money reset helps you find some. Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
-   "email": "Over 50%? Read this",
-   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
-   "product": "The Money Reset, once it's on sale"
-  },
-  "script": [
-   {
-    "at": 0,
-    "who": "lila",
-    "line": "There's a budget rule so simple it fits on a sticky note."
-   },
-   {
-    "at": 4,
-    "who": "cara",
-    "line": "Fifty, thirty, twenty. Of your pay after tax."
-   },
-   {
-    "at": 8.8,
-    "who": "cara",
-    "line": "Half goes on needs. Rent, bills, food."
-   },
-   {
-    "at": 13.1,
-    "who": "cara",
-    "line": "Thirty percent on wants. The fun stuff."
-   },
-   {
-    "at": 16.4,
-    "who": "cara",
-    "line": "And twenty on savings, or paying off debt."
-   },
-   {
-    "at": 20.6,
-    "who": "lila",
-    "line": "Ok, and who came up with that?"
-   },
-   {
-    "at": 23.6,
-    "who": "cara",
-    "line": "It was made popular by Elizabeth Warren, now a US senator. And her daughter."
-   },
-   {
-    "at": 29.3,
-    "who": "cara",
-    "line": "Their book's called All Your Worth. Must-haves, wants, savings."
-   },
-   {
-    "at": 34.5,
-    "who": "lila",
-    "line": "So obviously, we tried it on our flat."
-   },
-   {
-    "at": 37.6,
-    "who": "cara",
-    "line": "Say you take home two thousand a month. Needs get one thousand."
-   },
-   {
-    "at": 41.7,
-    "who": "lila",
-    "line": "Babe. Our rent alone eats that."
-   },
-   {
-    "at": 44.6,
-    "who": "cara",
-    "line": "Which is the bit nobody tells you."
-   },
-   {
-    "at": 47.2,
-    "who": "cara",
-    "line": "When rent takes most of your pay, the fifty won't fit. That doesn't mean you've failed."
-   },
-   {
-    "at": 53,
-    "who": "lila",
-    "line": "So the rule's useless?"
-   },
-   {
-    "at": 55.3,
-    "who": "cara",
-    "line": "No. It's a check, not a test you pass. It shows you where the pressure is."
-   },
-   {
-    "at": 61.2,
-    "who": "lila",
-    "line": "So the bit for you: add up your needs, and work out what percent of your pay they take."
-   },
-   {
-    "at": 66.7,
-    "who": "cara",
-    "line": "One number. That's the whole homework."
-   },
-   {
-    "at": 69.9,
-    "who": "lila",
-    "line": "Be honest… is yours over fifty?"
-   }
-  ],
-  "facts": "# Fact log: fifty-thirty-twenty (\"We tried the 50/30/20 budget on our flat\")\n\nChecked 13 Dec 2026. **Recheck on posting day.**\n\n| Claim in the video | Source | Checked |\n| --- | --- | --- |\n| The 50/30/20 split: 50% of after-tax pay on needs, 30% on wants, 20% on savings or paying off debt | Prudential, \"The 50/30/20 Rule and Budget\": \"50% of your after-tax income pays for your needs, 30% pays for 'wants,' and 20% covers goals.\" https://www.prudential.com/financial-education/budgeting-50-30-20-rule | 13 Dec |\n| Made popular by Elizabeth Warren, now a US senator, and her daughter | Prudential (same page) credits Warren's All Your Worth. Publisher: \"mother/daughter team Elizabeth Warren and Amelia Warren Tyagi\"; \"Massachusetts senator Elizabeth Warren\". https://www.simonandschuster.com/books/All-Your-Worth/Elizabeth-Warren/A-Guide-to-Personal-Finances/9780743269889 | 13 Dec |\n| The book is called All Your Worth; Must-Haves, Wants, Savings | Publisher page: \"balance your money into three essential parts: the Must-Haves… the Wants… and your Savings\" | 13 Dec |\n| \"Say you take home two thousand a month. Needs get one thousand.\" | Worked example (50% of 2,000), said as \"say\", no currency, not a statistic | 13 Dec |\n| \"Our rent alone eats that\" | Cara and Lila's story world (the flat), not a claim about real rents | 13 Dec |\n| When rent takes most of your pay, the 50 won't fit; it's a check, not a test | Opinion and arithmetic, not a research claim | 13 Dec |\n\n**Careful:** the book itself couldn't be read online. The percentages come from Prudential's explainer, which matches the publisher's three-part description. Not said: the publication year (only secondary sources give 2005), any savings outcome, or what to invest in.\n",
-  "problems": [],
-  "platforms": {
-   "tiktok": {
-    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\n#money #budgeting #budget #moneytok #personalfinance\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
-    "settings": "AI-generated content: ON"
-   },
-   "instagram": {
-    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #budgeting #budget #moneytok #personalfinance",
-    "settings": "Reel, share to feed. AI info label: ON"
-   },
-   "youtube": {
-    "title": "The 50/30/20 budget rule, tried on a skint budget",
-    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #budgeting #budget",
-    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
-   },
-   "facebook": {
-    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
-    "settings": "Reel. AI label: ON"
-   },
-   "pinterest": {
-    "title": "The 50/30/20 budget rule, explained simply",
-    "caption": "50% needs, 30% wants, 20% savings or debt. What to do when your needs take more than half your pay: use it as a check, not a test. AI-generated characters. Not financial advice.",
-    "settings": "Idea or video pin; link to caraandlila.com"
-   },
-   "x": {
-    "caption": "50/30/20: the budget rule that fits on a sticky note. We tried it on our flat. Rent said no 👇\n\nAI-generated characters. Not financial advice.",
-    "reply": "Credits: Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
-    "settings": "Post the credits as the first reply"
-   }
-  },
-  "app": {
-   "poster": true,
-   "preview": true,
-   "full": true
-  },
-  "web": {
-   "poster": true,
-   "preview": true,
-   "full": true
-  }
- },
- {
-  "id": "ostrich",
-  "title": "Why you haven’t opened your banking app this week",
-  "hook": "Be honest. When did you last open your banking app?",
-  "status": "ready",
-  "seconds": 63,
-  "rendered": "2026-12-13",
-  "video": "videos/ostrich.mp4?v=9e33c589",
-  "preview": "videos/ostrich.preview.mp4?v=4420ed21",
-  "mb": 26,
-  "poster": "videos/ostrich.jpg?v=281dab8a",
-  "checks": [
-   {
-    "text": "Check the CMU write-up still says logins fall 9.5% after market declines, and men, older and wealthier investors do it more.",
-    "url": "https://www.cmu.edu/news/stories/archives/2015/december/ostrich-effect.html"
-   },
-   {
-    "text": "Switch on the platform's AI-content setting."
-   }
-  ],
-  "pillar": "The feeling",
-  "why": "It names the thing people are ashamed of (not looking) and tells them it's normal, with a real study. It gets confessions in the comments and a ten-second step anyone can do today.",
-  "question": "Be honest: how long since you opened your banking app?",
-  "formula": {
-   "hook": "A confession question",
-   "receipt": "Sicherman, Loewenstein, Seppi and Utkus: 1.1 million investors, logins fell 9.5% after market falls (CMU write-up)",
-   "loop": "Who does it most?",
-   "catch": "A charge you don't see is a charge you don't stop"
-  },
-  "funnel": {
-   "next": "newsletter",
-   "pinned": "If you haven't looked in a while, you're not bad with money. Start small: our free 10-minute money reset is ten one-minute checks, no judgement. Plus one money trick a week: link in bio 💌",
-   "email": "When did you last look?",
-   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
-   "product": "The Money Reset, once it's on sale"
-  },
-  "script": [
-   {
-    "at": 0,
-    "who": "lila",
-    "line": "Be honest. When did you last open your banking app?"
-   },
-   {
-    "at": 3.7,
-    "who": "cara",
-    "line": "If you had to think about it… you’re not alone."
-   },
-   {
-    "at": 7.2,
-    "who": "lila",
-    "line": "There’s literally a name for it. The ostrich effect."
-   },
-   {
-    "at": 10.9,
-    "who": "cara",
-    "line": "Researchers looked at over a million real investors. After the market fell, they logged in nine and a half percent less."
-   },
-   {
-    "at": 20.6,
-    "who": "lila",
-    "line": "So when the news is bad… people just don’t look?"
-   },
-   {
-    "at": 25.5,
-    "who": "cara",
-    "line": "Head in the sand. It’s a normal reaction to bad news, not a flaw in you."
-   },
-   {
-    "at": 31.1,
-    "who": "lila",
-    "line": "Ok, but who does it most?"
-   },
-   {
-    "at": 33.9,
-    "who": "cara",
-    "line": "Men. Older investors. And wealthier ones."
-   },
-   {
-    "at": 38.3,
-    "who": "lila",
-    "line": "So even rich men hide from their bank app."
-   },
-   {
-    "at": 41.6,
-    "who": "cara",
-    "line": "Apparently."
-   },
-   {
-    "at": 43.1,
-    "who": "cara",
-    "line": "But here’s the catch. A charge you don’t see is a charge you don’t stop."
-   },
-   {
-    "at": 48.1,
-    "who": "lila",
-    "line": "So today: open the app, look at the number for ten seconds, and close it."
-   },
-   {
-    "at": 53.8,
-    "who": "cara",
-    "line": "No budget. No spreadsheet. Just look."
-   },
-   {
-    "at": 57.2,
-    "who": "lila",
-    "line": "Be honest… how long has it been?"
-   }
-  ],
-  "facts": "# Fact log: ostrich (\"Why you haven't opened your banking app this week\")\n\nChecked 12 Dec 2026; rechecked 13 Dec 2026 (CMU page read in full). **Recheck on posting day.**\n\n| Claim in the video | Source | Checked |\n| --- | --- | --- |\n| It's called the ostrich effect | Karlsson, Loewenstein and Seppi (2009); CMU news, Dec 2015. https://www.cmu.edu/news/stories/archives/2015/december/ostrich-effect.html | 12 Dec |\n| Researchers looked at over a million real investors; after the market fell, logins fell 9.5% | CMU news (17 Dec 2015) on Sicherman, Loewenstein, Seppi and Utkus: \"1.1 million investors\"; \"account logins fell by 9.5 percent after a decline in the previous day's stock market\" | 13 Dec |\n| Men, older investors and wealthier investors do it more | CMU: \"ostrich behavior [is] more common in men, older investors and wealthier investors\" | 13 Dec |\n| \"So even rich men hide from their bank app\" | Joke built on the line above. The study is about investment-account logins, not bank apps; the joke is Lila's, and the line before it says what was studied | 12 Dec |\n| A charge you don't see is a charge you don't stop | Common-sense line, not a research claim | 12 Dec |\n\n**Careful:** the study measured investment-account logins, not bank apps. The script now says \"over a million real investors\" (13 Dec: the CMU page doesn't say retirement accounts) and uses the banking app only for the viewer's own habit and the 10-second check. Not said: that avoiding is good or bad for returns (the study suggests it may stop overreacting; we leave it out).\n",
-  "problems": [],
-  "platforms": {
-   "tiktok": {
-    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\n#money #moneyanxiety #psychology #moneytok #personalfinance\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
-    "settings": "AI-generated content: ON"
-   },
-   "instagram": {
-    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #moneyanxiety #psychology #moneytok #personalfinance",
-    "settings": "Reel, share to feed. AI info label: ON"
-   },
-   "youtube": {
-    "title": "The ostrich effect: why you avoid your banking app",
-    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #moneyanxiety #psychology",
-    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
-   },
-   "facebook": {
-    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
-    "settings": "Reel. AI label: ON"
-   },
-   "pinterest": {
-    "title": "Why we avoid our banking apps (the ostrich effect)",
-    "caption": "Researchers found investors log in 9.5% less after markets fall: the ostrich effect. Why it happens, who does it most, and a 10-second check to break the habit. AI-generated characters. Not financial advice.",
-    "settings": "Idea or video pin; link to caraandlila.com"
-   },
-   "x": {
-    "caption": "Be honest: when did you last open your banking app? There’s a name for avoiding it, and researchers found who does it most 👇\n\nAI-generated characters. Not financial advice.",
-    "reply": "Credits: Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
-    "settings": "Post the credits as the first reply"
-   }
-  },
-  "app": {
-   "poster": true,
-   "preview": true,
-   "full": true
-  },
-  "web": {
-   "poster": true,
-   "preview": true,
-   "full": true
-  }
- },
- {
   "id": "fees",
   "title": "A 1% fee can cost nearly $30,000 (the SEC's own example)",
   "hook": "One percent sounds tiny. It can cost you nearly $30,000.",
   "status": "ready",
-  "seconds": 72,
-  "rendered": "2026-12-12",
-  "video": "videos/fees.mp4?v=5b1e9c90",
-  "preview": "videos/fees.preview.mp4?v=1132124d",
-  "mb": 26,
-  "poster": "videos/fees.jpg?v=c0458746",
+  "seconds": 63,
+  "rendered": "2026-12-13",
+  "video": "videos/fees.mp4?v=be7b893e",
+  "preview": "videos/fees.preview.mp4?v=7b977093",
+  "mb": 31,
+  "poster": "videos/fees.jpg?v=01b84adf",
   "checks": [
    {
     "text": "Check the SEC bulletin (Pub. No. 164, 2/14) still says: $100,000, 4% a year, 20 years; 1% vs 0.25% nearly $30,000 less; 1% fee totals almost $28,000; invested it would have earned an additional $12,000; fees can be negotiable.",
@@ -366,87 +42,97 @@
     "line": "One percent sounds tiny, right? It can cost you nearly thirty thousand dollars."
    },
    {
-    "at": 4.9,
+    "at": 4.5,
     "who": "cara",
     "line": "That's not us. That's the SEC's own example. America's markets regulator."
    },
    {
-    "at": 9.7,
+    "at": 8.3,
     "who": "cara",
     "line": "A hundred thousand dollars, growing four percent a year, for twenty years."
    },
    {
-    "at": 14,
+    "at": 12,
     "who": "cara",
     "line": "Same pot. One with a quarter percent fee. One with one percent."
    },
    {
-    "at": 18.3,
+    "at": 15.3,
     "who": "cara",
     "line": "After twenty years, the one percent pot is nearly thirty thousand dollars smaller."
    },
    {
-    "at": 22.8,
+    "at": 19.1,
     "who": "lila",
     "line": "From three quarters of a percent?!"
    },
    {
-    "at": 24.9,
+    "at": 20.8,
     "who": "cara",
     "line": "Because the fee comes out every year. And money paid in fees can't grow."
    },
    {
-    "at": 29.4,
+    "at": 24.4,
     "who": "cara",
     "line": "In their example, the one percent fee adds up to almost twenty-eight thousand."
    },
    {
-    "at": 33.8,
+    "at": 28.2,
     "who": "cara",
     "line": "And if that money had stayed invested? About twelve thousand more."
    },
    {
-    "at": 37.3,
+    "at": 30.7,
     "who": "lila",
     "line": "So you lose the fee and what it would have made."
    },
    {
-    "at": 40.3,
+    "at": 33.1,
     "who": "cara",
     "line": "Exactly. Small fees compound, just like returns do."
    },
    {
-    "at": 44.2,
+    "at": 36,
+    "who": "lila",
+    "line": "So the boring number is the expensive one."
+   },
+   {
+    "at": 38.8,
     "who": "lila",
     "line": "Ok, where would I even see my fee?"
    },
    {
-    "at": 47,
+    "at": 40.9,
     "who": "cara",
     "line": "On your fund or pension paperwork. In the US it's the expense ratio. In the UK, the ongoing charge."
    },
    {
-    "at": 53.9,
+    "at": 46.5,
     "who": "cara",
     "line": "And the SEC's tip? Ask. What are all the fees? Can I pay less?"
    },
    {
-    "at": 58.4,
+    "at": 49.8,
+    "who": "cara",
+    "line": "They even say some fees are negotiable."
+   },
+   {
+    "at": 52.3,
     "who": "cara",
     "line": "Oh, and four percent is just their example. Returns go up and down."
    },
    {
-    "at": 62.6,
+    "at": 55.7,
     "who": "lila",
     "line": "So the bit for you: find your fee today. It's one number."
    },
    {
-    "at": 66.6,
+    "at": 58.6,
     "who": "lila",
     "line": "Be honest… do you actually know your fee?"
    }
   ],
-  "facts": "# Fact log: fees (\"A 1% fee can cost nearly $30,000\")\n\nChecked 13 Dec 2026 against the SEC Office of Investor Education and Advocacy, Investor Bulletin \"How Fees and Expenses Affect Your Investment Portfolio\" (SEC Pub. No. 164, 2/14): https://www.sec.gov/investor/alerts/ib_fees_expenses.pdf. **Recheck on posting day.**\n\n| Claim in the video | Bulletin wording |\n| --- | --- |\n| The SEC's own example: $100,000, 4% a year, 20 years | \"an investment portfolio with a 4% annual return over 20 years\"; chart \"Portfolio Value From Investing $100,000 Over 20 Years\" (2013 to 2033) |\n| 1% vs 0.25%: nearly $30,000 smaller | \"In 20 years, 1.00% annual fees reduce portfolio value … by nearly $30,000, compared to a portfolio with a 0.25% annual fee\" |\n| Fees come out every year; money paid in fees can't grow | \"not only is your investment balance reduced by the fee, but you also lose any return you would have earned on that fee\" |\n| The 1% fee adds up to almost $28,000 | \"the total amount paid for a 1% annual fee adds up to almost $28,000\" |\n| Invested, about $12,000 more | \"if you were able to invest that $28,000, you would have earned an additional $12,000\" |\n| Small fees compound | \"Over time, even ongoing fees that are small can have a big impact\" |\n| Expense ratio (US) | \"the fund's expense ratio (identified in the fund's prospectus as the total annual fund operating expenses)\". UK \"ongoing charge\" is the standard UK fund-document term |\n| The SEC's questions to ask | \"What are all the fees relating to this account?\"; \"Will those fees appear clearly on my account statement\"; \"How can I reduce or eliminate some of the fees\" |\n| Fees can be negotiable, in some cases | \"In some cases, fees are negotiable\" |\n| 4% is just an example; returns go up and down | Our risk line (fair, clear, not misleading); the bulletin's figures are illustrative |\n\n**Careful:** charts are drawn shapes; only the stated figures are real. No product named, no advice to move money.\n",
+  "facts": "# Fact log: fees (\"A 1% fee can cost nearly $30,000\")\n\nChecked 13 Dec 2026 against the SEC Office of Investor Education and Advocacy, Investor Bulletin \"How Fees and Expenses Affect Your Investment Portfolio\" (SEC Pub. No. 164, 2/14): https://www.sec.gov/investor/alerts/ib_fees_expenses.pdf. **Recheck on posting day.**\n\n| Claim in the video | Bulletin wording |\n| --- | --- |\n| The SEC's own example: $100,000, 4% a year, 20 years | \"an investment portfolio with a 4% annual return over 20 years\"; chart \"Portfolio Value From Investing $100,000 Over 20 Years\" (2013 to 2033) |\n| 1% vs 0.25%: nearly $30,000 smaller | \"In 20 years, 1.00% annual fees reduce portfolio value … by nearly $30,000, compared to a portfolio with a 0.25% annual fee\" |\n| Fees come out every year; money paid in fees can't grow | \"not only is your investment balance reduced by the fee, but you also lose any return you would have earned on that fee\" |\n| The 1% fee adds up to almost $28,000 | \"the total amount paid for a 1% annual fee adds up to almost $28,000\" |\n| Invested, about $12,000 more | \"if you were able to invest that $28,000, you would have earned an additional $12,000\" |\n| Small fees compound | \"Over time, even ongoing fees that are small can have a big impact\" |\n| Expense ratio (US) | \"the fund's expense ratio (identified in the fund's prospectus as the total annual fund operating expenses)\". UK \"ongoing charge\" is the standard UK fund-document term |\n| The SEC's questions to ask | \"What are all the fees relating to this account?\"; \"Will those fees appear clearly on my account statement\"; \"How can I reduce or eliminate some of the fees\" |\n| Fees can be negotiable, in some cases | \"In some cases, fees are negotiable\" |\n| 4% is just an example; returns go up and down | Our risk line (fair, clear, not misleading); the bulletin's figures are illustrative |\n\n**Careful:** charts are drawn shapes; only the stated figures are real. No product named, no advice to move money.\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| \"The boring number is the expensive one\" | Lila's reaction to the SEC example, not a separate claim |\n| Some fees are negotiable | SEC bulletin: \"In some cases, fees are negotiable\" (said as \"some\") |\n",
   "problems": [],
   "platforms": {
    "tiktok": {
@@ -489,16 +175,210 @@
   }
  },
  {
+  "id": "fifty-thirty-twenty",
+  "title": "We tried the 50/30/20 budget on our flat. It didn't fit.",
+  "hook": "There's a budget rule so simple it fits on a sticky note.",
+  "status": "ready",
+  "seconds": 74,
+  "rendered": "2026-12-13",
+  "video": "videos/fifty-thirty-twenty.mp4?v=d1e50fbc",
+  "preview": "videos/fifty-thirty-twenty.preview.mp4?v=e33e13f8",
+  "mb": 36,
+  "poster": "videos/fifty-thirty-twenty.jpg?v=c1f43d35",
+  "checks": [
+   {
+    "text": "Check the publisher page still describes All Your Worth by Elizabeth Warren and Amelia Warren Tyagi (mother and daughter) and the three parts: Must-Haves, Wants, Savings.",
+    "url": "https://www.simonandschuster.com/books/All-Your-Worth/Elizabeth-Warren/A-Guide-to-Personal-Finances/9780743269889"
+   },
+   {
+    "text": "Check Prudential's page still says 50% of after-tax income on needs, 30% wants, 20% goals, and credits Elizabeth Warren's All Your Worth.",
+    "url": "https://www.prudential.com/financial-education/budgeting-50-30-20-rule"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "pillar": "Skint glow-up",
+  "why": "Their own tight budget meets the most famous budget rule, and the rule loses. It makes skint viewers feel normal, not judged, and the homework is one number, so it gets comments and saves.",
+  "question": "Are your needs over 50%?",
+  "formula": {
+   "hook": "A secret rule",
+   "receipt": "Warren and Tyagi's All Your Worth (publisher page); Prudential's explainer for the split",
+   "loop": "Does it fit our flat?",
+   "catch": "When rent takes most of your pay, 50% won't fit, and that isn't failure"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "If your needs are over half, you're not bad with money: you're short on room. Our free 10-minute money reset helps you find some. Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
+   "email": "Over 50%? Read this",
+   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
+   "product": "The Money Reset, once it's on sale"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "This budget rule says half your pay goes on needs. We tried it on our flat. It did not fit."
+   },
+   {
+    "at": 5.6,
+    "who": "cara",
+    "line": "Fifty, thirty, twenty. Of your pay after tax."
+   },
+   {
+    "at": 8.9,
+    "who": "cara",
+    "line": "Half goes on needs. Rent, bills, food."
+   },
+   {
+    "at": 12.2,
+    "who": "cara",
+    "line": "Thirty percent on wants. The fun stuff."
+   },
+   {
+    "at": 14.5,
+    "who": "cara",
+    "line": "And twenty on savings, or paying off debt."
+   },
+   {
+    "at": 17.7,
+    "who": "cara",
+    "line": "No tracking every penny. Just three buckets."
+   },
+   {
+    "at": 20.5,
+    "who": "lila",
+    "line": "Ok, and who came up with that?"
+   },
+   {
+    "at": 22.9,
+    "who": "cara",
+    "line": "It was made popular by Elizabeth Warren, now a US senator. And her daughter."
+   },
+   {
+    "at": 27.4,
+    "who": "cara",
+    "line": "Their book's called All Your Worth. Must-haves, wants, savings."
+   },
+   {
+    "at": 31.2,
+    "who": "lila",
+    "line": "So. Obviously. We tried it on our flat."
+   },
+   {
+    "at": 34.3,
+    "who": "cara",
+    "line": "Say you take home two thousand a month. Needs get one thousand."
+   },
+   {
+    "at": 37.3,
+    "who": "lila",
+    "line": "Babe. Our rent alone eats that."
+   },
+   {
+    "at": 39.7,
+    "who": "cara",
+    "line": "Then wants get six hundred. Savings, four hundred."
+   },
+   {
+    "at": 42.5,
+    "who": "lila",
+    "line": "Six hundred on fun? In this economy?"
+   },
+   {
+    "at": 45.4,
+    "who": "cara",
+    "line": "Which is the bit nobody tells you."
+   },
+   {
+    "at": 47.3,
+    "who": "cara",
+    "line": "When rent takes most of your pay, the fifty won't fit. That doesn't mean you've failed."
+   },
+   {
+    "at": 51.7,
+    "who": "lila",
+    "line": "So the rule's useless?"
+   },
+   {
+    "at": 53.6,
+    "who": "cara",
+    "line": "No. It's a check, not a test you pass. It shows you where the pressure is."
+   },
+   {
+    "at": 58,
+    "who": "cara",
+    "line": "If needs take seventy percent, you know exactly where the squeeze is."
+   },
+   {
+    "at": 61.9,
+    "who": "lila",
+    "line": "So the bit for you: add up your needs, and work out what percent of your pay they take."
+   },
+   {
+    "at": 66.3,
+    "who": "cara",
+    "line": "One number. That's the whole homework."
+   },
+   {
+    "at": 68.4,
+    "who": "lila",
+    "line": "Be honest… is yours over fifty?"
+   }
+  ],
+  "facts": "# Fact log: fifty-thirty-twenty (\"We tried the 50/30/20 budget on our flat\")\n\nChecked 13 Dec 2026. **Recheck on posting day.**\n\n| Claim in the video | Source | Checked |\n| --- | --- | --- |\n| The 50/30/20 split: 50% of after-tax pay on needs, 30% on wants, 20% on savings or paying off debt | Prudential, \"The 50/30/20 Rule and Budget\": \"50% of your after-tax income pays for your needs, 30% pays for 'wants,' and 20% covers goals.\" https://www.prudential.com/financial-education/budgeting-50-30-20-rule | 13 Dec |\n| Made popular by Elizabeth Warren, now a US senator, and her daughter | Prudential (same page) credits Warren's All Your Worth. Publisher: \"mother/daughter team Elizabeth Warren and Amelia Warren Tyagi\"; \"Massachusetts senator Elizabeth Warren\". https://www.simonandschuster.com/books/All-Your-Worth/Elizabeth-Warren/A-Guide-to-Personal-Finances/9780743269889 | 13 Dec |\n| The book is called All Your Worth; Must-Haves, Wants, Savings | Publisher page: \"balance your money into three essential parts: the Must-Haves… the Wants… and your Savings\" | 13 Dec |\n| \"Say you take home two thousand a month. Needs get one thousand.\" | Worked example (50% of 2,000), said as \"say\", no currency, not a statistic | 13 Dec |\n| \"Our rent alone eats that\" | Cara and Lila's story world (the flat), not a claim about real rents | 13 Dec |\n| When rent takes most of your pay, the 50 won't fit; it's a check, not a test | Opinion and arithmetic, not a research claim | 13 Dec |\n\n**Careful:** the book itself couldn't be read online. The percentages come from Prudential's explainer, which matches the publisher's three-part description. Not said: the publication year (only secondary sources give 2005), any savings outcome, or what to invest in.\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| No tracking every penny, three buckets | Publisher: \"No complicated budgets, no keeping track of every penny\" |\n| Wants 600, savings 400 on 2,000 | Arithmetic: 30% and 20% of 2,000 |\n| If needs take 70%, that's the squeeze | Illustration, not a statistic |\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\n#money #budgeting #budget #moneytok #personalfinance\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #budgeting #budget #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The 50/30/20 budget rule, tried on a skint budget",
+    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #budgeting #budget",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "The 50/30/20 rule: half your after-tax pay on needs, 30% on wants, 20% on savings or paying off debt. Made popular by Elizabeth Warren and her daughter Amelia Warren Tyagi in All Your Worth. If your needs take more than half, the rule isn't broken and neither are you: it's a check that shows where the pressure is. Your homework: one number. What percent of your pay do your needs take? AI-generated characters. Not financial advice.\n\nAre your needs over 50%?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "The 50/30/20 budget rule, explained simply",
+    "caption": "50% needs, 30% wants, 20% savings or debt. What to do when your needs take more than half your pay: use it as a check, not a test. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "50/30/20: the budget rule that fits on a sticky note. We tried it on our flat. Rent said no 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
   "id": "first-offer",
   "title": "The most viral salary advice is backwards (what a 2001 study found)",
   "hook": "The most viral salary advice says never say a number first. A study says that's backwards.",
   "status": "ready",
-  "seconds": 70,
-  "rendered": "2026-12-12",
-  "video": "videos/first-offer.mp4?v=a10f0eea",
-  "preview": "videos/first-offer.preview.mp4?v=a7da19c2",
-  "mb": 26,
-  "poster": "videos/first-offer.jpg?v=d77a0272",
+  "seconds": 67,
+  "rendered": "2026-12-13",
+  "video": "videos/first-offer.mp4?v=e899ff36",
+  "preview": "videos/first-offer.preview.mp4?v=e47e503d",
+  "mb": 34,
+  "poster": "videos/first-offer.jpg?v=d6d81431",
   "checks": [
    {
     "text": "Check the PubMed abstract (PMID 11642352) still says: three experiments; first-offer makers got better outcomes; first offers predicted final prices; the advantage was eliminated when the other negotiator focused on their own target / the opponent's alternatives or reservation price.",
@@ -531,92 +411,117 @@
     "line": "The most viral salary advice on here says never say a number first. A study says that's backwards."
    },
    {
-    "at": 6.5,
+    "at": 5.6,
     "who": "cara",
     "line": "Two thousand and one. Three experiments. Buyers and sellers."
    },
    {
-    "at": 11.1,
+    "at": 8.7,
+    "who": "cara",
+    "line": "Face to face, and by email."
+   },
+   {
+    "at": 10.9,
     "who": "cara",
     "line": "Whoever made the first offer got the better deal."
    },
    {
-    "at": 14.2,
+    "at": 13.2,
+    "who": "lila",
+    "line": "Wait. Whoever went first? Buyer or seller?"
+   },
+   {
+    "at": 16.3,
+    "who": "cara",
+    "line": "Either side. Going first helped."
+   },
+   {
+    "at": 18,
     "who": "lila",
     "line": "Why?"
    },
    {
-    "at": 15.2,
+    "at": 18.6,
     "who": "cara",
     "line": "The first number pulls the whole conversation towards it. They called it an anchor."
    },
    {
-    "at": 20.2,
+    "at": 22.6,
+    "who": "lila",
+    "line": "Like a dress crossed out from two hundred to eighty. Suddenly eighty feels cheap."
+   },
+   {
+    "at": 27.4,
+    "who": "cara",
+    "line": "Same trick. Different room."
+   },
+   {
+    "at": 28.8,
     "who": "lila",
     "line": "Ok, show me. You're the recruiter."
    },
    {
-    "at": 22.8,
+    "at": 30.9,
     "who": "cara",
     "line": "So. What are your salary expectations?"
    },
    {
-    "at": 25.8,
+    "at": 33.1,
     "who": "lila",
     "line": "Based on what this role pays, I'm looking at the top of the range."
    },
    {
-    "at": 29.5,
+    "at": 36,
     "who": "cara",
     "line": "A number you've researched. Said first. At the high end of fair."
    },
    {
-    "at": 34,
+    "at": 39.4,
     "who": "cara",
     "line": "But here's the catch. The study found one way to beat an anchor."
    },
    {
-    "at": 38.1,
+    "at": 42.5,
     "who": "cara",
     "line": "Ignore their number. Keep thinking about your own target."
    },
    {
-    "at": 42.2,
+    "at": 45.8,
     "who": "cara",
     "line": "Recruiter again. We were thinking lower."
    },
    {
-    "at": 45.1,
+    "at": 47.8,
     "who": "lila",
     "line": "I understand. Based on the role, my number is still the same."
    },
    {
-    "at": 49.1,
+    "at": 50.9,
     "who": "cara",
     "line": "So. Know your number. Say it first. If they go first, go back to yours."
    },
    {
-    "at": 54.6,
+    "at": 55,
     "who": "cara",
     "line": "It's research, not a promise. Every negotiation is different."
    },
    {
-    "at": 58.7,
+    "at": 58.1,
     "who": "lila",
     "line": "I'm anchoring my rent."
    },
    {
-    "at": 60.7,
+    "at": 59.7,
     "who": "cara",
     "line": "Dev will not respond to that."
    },
    {
-    "at": 63,
+    "at": 61.4,
     "who": "lila",
     "line": "So… team say it first, or team never?"
    }
   ],
-  "facts": "# Fact log: first-offer (\"Whoever says a number first usually wins\")\n\nChecked 12 Dec 2026 against the PubMed record and abstract: Galinsky, A. D. & Mussweiler, T. (2001). \"First offers as anchors: the role of perspective-taking and negotiator focus.\" *Journal of Personality and Social Psychology*, 81(4), 657–669. PMID 11642352, DOI 10.1037/0022-3514.81.4.657. https://pubmed.ncbi.nlm.nih.gov/11642352/\n\n| Claim in the video | Abstract, in our words |\n| --- | --- |\n| 2001, three experiments | Three experiments |\n| Buyers and sellers | Whichever side made the first offer, buyer or seller |\n| Whoever made the first offer got the better deal | The side that made the first offer got a better outcome |\n| The first number pulls the conversation towards it | First offers strongly predicted the final price |\n| Called an anchor | The paper's title: \"First offers as anchors\" |\n| It stopped working when the other person focused on their own target | The advantage disappeared when the other negotiator focused on information against the opponent's offer, including their own target price |\n\n**Careful:**\n- The study used negotiation experiments (face to face and by email), not real salary talks. The video says \"a study\" and puts \"Research, not a promise\" on screen.\n- \"Researched, said first, and on the high side of fair\" is our step, not the paper's. It is framed as the bit for you, not as a finding.\n- Not confirmed and not used: any study showing that people who negotiate their salary get paid more (Marks & Harold 2011 couldn't be found on PubMed). Don't claim it until it's read on the paper.\n",
+  "facts": "# Fact log: first-offer (\"Whoever says a number first usually wins\")\n\nChecked 12 Dec 2026 against the PubMed record and abstract: Galinsky, A. D. & Mussweiler, T. (2001). \"First offers as anchors: the role of perspective-taking and negotiator focus.\" *Journal of Personality and Social Psychology*, 81(4), 657–669. PMID 11642352, DOI 10.1037/0022-3514.81.4.657. https://pubmed.ncbi.nlm.nih.gov/11642352/\n\n| Claim in the video | Abstract, in our words |\n| --- | --- |\n| 2001, three experiments | Three experiments |\n| Buyers and sellers | Whichever side made the first offer, buyer or seller |\n| Whoever made the first offer got the better deal | The side that made the first offer got a better outcome |\n| The first number pulls the conversation towards it | First offers strongly predicted the final price |\n| Called an anchor | The paper's title: \"First offers as anchors\" |\n| It stopped working when the other person focused on their own target | The advantage disappeared when the other negotiator focused on information against the opponent's offer, including their own target price |\n\n**Careful:**\n- The study used negotiation experiments (face to face and by email), not real salary talks. The video says \"a study\" and puts \"Research, not a promise\" on screen.\n- \"Researched, said first, and on the high side of fair\" is our step, not the paper's. It is framed as the bit for you, not as a finding.\n- Not confirmed and not used: any study showing that people who negotiate their salary get paid more (Marks & Harold 2011 couldn't be found on PubMed). Don't claim it until it's read on the paper.\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| Either side, buyer or seller | Abstract: whichever side made the first offer |\n| The dress from 200 to 80 | Illustration of an anchor, said as \"like\", not a study finding |\n| Face to face and by email | Paper's experiments (see Careful) |\n",
   "problems": [],
   "platforms": {
    "tiktok": {
@@ -659,16 +564,205 @@
   }
  },
  {
+  "id": "first-share",
+  "title": "A maid bought a share in 1602 and started the stock market",
+  "hook": "In 1602, a maid in Amsterdam bought a piece of a company… and started something huge.",
+  "status": "ready",
+  "seconds": 73,
+  "rendered": "2026-12-13",
+  "video": "videos/first-share.mp4?v=f308f952",
+  "preview": "videos/first-share.preview.mp4?v=970b61df",
+  "mb": 38,
+  "poster": "videos/first-share.jpg?v=7ad8622f",
+  "checks": [
+   {
+    "text": "Check the Euronews piece still has Article 10, the 1,143 investors and Neeltgen Cornelis’s 100 guilders.",
+    "url": "https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange"
+   },
+   {
+    "text": "Check the pension line against an official page (nidirect: pension investments such as shares change in value).",
+    "url": "https://nidirect.gov.uk/node/958"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "pillar": "Nobody told us",
+  "why": "Explains what a share actually is through a true 1602 story with a named maid, so a scary word becomes a person. The twist (your pension may already own shares) makes it personal and saveable.",
+  "question": "Did you know you might already own shares?",
+  "formula": {
+   "hook": "A secret from 1602",
+   "receipt": "Euronews on the VOC charter: open to all residents, no minimum, 1,143 investors, Neeltgen Cornelis put in 100 guilders",
+   "loop": "What is a share, actually?",
+   "catch": "It can be worth less, sometimes nothing"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Most people never look at what their pension is invested in. Our free 10-minute money reset has that as one of its one-minute checks. Plus one money trick a week: link in bio 💌",
+   "email": "You might already own shares",
+   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
+   "product": "The Money Reset, once it's on sale"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "The first stock market started with ordinary people. Including a maid, in sixteen-oh-two."
+   },
+   {
+    "at": 5,
+    "who": "cara",
+    "line": "The Dutch East India Company. Ships. Spices. Trade with Asia."
+   },
+   {
+    "at": 9.1,
+    "who": "cara",
+    "line": "The first ever public share offer. March sixteen-oh-two."
+   },
+   {
+    "at": 12.8,
+    "who": "lila",
+    "line": "And they let anyone buy in?"
+   },
+   {
+    "at": 14.4,
+    "who": "cara",
+    "line": "Their rules literally said: all the residents may buy shares. No minimum."
+   },
+   {
+    "at": 18.9,
+    "who": "cara",
+    "line": "One thousand one hundred and forty-three people bought in."
+   },
+   {
+    "at": 22.2,
+    "who": "lila",
+    "line": "Including a maid called Neeltgen Cornelis. She put in a hundred guilders."
+   },
+   {
+    "at": 26.5,
+    "who": "lila",
+    "line": "On a maid's wage? Iconic."
+   },
+   {
+    "at": 29.1,
+    "who": "cara",
+    "line": "Altogether, about three point seven million guilders."
+   },
+   {
+    "at": 32.2,
+    "who": "cara",
+    "line": "Then the clever bit. You could sell your share to someone else."
+   },
+   {
+    "at": 35.6,
+    "who": "lila",
+    "line": "So people just… started trading them?"
+   },
+   {
+    "at": 38.3,
+    "who": "cara",
+    "line": "And that, babe, is a stock market."
+   },
+   {
+    "at": 40.7,
+    "who": "lila",
+    "line": "So it started with normal people. Not just rich men in suits."
+   },
+   {
+    "at": 44.5,
+    "who": "lila",
+    "line": "Ok but what is a share, actually?"
+   },
+   {
+    "at": 47.1,
+    "who": "cara",
+    "line": "A tiny piece of a company. If the company does well, your piece can be worth more."
+   },
+   {
+    "at": 51.6,
+    "who": "lila",
+    "line": "And if it doesn’t?"
+   },
+   {
+    "at": 52.8,
+    "who": "cara",
+    "line": "It can be worth less. Sometimes nothing. That part’s never optional."
+   },
+   {
+    "at": 57.2,
+    "who": "cara",
+    "line": "Here’s what nobody tells you. If you have a pension, it’s often invested in shares."
+   },
+   {
+    "at": 62,
+    "who": "lila",
+    "line": "So today: look up what your pension is invested in. Just look."
+   },
+   {
+    "at": 65.5,
+    "who": "lila",
+    "line": "Ten minutes. Less time than a face mask."
+   },
+   {
+    "at": 68.1,
+    "who": "lila",
+    "line": "Did you know you might already own shares?"
+   }
+  ],
+  "facts": "# Fact log: first-share (\"A maid bought a share in 1602 and started the stock market\")\n\nChecked 12 Dec 2026; rechecked 13 Dec 2026 (Euronews read in full, every line still matches). **Recheck on posting day.**\n\n| Claim in the video | Source | Checked |\n| --- | --- | --- |\n| 1602, the Dutch East India Company sold shares | Euronews, \"How a Dutch trading company started the world's first stock exchange\" (2025): \"On 20 March 1602, the Dutch East India Company… announced the first initial public offering\". https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange | 12 Dec |\n| Ships, spices, trade with Asia | General history of the VOC (Euronews; Britannica) | 12 Dec |\n| Charter said \"all the residents of these lands may buy shares\"; no minimum | Euronews quoting Article 10 of the charter; \"open to all without any set minimum investment amount\" | 12 Dec |\n| 1,143 people bought in | Euronews: \"1,143 initial investors\" (popular and secondary sources agree; scholarly figure not reopened) | 12 Dec |\n| A maid, Neeltgen Cornelis, put in 100 guilders | Euronews: \"Neeltgen Cornelis, who worked as a maid for one of the owners of the VOC. She invested 100 guilders\" | 12 Dec |\n| You could sell your share to someone else; people started trading them | Euronews: shares were tradable, transfer through the bookkeeper, \"paved the way for a secondary market\"; Petram (Columbia UP), *The World's First Stock Exchange* | 12 Dec |\n| A share is a tiny piece of a company; can be worth more, less, or nothing | Basic definition; risk stated as plainly as the upside (tea.md rule) | 12 Dec |\n| A pension is often invested in shares | nidirect (NI government): pension investments such as shares change in value. https://nidirect.gov.uk/node/958. Said as \"often\", never \"always\" | 12 Dec |\n\n**Not said:** that the maid made money, any returns, or any advice to buy shares. The ending is \"look\", not \"buy\". \"Started the stock market\" is the popular framing (Euronews headline: \"world's first stock exchange\").\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| The first public share offer, March 1602 | Euronews: \"On 20 March 1602 … announced the first initial public offering\" |\n| About 3.7 million guilders raised | Euronews: \"A sum of 3,674,945 guilders was raised from the 1,143 initial investors\" (read 13 Dec) |\n| It started with normal people, not just the rich | Charter open to \"all the residents\", no minimum; a maid was among the investors |\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\n#money #investing #stockmarket #moneytok #personalfinance\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #investing #stockmarket #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The first shares ever sold (and why you might already own some)",
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #investing #stockmarket",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "What a share actually is, explained with the first ever stock",
+    "caption": "In 1602 the Dutch East India Company let ordinary people buy shares, which led to the first stock market. What a share is, why it can go down, and why your pension might already own some. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "In 1602, a maid in Amsterdam bought a share in the Dutch East India Company. That’s how the stock market started. Here’s what a share actually is 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
   "id": "gamestop",
   "title": "GameStop went up 2,700%. The SEC says it wasn't the squeeze",
   "hook": "In January 2021, a dying video game shop went up 2,700%.",
   "status": "ready",
-  "seconds": 74,
-  "rendered": "2026-12-12",
-  "video": "videos/gamestop.mp4?v=163b4ece",
-  "preview": "videos/gamestop.preview.mp4?v=6462edbb",
-  "mb": 30,
-  "poster": "videos/gamestop.jpg?v=8e549479",
+  "seconds": 61,
+  "rendered": "2026-12-13",
+  "video": "videos/gamestop.mp4?v=ca3db3f9",
+  "preview": "videos/gamestop.preview.mp4?v=1a3fcb07",
+  "mb": 32,
+  "poster": "videos/gamestop.jpg?v=7054dbec",
   "checks": [
    {
     "text": "Check the SEC staff report still says: ~2,700% rise (8 to 28 Jan), $483 intraday high, 122.97% short interest, $6.9bn NSCC margin calls on 27 Jan, 'positive sentiment, not the buying-to-cover', down over 86% by the end of the first week of February.",
@@ -701,87 +795,87 @@
     "line": "In January 2021, a dying video game shop went up two thousand seven hundred percent."
    },
    {
-    "at": 5.6,
+    "at": 5.8,
     "who": "cara",
     "line": "From about twenty dollars… to four hundred and eighty three. In three weeks."
    },
    {
-    "at": 10.6,
+    "at": 9.5,
     "who": "lila",
     "line": "The story everyone tells? Reddit took on Wall Street… and won."
    },
    {
-    "at": 15,
+    "at": 12.9,
     "who": "cara",
     "line": "Here's what actually happened. Some big investors had bet the price would fall."
    },
    {
-    "at": 19.3,
+    "at": 16.2,
     "who": "cara",
     "line": "It's called shorting. Borrow shares, sell them, buy them back cheaper, keep the difference."
    },
    {
-    "at": 24.4,
+    "at": 20.4,
     "who": "lila",
     "line": "And GameStop was shorted more than one hundred percent."
    },
    {
-    "at": 27.4,
+    "at": 23,
     "who": "lila",
     "line": "So when the price jumped, they had to buy back… and that pushed it up even more."
    },
    {
-    "at": 31.3,
+    "at": 26.3,
     "who": "cara",
     "line": "That's a short squeeze."
    },
    {
-    "at": 33,
+    "at": 27.5,
     "who": "lila",
     "line": "Then on January twenty-eighth, some apps stopped people buying."
    },
    {
-    "at": 37,
+    "at": 30.7,
     "who": "cara",
     "line": "The clearing house had called for six point nine billion dollars of extra deposits the day before."
    },
    {
-    "at": 41.8,
+    "at": 34.8,
     "who": "lila",
     "line": "Ok, but Reddit won because of the squeeze… right?"
    },
    {
-    "at": 45.2,
+    "at": 37.6,
     "who": "cara",
     "line": "That's the twist. The SEC looked at the data. The short sellers' buying was a small fraction."
    },
    {
-    "at": 51.3,
+    "at": 42.4,
     "who": "cara",
     "line": "What kept it up for weeks was buyers who stayed excited. They called it positive sentiment."
    },
    {
-    "at": 56.3,
+    "at": 46.5,
     "who": "lila",
     "line": "And then?"
    },
    {
-    "at": 57.3,
+    "at": 47.1,
     "who": "cara",
     "line": "Within a week, it was down more than eighty-six percent."
    },
    {
-    "at": 60.3,
+    "at": 49.6,
     "who": "lila",
     "line": "So the bit for you: a price can fly on hype… and fall just as fast."
    },
    {
-    "at": 65,
+    "at": 53.2,
     "who": "cara",
     "line": "If one stock is all over your feed, that's attention. It's not a promise."
    },
    {
-    "at": 69.5,
+    "at": 56.8,
     "who": "lila",
     "line": "Be honest… would you have held?"
    }
@@ -833,12 +927,12 @@
   "title": "$51,000 a year is $24.51 an hour (and why that changes everything)",
   "hook": "Your salary is hiding a smaller number.",
   "status": "ready",
-  "seconds": 66,
-  "rendered": "2026-12-12",
-  "video": "videos/hourly.mp4?v=122b7b5c",
-  "preview": "videos/hourly.preview.mp4?v=81b1fc7c",
-  "mb": 19,
-  "poster": "videos/hourly.jpg?v=f4cbbefc",
+  "seconds": 74,
+  "rendered": "2026-12-13",
+  "video": "videos/hourly.mp4?v=5e996864",
+  "preview": "videos/hourly.preview.mp4?v=662ee2c0",
+  "mb": 33,
+  "poster": "videos/hourly.jpg?v=a2ec6a41",
   "checks": [
    {
     "text": "Check BLS: OOH 'median annual wage for all workers was $50,980' (May 2025) and OEWS Table 1 All occupations median hourly $24.51.",
@@ -868,85 +962,115 @@
    {
     "at": 0,
     "who": "lila",
-    "line": "Your salary is hiding a smaller number. And once you see it, you can't unsee it."
+    "line": "Fifty-one thousand a year sounds good. Until you see the hourly number."
    },
    {
-    "at": 6.1,
+    "at": 4.2,
     "who": "cara",
     "line": "The middle American worker earns about fifty-one thousand a year. Bureau of Labor Statistics."
    },
    {
-    "at": 11.6,
+    "at": 8.6,
     "who": "cara",
     "line": "Divide by twelve: about four thousand two hundred a month."
    },
    {
-    "at": 15.9,
+    "at": 11.5,
     "who": "cara",
     "line": "By fifty-two: about nine hundred and eighty a week."
    },
    {
-    "at": 19.8,
+    "at": 14.3,
     "who": "cara",
     "line": "And by the hour? Twenty-four fifty-one."
    },
    {
-    "at": 23.1,
+    "at": 16.8,
+    "who": "cara",
+    "line": "And that's the median. Half of US workers earn more, half earn less."
+   },
+   {
+    "at": 21,
     "who": "lila",
     "line": "Wait. That's it?"
    },
    {
-    "at": 25.2,
+    "at": 22.4,
     "who": "cara",
     "line": "And that's before tax."
    },
    {
-    "at": 27,
+    "at": 23.7,
     "who": "lila",
     "line": "So my ninety-eight dollar jacket…"
    },
    {
-    "at": 29.9,
+    "at": 26,
     "who": "cara",
     "line": "Is four hours of work."
    },
    {
-    "at": 32.1,
+    "at": 27.5,
     "who": "lila",
     "line": "I wore it twice."
    },
    {
-    "at": 33.9,
+    "at": 28.8,
+    "who": "lila",
+    "line": "Ok, now do my lunch. Twelve dollars, every workday."
+   },
+   {
+    "at": 32.2,
+    "who": "cara",
+    "line": "That's about half an hour of work. Every single day."
+   },
+   {
+    "at": 35.3,
+    "who": "cara",
+    "line": "Five days, fifty-two weeks: about three thousand one hundred. Over a hundred and twenty hours."
+   },
+   {
+    "at": 40.3,
+    "who": "lila",
+    "line": "That's three weeks of my life. For sandwiches."
+   },
+   {
+    "at": 43.7,
     "who": "cara",
     "line": "Here's yours. Salary divided by two thousand and eighty. That's forty hours, fifty-two weeks."
    },
    {
-    "at": 40.8,
+    "at": 49,
     "who": "lila",
     "line": "And it works the other way. A two-dollar-an-hour raise?"
    },
    {
-    "at": 44.8,
+    "at": 52.1,
     "who": "cara",
     "line": "About four thousand one hundred and sixty a year."
    },
    {
-    "at": 48.7,
+    "at": 55.3,
     "who": "lila",
     "line": "So when you ask for more, ask in hours and in years."
    },
    {
-    "at": 53.1,
+    "at": 58.7,
     "who": "cara",
     "line": "The catch: tax depends on where you live. Your take-home is smaller."
    },
    {
-    "at": 58.1,
+    "at": 62.3,
+    "who": "cara",
+    "line": "These are US numbers. But it works in any currency: your pay, divided by your hours."
+   },
+   {
+    "at": 67.6,
     "who": "lila",
     "line": "So… will you price things in hours now, or is that too scary?"
    }
   ],
-  "facts": "# Fact log: hourly (\"$51,000 a year is $24.51 an hour\")\n\nChecked 12 Dec 2026. **Recheck on posting day.**\n\n| Claim in the video | Source |\n| --- | --- |\n| The middle US worker earns $50,980 a year | BLS OOH pages: \"In May 2025, the median annual wage for all workers was $50,980.\" (e.g. https://www.bls.gov/ooh/construction-and-extraction/electricians.htm) |\n| That's $24.51 an hour | BLS OEWS May 2025, Table 1, All occupations, median hourly: $24.51 https://www.bls.gov/news.release/ocwage.t01.htm |\n| A full-time year is 2,080 hours (40 × 52) | Arithmetic: $24.51 × 2,080 = $50,980.80, consistent with the BLS annual figure |\n| About $4,248 a month, about $980 a week | Arithmetic: 50,980 ÷ 12 = 4,248.33; 50,980 ÷ 52 = 980.38 |\n| A $98 jacket is about 4 hours of work | Arithmetic: 98 ÷ 24.51 = 4.0 |\n| A $2-an-hour raise is about $4,160 a year | Arithmetic: 2 × 2,080 |\n| Before tax | All BLS wage figures are before tax; take-home depends on country and situation |\n\n**Careful:**\n- These are US figures, and the video says so.\n- These figures are before tax, and the video says so.\n- No advice on what to buy.\n",
+  "facts": "# Fact log: hourly (\"$51,000 a year is $24.51 an hour\")\n\nChecked 12 Dec 2026. **Recheck on posting day.**\n\n| Claim in the video | Source |\n| --- | --- |\n| The middle US worker earns $50,980 a year | BLS OOH pages: \"In May 2025, the median annual wage for all workers was $50,980.\" (e.g. https://www.bls.gov/ooh/construction-and-extraction/electricians.htm) |\n| That's $24.51 an hour | BLS OEWS May 2025, Table 1, All occupations, median hourly: $24.51 https://www.bls.gov/news.release/ocwage.t01.htm |\n| A full-time year is 2,080 hours (40 × 52) | Arithmetic: $24.51 × 2,080 = $50,980.80, consistent with the BLS annual figure |\n| About $4,248 a month, about $980 a week | Arithmetic: 50,980 ÷ 12 = 4,248.33; 50,980 ÷ 52 = 980.38 |\n| A $98 jacket is about 4 hours of work | Arithmetic: 98 ÷ 24.51 = 4.0 |\n| A $2-an-hour raise is about $4,160 a year | Arithmetic: 2 × 2,080 |\n| Before tax | All BLS wage figures are before tax; take-home depends on country and situation |\n\n**Careful:**\n- These are US figures, and the video says so.\n- These figures are before tax, and the video says so.\n- No advice on what to buy.\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| \"That's the median: half earn more, half earn less\" | Definition of a median; BLS reports the median wage |\n| $12 lunch every workday ≈ half an hour of work | 12 ÷ 24.51 = 0.49 hours |\n| 5 days × 52 weeks ≈ $3,100, over 120 hours, about 3 weeks of full-time work | 12 × 5 × 52 = 3,120; 3,120 ÷ 24.51 = 127 hours; 127 ÷ 40 = 3.2 weeks |\n| \"Works in any currency: pay divided by hours\" | Arithmetic method, no figures |\n",
   "problems": [],
   "platforms": {
    "tiktok": {
@@ -993,12 +1117,12 @@
   "title": "Four lines that mean the job is fake (US government advice)",
   "hook": "Four lines that mean the job is fake. Straight from the US government.",
   "status": "ready",
-  "seconds": 73,
-  "rendered": "2026-12-12",
-  "video": "videos/job-scam.mp4?v=93e127c9",
-  "preview": "videos/job-scam.preview.mp4?v=38b378f1",
-  "mb": 23,
-  "poster": "videos/job-scam.jpg?v=88eb4a13",
+  "seconds": 68,
+  "rendered": "2026-12-13",
+  "video": "videos/job-scam.mp4?v=af1bb49a",
+  "preview": "videos/job-scam.preview.mp4?v=49a1de70",
+  "mb": 31,
+  "poster": "videos/job-scam.jpg?v=517ec358",
   "checks": [
    {
     "text": "Check the FTC Job Scams page ('never ask you to pay to get a job', 'Never bank on a cleared check', 'a lot of money in a short period of time', 'Reshipping goods is never a real job', 'immediately contact the company you used to send the money') and the coaching-scam page ('guaranteed income … proven system').",
@@ -1031,82 +1155,102 @@
     "line": "Four lines that mean the job is fake. Straight from the US government."
    },
    {
-    "at": 4.5,
+    "at": 3.9,
     "who": "cara",
     "line": "One. 'Pay a small fee to start.'"
    },
    {
-    "at": 7.2,
+    "at": 5.7,
     "who": "cara",
     "line": "The FTC: honest employers will never ask you to pay to get a job."
    },
    {
-    "at": 12.4,
+    "at": 9.6,
     "who": "lila",
     "line": "Even if it's only fifty dollars?"
    },
    {
-    "at": 14.8,
+    "at": 11.6,
     "who": "cara",
     "line": "Even then. Pay to get a job? Scam."
    },
    {
-    "at": 18.4,
+    "at": 14.2,
+    "who": "lila",
+    "line": "Not even the government charges?"
+   },
+   {
+    "at": 16.1,
+    "who": "cara",
+    "line": "Their words: honest employers, including the federal government."
+   },
+   {
+    "at": 19.3,
     "who": "cara",
     "line": "Two. 'We'll send you a check. Deposit it, and send some back.'"
    },
    {
-    "at": 22.7,
+    "at": 22.1,
     "who": "lila",
     "line": "But it cleared!"
    },
    {
-    "at": 24.3,
+    "at": 23.2,
     "who": "cara",
     "line": "Never bank on a 'cleared' check. A real employer will never ask you to do that."
    },
    {
-    "at": 29.6,
+    "at": 27.4,
     "who": "cara",
     "line": "Three. 'Make a lot of money, fast, with little work.' The FTC: almost certainly a scam."
    },
    {
-    "at": 37.1,
+    "at": 32.8,
     "who": "lila",
     "line": "And the 'earn five grand a week from your phone' guy?"
    },
    {
-    "at": 40.3,
+    "at": 35.4,
     "who": "cara",
     "line": "Another FTC page: guaranteed income, or a 'proven system'? Likely a scam."
    },
    {
-    "at": 46.9,
+    "at": 40.4,
     "who": "cara",
     "line": "Four. A job reshipping parcels. Their words: never a real job."
    },
    {
-    "at": 52.4,
+    "at": 44.1,
+    "who": "lila",
+    "line": "So I'd just be posting other people's parcels?"
+   },
+   {
+    "at": 46.8,
     "who": "lila",
     "line": "So the rule: a real job pays you. A scam asks you to pay."
    },
    {
-    "at": 57.9,
+    "at": 51,
     "who": "cara",
     "line": "Already paid? Contact the company you used to send the money, now. Then report it."
    },
    {
-    "at": 63.6,
+    "at": 55.6,
+    "who": "cara",
+    "line": "Not in the US? Report it to your own country's fraud service."
+   },
+   {
+    "at": 59,
     "who": "cara",
     "line": "Dev once charged us an 'admin fee' to read our email."
    },
    {
-    "at": 67.7,
+    "at": 62.5,
     "who": "lila",
     "line": "So… have you been sent one of these yet?"
    }
   ],
-  "facts": "# Fact log: job-scam (\"Four lines that mean the job is fake\")\n\nChecked 12 Dec 2026 on two US Federal Trade Commission consumer advice pages:\n- \"Job Scams\" (dated March 2023): https://consumer.ftc.gov/articles/job-scams\n- \"When a Business Offer or Coaching Program Is a Scam\" (dated August 2022): https://consumer.ftc.gov/articles/when-business-offer-or-coaching-program-scam\n\n| Claim in the video | The FTC page says |\n| --- | --- |\n| Honest employers will never ask you to pay to get a job | \"Honest employers, including the federal government, will never ask you to pay to get a job.\" |\n| Pay to get a job: scam | \"If someone asks you to pay to get a job, that's a scam.\" |\n| Deposit a check and send some back: never bank on a \"cleared\" check; a real employer never asks | \"Never bank on a 'cleared' check.\" / \"A legitimate employer will never ask you to do that.\" / \"No honest potential employer will ever send you a check to deposit\" |\n| Lots of money, fast, little work: almost certainly a scam | \"claims that you can make a lot of money in a short period of time with little work … that's almost certainly a scam.\" |\n| Guaranteed income or a \"proven system\": likely a scam (second page) | \"If it promises guaranteed income, large returns, or a 'proven system,' it's likely a scam.\" |\n| Reshipping goods is never a real job | \"Reshipping goods is never a real job.\" |\n| Already paid? Contact the company you used to send the money, now, and report it | \"immediately contact the company you used to send the money\" / \"report it to the FTC at ReportFraud.ftc.gov\" |\n\n**Careful:**\n- US advice. The end card says to report it to your own country's fraud service if you're not in the US (a general pointer, not a claim about any one service).\n- \"Five grand a week from your phone\" is a joke setup, not a quote from anyone.\n",
+  "facts": "# Fact log: job-scam (\"Four lines that mean the job is fake\")\n\nChecked 12 Dec 2026 on two US Federal Trade Commission consumer advice pages:\n- \"Job Scams\" (dated March 2023): https://consumer.ftc.gov/articles/job-scams\n- \"When a Business Offer or Coaching Program Is a Scam\" (dated August 2022): https://consumer.ftc.gov/articles/when-business-offer-or-coaching-program-scam\n\n| Claim in the video | The FTC page says |\n| --- | --- |\n| Honest employers will never ask you to pay to get a job | \"Honest employers, including the federal government, will never ask you to pay to get a job.\" |\n| Pay to get a job: scam | \"If someone asks you to pay to get a job, that's a scam.\" |\n| Deposit a check and send some back: never bank on a \"cleared\" check; a real employer never asks | \"Never bank on a 'cleared' check.\" / \"A legitimate employer will never ask you to do that.\" / \"No honest potential employer will ever send you a check to deposit\" |\n| Lots of money, fast, little work: almost certainly a scam | \"claims that you can make a lot of money in a short period of time with little work … that's almost certainly a scam.\" |\n| Guaranteed income or a \"proven system\": likely a scam (second page) | \"If it promises guaranteed income, large returns, or a 'proven system,' it's likely a scam.\" |\n| Reshipping goods is never a real job | \"Reshipping goods is never a real job.\" |\n| Already paid? Contact the company you used to send the money, now, and report it | \"immediately contact the company you used to send the money\" / \"report it to the FTC at ReportFraud.ftc.gov\" |\n\n**Careful:**\n- US advice. The end card says to report it to your own country's fraud service if you're not in the US (a general pointer, not a claim about any one service).\n- \"Five grand a week from your phone\" is a joke setup, not a quote from anyone.\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| Not even the government charges; \"including the federal government\" | FTC quote above |\n| Not in the US: report it to your own country's fraud service | General pointer (see Careful) |\n",
   "problems": [],
   "platforms": {
    "tiktok": {
@@ -1153,12 +1297,12 @@
   "title": "3 jobs that beat average pay with no degree (the government's own figures)",
   "hook": "Nobody tells you this at school. The government lists which jobs pay more than average, with no degree.",
   "status": "ready",
-  "seconds": 76,
-  "rendered": "2026-12-12",
-  "video": "videos/jobs-no-degree.mp4?v=e89ffa4a",
-  "preview": "videos/jobs-no-degree.preview.mp4?v=6810ca62",
-  "mb": 29,
-  "poster": "videos/jobs-no-degree.jpg?v=4d874192",
+  "seconds": 68,
+  "rendered": "2026-12-13",
+  "video": "videos/jobs-no-degree.mp4?v=19c484eb",
+  "preview": "videos/jobs-no-degree.preview.mp4?v=dd065f52",
+  "mb": 35,
+  "poster": "videos/jobs-no-degree.jpg?v=5dfdd6d9",
   "checks": [
    {
     "text": "Check BLS OOH still shows: all workers $50,980; real estate $57,400 + licence; electricians $63,190 + 4–5 year apprenticeship; wholesale & manufacturing sales reps $76,460, high school 'generally sufficient' for non-technical; technical $104,920 'typically need at least a bachelor's'.",
@@ -1188,100 +1332,110 @@
    {
     "at": 0,
     "who": "lila",
-    "line": "Nobody tells you this at school. The government lists which jobs pay more than average… with no degree."
+    "line": "These three jobs pay more than the US average. And none of them need a degree."
    },
    {
-    "at": 6.2,
+    "at": 4.2,
     "who": "cara",
     "line": "The US Bureau of Labor Statistics. The middle worker there earns about fifty-one thousand a year."
    },
    {
-    "at": 11.5,
+    "at": 8.4,
     "who": "cara",
     "line": "Half earn more, half earn less. That's the bar."
    },
    {
-    "at": 15.1,
+    "at": 11.3,
     "who": "lila",
     "line": "Number three."
    },
    {
-    "at": 16.1,
+    "at": 11.9,
     "who": "cara",
     "line": "Real estate agent. About fifty-seven thousand. You need a licence, not a degree."
    },
    {
-    "at": 21.4,
+    "at": 16,
     "who": "lila",
     "line": "So, selling houses. Fine."
    },
    {
-    "at": 24,
+    "at": 17.9,
     "who": "lila",
     "line": "Number two."
    },
    {
-    "at": 25,
+    "at": 18.4,
     "who": "cara",
     "line": "Electrician. About sixty-three thousand. Four or five years of training… but you're paid while you learn."
    },
    {
-    "at": 31.3,
+    "at": 23.3,
     "who": "lila",
     "line": "Paid to learn? Says who?"
    },
    {
-    "at": 33.8,
+    "at": 25.1,
     "who": "cara",
     "line": "Says the government."
    },
    {
-    "at": 35.7,
+    "at": 26.4,
+    "who": "cara",
+    "line": "And most states need a licence for that one too."
+   },
+   {
+    "at": 29.2,
+    "who": "lila",
+    "line": "So I'd get paid to learn a job? Instead of paying to learn one?"
+   },
+   {
+    "at": 32.6,
     "who": "lila",
     "line": "And number one…"
    },
    {
-    "at": 37.1,
+    "at": 33.6,
     "who": "lila",
     "line": "Sales reps who sell to businesses. About seventy-six thousand. For most products, high school is usually enough."
    },
    {
-    "at": 43.8,
+    "at": 39.3,
     "who": "lila",
     "line": "It's the one everyone avoids, because of rejection. That's why it pays."
    },
    {
-    "at": 48.4,
+    "at": 43.1,
     "who": "cara",
     "line": "The catch. These are middle figures, so half earn less."
    },
    {
-    "at": 52.7,
+    "at": 46.4,
     "who": "cara",
-    "line": "Sales pay depends on what you sell. And technical sales usually does need a degree."
+    "line": "Sales pay depends on what you sell. Technical sales pays about a hundred and five thousand, but usually does need a degree."
    },
    {
-    "at": 59.1,
+    "at": 53.5,
     "who": "cara",
     "line": "To check, search your job title and Occupational Outlook Handbook. The government's job guide."
    },
    {
-    "at": 64.2,
+    "at": 57.6,
     "who": "cara",
     "line": "Not in the US? Your government has its own pay tables."
    },
    {
-    "at": 67.7,
+    "at": 60.2,
     "who": "lila",
     "line": "You're allowed to want more than average."
    },
    {
-    "at": 69.9,
+    "at": 62,
     "who": "lila",
     "line": "So… team electrician, or team sales?"
    }
   ],
-  "facts": "# Fact log: jobs-no-degree (\"3 jobs that beat average pay, no degree\")\n\nChecked 12 Dec 2026 against the US Bureau of Labor Statistics Occupational Outlook Handbook. The pay is May 2025 OEWS data, shown as \"2025 Median Pay\". **Recheck on posting day.**\n\n| Claim in the video | Source |\n| --- | --- |\n| Median wage, all workers: about $51,000 ($50,980) | Every page below: \"In May 2025, the median annual wage for all workers was $50,980.\" |\n| Real estate brokers and sales agents: $57,400; licence required in every state; typical entry is high school | https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm |\n| Electricians: $63,190; high school diploma; 4- or 5-year apprenticeship; most states require a licence | https://www.bls.gov/ooh/construction-and-extraction/electricians.htm |\n| Wholesale and manufacturing sales reps: $76,460; high school diploma \"generally sufficient\" for non-technical products | https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm |\n| Technical and scientific products reps: $104,920; \"typically need at least a bachelor's degree\" | same page |\n\n**Careful:**\n- These are US figures only, and the video says \"in the US\".\n- A median is the middle figure, so half of workers earn less. The video says so.\n- Sales pay varies with the product and with commission, and the video says so.\n- No earnings are promised.\n- The electrician licence rule is \"most states\". The script doesn't mention it, so this is not a problem.\n",
+  "facts": "# Fact log: jobs-no-degree (\"3 jobs that beat average pay, no degree\")\n\nChecked 12 Dec 2026 against the US Bureau of Labor Statistics Occupational Outlook Handbook. The pay is May 2025 OEWS data, shown as \"2025 Median Pay\". **Recheck on posting day.**\n\n| Claim in the video | Source |\n| --- | --- |\n| Median wage, all workers: about $51,000 ($50,980) | Every page below: \"In May 2025, the median annual wage for all workers was $50,980.\" |\n| Real estate brokers and sales agents: $57,400; licence required in every state; typical entry is high school | https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm |\n| Electricians: $63,190; high school diploma; 4- or 5-year apprenticeship; most states require a licence | https://www.bls.gov/ooh/construction-and-extraction/electricians.htm |\n| Wholesale and manufacturing sales reps: $76,460; high school diploma \"generally sufficient\" for non-technical products | https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm |\n| Technical and scientific products reps: $104,920; \"typically need at least a bachelor's degree\" | same page |\n\n**Careful:**\n- These are US figures only, and the video says \"in the US\".\n- A median is the middle figure, so half of workers earn less. The video says so.\n- Sales pay varies with the product and with commission, and the video says so.\n- No earnings are promised.\n- The electrician licence rule is \"most states\". The script doesn't mention it, so this is not a problem.\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| Most states need a licence for electricians | BLS electricians page: most states require a licence |\n| Technical sales about $105,000 but usually needs a degree | BLS: $104,920, \"typically need at least a bachelor's degree\" |\n| \"Paid to learn instead of paying to learn\" | Lila's reaction to the paid apprenticeship |\n",
   "problems": [],
   "platforms": {
    "tiktok": {
@@ -1328,12 +1482,12 @@
   "title": "Manifesting, but with a to-do list (what the research says)",
   "hook": "Daydreaming about your dream job might make you less likely to get it. There's a study.",
   "status": "ready",
-  "seconds": 76,
-  "rendered": "2026-12-12",
-  "video": "videos/manifest.mp4?v=6921949c",
-  "preview": "videos/manifest.preview.mp4?v=c6b0b6d9",
-  "mb": 25,
-  "poster": "videos/manifest.jpg?v=c54e5bce",
+  "seconds": 72,
+  "rendered": "2026-12-13",
+  "video": "videos/manifest.mp4?v=bd04ab92",
+  "preview": "videos/manifest.preview.mp4?v=0da92eea",
+  "mb": 34,
+  "poster": "videos/manifest.jpg?v=310f5811",
   "checks": [
    {
     "text": "Check PubMed abstracts: PMID 12416922 (Oettingen & Mayer 2002: positive fantasies predicted lower effort and performance; positive expectations the opposite; Study 1 graduates looking for a job) and PMID 25068007 (Duckworth et al. 2013: 77 fifth graders, MCII vs positive thinking, better grades).",
@@ -1366,82 +1520,102 @@
     "line": "Daydreaming about your dream job might make you less likely to get it. There's a study."
    },
    {
-    "at": 5.2,
+    "at": 4.4,
     "who": "cara",
     "line": "Psychologist Gabriele Oettingen. Graduates looking for jobs."
    },
    {
-    "at": 9.1,
+    "at": 7.4,
     "who": "cara",
     "line": "The ones who fantasised most positively about it put in less effort. And did worse."
    },
    {
-    "at": 14.9,
+    "at": 12.2,
+    "who": "lila",
+    "line": "Worse? From daydreaming?"
+   },
+   {
+    "at": 14.2,
+    "who": "cara",
+    "line": "Measured weeks to months later."
+   },
+   {
+    "at": 16.1,
     "who": "lila",
     "line": "So manifesting doesn't work?"
    },
    {
-    "at": 17.3,
+    "at": 18,
     "who": "cara",
     "line": "Not quite. Expecting success helped. Daydreaming it as already done didn't."
    },
    {
-    "at": 23.2,
+    "at": 22.8,
     "who": "lila",
     "line": "That's so rude. My vision board trusted me."
    },
    {
-    "at": 26.8,
+    "at": 25.7,
     "who": "cara",
     "line": "The fix, from the same lab. Wish. Picture the outcome. Then the obstacle. Then a plan."
    },
    {
-    "at": 33.7,
+    "at": 30.7,
     "who": "lila",
     "line": "The obstacle? That's the bit I skip."
    },
    {
-    "at": 36.3,
+    "at": 32.5,
     "who": "cara",
     "line": "That's the bit that works. And the plan is one line: if this happens, then I do that."
    },
    {
-    "at": 42,
+    "at": 36.9,
     "who": "cara",
     "line": "In one trial, kids taught this got better grades than kids taught positive thinking."
    },
    {
-    "at": 46.6,
+    "at": 40.6,
+    "who": "cara",
+    "line": "Seventy-seven kids, split at random. Better attendance and behaviour, too."
+   },
+   {
+    "at": 44.7,
+    "who": "lila",
+    "line": "So the daydream is the wish. The obstacle is the work."
+   },
+   {
+    "at": 48.5,
     "who": "lila",
     "line": "Ok. Do mine. I want a raise."
    },
    {
-    "at": 49.3,
+    "at": 50.6,
     "who": "cara",
     "line": "Obstacle: you're scared to ask. Plan: if it's Friday, then I send the email."
    },
    {
-    "at": 54.9,
+    "at": 54.7,
     "who": "lila",
     "line": "So it's manifesting, but with a to-do list."
    },
    {
-    "at": 58.1,
+    "at": 57.3,
     "who": "cara",
     "line": "The catch: these are small studies, not a promise. It helps you act. You still do the thing."
    },
    {
-    "at": 64.8,
+    "at": 62.6,
     "who": "cara",
     "line": "Wish: Dev fixes the boiler. Obstacle: Dev."
    },
    {
-    "at": 69.2,
+    "at": 65.5,
     "who": "lila",
     "line": "So… are you team vision board, or team to-do list?"
    }
   ],
-  "facts": "# Fact log: manifest (\"Manifesting, but with a to-do list\")\n\nChecked 12 Dec 2026 on the PubMed records and abstracts:\n\n1. Oettingen, G. & Mayer, D. (2002). \"The motivating function of thinking about the future: expectations versus fantasies.\" *Journal of Personality and Social Psychology*, Nov 2002. PMID 12416922. https://pubmed.ncbi.nlm.nih.gov/12416922/\n2. Duckworth, A. L., Kirby, T., Gollwitzer, A. & Oettingen, G. (2013). \"From Fantasy to Action: Mental Contrasting with Implementation Intentions (MCII) Improves Academic Performance in Children.\" *Social Psychological and Personality Science*. PMID 25068007, DOI 10.1177/1948550613476307. https://pubmed.ncbi.nlm.nih.gov/25068007/\n\n| Claim in the video | Abstract, in our words |\n| --- | --- |\n| Psychologist Gabriele Oettingen, 2002, graduates looking for jobs | Paper 1, Study 1: graduates looking for a job |\n| Those who fantasised most positively put in less effort and did worse | Positive fantasies predicted lower effort and performance (\"the reverse was true for positive fantasies\"), measured weeks to months later |\n| Expecting success helped | Positive expectations (judging the future as likely) predicted high effort and successful performance |\n| Wish, outcome, obstacle, plan; the plan is \"if … then …\" | Paper 2: MCII = contrasting a desired future with the obstacles, then if-then plans for when and where to overcome them |\n| Same lab | Oettingen is an author on both papers |\n| Kids taught it got better grades than kids taught positive thinking | Paper 2: 77 fifth graders, randomly assigned to MCII or a positive-thinking control; MCII improved report-card grades, attendance and conduct |\n| These are small studies, not a guarantee | Paper 2 had 77 children; the video says so on screen |\n\n**Careful:**\n- We don't mock belief. The joke is on Lila's vision board and on Dev, and the point is \"do both: dream, then plan\".\n- Not used: any claim about job offers or salary in paper 1 (not in the abstract).\n- \"Wish, outcome, obstacle, plan\" is our plain-words version of the abstract's \"desired future, obstacles, if-then plans\".\n",
+  "facts": "# Fact log: manifest (\"Manifesting, but with a to-do list\")\n\nChecked 12 Dec 2026 on the PubMed records and abstracts:\n\n1. Oettingen, G. & Mayer, D. (2002). \"The motivating function of thinking about the future: expectations versus fantasies.\" *Journal of Personality and Social Psychology*, Nov 2002. PMID 12416922. https://pubmed.ncbi.nlm.nih.gov/12416922/\n2. Duckworth, A. L., Kirby, T., Gollwitzer, A. & Oettingen, G. (2013). \"From Fantasy to Action: Mental Contrasting with Implementation Intentions (MCII) Improves Academic Performance in Children.\" *Social Psychological and Personality Science*. PMID 25068007, DOI 10.1177/1948550613476307. https://pubmed.ncbi.nlm.nih.gov/25068007/\n\n| Claim in the video | Abstract, in our words |\n| --- | --- |\n| Psychologist Gabriele Oettingen, 2002, graduates looking for jobs | Paper 1, Study 1: graduates looking for a job |\n| Those who fantasised most positively put in less effort and did worse | Positive fantasies predicted lower effort and performance (\"the reverse was true for positive fantasies\"), measured weeks to months later |\n| Expecting success helped | Positive expectations (judging the future as likely) predicted high effort and successful performance |\n| Wish, outcome, obstacle, plan; the plan is \"if … then …\" | Paper 2: MCII = contrasting a desired future with the obstacles, then if-then plans for when and where to overcome them |\n| Same lab | Oettingen is an author on both papers |\n| Kids taught it got better grades than kids taught positive thinking | Paper 2: 77 fifth graders, randomly assigned to MCII or a positive-thinking control; MCII improved report-card grades, attendance and conduct |\n| These are small studies, not a guarantee | Paper 2 had 77 children; the video says so on screen |\n\n**Careful:**\n- We don't mock belief. The joke is on Lila's vision board and on Dev, and the point is \"do both: dream, then plan\".\n- Not used: any claim about job offers or salary in paper 1 (not in the abstract).\n- \"Wish, outcome, obstacle, plan\" is our plain-words version of the abstract's \"desired future, obstacles, if-then plans\".\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| Measured weeks to months later | Paper 1 abstract |\n| 77 kids, split at random; better attendance and conduct too | Paper 2: 77 fifth graders randomly assigned; MCII improved grades, attendance and conduct |\n",
   "problems": [],
   "platforms": {
    "tiktok": {
@@ -1489,11 +1663,11 @@
   "hook": "Uber doesn't drive you anywhere. Its own annual report says so.",
   "status": "ready",
   "seconds": 73,
-  "rendered": "2026-12-12",
-  "video": "videos/middle.mp4?v=9712f3d4",
-  "preview": "videos/middle.preview.mp4?v=4fa327d2",
-  "mb": 27,
-  "poster": "videos/middle.jpg?v=81b11386",
+  "rendered": "2026-12-13",
+  "video": "videos/middle.mp4?v=57788f05",
+  "preview": "videos/middle.preview.mp4?v=f662000c",
+  "mb": 35,
+  "poster": "videos/middle.jpg?v=f24dca9d",
   "checks": [
    {
     "text": "Check Uber 10-K FY2025 ('independent providers of ride services', 'we are an agent', 'revenue from fees'), Airbnb 10-K ('global marketplace', 'revenue consists of service fees'), Spotify 20-F ('obtaining licenses from, and paying royalties'), BLS real estate Pay tab ('weeks or months without a sale').",
@@ -1526,22 +1700,27 @@
     "line": "Uber doesn't drive you anywhere. Its own annual report says so."
    },
    {
-    "at": 4.2,
+    "at": 3.6,
     "who": "cara",
     "line": "It connects riders with independent drivers. And calls itself the agent."
    },
    {
-    "at": 8.9,
+    "at": 7.2,
     "who": "lila",
     "line": "An agent? Like a footballer's agent?"
    },
    {
-    "at": 12,
+    "at": 9.7,
     "who": "cara",
     "line": "Basically. It arranges the trip. Someone else drives. Uber's money is the fee."
    },
    {
-    "at": 17.2,
+    "at": 13.6,
+    "who": "cara",
+    "line": "Its revenue is counted after drivers are paid. Their earnings aren't Uber's money."
+   },
+   {
+    "at": 17.9,
     "who": "lila",
     "line": "Ok. Airbnb?"
    },
@@ -1551,57 +1730,72 @@
     "line": "A marketplace. Hosts have the places. Airbnb's money is service fees."
    },
    {
-    "at": 24.8,
+    "at": 23.5,
     "who": "lila",
     "line": "Spotify? Please say Spotify owns the music."
    },
    {
-    "at": 28.5,
+    "at": 26.3,
     "who": "cara",
     "line": "It gets licences from the people who do. And pays them royalties."
    },
    {
-    "at": 32.8,
+    "at": 29.7,
     "who": "lila",
     "line": "So the money isn't in owning it. It's in the middle."
    },
    {
-    "at": 36.2,
+    "at": 32.4,
+    "who": "cara",
+    "line": "Three different apps. Same business model."
+   },
+   {
+    "at": 34.8,
     "who": "cara",
     "line": "Connecting the person who wants something with the person who has it."
    },
    {
-    "at": 40.1,
+    "at": 38,
     "who": "lila",
     "line": "And people do this as a job. Real estate agents. Sales reps."
    },
    {
-    "at": 44.6,
+    "at": 41.8,
     "who": "cara",
     "line": "The catch. Agents earn mostly from commission. The government says some go weeks or months without a sale."
    },
    {
-    "at": 51.3,
+    "at": 47,
+    "who": "lila",
+    "line": "Weeks without a sale? I'd cry."
+   },
+   {
+    "at": 49.6,
     "who": "cara",
     "line": "Sales reps usually get a salary plus commission. Safer. Less upside."
    },
    {
-    "at": 56.6,
+    "at": 53.7,
+    "who": "cara",
+    "line": "In the US, the middle agent earns about fifty-seven thousand. The middle rep, about seventy-six."
+   },
+   {
+    "at": 59,
     "who": "lila",
     "line": "So next time you tap an app, ask: who's the buyer, who's the seller… and who's in the middle?"
    },
    {
-    "at": 62.7,
+    "at": 63.9,
     "who": "cara",
     "line": "Dev is in the middle of us and our deposit."
    },
    {
-    "at": 65.8,
+    "at": 66.4,
     "who": "lila",
     "line": "So… would you rather own the thing, or be the middle?"
    }
   ],
-  "facts": "# Fact log: middle (\"Uber doesn't drive you anywhere\")\n\nChecked 12 Dec 2026 against each company's own 2025 annual report on SEC EDGAR, plus the BLS Occupational Outlook Handbook. **Recheck on posting day.**\n\n| Claim in the video | Source wording |\n| --- | --- |\n| Uber connects riders with independent drivers | Uber 10-K FY2025: \"We connect consumers (\"Rider(s)\") with independent providers of ride services\" https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm |\n| Uber calls itself the agent; it arranges, others provide | Same: \"we are an agent in these arrangements as we arrange for other parties to provide the service to the end-user\" |\n| Uber's money is fees | Same: \"We generate substantially all of our revenue from fees paid by Drivers and Merchants for use of our platform\"; \"revenue is net of Driver and Merchant earnings\" |\n| Airbnb is a marketplace; its money is service fees | Airbnb 10-K FY2025: \"We operate a global marketplace connecting guests with stays, experiences, and services\"; \"Our revenue consists of service fees, net of incentives and refunds, charged to our customers\" https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm |\n| Spotify licenses music from rights holders and pays royalties | Spotify 20-F FY2025: \"we generally secure intellectual property rights to such content by obtaining licenses from, and paying royalties or other consideration to, rights holders\" https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm |\n| Real estate agents and sales reps are paid to sit in the middle; agents $57,400, reps $76,460 | `facts/jobs-no-degree.md` |\n| Agents earn mostly from commission and can go weeks or months without a sale | BLS OOH, real estate, Pay tab: \"earn most of their income from commissions on sales\"; \"agents sometimes go weeks or months without a sale\" |\n| Reps are usually paid salary plus commission or bonuses | BLS OOH, wholesale and manufacturing sales reps, Pay tab: \"Most employers use a combination of salary and commissions or salary plus bonuses\" |\n\n**Careful:**\n- We don't say Uber owns zero cars, because the report doesn't say that.\n- We don't give a royalty percentage for Spotify, because the report gives none.\n- Airbnb's EDGAR name shows a recent change, so check the brand name on the day.\n",
+  "facts": "# Fact log: middle (\"Uber doesn't drive you anywhere\")\n\nChecked 12 Dec 2026 against each company's own 2025 annual report on SEC EDGAR, plus the BLS Occupational Outlook Handbook. **Recheck on posting day.**\n\n| Claim in the video | Source wording |\n| --- | --- |\n| Uber connects riders with independent drivers | Uber 10-K FY2025: \"We connect consumers (\"Rider(s)\") with independent providers of ride services\" https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm |\n| Uber calls itself the agent; it arranges, others provide | Same: \"we are an agent in these arrangements as we arrange for other parties to provide the service to the end-user\" |\n| Uber's money is fees | Same: \"We generate substantially all of our revenue from fees paid by Drivers and Merchants for use of our platform\"; \"revenue is net of Driver and Merchant earnings\" |\n| Airbnb is a marketplace; its money is service fees | Airbnb 10-K FY2025: \"We operate a global marketplace connecting guests with stays, experiences, and services\"; \"Our revenue consists of service fees, net of incentives and refunds, charged to our customers\" https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm |\n| Spotify licenses music from rights holders and pays royalties | Spotify 20-F FY2025: \"we generally secure intellectual property rights to such content by obtaining licenses from, and paying royalties or other consideration to, rights holders\" https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm |\n| Real estate agents and sales reps are paid to sit in the middle; agents $57,400, reps $76,460 | `facts/jobs-no-degree.md` |\n| Agents earn mostly from commission and can go weeks or months without a sale | BLS OOH, real estate, Pay tab: \"earn most of their income from commissions on sales\"; \"agents sometimes go weeks or months without a sale\" |\n| Reps are usually paid salary plus commission or bonuses | BLS OOH, wholesale and manufacturing sales reps, Pay tab: \"Most employers use a combination of salary and commissions or salary plus bonuses\" |\n\n**Careful:**\n- We don't say Uber owns zero cars, because the report doesn't say that.\n- We don't give a royalty percentage for Spotify, because the report gives none.\n- Airbnb's EDGAR name shows a recent change, so check the brand name on the day.\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| Revenue is counted after drivers are paid | Uber 10-K: \"revenue is net of Driver and Merchant earnings\" |\n| Three apps, same model | Our summary of the three reports above (connect, take a fee or licence) |\n| Middle agent ~$57,000, middle rep ~$76,000 (US) | BLS OOH: $57,400 and $76,460 (see jobs-no-degree.md) |\n",
   "problems": [],
   "platforms": {
    "tiktok": {
@@ -1648,12 +1842,12 @@
   "title": "The US government's one line on MLMs",
   "hook": "The US government has a page on MLMs. And one line ruins the whole pitch.",
   "status": "ready",
-  "seconds": 74,
-  "rendered": "2026-12-12",
-  "video": "videos/mlm.mp4?v=ec1d8f67",
-  "preview": "videos/mlm.preview.mp4?v=b40d46ba",
-  "mb": 27,
-  "poster": "videos/mlm.jpg?v=8be0049e",
+  "seconds": 69,
+  "rendered": "2026-12-13",
+  "video": "videos/mlm.mp4?v=0c654bed",
+  "preview": "videos/mlm.preview.mp4?v=ead42faf",
+  "mb": 33,
+  "poster": "videos/mlm.jpg?v=d63dba87",
   "checks": [
    {
     "text": "Check the FTC page still says 'Most people who join legitimate MLMs make little or no money', 'Pyramid schemes are scams', the recruiting vs retail-sales test and the listed questions and warning signs.",
@@ -1683,85 +1877,105 @@
    {
     "at": 0,
     "who": "lila",
-    "line": "The US government has a page on MLMs. And one line ruins the whole pitch."
+    "line": "One line on the US government's MLM page ruins the whole pitch."
    },
    {
-    "at": 5.5,
+    "at": 3.9,
     "who": "cara",
     "line": "Most people who join legitimate MLMs make little or no money."
    },
    {
-    "at": 9.7,
+    "at": 7.2,
+    "who": "lila",
+    "line": "Little or no money? The government said that?"
+   },
+   {
+    "at": 10.1,
+    "who": "cara",
+    "line": "Word for word. The FTC."
+   },
+   {
+    "at": 12,
     "who": "lila",
     "line": "The legitimate ones?"
    },
    {
-    "at": 11.5,
+    "at": 13.3,
     "who": "cara",
     "line": "The legit ones. Pyramid schemes are worse. The FTC just calls those scams."
    },
    {
-    "at": 17,
+    "at": 17.6,
     "who": "lila",
     "line": "So how do I tell which one I'm looking at?"
    },
    {
-    "at": 20,
+    "at": 19.9,
     "who": "cara",
     "line": "Follow the money. A real one pays you for selling to customers."
    },
    {
-    "at": 24.4,
+    "at": 23.3,
     "who": "cara",
     "line": "A pyramid pays you mostly for recruiting. Bringing in your friends."
    },
    {
-    "at": 28.5,
+    "at": 26.6,
     "who": "lila",
     "line": "So when the girl from school DMs me about being my own boss…"
    },
    {
-    "at": 32.4,
+    "at": 29.9,
     "who": "cara",
     "line": "Ask her the FTC's question. How much did you make last year, after expenses?"
    },
    {
-    "at": 37.7,
+    "at": 33.9,
     "who": "lila",
     "line": "And the boxes of stock in her spare room?"
    },
    {
-    "at": 40.3,
+    "at": 35.8,
     "who": "cara",
     "line": "FTC warning sign. Buying more product than you can use or resell."
    },
    {
-    "at": 45.1,
+    "at": 39.6,
     "who": "cara",
     "line": "Two more. Big promises about earnings. And recruiting sold as the real way to make money."
    },
    {
-    "at": 51.7,
+    "at": 44.9,
     "who": "lila",
     "line": "So the ten-second test. Who pays you, and for what?"
    },
    {
-    "at": 55.5,
+    "at": 47.8,
+    "who": "cara",
+    "line": "Customers? Fine. Recruits? Red flag."
+   },
+   {
+    "at": 50.5,
     "who": "cara",
     "line": "The catch: some people do earn. Just not most. Get the numbers before you pay anything."
    },
    {
-    "at": 62.3,
+    "at": 55.7,
     "who": "cara",
     "line": "Dev says he's 'building a team' too. It's called tenants."
    },
    {
-    "at": 66.6,
+    "at": 59.1,
+    "who": "lila",
+    "line": "And we pay him. Every month."
+   },
+   {
+    "at": 61.8,
     "who": "lila",
     "line": "So… real side hustle, or a pyramid with nicer branding?"
    }
   ],
-  "facts": "# Fact log: mlm (\"The government's one line on MLMs\")\n\nChecked 12 Dec 2026 on the US Federal Trade Commission's consumer advice page \"Multi-Level Marketing Businesses and Pyramid Schemes\" (page dated July 2022): https://consumer.ftc.gov/articles/multi-level-marketing-businesses-and-pyramid-schemes\n\n| Claim in the video | The FTC page says |\n| --- | --- |\n| Most people who join legitimate MLMs make little or no money | \"Most people who join legitimate MLMs make little or no money.\" |\n| Pyramid schemes: the FTC calls them scams | \"Pyramid schemes are scams.\" |\n| A real one pays you for selling to customers | \"it will pay you based on your sales to retail customers\" |\n| A pyramid pays you mostly for recruiting | \"Your income would be based mostly on how many people you recruit, not how much product you sell.\" |\n| Ask: how much did you make last year, after expenses? | Listed question: \"How much money did you make last year, after expenses?\" |\n| Buying more product than you can use or resell is a warning sign | \"Distributors buy more products than they want to use or can resell\" |\n| Big promises about earnings; pushing recruiting as the real way to make money | \"Promoters make extravagant promises about your earning potential.\" / \"Promoters emphasize recruiting new distributors … as the real way to make money.\" |\n| Some people do earn, not most | \"most people who join MLMs and work hard make little or no money\" (so some do) |\n\n**Careful:**\n- No company is named. \"The girl from school\" and her DM are a joke setup, not a claim about anyone.\n- This is US government advice. The video says \"the FTC\" and \"US government\".\n",
+  "facts": "# Fact log: mlm (\"The government's one line on MLMs\")\n\nChecked 12 Dec 2026 on the US Federal Trade Commission's consumer advice page \"Multi-Level Marketing Businesses and Pyramid Schemes\" (page dated July 2022): https://consumer.ftc.gov/articles/multi-level-marketing-businesses-and-pyramid-schemes\n\n| Claim in the video | The FTC page says |\n| --- | --- |\n| Most people who join legitimate MLMs make little or no money | \"Most people who join legitimate MLMs make little or no money.\" |\n| Pyramid schemes: the FTC calls them scams | \"Pyramid schemes are scams.\" |\n| A real one pays you for selling to customers | \"it will pay you based on your sales to retail customers\" |\n| A pyramid pays you mostly for recruiting | \"Your income would be based mostly on how many people you recruit, not how much product you sell.\" |\n| Ask: how much did you make last year, after expenses? | Listed question: \"How much money did you make last year, after expenses?\" |\n| Buying more product than you can use or resell is a warning sign | \"Distributors buy more products than they want to use or can resell\" |\n| Big promises about earnings; pushing recruiting as the real way to make money | \"Promoters make extravagant promises about your earning potential.\" / \"Promoters emphasize recruiting new distributors … as the real way to make money.\" |\n| Some people do earn, not most | \"most people who join MLMs and work hard make little or no money\" (so some do) |\n\n**Careful:**\n- No company is named. \"The girl from school\" and her DM are a joke setup, not a claim about anyone.\n- This is US government advice. The video says \"the FTC\" and \"US government\".\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| \"Little or no money\", word for word, the FTC | FTC quote above |\n| Customers fine, recruits red flag | FTC: paid on sales to retail customers vs \"based mostly on how many people you recruit\" |\n",
   "problems": [],
   "platforms": {
    "tiktok": {
@@ -1804,16 +2018,196 @@
   }
  },
  {
+  "id": "ostrich",
+  "title": "Why you haven’t opened your banking app this week",
+  "hook": "Be honest. When did you last open your banking app?",
+  "status": "ready",
+  "seconds": 69,
+  "rendered": "2026-12-13",
+  "video": "videos/ostrich.mp4?v=20890941",
+  "preview": "videos/ostrich.preview.mp4?v=4c98a1ad",
+  "mb": 35,
+  "poster": "videos/ostrich.jpg?v=cbd4c9e9",
+  "checks": [
+   {
+    "text": "Check the CMU write-up still says logins fall 9.5% after market declines, and men, older and wealthier investors do it more.",
+    "url": "https://www.cmu.edu/news/stories/archives/2015/december/ostrich-effect.html"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "pillar": "The feeling",
+  "why": "It names the thing people are ashamed of (not looking) and tells them it's normal, with a real study. It gets confessions in the comments and a ten-second step anyone can do today.",
+  "question": "Be honest: how long since you opened your banking app?",
+  "formula": {
+   "hook": "A confession question",
+   "receipt": "Sicherman, Loewenstein, Seppi and Utkus: 1.1 million investors, logins fell 9.5% after market falls (CMU write-up)",
+   "loop": "Who does it most?",
+   "catch": "A charge you don't see is a charge you don't stop"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "If you haven't looked in a while, you're not bad with money. Start small: our free 10-minute money reset is ten one-minute checks, no judgement. Plus one money trick a week: link in bio 💌",
+   "email": "When did you last look?",
+   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
+   "product": "The Money Reset, once it's on sale"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "There's a name for why you haven't opened your banking app this week."
+   },
+   {
+    "at": 2.9,
+    "who": "cara",
+    "line": "If you had to think about it… you’re not alone."
+   },
+   {
+    "at": 5.3,
+    "who": "lila",
+    "line": "It's called the ostrich effect. Literally, head in the sand."
+   },
+   {
+    "at": 8.8,
+    "who": "cara",
+    "line": "Researchers looked at over a million real investors. After the market fell, they logged in nine and a half percent less."
+   },
+   {
+    "at": 16.3,
+    "who": "lila",
+    "line": "How do they even know that?"
+   },
+   {
+    "at": 18,
+    "who": "cara",
+    "line": "They counted eight hundred and fifty-two million logins and trades. Over two years."
+   },
+   {
+    "at": 22.9,
+    "who": "cara",
+    "line": "And when the market looked jumpy? People looked even less."
+   },
+   {
+    "at": 25.7,
+    "who": "lila",
+    "line": "So when the news is bad… people just don’t look?"
+   },
+   {
+    "at": 29.1,
+    "who": "lila",
+    "line": "Honestly? That's me every payday."
+   },
+   {
+    "at": 32,
+    "who": "cara",
+    "line": "Head in the sand. It’s a normal reaction to bad news, not a flaw in you."
+   },
+   {
+    "at": 36.2,
+    "who": "lila",
+    "line": "Ok, but who does it most?"
+   },
+   {
+    "at": 38.4,
+    "who": "cara",
+    "line": "Men. Older investors. And wealthier ones."
+   },
+   {
+    "at": 41.7,
+    "who": "lila",
+    "line": "So even rich men hide from their bank app."
+   },
+   {
+    "at": 44.4,
+    "who": "cara",
+    "line": "Apparently."
+   },
+   {
+    "at": 45.3,
+    "who": "cara",
+    "line": "Your bank app shows every charge. Including the subscriptions you forgot about."
+   },
+   {
+    "at": 49.2,
+    "who": "lila",
+    "line": "The free trial from March. Still going."
+   },
+   {
+    "at": 52.2,
+    "who": "cara",
+    "line": "But here’s the catch. A charge you don’t see is a charge you don’t stop."
+   },
+   {
+    "at": 56,
+    "who": "lila",
+    "line": "So today: open the app, look at the number for ten seconds, and close it."
+   },
+   {
+    "at": 60.1,
+    "who": "cara",
+    "line": "No budget. No spreadsheet. Ten seconds is shorter than an ad."
+   },
+   {
+    "at": 63.9,
+    "who": "lila",
+    "line": "Be honest… how long has it been?"
+   }
+  ],
+  "facts": "# Fact log: ostrich (\"Why you haven't opened your banking app this week\")\n\nChecked 12 Dec 2026; rechecked 13 Dec 2026 (CMU page read in full). **Recheck on posting day.**\n\n| Claim in the video | Source | Checked |\n| --- | --- | --- |\n| It's called the ostrich effect | Karlsson, Loewenstein and Seppi (2009); CMU news, Dec 2015. https://www.cmu.edu/news/stories/archives/2015/december/ostrich-effect.html | 12 Dec |\n| Researchers looked at over a million real investors; after the market fell, logins fell 9.5% | CMU news (17 Dec 2015) on Sicherman, Loewenstein, Seppi and Utkus: \"1.1 million investors\"; \"account logins fell by 9.5 percent after a decline in the previous day's stock market\" | 13 Dec |\n| Men, older investors and wealthier investors do it more | CMU: \"ostrich behavior [is] more common in men, older investors and wealthier investors\" | 13 Dec |\n| \"So even rich men hide from their bank app\" | Joke built on the line above. The study is about investment-account logins, not bank apps; the joke is Lila's, and the line before it says what was studied | 12 Dec |\n| A charge you don't see is a charge you don't stop | Common-sense line, not a research claim | 12 Dec |\n\n**Careful:** the study measured investment-account logins, not bank apps. The script now says \"over a million real investors\" (13 Dec: the CMU page doesn't say retirement accounts) and uses the banking app only for the viewer's own habit and the 10-second check. Not said: that avoiding is good or bad for returns (the study suggests it may stop overreacting; we leave it out).\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| 852 million logins and trades over two years | CMU page: \"852 million observations on day-to-day logins and trades for 1.1 million investors over two years\" |\n| When the market looked jumpy, people looked even less | CMU page: investors \"paid less attention when the VIX index indicated that future stock market volatility was expected to be high\" |\n| Your bank app shows every charge, including forgotten subscriptions | Common-sense line about the viewer's own statement, not a research claim |\n| \"The free trial from March\" | Lila's joke |\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\n#money #moneyanxiety #psychology #moneytok #personalfinance\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #moneyanxiety #psychology #moneytok #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The ostrich effect: why you avoid your banking app",
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #moneyanxiety #psychology",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "There’s a name for not opening your banking app: the ostrich effect. Researchers found people log in 9.5% less after the market falls. Who does it most (you’ll laugh), and the 10-second check that breaks the habit.\n\nBe honest: how long since you opened your banking app?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Why we avoid our banking apps (the ostrich effect)",
+    "caption": "Researchers found investors log in 9.5% less after markets fall: the ostrich effect. Why it happens, who does it most, and a 10-second check to break the habit. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Be honest: when did you last open your banking app? There’s a name for avoiding it, and researchers found who does it most 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": false
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
   "id": "shrinkflation",
   "title": "Your chocolate bar got smaller. The price didn't",
   "hook": "Your chocolate bar is getting smaller. The price isn't.",
   "status": "ready",
-  "seconds": 67,
-  "rendered": "2026-12-12",
-  "video": "videos/shrinkflation.mp4?v=3e6d4584",
-  "preview": "videos/shrinkflation.preview.mp4?v=d65b716b",
-  "mb": 26,
-  "poster": "videos/shrinkflation.jpg?v=652612ff",
+  "seconds": 69,
+  "rendered": "2026-12-13",
+  "video": "videos/shrinkflation.mp4?v=97e40e9d",
+  "preview": "videos/shrinkflation.preview.mp4?v=1f287751",
+  "mb": 36,
+  "poster": "videos/shrinkflation.jpg?v=55c064dd",
   "checks": [
    {
     "text": "Check the ONS article still says 206 shrank and 79 grew (Sep 2015 to Jun 2017), food and drink 70% of reductions, and that a smaller size at the same price counts as inflation.",
@@ -1854,97 +2248,122 @@
     "line": "Your chocolate bar is getting smaller. The price? Isn't."
    },
    {
-    "at": 4.1,
+    "at": 3.4,
     "who": "cara",
     "line": "It's called shrinkflation. And the UK's statistics office actually counted it."
    },
    {
-    "at": 8.4,
+    "at": 6.8,
     "who": "cara",
     "line": "Between twenty fifteen and twenty seventeen, two hundred and six products shrank."
    },
    {
-    "at": 13.6,
+    "at": 10.9,
+    "who": "cara",
+    "line": "Two hundred and six. In under two years."
+   },
+   {
+    "at": 13.3,
     "who": "lila",
     "line": "And how many got bigger?"
    },
    {
-    "at": 15.4,
+    "at": 14.6,
     "who": "cara",
     "line": "Seventy-nine."
    },
    {
-    "at": 16.8,
+    "at": 15.5,
+    "who": "lila",
+    "line": "Seventy-nine?! That's it?"
+   },
+   {
+    "at": 17.7,
     "who": "lila",
     "line": "So for every one that grew, more than two and a half shrank."
    },
    {
-    "at": 21,
+    "at": 21.2,
     "who": "cara",
     "line": "Mostly food and drink. Seventy percent of the shrinking."
    },
    {
-    "at": 24.4,
+    "at": 23.8,
     "who": "lila",
     "line": "Bread. Chocolate. Cereal. Even loo roll."
    },
    {
-    "at": 27.4,
+    "at": 26.2,
     "who": "lila",
     "line": "But why not just put the price up?"
    },
    {
-    "at": 29.8,
+    "at": 28.1,
     "who": "cara",
     "line": "You'd notice a price going up. Would you notice five grams?"
    },
    {
-    "at": 33.5,
+    "at": 30.8,
     "who": "cara",
     "line": "Here's the maths. Eighty-five grams down to eighty, same price…"
    },
    {
-    "at": 37.5,
+    "at": 34,
     "who": "cara",
     "line": "…you're paying about six percent more."
    },
    {
-    "at": 39.7,
+    "at": 35.6,
+    "who": "cara",
+    "line": "And that example's from the statistics office itself. Their own worked example."
+   },
+   {
+    "at": 39.5,
     "who": "lila",
     "line": "Sneaky."
    },
    {
-    "at": 41.2,
+    "at": 40.6,
+    "who": "lila",
+    "line": "That's not a chocolate bar. That's a secret price rise."
+   },
+   {
+    "at": 43.9,
     "who": "cara",
     "line": "And the statistics office counts that as inflation. Same money, less stuff."
    },
    {
-    "at": 46.2,
+    "at": 47.8,
     "who": "lila",
     "line": "Ok, so how do I catch it?"
    },
    {
-    "at": 48.9,
+    "at": 50,
     "who": "cara",
     "line": "The small number on the shelf label. The price per kilo. Or per hundred grams."
    },
    {
-    "at": 53.9,
+    "at": 53.8,
     "who": "lila",
     "line": "In the UK, bigger shops have to show it. It's the law."
    },
    {
-    "at": 57.8,
+    "at": 57,
+    "who": "cara",
+    "line": "Anywhere in the world: divide the price by the weight. Smallest number wins."
+   },
+   {
+    "at": 60.8,
     "who": "cara",
     "line": "So the bit for you: compare the unit price, not the pack."
    },
    {
-    "at": 61.8,
+    "at": 64.2,
     "who": "lila",
     "line": "Which snack do you swear got smaller?"
    }
   ],
-  "facts": "# Fact log: shrinkflation (\"Your chocolate bar got smaller. The price didn't\")\n\nChecked 13 Dec 2026. **Recheck on posting day.** UK figures: the video says \"the UK's statistics office\".\n\n| Claim in the video | Source |\n| --- | --- |\n| 206 products shrank and 79 grew, 2015 to 2017 | ONS, \"Shrinkflation: how many of our products are getting smaller?\" (21 Jan 2019): \"We identified 206 products that shrank in size and 79 that increased in size between September 2015 and June 2017.\" https://www.ons.gov.uk/economy/inflationandpriceindices/articles/theimpactofshrinkflationoncpihuk/howmanyofourproductsaregettingsmaller |\n| More than two and a half shrank for every one that grew | Same: \"2.6 times as many products reduced in size as increased in size\" |\n| Mostly food and drink, 70% | Same: food and drink \"contained 70% of the size reductions\" |\n| Bread, chocolate, cereal, loo roll | Same: larger numbers of changes in \"bread and cereals … sugar, jam, syrups, chocolate and confectionery\" and personal care \"which includes items such as toilet rolls\" |\n| 85g to 80g at the same price is about 6% more | ONS, Jan 2012 to Jun 2017 article (24 Jul 2017): the 85g to 80g chocolate bar example, \"you would in effect be paying 6% more\". https://www.ons.gov.uk/economy/inflationandpriceindices/articles/theimpactofshrinkflationoncpihuk/january2012tojune2017 |\n| It counts as inflation | 2019 article: \"If products 'shrink' in size while the price stays the same, the price has inflated\" |\n| In the UK, bigger shops have to show the unit price by law | Price Marking Order 2004, art. 5: traders must show the unit price; exceptions include pre-packed constant-quantity goods in a small shop (≤280 m²). https://www.legislation.gov.uk/uksi/2004/102 |\n| \"You'd notice a price going up. Would you notice five grams?\" | A question, not a research claim; the +10p is illustrative |\n\n**Careful:** the 85g/80g bar is the ONS's worked example, not a named product. The 2-for-5 dot grid illustrates \"2.6 times\" (rounded).\n",
+  "facts": "# Fact log: shrinkflation (\"Your chocolate bar got smaller. The price didn't\")\n\nChecked 13 Dec 2026. **Recheck on posting day.** UK figures: the video says \"the UK's statistics office\".\n\n| Claim in the video | Source |\n| --- | --- |\n| 206 products shrank and 79 grew, 2015 to 2017 | ONS, \"Shrinkflation: how many of our products are getting smaller?\" (21 Jan 2019): \"We identified 206 products that shrank in size and 79 that increased in size between September 2015 and June 2017.\" https://www.ons.gov.uk/economy/inflationandpriceindices/articles/theimpactofshrinkflationoncpihuk/howmanyofourproductsaregettingsmaller |\n| More than two and a half shrank for every one that grew | Same: \"2.6 times as many products reduced in size as increased in size\" |\n| Mostly food and drink, 70% | Same: food and drink \"contained 70% of the size reductions\" |\n| Bread, chocolate, cereal, loo roll | Same: larger numbers of changes in \"bread and cereals … sugar, jam, syrups, chocolate and confectionery\" and personal care \"which includes items such as toilet rolls\" |\n| 85g to 80g at the same price is about 6% more | ONS, Jan 2012 to Jun 2017 article (24 Jul 2017): the 85g to 80g chocolate bar example, \"you would in effect be paying 6% more\". https://www.ons.gov.uk/economy/inflationandpriceindices/articles/theimpactofshrinkflationoncpihuk/january2012tojune2017 |\n| It counts as inflation | 2019 article: \"If products 'shrink' in size while the price stays the same, the price has inflated\" |\n| In the UK, bigger shops have to show the unit price by law | Price Marking Order 2004, art. 5: traders must show the unit price; exceptions include pre-packed constant-quantity goods in a small shop (≤280 m²). https://www.legislation.gov.uk/uksi/2004/102 |\n| \"You'd notice a price going up. Would you notice five grams?\" | A question, not a research claim; the +10p is illustrative |\n\n**Careful:** the 85g/80g bar is the ONS's worked example, not a named product. The 2-for-5 dot grid illustrates \"2.6 times\" (rounded).\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| 206 in under two years | September 2015 to June 2017 is 21 months (ONS 2019 article) |\n| The 85g/80g bar is the statistics office's own worked example | ONS Jul 2017 article |\n| \"Not a chocolate bar, a secret price rise\" | Lila's line, matching ONS: \"the price has inflated\" |\n| Anywhere: divide the price by the weight, smallest number wins | Arithmetic (unit price), works in any country |\n",
   "problems": [],
   "platforms": {
    "tiktok": {
@@ -1978,7 +2397,7 @@
   "app": {
    "poster": true,
    "preview": true,
-   "full": true
+   "full": false
   },
   "web": {
    "poster": true,
@@ -1991,12 +2410,12 @@
   "title": "Tulip mania: the famous crash that mostly didn't happen",
   "hook": "A sailor ate a tulip bulb and got thrown in prison.",
   "status": "ready",
-  "seconds": 71,
-  "rendered": "2026-12-12",
-  "video": "videos/tulips.mp4?v=c53b4c77",
-  "preview": "videos/tulips.preview.mp4?v=952ec2e0",
-  "mb": 32,
-  "poster": "videos/tulips.jpg?v=1d45f67f",
+  "seconds": 68,
+  "rendered": "2026-12-13",
+  "video": "videos/tulips.mp4?v=40f6ede1",
+  "preview": "videos/tulips.preview.mp4?v=7b71e752",
+  "mb": 39,
+  "poster": "videos/tulips.jpg?v=5dab7672",
   "checks": [
    {
     "text": "Check the Smithsonian piece still has: the sailor and mansion stories as legend, the February 1637 crash, Goldgar's 'I couldn't find anybody that went bankrupt', 'pretty minor', Calvinist pamphlets, Mackay 1841.",
@@ -2029,97 +2448,112 @@
     "line": "A sailor ate a tulip bulb… and got thrown in prison."
    },
    {
-    "at": 3.6,
+    "at": 3.3,
     "who": "cara",
     "line": "Allegedly. Holland, the sixteen thirties."
    },
    {
-    "at": 6.8,
+    "at": 5.4,
     "who": "lila",
     "line": "The story goes, one bulb sold for more than a mansion in Amsterdam."
    },
    {
-    "at": 11.1,
+    "at": 8.9,
     "who": "lila",
     "line": "Then in February sixteen thirty-seven, the market crashed… and everyone was ruined."
    },
    {
-    "at": 16.7,
+    "at": 13.5,
     "who": "cara",
     "line": "That's the warning every economics class tells. The first bubble."
    },
    {
-    "at": 20.6,
+    "at": 16.3,
     "who": "cara",
     "line": "One problem. A historian went through the archives."
    },
    {
-    "at": 23.9,
+    "at": 18.9,
     "who": "cara",
     "line": "Anne Goldgar couldn't find anybody who went bankrupt."
    },
    {
-    "at": 27.5,
+    "at": 21.7,
     "who": "lila",
     "line": "Zero?!"
    },
    {
-    "at": 28.7,
+    "at": 22.5,
     "who": "cara",
     "line": "Not that many people were even involved. And the damage was pretty minor."
    },
    {
-    "at": 32.6,
+    "at": 26.3,
+    "who": "lila",
+    "line": "So the most famous crash ever… was basically a rumour?"
+   },
+   {
+    "at": 30.1,
     "who": "lila",
     "line": "So who made up the sailor?"
    },
    {
-    "at": 34.9,
+    "at": 31.8,
     "who": "cara",
     "line": "Religious pamphlets. Dutch Calvinists worried all that money would make people ungodly."
    },
    {
-    "at": 40.1,
+    "at": 35.9,
     "who": "lila",
     "line": "And then a writer put it all in a popular book. Two hundred years later."
    },
    {
-    "at": 44.4,
+    "at": 39.4,
     "who": "cara",
     "line": "Charles Mackay. And we've been repeating it ever since."
    },
    {
-    "at": 47.7,
+    "at": 41.8,
+    "who": "cara",
+    "line": "Eighteen forty-one. Great title. Questionable sources."
+   },
+   {
+    "at": 45.1,
     "who": "lila",
     "line": "Ok, but did anything actually happen?"
    },
    {
-    "at": 50.6,
+    "at": 47.4,
     "who": "cara",
     "line": "Yes. Some bulbs really went for crazy money. Then buyers just… refused to pay."
    },
    {
-    "at": 56.4,
+    "at": 51.8,
     "who": "lila",
     "line": "Petty."
    },
    {
-    "at": 57.6,
+    "at": 52.6,
+    "who": "cara",
+    "line": "Not a crash that ruined a country. More like a lot of very awkward letters."
+   },
+   {
+    "at": 56.9,
     "who": "cara",
     "line": "So the bit for you: a money story you've heard a hundred times can still be wrong."
    },
    {
-    "at": 62.6,
+    "at": 60.7,
     "who": "lila",
     "line": "Check who's telling it… and what they want you to feel."
    },
    {
-    "at": 65.6,
+    "at": 63,
     "who": "lila",
     "line": "What money fact did you grow up believing?"
    }
   ],
-  "facts": "# Fact log: tulips (\"Tulip mania: the famous crash that mostly didn't happen\")\n\nChecked 13 Dec 2026 against Smithsonian Magazine, \"There Never Was a Real Tulip Fever\" (Lorraine Boissoneault, 18 Sep 2017), interviewing historian Anne Goldgar (King's College London), author of *Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age*: https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/. **Recheck on posting day.**\n\n| Claim in the video | Source wording |\n| --- | --- |\n| The sailor ate a bulb and went to prison (said as legend: \"Allegedly\") | The article opens with the story, then: \"none of these stories are true\" |\n| One bulb sold for more than a mansion (said as \"the story goes\") | Semper Augustus \"sold for more than the cost of a mansion\" is part of the legend the article debunks |\n| The crash was in February 1637 | \"by February 1637, the bottom fell out of the market\" |\n| Told as the first bubble / an economics warning | \"economists have pointed to 17th-century tulipmania as a warning\" |\n| Goldgar couldn't find anybody who went bankrupt | \"I couldn't find anybody that went bankrupt.\" |\n| Not many people involved; damage pretty minor | \"There weren't that many people involved and the economic repercussions were pretty minor\" |\n| The stories came from pamphlets by Dutch Calvinists worried wealth was ungodly | \"those come from propaganda pamphlets published by Dutch Calvinists\"; \"Their insistence that such great wealth was ungodly\" |\n| A popular book 200 years later: Charles Mackay, 1841 | \"Charles Mackay in his popular 1841 work Extraordinary Popular Delusions and the Madness of Crowds\" (1637 to 1841 is about 200 years) |\n| Some bulbs really went for crazy money; buyers refused to pay | \"they paid incredibly high prices for some bulbs\"; \"people said, 'I don't want it anymore and I'm not going to pay for it.'\" |\n\n**Careful:** the receipt shows no real price (no figure is verified). The 1602 harbour picture stands in for the Dutch Republic generally.\n",
+  "facts": "# Fact log: tulips (\"Tulip mania: the famous crash that mostly didn't happen\")\n\nChecked 13 Dec 2026 against Smithsonian Magazine, \"There Never Was a Real Tulip Fever\" (Lorraine Boissoneault, 18 Sep 2017), interviewing historian Anne Goldgar (King's College London), author of *Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age*: https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/. **Recheck on posting day.**\n\n| Claim in the video | Source wording |\n| --- | --- |\n| The sailor ate a bulb and went to prison (said as legend: \"Allegedly\") | The article opens with the story, then: \"none of these stories are true\" |\n| One bulb sold for more than a mansion (said as \"the story goes\") | Semper Augustus \"sold for more than the cost of a mansion\" is part of the legend the article debunks |\n| The crash was in February 1637 | \"by February 1637, the bottom fell out of the market\" |\n| Told as the first bubble / an economics warning | \"economists have pointed to 17th-century tulipmania as a warning\" |\n| Goldgar couldn't find anybody who went bankrupt | \"I couldn't find anybody that went bankrupt.\" |\n| Not many people involved; damage pretty minor | \"There weren't that many people involved and the economic repercussions were pretty minor\" |\n| The stories came from pamphlets by Dutch Calvinists worried wealth was ungodly | \"those come from propaganda pamphlets published by Dutch Calvinists\"; \"Their insistence that such great wealth was ungodly\" |\n| A popular book 200 years later: Charles Mackay, 1841 | \"Charles Mackay in his popular 1841 work Extraordinary Popular Delusions and the Madness of Crowds\" (1637 to 1841 is about 200 years) |\n| Some bulbs really went for crazy money; buyers refused to pay | \"they paid incredibly high prices for some bulbs\"; \"people said, 'I don't want it anymore and I'm not going to pay for it.'\" |\n\n**Careful:** the receipt shows no real price (no figure is verified). The 1602 harbour picture stands in for the Dutch Republic generally.\n\n\n## Added 13 Dec (faster re-cut, new lines)\n\n| Claim | Source |\n| --- | --- |\n| \"The most famous crash ever was basically a rumour?\" | Lila's question; the article: the stories aren't true and the damage was minor |\n| 1841, Extraordinary Popular Delusions | Mackay quote above |\n| \"Very awkward letters\" | Joke on buyers refusing to pay |\n",
   "problems": [],
   "platforms": {
    "tiktok": {
@@ -2153,171 +2587,7 @@
   "app": {
    "poster": true,
    "preview": true,
-   "full": true
-  },
-  "web": {
-   "poster": true,
-   "preview": true,
-   "full": true
-  }
- },
- {
-  "id": "first-share",
-  "title": "A maid bought a share in 1602 and started the stock market",
-  "hook": "In 1602, a maid in Amsterdam bought a piece of a company… and started something huge.",
-  "status": "ready",
-  "seconds": 74,
-  "rendered": "2026-12-11",
-  "video": "videos/first-share.mp4?v=2b355b50",
-  "preview": "videos/first-share.preview.mp4?v=aeefe0f1",
-  "mb": 31,
-  "poster": "videos/first-share.jpg?v=d0e3c0cf",
-  "checks": [
-   {
-    "text": "Check the Euronews piece still has Article 10, the 1,143 investors and Neeltgen Cornelis’s 100 guilders.",
-    "url": "https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange"
-   },
-   {
-    "text": "Check the pension line against an official page (nidirect: pension investments such as shares change in value).",
-    "url": "https://nidirect.gov.uk/node/958"
-   },
-   {
-    "text": "Switch on the platform's AI-content setting."
-   }
-  ],
-  "pillar": "Nobody told us",
-  "why": "Explains what a share actually is through a true 1602 story with a named maid, so a scary word becomes a person. The twist (your pension may already own shares) makes it personal and saveable.",
-  "question": "Did you know you might already own shares?",
-  "formula": {
-   "hook": "A secret from 1602",
-   "receipt": "Euronews on the VOC charter: open to all residents, no minimum, 1,143 investors, Neeltgen Cornelis put in 100 guilders",
-   "loop": "What is a share, actually?",
-   "catch": "It can be worth less, sometimes nothing"
-  },
-  "funnel": {
-   "next": "newsletter",
-   "pinned": "Most people never look at what their pension is invested in. Our free 10-minute money reset has that as one of its one-minute checks. Plus one money trick a week: link in bio 💌",
-   "email": "You might already own shares",
-   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
-   "product": "The Money Reset, once it's on sale"
-  },
-  "script": [
-   {
-    "at": 0,
-    "who": "lila",
-    "line": "In 1602, a maid in Amsterdam bought a piece of a company… and started something huge."
-   },
-   {
-    "at": 6.9,
-    "who": "cara",
-    "line": "The Dutch East India Company. Ships. Spices. Trade with Asia."
-   },
-   {
-    "at": 12.4,
-    "who": "lila",
-    "line": "And they let anyone buy in?"
-   },
-   {
-    "at": 14.5,
-    "who": "cara",
-    "line": "Their rules literally said: all the residents may buy shares. No minimum."
-   },
-   {
-    "at": 20.2,
-    "who": "cara",
-    "line": "One thousand one hundred and forty-three people bought in."
-   },
-   {
-    "at": 24.3,
-    "who": "lila",
-    "line": "Including a maid called Neeltgen Cornelis. She put in a hundred guilders."
-   },
-   {
-    "at": 29.5,
-    "who": "cara",
-    "line": "Then the clever bit. You could sell your share to someone else."
-   },
-   {
-    "at": 33.8,
-    "who": "lila",
-    "line": "So people just… started trading them?"
-   },
-   {
-    "at": 37.4,
-    "who": "cara",
-    "line": "And that, babe, is a stock market."
-   },
-   {
-    "at": 40.4,
-    "who": "lila",
-    "line": "Ok but what is a share, actually?"
-   },
-   {
-    "at": 43.6,
-    "who": "cara",
-    "line": "A tiny piece of a company. If the company does well, your piece can be worth more."
-   },
-   {
-    "at": 49.3,
-    "who": "lila",
-    "line": "And if it doesn’t?"
-   },
-   {
-    "at": 51,
-    "who": "cara",
-    "line": "It can be worth less. Sometimes nothing. That part’s never optional."
-   },
-   {
-    "at": 57,
-    "who": "cara",
-    "line": "Here’s what nobody tells you. If you have a pension, it’s often invested in shares."
-   },
-   {
-    "at": 63.2,
-    "who": "lila",
-    "line": "So today: look up what your pension is invested in. Just look."
-   },
-   {
-    "at": 68,
-    "who": "lila",
-    "line": "Did you know you might already own shares?"
-   }
-  ],
-  "facts": "# Fact log: first-share (\"A maid bought a share in 1602 and started the stock market\")\n\nChecked 12 Dec 2026; rechecked 13 Dec 2026 (Euronews read in full, every line still matches). **Recheck on posting day.**\n\n| Claim in the video | Source | Checked |\n| --- | --- | --- |\n| 1602, the Dutch East India Company sold shares | Euronews, \"How a Dutch trading company started the world's first stock exchange\" (2025): \"On 20 March 1602, the Dutch East India Company… announced the first initial public offering\". https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange | 12 Dec |\n| Ships, spices, trade with Asia | General history of the VOC (Euronews; Britannica) | 12 Dec |\n| Charter said \"all the residents of these lands may buy shares\"; no minimum | Euronews quoting Article 10 of the charter; \"open to all without any set minimum investment amount\" | 12 Dec |\n| 1,143 people bought in | Euronews: \"1,143 initial investors\" (popular and secondary sources agree; scholarly figure not reopened) | 12 Dec |\n| A maid, Neeltgen Cornelis, put in 100 guilders | Euronews: \"Neeltgen Cornelis, who worked as a maid for one of the owners of the VOC. She invested 100 guilders\" | 12 Dec |\n| You could sell your share to someone else; people started trading them | Euronews: shares were tradable, transfer through the bookkeeper, \"paved the way for a secondary market\"; Petram (Columbia UP), *The World's First Stock Exchange* | 12 Dec |\n| A share is a tiny piece of a company; can be worth more, less, or nothing | Basic definition; risk stated as plainly as the upside (tea.md rule) | 12 Dec |\n| A pension is often invested in shares | nidirect (NI government): pension investments such as shares change in value. https://nidirect.gov.uk/node/958. Said as \"often\", never \"always\" | 12 Dec |\n\n**Not said:** that the maid made money, any returns, or any advice to buy shares. The ending is \"look\", not \"buy\". \"Started the stock market\" is the popular framing (Euronews headline: \"world's first stock exchange\").\n",
-  "problems": [],
-  "platforms": {
-   "tiktok": {
-    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\n#money #investing #stockmarket #moneytok #personalfinance\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
-    "settings": "AI-generated content: ON"
-   },
-   "instagram": {
-    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #investing #stockmarket #moneytok #personalfinance",
-    "settings": "Reel, share to feed. AI info label: ON"
-   },
-   "youtube": {
-    "title": "The first shares ever sold (and why you might already own some)",
-    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.\n\n#money #investing #stockmarket",
-    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
-   },
-   "facebook": {
-    "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.\n\nDid you know you might already own shares?\n\nAI-generated characters. Not financial advice.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
-    "settings": "Reel. AI label: ON"
-   },
-   "pinterest": {
-    "title": "What a share actually is, explained with the first ever stock",
-    "caption": "In 1602 the Dutch East India Company let ordinary people buy shares, which led to the first stock market. What a share is, why it can go down, and why your pension might already own some. AI-generated characters. Not financial advice.",
-    "settings": "Idea or video pin; link to caraandlila.com"
-   },
-   "x": {
-    "caption": "In 1602, a maid in Amsterdam bought a share in the Dutch East India Company. That’s how the stock market started. Here’s what a share actually is 👇\n\nAI-generated characters. Not financial advice.",
-    "reply": "Credits: Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: \"Assorted Rimshots\" Kevin MacLeod, CC BY 3.0. Edited and synced to picture.",
-    "settings": "Post the credits as the first reply"
-   }
-  },
-  "app": {
-   "poster": true,
-   "preview": true,
-   "full": true
+   "full": false
   },
   "web": {
    "poster": true,

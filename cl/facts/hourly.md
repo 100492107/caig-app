@@ -16,3 +16,13 @@ Checked 12 Dec 2026. **Recheck on posting day.**
 - These are US figures, and the video says so.
 - These figures are before tax, and the video says so.
 - No advice on what to buy.
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| "That's the median: half earn more, half earn less" | Definition of a median; BLS reports the median wage |
+| $12 lunch every workday ≈ half an hour of work | 12 ÷ 24.51 = 0.49 hours |
+| 5 days × 52 weeks ≈ $3,100, over 120 hours, about 3 weeks of full-time work | 12 × 5 × 52 = 3,120; 3,120 ÷ 24.51 = 127 hours; 127 ÷ 40 = 3.2 weeks |
+| "Works in any currency: pay divided by hours" | Arithmetic method, no figures |

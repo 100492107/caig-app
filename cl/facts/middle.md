@@ -17,3 +17,12 @@ Checked 12 Dec 2026 against each company's own 2025 annual report on SEC EDGAR, 
 - We don't say Uber owns zero cars, because the report doesn't say that.
 - We don't give a royalty percentage for Spotify, because the report gives none.
 - Airbnb's EDGAR name shows a recent change, so check the brand name on the day.
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| Revenue is counted after drivers are paid | Uber 10-K: "revenue is net of Driver and Merchant earnings" |
+| Three apps, same model | Our summary of the three reports above (connect, take a fee or licence) |
+| Middle agent ~$57,000, middle rep ~$76,000 (US) | BLS OOH: $57,400 and $76,460 (see jobs-no-degree.md) |

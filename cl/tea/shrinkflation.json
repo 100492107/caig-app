@@ -12,16 +12,15 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/lila-point-a.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
    "line": "Your chocolate bar is getting *smaller*. The price? *Isn't*.",
    "sec": 1,
-   "say": "[whispers] Your chocolate bar is getting smaller. The price? Isn't.",
+   "say": "[excited] Your chocolate bar is getting smaller. The price? Isn't.",
    "fx": [],
    "cuts": [
     {
@@ -66,7 +65,7 @@
      ]
     }
    ],
-   "head": "Shrinkflation"
+   "head": "Same price.\nLess chocolate."
   },
   {
    "who": "cara",
@@ -173,6 +172,18 @@
    ]
   },
   {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "206",
+    "small": "products, in under 2 years"
+   },
+   "line": "Two hundred and six. In under *two years*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[flat] Two hundred and six. In under two years."
+  },
+  {
    "who": "lila",
    "shot": {
     "type": "still",
@@ -221,6 +232,26 @@
    "sec": 1,
    "say": "[deadpan] Seventy-nine.",
    "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Seventy-nine?! That's *it*?",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.3
+    }
+   ],
+   "say": "[shocked] Seventy-nine?! That's it?"
   },
   {
    "who": "lila",
@@ -511,6 +542,21 @@
    ]
   },
   {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "And that example's from the statistics office *itself*. Their own worked example.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] And that example's from the statistics office itself. Their own worked example."
+  },
+  {
    "who": "lila",
    "shot": {
     "type": "still",
@@ -537,6 +583,27 @@
      "vol": 0.6
     }
    ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shopping-bags-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "That's not a chocolate bar. That's a *secret price rise*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "PRICE RISE",
+     "at": 0.9
+    }
+   ],
+   "say": "[dramatic] That's not a chocolate bar. That's a secret price rise."
   },
   {
    "who": "cara",
@@ -717,6 +784,18 @@
   {
    "who": "cara",
    "shot": {
+    "type": "card",
+    "big": "PRICE ÷ WEIGHT",
+    "small": "works in any country"
+   },
+   "line": "Anywhere in the world: divide the price by the weight. *Smallest* number wins.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] Anywhere in the world: divide the price by the weight. Smallest number wins."
+  },
+  {
+   "who": "cara",
+   "shot": {
     "type": "still",
     "src": "assets/library/cara-slow-turn-a.jpg",
     "focus": [
@@ -727,7 +806,7 @@
    },
    "line": "So the bit for you: compare the *unit price*, not the pack.",
    "sec": 1,
-   "say": "[calm] So the bit for you: compare the unit price, not the pack.",
+   "say": "[upbeat] So the bit for you: compare the unit price, not the pack.",
    "fx": [],
    "cuts": [
     {

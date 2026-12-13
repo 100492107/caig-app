@@ -12,16 +12,15 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/lila-point-a.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
    "line": "A sailor ate a *tulip bulb*… and got thrown in *prison*.",
    "sec": 1,
-   "say": "[whispers] A sailor ate a tulip bulb… and got thrown in prison.",
+   "say": "[excited] A sailor ate a tulip bulb… and got thrown in prison.",
    "fx": [],
    "cuts": [
     {
@@ -56,7 +55,7 @@
      ]
     }
    ],
-   "head": "Tulip mania"
+   "head": "The tulip crash\nthat (mostly) wasn't"
   },
   {
    "who": "cara",
@@ -100,7 +99,7 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-whisper-a.jpg",
+    "src": "assets/library/lila-point-b.jpg",
     "focus": [
      0.5,
      0.3
@@ -360,7 +359,7 @@
    },
    "line": "Not that many people were even *involved*. And the damage was *pretty minor*.",
    "sec": 1,
-   "say": "[calm] Not that many people were even involved. And the damage was pretty minor.",
+   "say": "[upbeat] Not that many people were even involved. And the damage was pretty minor.",
    "fx": [],
    "cuts": [
     {
@@ -391,6 +390,26 @@
      }
     }
    ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So the most famous crash *ever*… was basically a *rumour*?",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.4
+    }
+   ],
+   "say": "[scandalised] So the most famous crash ever… was basically a rumour?"
   },
   {
    "who": "lila",
@@ -557,6 +576,18 @@
    ]
   },
   {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "1841",
+    "small": "Extraordinary Popular Delusions"
+   },
+   "line": "Eighteen forty-one. Great title. Questionable *sources*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[dry] Eighteen forty-one. Great title. Questionable sources."
+  },
+  {
    "who": "lila",
    "shot": {
     "type": "still",
@@ -576,7 +607,7 @@
      "on": "anything",
      "shot": {
       "type": "still",
-      "src": "assets/library/lila-lean-in-b.jpg",
+      "src": "assets/library/lila-point-b.jpg",
       "focus": [
        0.5,
        0.3
@@ -660,6 +691,21 @@
      "vol": 0.6
     }
    ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Not a crash that ruined a country. More like a lot of very *awkward* letters.",
+   "sec": 1,
+   "fx": [],
+   "say": "[deadpan] Not a crash that ruined a country. More like a lot of very awkward letters."
   },
   {
    "who": "cara",

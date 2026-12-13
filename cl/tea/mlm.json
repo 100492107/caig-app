@@ -12,47 +12,22 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/lila-point-b.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
-   "line": "The US *government* has a page on MLMs. And one line *ruins* the whole pitch.",
+   "line": "One line on the US government's MLM page *ruins* the whole pitch.",
    "sec": 1,
-   "say": "[whispers] The US government has a page on MLMs. And one line ruins the whole pitch.",
-   "fx": [],
-   "cuts": [
+   "fx": [
     {
-     "on": "government",
-     "shot": {
-      "type": "still",
-      "src": "assets/library/scene-courtroom-a.jpg",
-      "focus": [
-       0.5,
-       0.3
-      ],
-      "cuts": false
-     },
-     "fx": [
-      {
-       "type": "pill",
-       "text": "FTC · US GOVERNMENT",
-       "at": 0.05,
-       "pos": "upper"
-      }
-     ]
-    },
-    {
-     "on": "ruins",
-     "shot": {
-      "type": "card",
-      "big": "ONE LINE"
-     }
+     "type": "punch",
+     "at": 0.2
     }
    ],
-   "head": "Before you join"
+   "say": "[excited] One line on the US government's MLM page ruins the whole pitch.",
+   "head": "The line that\nruins MLMs"
   },
   {
    "who": "cara",
@@ -84,6 +59,44 @@
      ]
     }
    ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "*Little or no* money? The *government* said that?",
+   "sec": 1,
+   "fx": [],
+   "say": "[shocked] Little or no money? The government said that?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Word for word. The *FTC*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "FTC.GOV",
+     "at": 0.5,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[flat] Word for word. The FTC."
   },
   {
    "who": "lila",
@@ -327,7 +340,7 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-whisper-a.jpg",
+    "src": "assets/library/lila-point-b.jpg",
     "focus": [
      0.5,
      0.3
@@ -463,6 +476,26 @@
   {
    "who": "cara",
    "shot": {
+    "type": "split",
+    "left": {
+     "label": "Paid for",
+     "value": "CUSTOMERS",
+     "color": "#1f6b4f"
+    },
+    "right": {
+     "label": "Paid for",
+     "value": "RECRUITS",
+     "color": "#c4291f"
+    }
+   },
+   "line": "Customers? Fine. *Recruits*? Red flag.",
+   "sec": 1,
+   "fx": [],
+   "say": "[dry] Customers? Fine. Recruits? Red flag."
+  },
+  {
+   "who": "cara",
+   "shot": {
     "type": "still",
     "src": "assets/library/cara-slow-turn-a.jpg",
     "focus": [
@@ -473,7 +506,7 @@
    },
    "line": "The catch: some people *do* earn. Just not *most*. Get the numbers before you *pay* anything.",
    "sec": 1,
-   "say": "[calm] The catch: some people do earn. Just not most. Get the numbers before you pay anything.",
+   "say": "[upbeat] The catch: some people do earn. Just not most. Get the numbers before you pay anything.",
    "fx": [],
    "cuts": [
     {
@@ -533,6 +566,21 @@
      "vol": 0.6
     }
    ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "And we pay *him*. Every month.",
+   "sec": 1,
+   "fx": [],
+   "say": "[laughing] And we pay him. Every month."
   },
   {
    "who": "lila",

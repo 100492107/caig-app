@@ -18,16 +18,16 @@
      0.3
     ]
    },
-   "line": "Be honest. When did you last open your *banking app*?",
+   "line": "There's a *name* for why you haven't opened your *banking app* this week.",
    "sec": 1,
    "fx": [
     {
      "type": "punch",
-     "at": 1.8
+     "at": 0.2
     }
    ],
-   "say": "[whispers] Be honest. When did you last open your banking app?",
-   "head": "Be honest"
+   "say": "[excited] There's a name for why you haven't opened your banking app this week.",
+   "head": "Why you won't open\nyour banking app"
   },
   {
    "who": "cara",
@@ -54,18 +54,18 @@
      0.3
     ]
    },
-   "line": "There’s literally a *name* for it. The ostrich effect.",
+   "line": "It's called the *ostrich effect*. Literally, head in the sand.",
    "sec": 1,
    "fx": [
     {
      "type": "pill",
      "text": "THE OSTRICH EFFECT",
-     "at": 2.0,
+     "at": 1.0,
      "pos": "lower",
      "sound": "pop"
     }
    ],
-   "say": "[excited] There’s literally a name for it. The ostrich effect."
+   "say": "[excited] It's called the ostrich effect. Literally, head in the sand."
   },
   {
    "who": "cara",
@@ -83,6 +83,56 @@
    "who": "lila",
    "shot": {
     "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "How do they even *know* that?",
+   "sec": 1,
+   "fx": [],
+   "say": "[gossiping] How do they even know that?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "852,000,000",
+    "small": "logins and trades, over two years"
+   },
+   "line": "They counted *eight hundred and fifty-two million* logins and trades. Over *two years*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] They counted eight hundred and fifty-two million logins and trades. Over two years."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-trading-floor-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "And when the market looked *jumpy*? People looked *even less*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "JUMPY MARKET = LESS LOOKING",
+     "at": 0.9,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[dry] And when the market looked jumpy? People looked even less."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
     "src": "assets/library/lila-sit-down-a.jpg",
     "focus": [
      0.5,
@@ -92,7 +142,22 @@
    "line": "So when the news is bad… people just don’t *look*?",
    "sec": 1,
    "fx": [],
-   "say": "[slowly] So when the news is bad… people just don’t look?"
+   "say": "[upbeat] So when the news is bad… people just don’t look?"
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Honestly? That's me *every* payday.",
+   "sec": 1,
+   "fx": [],
+   "say": "[laughing] Honestly? That's me every payday."
   },
   {
    "who": "cara",
@@ -209,6 +274,42 @@
    "who": "cara",
    "shot": {
     "type": "still",
+    "src": "assets/library/scene-phone-bank-app-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Your bank app shows *every* charge. Including the subscriptions you *forgot* about.",
+   "sec": 1,
+   "fx": [],
+   "say": "[dry] Your bank app shows every charge. Including the subscriptions you forgot about."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "The free trial from *March*. Still going.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.6
+    }
+   ],
+   "say": "[horrified] The free trial from March. Still going."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
     "src": "assets/library/cara-slow-turn-a.jpg",
     "focus": [
      0.5,
@@ -249,7 +350,7 @@
    "line": "So today: open the app, look at the number for *ten seconds*, and close it.",
    "sec": 1,
    "fx": [],
-   "say": "[gently] So today: open the app, look at the number for ten seconds, and close it."
+   "say": "[upbeat] So today: open the app, look at the number for ten seconds, and close it."
   },
   {
    "who": "cara",
@@ -261,10 +362,21 @@
      0.3
     ]
    },
-   "line": "No budget. No spreadsheet. Just *look*.",
+   "line": "No budget. No spreadsheet. Ten seconds is *shorter* than an ad.",
    "sec": 1,
-   "fx": [],
-   "say": "[warm] No budget. No spreadsheet. Just look."
+   "fx": [
+    {
+     "type": "check",
+     "items": [
+      "Open the app",
+      "Look for 10 seconds",
+      "Close it"
+     ],
+     "every": 0.5,
+     "title": "Today"
+    }
+   ],
+   "say": "[warm] No budget. No spreadsheet. Ten seconds is shorter than an ad."
   },
   {
    "who": "lila",

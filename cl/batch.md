@@ -19,7 +19,7 @@ Pressing the button is Joe's go-ahead to write, voice and render that many video
 5. **Check every fact** on a primary source today, and log it in `cl/facts/<id>.md` with links. If a fact can't be checked, change the script or drop the topic. Never invent anything.
    - Investing videos follow the fair, clear and not misleading standard: no buy or sell advice, no promised returns.
    - Pay figures come only from BLS or ONS.
-6. **Make it:** `npm run voices -- <id>`, then `npm run tea -- <id>` (both in `cl/video`). Watch the frames for problems. Never retry a paid ElevenLabs call that failed; mark the batch `failed` with a note instead.
+6. **Make it:** `npm run voices -- <id>` (records only new or changed lines), then `npm run tea -- <id>` (both in `cl/video`). Follow "Pace and edit" in `tea.md`: normal fast voice, the claim as the hook, something changing every 1–2 seconds. Watch the frames for problems. Never retry a paid ElevenLabs call that failed; mark the batch `failed` with a note instead.
 7. **Ship to the Studio:**
    - Run `npm run post-studio`. It decides what fits in each copy: every poster, the full video of the newest 10, every preview, then older full videos. Nothing is deleted; whatever doesn't fit in a copy is left out of that copy only.
    - Run `node scripts/studio-sync.mjs`. Send each batch it prints to the Studio artifact with `publish_files` in patch mode (`shared_live: "public"`, `artifact_title: "Cara & Lila Studio"`), chaining `base_version`, with `remove` on the last call. Then run `node scripts/studio-sync.mjs --done`.

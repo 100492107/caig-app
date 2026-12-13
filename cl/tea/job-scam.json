@@ -12,16 +12,15 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/both-shock-b.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
    "line": "Four lines that mean the job is *fake*. Straight from the US *government*.",
    "sec": 1,
-   "say": "[whispers] Four lines that mean the job is fake. Straight from the US government.",
+   "say": "[excited] Four lines that mean the job is fake. Straight from the US government.",
    "fx": [],
    "cuts": [
     {
@@ -64,7 +63,7 @@
      ]
     }
    ],
-   "head": "Is it a scam?"
+   "head": "4 lines that mean\nthe job is fake"
   },
   {
    "who": "cara",
@@ -171,6 +170,44 @@
      ]
     }
    ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Not even the *government* charges?",
+   "sec": 1,
+   "fx": [],
+   "say": "[shocked] Not even the government charges?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Their words: honest employers, *including* the federal government.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "“INCLUDING THE FEDERAL GOVERNMENT”",
+     "at": 0.8,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[flat] Their words: honest employers, including the federal government."
   },
   {
    "who": "cara",
@@ -396,6 +433,27 @@
    "who": "lila",
    "shot": {
     "type": "still",
+    "src": "assets/library/lila-shopping-bags-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So I'd just be posting *other people's* parcels?",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.9
+    }
+   ],
+   "say": "[horrified] So I'd just be posting other people's parcels?"
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
     "src": "assets/library/lila-notebook-a.jpg",
     "focus": [
      0.5,
@@ -461,7 +519,7 @@
    },
    "line": "Already paid? Contact the company you used to *send* the money, *now*. Then *report* it.",
    "sec": 1,
-   "say": "[calm] Already paid? Contact the company you used to send the money, now. Then report it.",
+   "say": "[upbeat] Already paid? Contact the company you used to send the money, now. Then report it.",
    "fx": [],
    "cuts": [
     {
@@ -480,6 +538,21 @@
      }
     }
    ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-laptop-bed-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Not in the US? Report it to your own country's *fraud service*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] Not in the US? Report it to your own country's fraud service."
   },
   {
    "who": "cara",

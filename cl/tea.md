@@ -15,7 +15,7 @@ The topic is dull or intimidating (stocks, markets, fees, how companies price), 
 | | Lila (21) | Cara (22) |
 | --- | --- | --- |
 | Job | Has the tea. Opens, builds intrigue, reacts. | Has the receipts: numbers, dates, THE LEDGER. Cuts the drama down to the fact. |
-| Rhythm | Leans in, drops her voice for the secret, speeds up for the scandal. "And nobody tells you. *Obviously.*" / "Don't be dramatic." | Opens with a number, slow and flat. Undercuts Lila with the fact. "Says you." |
+| Rhythm | Fast and normal-voiced, never whispered (Joe, 13 Dec); speeds up for the scandal. "And nobody tells you. *Obviously.*" / "Don't be dramatic." | Opens with a number, flat and quick. Undercuts Lila with the fact. "Says you." |
 | Tone | Fast, scandalised, delighted. Talks about herself in the third person when shocked. | Flat, dry, slower. Never excited about anything except a refund. |
 
 They never claim to be experts or to have done anything they haven't, and they never say what anyone should buy or sell. The caption always says: "Not financial advice."
@@ -24,7 +24,7 @@ They never claim to be experts or to have done anything they haven't, and they n
 
 ## Shape (60–75 seconds, over 1 minute for Creator Rewards)
 
-1. **Hook (0–3s):** the most surprising line of the story, said like a secret, on the most expressive face. No preamble, no "so, today", no "tea".
+1. **Hook (0–3s):** the claim itself, spoken straight away in a normal, quick voice (never whispered, no shush pose), with the same claim as the headline on screen. No preamble, no "so, today", no "be honest", no "tea" (Joe, 13 Dec).
 2. **Reality check:** Cara undercuts it with a number.
 3. **The scandal:** the boring fact, framed as a secret ("decided in 1991").
 4. **Proof:** something you can see: a date, a number, a gov.uk screen.
@@ -116,3 +116,10 @@ Every post covers making money, investing, insights and the rest of the pillars,
 - **Every video also logs** its email follow-up idea (a subject line for the weekly newsletter that continues the story) and which comments to answer, because the questions in the comments are the product research.
 
 Never: income promises, "I made $X", fake urgency, or a link we haven't checked on the day.
+
+
+## Pace and edit (Joe, 13 Dec: "videos are poor… voices too slow… huge pauses… just captions")
+
+- **Voice:** no `[whispers]`, `[slowly]`, `[gently]` or similar tags. `voice-prep.mjs` cuts every pause inside a line to a breath, speeds the voice up a little (pitch kept) and levels it to -14 LUFS; beats play back to back with no gap. Aim for 205–225 words so the faster cut still lands at 60–75 seconds.
+- **Something changes every 1–2 seconds:** the picture reframes on each phrase break, every *highlighted* word punches in with a soft pop, a new picture whips in with a blur and a swish, number cards count up over the beat's own picture, and stamps and punches shake the frame. Still give most beats an fx or a cut (pill, mark, check, stamp, receipt, split); a plain still with captions only is the exception.
+- **Lines are named by their words** (`cl/voices/<id>/<who>-<hash>.mp3`), so changing or adding a line only records that line again.

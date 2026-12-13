@@ -14,3 +14,13 @@ Checked 13 Dec 2026. **Recheck on posting day.** UK figures: the video says "the
 | "You'd notice a price going up. Would you notice five grams?" | A question, not a research claim; the +10p is illustrative |
 
 **Careful:** the 85g/80g bar is the ONS's worked example, not a named product. The 2-for-5 dot grid illustrates "2.6 times" (rounded).
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| 206 in under two years | September 2015 to June 2017 is 21 months (ONS 2019 article) |
+| The 85g/80g bar is the statistics office's own worked example | ONS Jul 2017 article |
+| "Not a chocolate bar, a secret price rise" | Lila's line, matching ONS: "the price has inflated" |
+| Anywhere: divide the price by the weight, smallest number wins | Arithmetic (unit price), works in any country |

@@ -15,3 +15,12 @@ Checked 13 Dec 2026 against Smithsonian Magazine, "There Never Was a Real Tulip 
 | Some bulbs really went for crazy money; buyers refused to pay | "they paid incredibly high prices for some bulbs"; "people said, 'I don't want it anymore and I'm not going to pay for it.'" |
 
 **Careful:** the receipt shows no real price (no figure is verified). The 1602 harbour picture stands in for the Dutch Republic generally.
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| "The most famous crash ever was basically a rumour?" | Lila's question; the article: the stories aren't true and the damage was minor |
+| 1841, Extraordinary Popular Delusions | Mackay quote above |
+| "Very awkward letters" | Joke on buyers refusing to pay |

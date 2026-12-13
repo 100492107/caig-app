@@ -8,6 +8,7 @@ import { renderMedia, selectComposition } from '@remotion/renderer';
 import { existsSync, readFileSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
+import { voiceName } from './voices.mjs';
 import { fileURLToPath } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -23,7 +24,8 @@ props.id ??= id;
 const dur = (p) => Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p]).toString().trim());
 let voiced = 0;
 props.beats.forEach((b, i) => {
-  const v = `voices/${id}/${String(i + 1).padStart(2, '0')}.mp3`;
+  const named = b.line && b.who ? `voices/${id}/${voiceName(b)}` : '';
+  const v = named && existsSync(path.join(CL, named)) ? named : `voices/${id}/${String(i + 1).padStart(2, '0')}.mp3`;
   if (b.line && existsSync(path.join(CL, v))) { b.voice = v; b.sec = Math.max(b.sec, dur(path.join(CL, v)) + 0.2); voiced++; }
 });
 const files = [];

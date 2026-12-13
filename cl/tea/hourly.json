@@ -12,39 +12,32 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/lila-point-a.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
-   "line": "Your salary is hiding a *smaller* number. And once you see it, you can't *unsee* it.",
+   "line": "Fifty-one thousand a year sounds *good*. Until you see the *hourly* number.",
    "sec": 1,
-   "say": "[whispers] Your salary is hiding a smaller number. And once you see it, you can't unsee it.",
-   "fx": [],
-   "cuts": [
+   "fx": [
     {
-     "on": "smaller",
-     "shot": {
-      "type": "card",
-      "big": "$51,000\na year"
-     }
-    },
-    {
-     "on": "unsee",
-     "shot": {
-      "type": "card",
-      "big": "$24.51\nan hour"
-     },
-     "fx": [
-      {
-       "type": "flash"
-      }
-     ]
+     "type": "punch",
+     "at": 0.2
     }
    ],
-   "head": "Your real number"
+   "say": "[excited] Fifty-one thousand a year sounds good. Until you see the hourly number.",
+   "head": "$51,000 a year\n= how much an hour?",
+   "cuts": [
+    {
+     "on": "until",
+     "shot": {
+      "type": "card",
+      "big": "$51,000",
+      "small": "a year, before tax"
+     }
+    }
+   ]
   },
   {
    "who": "cara",
@@ -158,6 +151,39 @@
       }
      ],
      "sound": "ding"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "And that's the *median*. Half of US workers earn *more*, half earn *less*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] And that's the median. Half of US workers earn more, half earn less.",
+   "cuts": [
+    {
+     "on": "half",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "Half earn",
+       "value": "MORE",
+       "color": "#1f6b4f"
+      },
+      "right": {
+       "label": "Half earn",
+       "value": "LESS",
+       "color": "#c4291f"
+      }
+     }
     }
    ]
   },
@@ -289,6 +315,87 @@
      "vol": 0.6
     }
    ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Ok, now do my *lunch*. Twelve dollars, every workday.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "$12 LUNCH",
+     "at": 0.6,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[gossiping] Ok, now do my lunch. Twelve dollars, every workday."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "30 MIN",
+    "small": "of work, every day"
+   },
+   "line": "That's about *half an hour* of work. Every single day.",
+   "sec": 1,
+   "fx": [],
+   "say": "[deadpan] That's about half an hour of work. Every single day."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "receipt",
+    "title": "Lunch, for a year",
+    "rows": [
+     {
+      "text": "$12 × 5 days",
+      "amount": "$60"
+     },
+     {
+      "text": "× 52 weeks",
+      "amount": "$3,120"
+     }
+    ],
+    "total": {
+     "text": "Hours of work",
+     "amount": "127"
+    }
+   },
+   "line": "Five days, fifty-two weeks: about *three thousand one hundred*. Over *a hundred and twenty* hours.",
+   "sec": 1,
+   "fx": [],
+   "say": "[flat] Five days, fifty-two weeks: about three thousand one hundred. Over a hundred and twenty hours."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "That's *three weeks* of my life. For *sandwiches*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "3 WEEKS",
+     "at": 0.5
+    }
+   ],
+   "say": "[dramatic] That's three weeks of my life. For sandwiches."
   },
   {
    "who": "cara",
@@ -429,7 +536,7 @@
    },
    "line": "The catch: tax depends on *where* you live. Your take-home is *smaller*.",
    "sec": 1,
-   "say": "[calm] The catch: tax depends on where you live. Your take-home is smaller.",
+   "say": "[upbeat] The catch: tax depends on where you live. Your take-home is smaller.",
    "fx": [],
    "cuts": [
     {
@@ -447,6 +554,29 @@
      }
     }
    ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "These are *US* numbers. But it works in *any* currency: your pay, divided by your *hours*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "PAY ÷ HOURS",
+     "at": 1.2,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[clearly] These are US numbers. But it works in any currency: your pay, divided by your hours."
   },
   {
    "who": "lila",

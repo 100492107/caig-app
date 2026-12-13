@@ -12,16 +12,15 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/lila-gasp-b.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
    "line": "Daydreaming about your *dream job* might make you *less* likely to get it. There's a *study*.",
    "sec": 1,
-   "say": "[whispers] Daydreaming about your dream job might make you less likely to get it. There's a study.",
+   "say": "[excited] Daydreaming about your dream job might make you less likely to get it. There's a study.",
    "fx": [],
    "cuts": [
     {
@@ -51,7 +50,7 @@
      }
     }
    ],
-   "head": "Manifesting, but…"
+   "head": "Daydreaming could\ncost you the job"
   },
   {
    "who": "cara",
@@ -134,6 +133,41 @@
     "focus": [
      0.5,
      0.3
+    ]
+   },
+   "line": "*Worse*? From *daydreaming*?",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.3
+    }
+   ],
+   "say": "[shocked] Worse? From daydreaming?"
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Measured weeks to *months* later.",
+   "sec": 1,
+   "fx": [],
+   "say": "[flat] Measured weeks to months later."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
     ],
     "cuts": false
    },
@@ -169,7 +203,7 @@
    },
    "line": "Not quite. *Expecting* success helped. Daydreaming it as already *done* didn't.",
    "sec": 1,
-   "say": "[calm] Not quite. Expecting success helped. Daydreaming it as already done didn't.",
+   "say": "[upbeat] Not quite. Expecting success helped. Daydreaming it as already done didn't.",
    "fx": [],
    "cuts": [
     {
@@ -291,7 +325,7 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-whisper-a.jpg",
+    "src": "assets/library/lila-point-b.jpg",
     "focus": [
      0.5,
      0.3
@@ -380,6 +414,33 @@
      }
     }
    ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "77",
+    "small": "kids, split at random"
+   },
+   "line": "Seventy-seven kids, split at *random*. Better attendance and *behaviour*, too.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] Seventy-seven kids, split at random. Better attendance and behaviour, too."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So the daydream is the *wish*. The obstacle is the *work*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[thoughtful] So the daydream is the wish. The obstacle is the work."
   },
   {
    "who": "lila",
@@ -482,7 +543,7 @@
    },
    "line": "The catch: these are *small* studies, not a promise. It helps you *act*. You still do the thing.",
    "sec": 1,
-   "say": "[calm] The catch: these are small studies, not a promise. It helps you act. You still do the thing.",
+   "say": "[upbeat] The catch: these are small studies, not a promise. It helps you act. You still do the thing.",
    "fx": [],
    "cuts": [
     {

@@ -17,3 +17,11 @@ Checked 12 Dec 2026 on two US Federal Trade Commission consumer advice pages:
 **Careful:**
 - US advice. The end card says to report it to your own country's fraud service if you're not in the US (a general pointer, not a claim about any one service).
 - "Five grand a week from your phone" is a joke setup, not a quote from anyone.
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| Not even the government charges; "including the federal government" | FTC quote above |
+| Not in the US: report it to your own country's fraud service | General pointer (see Careful) |

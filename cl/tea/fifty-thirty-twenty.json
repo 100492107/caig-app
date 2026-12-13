@@ -12,22 +12,35 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-whisper-a.jpg",
+    "src": "assets/library/lila-point-a.jpg",
     "focus": [
      0.5,
      0.3
     ]
    },
-   "line": "There's a budget rule so simple it fits on a *sticky note*.",
+   "line": "This budget rule says *half* your pay goes on needs. We tried it on *our* flat. It did *not* fit.",
    "sec": 1,
    "fx": [
     {
      "type": "punch",
-     "at": 1.4
+     "at": 0.2
     }
    ],
-   "say": "[whispers] There's a budget rule so simple it fits on a sticky note.",
-   "head": "50/30/20"
+   "say": "[excited] This budget rule says half your pay goes on needs. We tried it on our flat. It did not fit.",
+   "head": "We tried 50/30/20.\nIt didn't fit.",
+   "cuts": [
+    {
+     "on": "we",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/both-receipt-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ]
+     }
+    }
+   ]
   },
   {
    "who": "cara",
@@ -76,6 +89,32 @@
    "sec": 1,
    "fx": [],
    "say": "[clearly] And twenty on savings, or paying off debt."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "No tracking every penny. Just *three* buckets.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "check",
+     "items": [
+      "Needs",
+      "Wants",
+      "Savings"
+     ],
+     "every": 0.35,
+     "title": "Three buckets"
+    }
+   ],
+   "say": "[clearly] No tracking every penny. Just three buckets."
   },
   {
    "who": "lila",
@@ -148,10 +187,10 @@
      0.3
     ]
    },
-   "line": "So obviously, we tried it on *our* flat.",
+   "line": "So. Obviously. We tried it on *our* flat.",
    "sec": 1,
    "fx": [],
-   "say": "[excited] So obviously, we tried it on our flat."
+   "say": "[excited] So. Obviously. We tried it on our flat."
   },
   {
    "who": "cara",
@@ -188,6 +227,52 @@
   {
    "who": "cara",
    "shot": {
+    "type": "receipt",
+    "title": "£/$2,000 a month",
+    "rows": [
+     {
+      "text": "Needs 50%",
+      "amount": "1,000",
+      "hot": true
+     },
+     {
+      "text": "Wants 30%",
+      "amount": "600"
+     },
+     {
+      "text": "Savings 20%",
+      "amount": "400"
+     }
+    ]
+   },
+   "line": "Then wants get *six hundred*. Savings, *four hundred*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[flat] Then wants get six hundred. Savings, four hundred."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Six hundred on *fun*? In *this* economy?",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.4
+    }
+   ],
+   "say": "[shocked] Six hundred on fun? In this economy?"
+  },
+  {
+   "who": "cara",
+   "shot": {
     "type": "still",
     "src": "assets/library/cara-eyeroll-a.jpg",
     "focus": [
@@ -197,7 +282,13 @@
    },
    "line": "Which is the bit *nobody tells you*.",
    "sec": 1,
-   "fx": [],
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "NOBODY TELLS YOU",
+     "at": 0.4
+    }
+   ],
    "say": "[deadpan] Which is the bit nobody tells you."
   },
   {
@@ -213,7 +304,17 @@
    "line": "When rent takes most of your pay, the fifty *won't fit*. That doesn't mean you've *failed*.",
    "sec": 1,
    "fx": [],
-   "say": "[warm] When rent takes most of your pay, the fifty won't fit. That doesn't mean you've failed."
+   "say": "[warm] When rent takes most of your pay, the fifty won't fit. That doesn't mean you've failed.",
+   "cuts": [
+    {
+     "on": "that",
+     "shot": {
+      "type": "card",
+      "big": "NOT A FAIL",
+      "small": "it’s a squeeze"
+     }
+    }
+   ]
   },
   {
    "who": "lila",
@@ -227,7 +328,13 @@
    },
    "line": "So the rule's *useless*?",
    "sec": 1,
-   "fx": [],
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.6
+    }
+   ],
    "say": "[honest] So the rule's useless?"
   },
   {
@@ -246,6 +353,18 @@
    "say": "[patient] No. It's a check, not a test you pass. It shows you where the pressure is."
   },
   {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "70%",
+    "small": "needs? that’s where the squeeze is"
+   },
+   "line": "If needs take *seventy* percent, you know *exactly* where the squeeze is.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] If needs take seventy percent, you know exactly where the squeeze is."
+  },
+  {
    "who": "lila",
    "shot": {
     "type": "still",
@@ -257,7 +376,15 @@
    },
    "line": "So the bit for you: add up your needs, and work out what *percent* of your pay they take.",
    "sec": 1,
-   "fx": [],
+   "fx": [
+    {
+     "type": "pill",
+     "text": "NEEDS ÷ PAY",
+     "at": 1.6,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
    "say": "[warm] So the bit for you: add up your needs, and work out what percent of your pay they take."
   },
   {
@@ -279,7 +406,7 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/lila-point-a.jpg",
     "focus": [
      0.5,
      0.3

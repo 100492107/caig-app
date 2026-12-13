@@ -15,3 +15,12 @@ Checked 12 Dec 2026 against the PubMed record and abstract: Galinsky, A. D. & Mu
 - The study used negotiation experiments (face to face and by email), not real salary talks. The video says "a study" and puts "Research, not a promise" on screen.
 - "Researched, said first, and on the high side of fair" is our step, not the paper's. It is framed as the bit for you, not as a finding.
 - Not confirmed and not used: any study showing that people who negotiate their salary get paid more (Marks & Harold 2011 couldn't be found on PubMed). Don't claim it until it's read on the paper.
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| Either side, buyer or seller | Abstract: whichever side made the first offer |
+| The dress from 200 to 80 | Illustration of an anchor, said as "like", not a study finding |
+| Face to face and by email | Paper's experiments (see Careful) |

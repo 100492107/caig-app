@@ -12,16 +12,15 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/both-shock-a.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
    "line": "One percent sounds *tiny*, right? It can cost you nearly *thirty thousand dollars*.",
    "sec": 1,
-   "say": "[whispers] One percent sounds tiny, right? It can cost you nearly thirty thousand dollars.",
+   "say": "[excited] One percent sounds tiny, right? It can cost you nearly thirty thousand dollars.",
    "fx": [],
    "cuts": [
     {
@@ -45,7 +44,7 @@
      ]
     }
    ],
-   "head": "The 1% fee"
+   "head": "A 1% fee =\n$30,000 gone"
   },
   {
    "who": "cara",
@@ -562,6 +561,21 @@
    "who": "lila",
    "shot": {
     "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So the *boring* number is the *expensive* one.",
+   "sec": 1,
+   "fx": [],
+   "say": "[scandalised] So the boring number is the expensive one."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
     "src": "assets/library/lila-phone-horror-a.jpg",
     "focus": [
      0.5,
@@ -658,6 +672,29 @@
      ]
     }
    ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "They even say some fees are *negotiable*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "FEES CAN BE NEGOTIABLE",
+     "at": 0.8,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[smug] They even say some fees are negotiable."
   },
   {
    "who": "cara",

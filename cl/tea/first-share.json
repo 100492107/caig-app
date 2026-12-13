@@ -12,22 +12,44 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-whisper-a.jpg",
+    "src": "assets/library/both-lean-in-a.jpg",
     "focus": [
      0.5,
      0.3
     ]
    },
-   "line": "In 1602, a *maid* in Amsterdam bought a piece of a company… and started something huge.",
+   "line": "The first stock market started with *ordinary* people. Including a *maid*, in sixteen-oh-two.",
    "sec": 1,
    "fx": [
     {
      "type": "punch",
-     "at": 2.2
+     "at": 0.2
     }
    ],
-   "say": "[whispers] In 1602, a maid in Amsterdam bought a piece of a company… [normal] and started something huge.",
-   "head": "Amsterdam, 1602"
+   "say": "[excited] The first stock market started with ordinary people. Including a maid, in sixteen-oh-two.",
+   "head": "A maid, 1602,\nand the first shares",
+   "cuts": [
+    {
+     "on": "maid",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-dutch-harbour-1602-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ]
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "AMSTERDAM, 1602",
+       "at": 0.2,
+       "pos": "lower",
+       "sound": "pop"
+      }
+     ]
+    }
+   ]
   },
   {
    "who": "cara",
@@ -51,6 +73,18 @@
     }
    ],
    "say": "[dry] The Dutch East India Company. Ships. Spices. Trade with Asia."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "20 MARCH 1602",
+    "small": "the first public share offer"
+   },
+   "line": "The first ever *public share offer*. March sixteen-oh-two.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] The first ever public share offer. March sixteen-oh-two."
   },
   {
    "who": "lila",
@@ -131,6 +165,33 @@
    "say": "[gossiping] Including a maid called Neeltgen Cornelis. She put in a hundred guilders."
   },
   {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "On a *maid's* wage? *Iconic*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[delighted] On a maid's wage? Iconic."
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "3,674,945",
+    "small": "guilders raised"
+   },
+   "line": "Altogether, about *three point seven million* guilders.",
+   "sec": 1,
+   "fx": [],
+   "say": "[flat] Altogether, about three point seven million guilders."
+  },
+  {
    "who": "cara",
    "shot": {
     "type": "still",
@@ -142,7 +203,15 @@
    },
    "line": "Then the clever bit. You could *sell* your share to someone else.",
    "sec": 1,
-   "fx": [],
+   "fx": [
+    {
+     "type": "pill",
+     "text": "SELL IT ON",
+     "at": 1.2,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
    "say": "[knowing] Then the clever bit. You could sell your share to someone else."
   },
   {
@@ -158,7 +227,20 @@
    "line": "So people just… started trading them?",
    "sec": 1,
    "fx": [],
-   "say": "[intrigued] So people just… started trading them?"
+   "say": "[intrigued] So people just… started trading them?",
+   "cuts": [
+    {
+     "on": "trading",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-trading-floor-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ]
+     }
+    }
+   ]
   },
   {
    "who": "cara",
@@ -191,6 +273,27 @@
    "who": "lila",
    "shot": {
     "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "So it started with *normal* people. Not just rich men in *suits*.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "mark",
+     "ok": true,
+     "at": 0.9
+    }
+   ],
+   "say": "[excited] So it started with normal people. Not just rich men in suits."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
     "src": "assets/library/lila-sit-down-a.jpg",
     "focus": [
      0.5,
@@ -199,7 +302,12 @@
    },
    "line": "Ok but what *is* a share, actually?",
    "sec": 1,
-   "fx": [],
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.6
+    }
+   ],
    "say": "[honest] Ok but what is a share, actually?"
   },
   {
@@ -227,7 +335,13 @@
    },
    "line": "And if it *doesn’t*?",
    "sec": 1,
-   "fx": [],
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.5
+    }
+   ],
    "say": "[worried] And if it doesn’t?"
   },
   {
@@ -300,6 +414,21 @@
    "sec": 1,
    "fx": [],
    "say": "[clearly] So today: look up what your pension is invested in. Just look."
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Ten minutes. Less time than a *face mask*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[playful] Ten minutes. Less time than a face mask."
   },
   {
    "who": "lila",

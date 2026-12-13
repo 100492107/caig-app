@@ -11,3 +11,13 @@ Checked 12 Dec 2026; rechecked 13 Dec 2026 (CMU page read in full). **Recheck on
 | A charge you don't see is a charge you don't stop | Common-sense line, not a research claim | 12 Dec |
 
 **Careful:** the study measured investment-account logins, not bank apps. The script now says "over a million real investors" (13 Dec: the CMU page doesn't say retirement accounts) and uses the banking app only for the viewer's own habit and the 10-second check. Not said: that avoiding is good or bad for returns (the study suggests it may stop overreacting; we leave it out).
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| 852 million logins and trades over two years | CMU page: "852 million observations on day-to-day logins and trades for 1.1 million investors over two years" |
+| When the market looked jumpy, people looked even less | CMU page: investors "paid less attention when the VIX index indicated that future stock market volatility was expected to be high" |
+| Your bank app shows every charge, including forgotten subscriptions | Common-sense line about the viewer's own statement, not a research claim |
+| "The free trial from March" | Lila's joke |

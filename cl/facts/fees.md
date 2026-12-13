@@ -16,3 +16,11 @@ Checked 13 Dec 2026 against the SEC Office of Investor Education and Advocacy, I
 | 4% is just an example; returns go up and down | Our risk line (fair, clear, not misleading); the bulletin's figures are illustrative |
 
 **Careful:** charts are drawn shapes; only the stated figures are real. No product named, no advice to move money.
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| "The boring number is the expensive one" | Lila's reaction to the SEC example, not a separate claim |
+| Some fees are negotiable | SEC bulletin: "In some cases, fees are negotiable" (said as "some") |

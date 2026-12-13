@@ -12,16 +12,15 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-lean-in-a.jpg",
+    "src": "assets/library/lila-point-a.jpg",
     "focus": [
      0.5,
      0.3
-    ],
-    "cuts": false
+    ]
    },
    "line": "Uber doesn't drive you *anywhere*. Its own *annual report* says so.",
    "sec": 1,
-   "say": "[whispers] Uber doesn't drive you anywhere. Its own annual report says so.",
+   "say": "[excited] Uber doesn't drive you anywhere. Its own annual report says so.",
    "fx": [],
    "cuts": [
     {
@@ -52,7 +51,7 @@
      }
     }
    ],
-   "head": "Who makes the money?"
+   "head": "Uber doesn't\ndrive you"
   },
   {
    "who": "cara",
@@ -168,6 +167,18 @@
      ]
     }
    ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "FEES",
+    "small": "drivers’ earnings aren’t Uber’s revenue"
+   },
+   "line": "Its revenue is counted *after* drivers are paid. Their earnings aren't *Uber's* money.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] Its revenue is counted after drivers are paid. Their earnings aren't Uber's money."
   },
   {
    "who": "lila",
@@ -330,7 +341,7 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-whisper-a.jpg",
+    "src": "assets/library/lila-point-b.jpg",
     "focus": [
      0.5,
      0.3
@@ -375,6 +386,29 @@
      ]
     }
    ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "Three different apps. *Same* business model.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "SAME MODEL",
+     "at": 0.7,
+     "pos": "lower",
+     "sound": "pop"
+    }
+   ],
+   "say": "[smug] Three different apps. Same business model."
   },
   {
    "who": "cara",
@@ -480,6 +514,21 @@
    ]
   },
   {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "line": "*Weeks* without a sale? I'd *cry*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[horrified] Weeks without a sale? I'd cry."
+  },
+  {
    "who": "cara",
    "shot": {
     "type": "still",
@@ -492,7 +541,7 @@
    },
    "line": "Sales reps usually get a *salary* plus commission. Safer. Less *upside*.",
    "sec": 1,
-   "say": "[calm] Sales reps usually get a salary plus commission. Safer. Less upside.",
+   "say": "[upbeat] Sales reps usually get a salary plus commission. Safer. Less upside.",
    "fx": [],
    "cuts": [
     {
@@ -515,6 +564,26 @@
      }
     }
    ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Real estate agent",
+     "value": "$57,400",
+     "color": "#1f6b4f"
+    },
+    "right": {
+     "label": "Sales rep",
+     "value": "$76,460",
+     "color": "#1f6b4f"
+    }
+   },
+   "line": "In the US, the middle agent earns about *fifty-seven thousand*. The middle rep, about *seventy-six*.",
+   "sec": 1,
+   "fx": [],
+   "say": "[clearly] In the US, the middle agent earns about fifty-seven thousand. The middle rep, about seventy-six."
   },
   {
    "who": "lila",

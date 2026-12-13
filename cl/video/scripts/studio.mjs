@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, copyFi
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
+import { prepBeats } from './voice-prep.mjs';
 import { fileURLToPath } from 'node:url';
 import { buildPost } from './post.mjs';
 
@@ -20,11 +21,11 @@ const posts = [];
 // The script with start times, from the voice files (the render uses the same lengths), so the Studio can show what plays in the first 10 seconds.
 const scriptOf = (id, props) => {
   let t = 0;
-  return props.beats.map((b, i) => {
-    const f = path.join(CL, 'voices', id, `${String(i + 1).padStart(2, '0')}.mp3`);
-    const d = existsSync(f) ? Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString().trim()) : (b.sec || 1);
+  const p = JSON.parse(JSON.stringify(props));
+  prepBeats(p, id, { words: false });
+  return p.beats.map((b) => {
     const row = { at: Math.round(t * 10) / 10, who: b.who, line: String(b.line || '').replace(/\*/g, '') };
-    t += Math.max(d + (props.gap ?? 0.05), b.sec || 0);
+    t += b.sec;
     return row;
   });
 };

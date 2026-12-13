@@ -14,3 +14,12 @@ Checked 12 Dec 2026; rechecked 13 Dec 2026 (Euronews read in full, every line st
 | A pension is often invested in shares | nidirect (NI government): pension investments such as shares change in value. https://nidirect.gov.uk/node/958. Said as "often", never "always" | 12 Dec |
 
 **Not said:** that the maid made money, any returns, or any advice to buy shares. The ending is "look", not "buy". "Started the stock market" is the popular framing (Euronews headline: "world's first stock exchange").
+
+
+## Added 13 Dec (faster re-cut, new lines)
+
+| Claim | Source |
+| --- | --- |
+| The first public share offer, March 1602 | Euronews: "On 20 March 1602 … announced the first initial public offering" |
+| About 3.7 million guilders raised | Euronews: "A sum of 3,674,945 guilders was raised from the 1,143 initial investors" (read 13 Dec) |
+| It started with normal people, not just the rich | Charter open to "all the residents", no minimum; a maid was among the investors |
