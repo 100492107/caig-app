@@ -89,7 +89,7 @@ Every fact is checked on a primary source on the day. No advice on what to buy o
 - **Earning beats saving for reach.** Salary negotiation videos reached 6–13M views, and "how I learned a high-paid skill" reached 19.6M. Shelby Haas's sales and money videos reach 1.4–6.5M, with saves as high as 8% of viewers.
 - **People save the exact words and share the one-line insight.** How-tos with scripts get saved; "how X really makes money" gets shared.
 - **Our edge still holds:** creators prove things with their lifestyle, and we prove them with receipts.
-- The full research, the winning formula and the scripts are in `make-more.md`. Make more is now 55% of videos.
+- The full research, the winning formula and the scripts are in `make-more.md`. Since 13 Dec the six pillars get even shares, picked at random (`tea.md`).
 
 ## Sources
 

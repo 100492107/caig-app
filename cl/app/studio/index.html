@@ -111,6 +111,9 @@ main{max-width:1180px;margin:0 auto;padding:18px var(--r) 32px var(--l);display:
 .save{width:min(100%,340px);display:grid;gap:6px}
 .save button{width:100%}
 .note{font-size:14px;color:var(--soft);text-align:center;min-height:1.5em}
+a.btn{display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;min-height:52px;border-radius:14px;padding:12px 16px;text-align:center}
+.archived{position:absolute;inset:auto 16px 16px;margin:0;color:#fff;font-size:14px;text-align:center}
+.slate .noimg{display:block;width:56px;height:100px;border-radius:10px;background:#2c5146}
 .steps{display:grid;gap:14px;align-content:start}
 .head{display:grid;gap:10px}
 .head h2{font-size:clamp(24px,6vw,32px);text-wrap:balance}
@@ -173,6 +176,18 @@ details.more[open]>summary::after{content:"–"}
 .form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:end}
 .form label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--soft)}
 .form input{font:700 18px Inter,system-ui,sans-serif;min-height:48px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.batch{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.batch input{max-width:120px}
+@media(min-width:700px){.batch{grid-template-columns:120px minmax(0,1fr);align-items:start}}
+.batch label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--soft)}
+.batch input,.batch textarea{font:600 17px Inter,system-ui,sans-serif;min-height:48px;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);width:100%;resize:vertical}
+.batch input{font-weight:800;font-size:20px;text-align:center}
+.batch button{grid-column:1/-1;min-height:52px;font-size:17px}
+.batch textarea:focus-visible,.batch input:focus-visible{outline:3px solid var(--tomato);outline-offset:2px}
+.reqs{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.reqs li{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:12px;background:var(--bg);font-size:14px}
+.reqs li b{font-weight:700}.reqs li em{font-style:normal;color:var(--soft);white-space:nowrap}
+.reqs li.making em{color:var(--tomato);font-weight:700}.reqs li.done em{color:var(--ok);font-weight:700}
 .form .wide,.form button{grid-column:1/-1}
 .ncard{border:2px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:12px}
 .ncard h4{font-size:22px;display:flex;justify-content:space-between;gap:8px}
@@ -242,7 +257,7 @@ const PNAME = Object.fromEntries(PLAT.map(([k, n]) => [k, n]));
 const METRICS = [['hold10', 'Still watching at 0:10, %'], ['views', 'Views'], ['likes', 'Likes'], ['comments', 'Comments'], ['shares', 'Shares'], ['saves', 'Saves'], ['follows', 'New follows'], ['watch', 'Watched to the end, %']];
 const LAUNCH = new Date(2026, 11, 14);
 const PER_DAY = 3, BANK_GOAL = 5, HOLD_GOAL = 90;
-const PILLARS = [['Make more', 55], ['They’re getting you', 12], ['Nobody told us', 12], ['Money drama', 8], ['Skint glow-up', 8], ['The feeling', 5]];
+const PILLARS = ['Make more', 'They’re getting you', 'Nobody told us', 'Money drama', 'Skint glow-up', 'The feeling'].map((n) => [n, 17]); // even shares (Joe, 13 Dec)
 const pkey = (s) => String(s || '').replace(/[’']/g, '').toLowerCase();
 const GOALS = [
   { label: '10 videos live', by: new Date(2026, 11, 24), val: (s) => s.live, goal: 10 },
@@ -298,7 +313,8 @@ const KILL = ['Any video at 3× the median views gets 3 remakes with new topics 
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
-const BUILT = '12 Dec, 23:43';
+const REPO = '100492107/caraandlila-studio', WEB = 'https://100492107.github.io/caraandlila-studio/'; // the public copy of Studio, and where batch requests go when it's opened outside Claude
+const BUILT = '13 Dec, 08:49';
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const num = (n) => { n = Number(n) || 0; return n >= 10000 ? new Intl.NumberFormat('en-GB', { notation: 'compact', maximumFractionDigits: 1 }).format(n) : n.toLocaleString('en-GB'); };
 const gbp = (n) => { n = Number(n) || 0; return '£' + n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
@@ -309,8 +325,12 @@ const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 const secs = (t) => `0:${String(Math.floor(t)).padStart(2, '0')}`;
 
 let posts = [], cur = null, open = store.get('cl-tab', 'tiktok'), view = 'today', numVid = null, pf = store.get('cl-pf', '');
+let batches = {}, ghBatches = [], local = false;
 let posted = {}, stats = {}, counts = {}, db = null, downloads = null, playing = false, dirty = false;
 const isPosted = (id, k) => !!posted[id + '__' + k];
+// Which files this copy holds (the Claude copy and the GitHub copy have different space; see studio.mjs). Older lists have no flags: assume all.
+const HERE = window.claude && window.claude.use ? 'app' : 'web';
+const has = (p, kind) => !p[HERE] || !!p[HERE][kind];
 const count = (p) => PLAT.filter(([k]) => isPosted(p.id, k)).length;
 let tt;
 const toast = (msg) => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 1800); };
@@ -372,9 +392,25 @@ function sum() {
 }
 
 /* ---------- TODAY ---------- */
+// Posting order: finish anything half-posted, then a random order that changes each day and never puts the same pillar twice in a row.
+const hash = (str) => { let h = 2166136261; for (let i = 0; i < str.length; i++) h = Math.imul(h ^ str.charCodeAt(i), 16777619); return (h >>> 0) / 4294967296; };
+function postOrder() {
+  const day = dayKey(new Date()), ready = posts.filter((p) => p.status === 'ready' && count(p) < PLAT.length);
+  const out = ready.filter((p) => count(p) > 0);
+  const rest = ready.filter((p) => count(p) === 0).sort((a, b) => hash(day + a.id) - hash(day + b.id));
+  const lastPost = Object.values(posted).sort((a, b) => (a.at < b.at ? 1 : -1))[0];
+  let last = out.length ? pkey(out.at(-1).pillar) : lastPost ? pkey(posts.find((p) => p.id === lastPost.video)?.pillar) : '';
+  // Each step: of the pillars that aren't the last one posted, take the one with the most videos waiting (ties go to the day's random order), so a big pillar is spread out, not bunched at the end.
+  while (rest.length) {
+    const left = {}; for (const p of rest) left[pkey(p.pillar)] = (left[pkey(p.pillar)] || 0) + 1;
+    let i = -1; rest.forEach((p, j) => { const k = pkey(p.pillar); if (k !== last && (i < 0 || left[k] > left[pkey(rest[i].pillar)])) i = j; });
+    if (i < 0) i = 0; const [p] = rest.splice(i, 1); out.push(p); last = pkey(p.pillar);
+  }
+  return out;
+}
 function nextUp() {
   const out = [];
-  for (const p of posts) { if (p.status !== 'ready') continue; for (const [k, n] of PLAT) if (!isPosted(p.id, k)) out.push({ p, k, n }); }
+  for (const p of postOrder()) for (const [k, n] of PLAT) if (!isPosted(p.id, k)) out.push({ p, k, n });
   return out;
 }
 function spark(hist) {
@@ -391,7 +427,7 @@ function mixHtml(f) {
     <ul class="mix">${PILLARS.map(([name, pct]) => { const n = pool.filter((p) => pkey(p.pillar) === pkey(name)).length, have = n / total * 100;
       return `<li><div class="top"><b>${esc(name)}</b><span>${n} · ${Math.round(have)}% (plan ${pct}%)</span></div>
         <div class="track" role="img" aria-label="${esc(name)}: ${Math.round(have)}%, plan ${pct}%"><i style="width:${have}%"></i><s style="left:${pct}%"></s></div></li>`; }).join('')}</ul>
-    <p class="hint">The red mark is the plan. Change the mix only on the Sunday numbers.</p>`;
+    <p class="hint">The red mark is the plan: about 1 in 6 each. New batches pick the pillar furthest behind, at random, and the posting order never repeats a pillar twice running.</p>`;
 }
 function today() {
   const f = figures(), now = new Date(), d = days(now, LAUNCH), todo = nextUp();
@@ -415,6 +451,7 @@ function today() {
       <div class="slots" role="img" aria-label="${f.todayN} of ${PER_DAY} posted today">${Array.from({ length: PER_DAY }, (_, i) => `<i class="${i < f.todayN ? 'on' : ''}"></i>`).join('')}</div>
       ${todo[0] ? `<button class="go" data-go="${esc(todo[0].p.id)}" data-k="${todo[0].k}">Next: post “${esc(todo[0].p.title)}” to ${esc(todo[0].n)}</button>` : '<p>Nothing ready to post. Ask Claude for today’s scripts.</p>'}
     </section>
+    <section class="card full">${batchHtml()}</section>
     <section class="tiles full" aria-label="Totals">
       <div class="tile hold"><span>Still watching at 0:10</span><b>${f.hold != null ? Math.round(f.hold) + '%' : '–'}</b><small>Target ${HOLD_GOAL}%. The number that matters most.</small></div>
       <div class="tile"><span>Views</span><b>${num(f.views)}</b><small>${plural(f.live, 'video')} live</small></div>
@@ -437,10 +474,32 @@ function today() {
         : '<p class="hint" style="margin:0">Views per video show here once they’re logged.</p>'}</section>
     <section class="card"><div class="sec"><h3>Platforms</h3><span>followers · posts</span></div>
       ${PLAT.map(([k, n]) => { const c = Object.values(posted).filter((v) => v.platform === k).length; return `<div class="prow"><b>${esc(n)}</b>${spark(counts[k]?.hist)}<span>${num(f.fol[k])} · ${plural(c, 'post')}</span></div>`; }).join('')}</section>
-    <section class="card full"><div class="sec"><h3>Still to post</h3><span>${todo.length} left</span></div>
-      ${todo.length ? `<ul class="todo">${posts.map((p) => ({ p, left: todo.filter((x) => x.p === p) })).filter((x) => x.left.length).map(({ p, left }) => `<li><button data-go="${esc(p.id)}" data-k="${left[0].k}"><span>${esc(p.title)}</span><em>${esc(p.pillar || '')}${p.funnel ? ' · leads to ' + esc(NEXT[p.funnel.next] || p.funnel.next) : ''} · ${left.length} of ${PLAT.length} platforms left</em></button></li>`).join('')}</ul>` : '<p class="hint" style="margin:0">Everything’s posted.</p>'}</section>
+    <section class="card full"><div class="sec"><h3>Still to post</h3><span>in posting order · ${todo.length} left</span></div>
+      ${todo.length ? `<ul class="todo">${postOrder().map((p) => ({ p, left: todo.filter((x) => x.p === p) })).filter((x) => x.left.length).map(({ p, left }) => `<li><button data-go="${esc(p.id)}" data-k="${left[0].k}"><span>${esc(p.title)}</span><em>${esc(p.pillar || '')}${p.funnel ? ' · leads to ' + esc(NEXT[p.funnel.next] || p.funnel.next) : ''} · ${left.length} of ${PLAT.length} platforms left</em></button></li>`).join('')}</ul>` : '<p class="hint" style="margin:0">Everything’s posted.</p>'}</section>
   </div>`;
 }
+
+/* ---------- MAKE MORE (batch requests) ---------- */
+const BSTATE = { queued: 'Waiting for Claude', making: 'Being made', done: 'Done', failed: 'Stuck: see note' };
+function batchHtml() {
+  const list = [...Object.values(batches), ...ghBatches].filter((b) => b && b.at).sort((a, b) => (a.at < b.at ? 1 : -1)).slice(0, 5);
+  return `<div class="sec"><h3>Make more videos</h3><span>${db && !local ? 'Claude checks every hour' : 'Opens GitHub to send'}</span></div>
+    <form class="batch" data-batch>
+      <label>How many<input name="n" type="number" min="1" max="10" value="3" inputmode="numeric" required></label>
+      <label>What about? <span style="font-weight:400">(optional)</span><textarea name="topic" rows="2" maxlength="600" placeholder="Leave empty for the usual mix of pillars"></textarea></label>
+      <button class="go" type="submit">Make them</button>
+    </form>
+    <p class="hint">Empty means the plan’s mix: Make more, They’re getting you, Nobody told us, Money drama, Skint glow-up, The feeling. New videos land in Videos for you to check before posting.${db && !local ? ' Your Mac needs the Claude app open.' : ' On GitHub, press “Create” to send it.'}</p>
+    ${list.length ? `<ul class="reqs">${list.map((b) => `<li class="${esc(b.status)}"><b>${plural(Number(b.n) || 0, 'video')}${b.topic ? ': ' + esc(b.topic.length > 60 ? b.topic.slice(0, 60) + '…' : b.topic) : ''}</b><em>${esc(BSTATE[b.status] || b.status)}${b.note ? ' · ' + esc(b.note) : ''}</em></li>`).join('')}</ul>` : ''}`;
+}
+const loadGh = () => fetch(`https://api.github.com/repos/${REPO}/issues?labels=batch&state=all&per_page=10`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : [])).then((list) => {
+  ghBatches = (Array.isArray(list) ? list : []).map((i) => {
+    const body = String(i.body || ''), n = Number((body.match(/How many:\s*(\d+)/) || [])[1]) || 0, topic = ((body.match(/Topic:\s*([\s\S]*)/) || [])[1] || '').trim();
+    const labels = (i.labels || []).map((l) => l.name);
+    return { n, topic: topic === '(the usual mix)' ? '' : topic, at: i.created_at, status: i.state === 'closed' ? (labels.includes('failed') ? 'failed' : 'done') : labels.includes('making') ? 'making' : 'queued' };
+  });
+  if (view === 'today') refresh();
+}).catch(() => {});
 
 /* ---------- VIDEOS ---------- */
 const shown = () => posts.filter((p) => !pf || pkey(p.pillar) === pkey(pf));
@@ -450,15 +509,17 @@ function strip() {
   $('#strip').innerHTML = shown().map((p) => {
     const n = count(p);
     const tag = n === PLAT.length ? '<span class="tag done">All posted</span>' : p.status !== 'ready' ? '<span class="tag stop">Re-render first</span>' : n ? `<span class="tag ready">${n} of ${PLAT.length} posted</span>` : '<span class="tag ready">Ready</span>';
-    return `<button class="slate" data-id="${esc(p.id)}" aria-current="${cur && cur.id === p.id}"><img src="${esc(p.poster)}" alt="" loading="lazy" decoding="async"><span><b>${esc(p.title)}</b><small>${esc(p.pillar || '')} · ${esc(p.seconds)}s</small>${tag}</span></button>`;
+    return `<button class="slate" data-id="${esc(p.id)}" aria-current="${cur && cur.id === p.id}">${has(p, 'poster') ? `<img src="${esc(p.poster)}" alt="" loading="lazy" decoding="async">` : '<i class="noimg"></i>'}<span><b>${esc(p.title)}</b><small>${esc(p.pillar || '')} · ${esc(p.seconds)}s</small>${tag}</span></button>`;
   }).join('');
 }
 function watch() {
   const p = cur;
   return `<section class="watch" aria-label="Video">
-    <div class="screen" id="screen"><img src="${esc(p.poster)}" alt="" decoding="async"><button class="play" id="play" aria-label="Play preview of ${esc(p.title)}"><i></i><span>Tap to watch the preview</span></button></div>
-    <div class="save"><button class="go" id="save">Save video to phone${p.mb ? ` · ${esc(p.mb)} MB` : ''}</button>
-    <p class="note" id="saveNote">${downloads ? 'Full quality. On iPhone, choose “Save Video” to put it in Photos.' : 'Saving works when Studio is open in claude.ai or the Claude app.'}</p></div>
+    <div class="screen" id="screen">${has(p, 'poster') ? `<img src="${esc(p.poster)}" alt="" decoding="async">` : ''}${has(p, 'preview') || has(p, 'full') ? `<button class="play" id="play" aria-label="Play preview of ${esc(p.title)}"><i></i><span>Tap to watch the preview</span></button>` : (HERE === 'app' && p.web && p.web.preview ? `<a class="archived" href="${esc(WEB + '#' + p.id)}" target="_blank" rel="noopener">Older video: watch it in the GitHub copy</a>` : '<p class="archived">Older video. The full copy is on the Mac.</p>')}</div>
+    <div class="save">${has(p, 'full') ? `<button class="go" id="save">Save video to phone${p.mb ? ` · ${esc(p.mb)} MB` : ''}</button>`
+      : HERE === 'app' && p.web && p.web.full ? `<a class="go btn" href="${esc(WEB + p.video)}" target="_blank" rel="noopener">Open full video (GitHub copy)${p.mb ? ` · ${esc(p.mb)} MB` : ''}</a>`
+      : `<p class="note">The full video is kept on the Mac (cl/out/${esc(p.id)}.mp4). Ask Claude if you need it.</p>`}
+    <p class="note" id="saveNote"${has(p, 'full') ? '' : ' hidden'}>${downloads ? 'Full quality. On iPhone, choose “Save Video” to put it in Photos.' : 'Full quality. On iPhone, the video opens: tap Share, then “Save Video”.'}</p></div>
   </section>`;
 }
 function whyHtml() {
@@ -536,7 +597,7 @@ function numbers() {
   numVid ??= (posts.find((p) => Object.values(posted).some((v) => v.video === p.id)) || posts[0])?.id;
   const p = posts.find((x) => x.id === numVid);
   const lastAt = Object.values(counts).map((c) => c.at).filter(Boolean).sort().pop();
-  $('#main').innerHTML = `${db ? '' : '<p class="stop" style="background:var(--blush);color:var(--ink);margin:0">Numbers save when Studio is open in claude.ai or the Claude app.</p>'}
+  $('#main').innerHTML = `${local ? '<p class="hint" style="margin:0 0 12px">Saved on this device only. Numbers added in the Claude app don’t show here, and these don’t show there.</p>' : ''}${db ? '' : '<p class="stop" style="background:var(--blush);color:var(--ink);margin:0">Numbers save when Studio is open in claude.ai or the Claude app.</p>'}
     <section class="card"><div class="sec"><h3>Account totals</h3><span>${lastAt ? 'updated ' + esc(when(lastAt)) : 'not logged yet'}</span></div>
       <form class="form" data-form="counts">
         ${PLAT.map(([k, n]) => inp(k, `${n} followers`, counts[k]?.n)).join('')}
@@ -633,7 +694,7 @@ document.addEventListener('click', async (e) => {
   if (e.target.closest('#play')) {
     if (playing) return; playing = true;
     const v = document.createElement('video');
-    v.src = cur.preview || cur.video; v.poster = cur.poster; v.controls = true; v.playsInline = true; v.preload = 'auto';
+    v.src = has(cur, 'preview') ? cur.preview : cur.video; v.poster = cur.poster; v.controls = true; v.playsInline = true; v.preload = 'auto';
     v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
     const sc = $('#screen'); sc.innerHTML = ''; sc.appendChild(v);
     v.play().catch(() => {}); return;
@@ -649,7 +710,7 @@ document.addEventListener('click', async (e) => {
   }
   if (e.target.closest('#save')) {
     const b = $('#save'), note = $('#saveNote'), label = b.textContent;
-    if (!downloads) { note.textContent = 'Saving isn’t available here. Open Studio in claude.ai or the Claude app.'; return; }
+    if (!downloads) { const a = document.createElement('a'); a.href = cur.video; a.download = `cara-lila-${cur.id}.mp4`; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); note.textContent = 'Opened the full video. On iPhone, tap Share, then “Save Video”.'; return; }
     b.disabled = true; b.textContent = 'Getting the video…';
     try {
       const res = await fetch(cur.video); if (!res.ok) throw new Error('fetch');
@@ -673,6 +734,24 @@ document.addEventListener('click', async (e) => {
   }
 });
 document.addEventListener('input', (e) => { if (e.target.closest('[data-form]')) dirty = true; });
+document.addEventListener('submit', async (e) => {
+  const f = e.target.closest('[data-batch]'); if (!f) return; e.preventDefault();
+  const n = Math.round(Number(f.n.value)), topic = f.topic.value.trim();
+  if (!(n >= 1 && n <= 10)) { f.n.style.borderColor = 'var(--tomato)'; toast('Pick 1 to 10 videos'); return; }
+  if (db && !local) {
+    const btn = f.querySelector('button'); btn.disabled = true;
+    const id = 'b' + Date.now(), doc = { n, topic, at: new Date().toISOString(), status: 'queued' };
+    try { await db.doc('batches/' + id).set(doc); batches[id] = doc; toast('Sent. Claude will make them'); refresh(); }
+    catch { btn.disabled = false; toast('Couldn’t send. Try again'); }
+    return;
+  }
+  // Outside Claude: a GitHub issue is the request. Joe presses Create on GitHub; Claude picks it up from there.
+  const title = `Make ${n} video${n === 1 ? '' : 's'}${topic ? ': ' + topic.slice(0, 60) : ''}`;
+  const body = `How many: ${n}\nTopic: ${topic || '(the usual mix)'}\n\nSent from Studio. Claude picks this up, makes the videos and closes this when they're in Studio.`;
+  window.open(`https://github.com/${REPO}/issues/new?labels=batch&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`, '_blank', 'noopener');
+  toast('Press Create on GitHub to send');
+  setTimeout(loadGh, 60000);
+});
 document.addEventListener('submit', async (e) => {
   const f = e.target.closest('[data-form]'); if (!f) return; e.preventDefault(); if (!db) return;
   const vals = {}; let bad = false;
@@ -717,14 +796,23 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 if (window.claude && window.claude.use) {
   claude.use('downloads').then((d) => { downloads = d; const n = $('#saveNote'); if (n) n.textContent = 'Full quality. On iPhone, choose “Save Video” to put it in Photos.'; }).catch(() => {});
   claude.use('db').then((d) => {
-    if (!d) return; db = d;
+    if (!d) return useLocal(); db = d;
     const watchCol = (name, keyOf, set) => d.collection(name).onSnapshot((snap) => { const out = {}; snap.docs.forEach((s) => { if (s.exists) { const v = s.data(); out[keyOf(v) || s.id] = v; } }); set(out); refresh(); }, () => {});
     const pair = (v) => (v && v.video && v.platform ? v.video + '__' + v.platform : '');
     watchCol('posted', pair, (o) => { posted = o; });
     watchCol('stats', pair, (o) => { stats = o; });
     watchCol('counts', (v) => v && v.key, (o) => { counts = o; });
+    watchCol('batches', (v) => v && v.at, (o) => { batches = o; });
     refresh();
-  }).catch(() => {});
+  }).catch(() => useLocal());
+} else useLocal();
+// Outside Claude (the GitHub copy): "posted", numbers and totals are kept on this device.
+function useLocal() {
+  if (db) return; local = true;
+  const all = store.get('cl-db', {}); posted = all.posted || {}; stats = all.stats || {}; counts = all.counts || {};
+  const put = (path, v) => { const [c, id] = path.split('/'), a = store.get('cl-db', {}); a[c] = a[c] || {}; if (v === undefined) delete a[c][id]; else a[c][id] = v; store.set('cl-db', a); };
+  db = { doc: (path) => ({ set: async (v) => put(path, v), delete: async () => put(path) }) };
+  loadGh(); refresh();
 }
 }
 </script>

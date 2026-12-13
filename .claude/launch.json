@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "cl-site-8790",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8790",
+        "--directory",
+        "/Users/joseph/Business/caraandlila"
+      ],
+      "port": 8790
+    },
+    {
+      "name": "studio-8791",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8791",
+        "--directory",
+        "/Users/joseph/Business/caig-app/cl/app/studio"
+      ],
+      "port": 8791
+    }
+  ]
+}

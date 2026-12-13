@@ -20,7 +20,7 @@ The topic is dull or intimidating (stocks, markets, fees, how companies price), 
 
 They never claim to be experts or to have done anything they haven't, and they never say what anyone should buy or sell. The caption always says: "Not financial advice."
 
-**Make more videos (55%) follow THE WINNING FORMULA in `make-more.md`:** the secret → the receipt → the exact words → make it small → the catch → pick a side, with Lila bold and Cara holding the receipts.
+**Make more videos follow THE WINNING FORMULA in `make-more.md`:** the secret → the receipt → the exact words → make it small → the catch → pick a side, with Lila bold and Cara holding the receipts.
 
 ## Shape (60–75 seconds, over 1 minute for Creator Rewards)
 
@@ -64,15 +64,19 @@ They never claim to be experts or to have done anything they haven't, and they n
 - **Plain words, always (Joe, 12 Dec).** Everyone must understand every line, first time, with no money knowledge. Every bit of jargon is explained in everyday words the moment it comes up, or swapped for the everyday word. Examples: "shorting" → "betting the price will fall"; "expense ratio" → "the yearly fee, as a percentage"; "float" → "the shares anyone can trade"; "clearing house" → "the middleman that makes sure trades actually happen". Test: would a 14-year-old get it from the line alone? If not, rewrite it. The caption on screen uses the simple word, not the jargon.
 - **Making-money videos (Joe, 12 Dec):** no get-rich-quick, no income promises or "I made $X" claims, no typical-earnings figures we can't source. Show the real skill, the real effort, the real time it takes, and what people in that job actually earn from an official source (e.g. the US Bureau of Labor Statistics or the UK ONS). Courses or tools we link to are ads, labelled, and only ones that pass the product rules.
 
-## The pillars (Joe, 12 Dec: Make more is 55%; research in `money-goldmine.md` and `make-more.md`)
+## The pillars (Joe, 13 Dec: even shares, random order; research in `money-goldmine.md` and `make-more.md`)
 
-People avoid money content because it makes them feel judged, not because it's boring. Gossip removes the shame. The mix:
-- **Make more:** 55%. How to earn more: sales and persuasion, jobs that pay, asking for more, real side income vs scams, money mindset and spirituality (done honestly), starting out. The playbook, lanes, proven formats and topic bank are in **`make-more.md`**.
-- **They're getting you:** how companies take your money, 12%
-- **Nobody told us:** the basics, 12%
-- **Money drama:** 8%
-- **Skint glow-up:** Cara and Lila's own tight budget, 8%
-- **The feeling:** money shame and avoidance, never judged, 5%
+People avoid money content because it makes them feel judged, not because it's boring. Gossip removes the shame.
+
+**Even and random (Joe, 13 Dec):** each of the six pillars gets about one video in six (17%). Which pillar comes next is picked at random from the ones furthest behind, never the same pillar twice in a row, both when making a batch and in the order they're posted.
+
+The six pillars, about 17% each:
+- **Make more:** how to earn more: sales and persuasion, jobs that pay, asking for more, real side income vs scams, money mindset and spirituality (done honestly), starting out. The playbook, lanes, proven formats and topic bank are in **`make-more.md`**.
+- **They're getting you:** how companies take your money
+- **Nobody told us:** the basics
+- **Money drama:** collapses, scandals, bubbles
+- **Skint glow-up:** Cara and Lila's own tight budget
+- **The feeling:** money shame and avoidance, never judged
 
 Change the mix only on the numbers (the Sunday rules in `ceo.md`).
 
@@ -88,7 +92,7 @@ Cara and Lila are skint too, so they're never above the viewer.
 - **Money psychology:** why £/$9.99 works · lifestyle creep · the latte myth, with real maths
 - **Saving money:** the 24-hour rule for buys · cancelling subscriptions you forgot · switching bills · unit prices · cashback, honestly · an emergency fund, and why it comes first
 - **Using money well:** paying off the most expensive debt first · what a credit score really is · interest on credit cards vs savings · budgeting that isn't miserable
-- **Making money (55% of videos, full bank in `make-more.md`):** high-income skills (what they are, how long they take to learn, what the jobs pay from an official source) · asking for a raise, with what research says works · side income that's real vs the scams · why "passive income" is rarely passive
+- **Making money (full bank in `make-more.md`):** high-income skills (what they are, how long they take to learn, what the jobs pay from an official source) · asking for a raise, with what research says works · side income that's real vs the scams · why "passive income" is rarely passive
 
 ## The money post (Joe, 12 Dec): every video is built to hold, earn and lead somewhere
 

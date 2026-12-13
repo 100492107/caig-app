@@ -1,0 +1,30 @@
+# Making a batch from the Studio button
+
+Joe asks for videos from the Studio's **Make more videos** card: how many, and an optional topic. The request lands in one of two places:
+
+- **In Claude:** the Studio artifact's database, collection `batches` (artifact slug `991f1db5-fe47-4071-b8b9-2a048772c214`). Each doc is `{ n, topic, at, status }`, with status `queued`, `making`, `done` or `failed`, plus an optional `note`.
+- **Outside Claude:** an issue labelled `batch` on `100492107/caraandlila-studio`. Its body says `How many: N` and `Topic: ...`. The label `making` means it's in progress. Closed means done; closed with `failed` means it got stuck.
+
+Pressing the button is Joe's go-ahead to write, voice and render that many videos. It is **not** a go-ahead to post: Joe still checks every video and posts it himself.
+
+## Each run
+
+1. **Find work.** List `batches` docs with status `queued`, and open issues labelled `batch` without `making`. If there are none, stop.
+2. **Claim it.** Set the doc to `making` (or add the `making` label to the issue) before starting, so two runs never make the same batch.
+3. **Pick the topics.**
+   - With a topic: make N different videos about it.
+   - Without one: the six pillars get even shares (about 1 in 6 each, `cl/tea.md`). For each video, count the pillars in `cl/app/studio/posts.json` plus the videos already picked for this batch, take the pillars that are furthest behind, and pick one of them **at random** (for example `shuf -n1`). Never the same pillar twice in a row. Then pick a topic in that pillar (`cl/make-more.md` for Make more, `cl/tea.md` and `cl/money-goldmine.md` for the rest).
+   - Skip anything already in `cl/tea/`.
+4. **Write each video** as `cl/tea/<id>.json`, built like the existing ones. It needs a `post` block with pillar, why, formula and funnel, and the rules in `cl/tea.md` apply: the claim in the first frame, proof by 0:10, 60–75 seconds, one next step, plain words, no "tea" catchphrases.
+5. **Check every fact** on a primary source today, and log it in `cl/facts/<id>.md` with links. If a fact can't be checked, change the script or drop the topic. Never invent anything.
+   - Investing videos follow the fair, clear and not misleading standard: no buy or sell advice, no promised returns.
+   - Pay figures come only from BLS or ONS.
+6. **Make it:** `npm run voices -- <id>`, then `npm run tea -- <id>` (both in `cl/video`). Watch the frames for problems. Never retry a paid ElevenLabs call that failed; mark the batch `failed` with a note instead.
+7. **Ship to the Studio:**
+   - Run `npm run post-studio`. It decides what fits in each copy: every poster, the full video of the newest 10, every preview, then older full videos. Nothing is deleted; whatever doesn't fit in a copy is left out of that copy only.
+   - Run `node scripts/studio-sync.mjs`. Send each batch it prints to the Studio artifact with `publish_files` in patch mode (`shared_live: "public"`, `artifact_title: "Cara & Lila Studio"`), chaining `base_version`, with `remove` on the last call. Then run `node scripts/studio-sync.mjs --done`.
+   - Run `npm run studio-export` to update the GitHub copy.
+8. **Close it.** Set the doc to `done` with a note like "3 added", or comment on the issue with the video titles and close it.
+9. **Commit and push to main** (Joe, 13 Dec: main is always the live, working version). Work on `main`, commit the new `cl/tea`, `cl/facts` and Studio files, and push.
+
+If anything blocks the batch (no credits, a render error, a fact that can't be checked), mark it `failed` with a one-line note that says what Joe needs to do.
