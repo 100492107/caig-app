@@ -630,6 +630,21 @@
     "text": "Switch on the platform's AI-content setting."
    }
   ],
-  "status": "ready"
+  "status": "ready",
+  "pillar": "Make more",
+  "why": "Our version of Shelby Haas's most-shared idea ('the money is in the middle'), proved with the companies' own annual reports. Teaches how businesses earn.",
+  "formula": {
+   "hook": "A secret",
+   "receipt": "Uber's, Airbnb's and Spotify's own 2025 annual reports",
+   "loop": "Jobs that work the same way",
+   "catch": "Middle jobs are often mostly commission: weeks or months without a sale"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Next time you tap an app, ask who's in the middle. One money idea like this a week, plus a free 10-minute money reset: link in bio 💌",
+   "email": "Who's in the middle of your money?",
+   "affiliate": "None",
+   "product": "None: this one is for follows and saves"
+  }
  }
 }

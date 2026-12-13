@@ -756,6 +756,21 @@
     "text": "Switch on the platform's AI-content setting."
    }
   ],
-  "status": "ready"
+  "status": "ready",
+  "pillar": "Make more",
+  "why": "The biggest-searched Make more topic: better pay without a degree, with US government pay figures. Gets saves and follows from people wanting a change.",
+  "formula": {
+   "hook": "A secret",
+   "receipt": "US Bureau of Labor Statistics pay figures",
+   "loop": "Number one needs no degree",
+   "catch": "Middle figures, so half earn less; technical sales usually needs a degree"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Search your job plus 'Occupational Outlook Handbook' (or your country's pay tables). Want more like this? Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
+   "email": "3 jobs that pay above average, no degree",
+   "affiliate": "Possible later: an online course platform for sales or trade skills (check each programme's terms).",
+   "product": "The Ask (if Joe approves it): scripts for asking for more"
+  }
  }
 }

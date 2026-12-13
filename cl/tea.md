@@ -90,9 +90,24 @@ Cara and Lila are skint too, so they're never above the viewer.
 - **Using money well:** paying off the most expensive debt first · what a credit score really is · interest on credit cards vs savings · budgeting that isn't miserable
 - **Making money (55% of videos, full bank in `make-more.md`):** high-income skills (what they are, how long they take to learn, what the jobs pay from an official source) · asking for a raise, with what research says works · side income that's real vs the scams · why "passive income" is rarely passive
 
-## Money (per video)
+## The money post (Joe, 12 Dec): every video is built to hold, earn and lead somewhere
 
-- **Ad revenue:** TikTok Creator Rewards, YouTube.
-- **Email list:** the link in bio, with a free guide.
-- **Sales posts (about 1 in 3), labelled as ads:** cashback sites, comparison and switching deals, bank refer-a-friend (current accounts only), money-saving products.
-- **Later:** our own digital product (a "bills reset" checklist or planner).
+Every post covers making money, investing, insights and the rest of the pillars, and every one is built to do three jobs. The Studio shows each video's answers before it's posted.
+
+**1. Hold: 90% of viewers still watching at 10 seconds.** That's our target, and it's a stretch: most videos lose a big share of viewers in the first few seconds, so treat it as the bar we design for and measure every video against. The 10-second rules:
+- **Frame 1 is the claim.** A face, the headline on screen and the first spoken word at 0.0s. No logo, no "hi guys", no build-up.
+- **The hook is one line under 12 words**, using one of the four hook types in `make-more.md` (a secret, a number, a fight, a "they're getting you").
+- **A receipt by 10 seconds:** a named source or a hard number on screen (BLS, the SEC, a study, the company's own report).
+- **An open loop before 10 seconds**, something we promise and pay off later: "and the catch is…", "number one will annoy you".
+- **Change the picture every 1–2 seconds,** with captions from frame 1 and a sound on every change.
+- **Measure it:** after posting, read the "% still watching at 0:10" off TikTok Studio's retention graph and log it in the Studio's Numbers. A video under 70% at 10 seconds gets a new hook before it's remade.
+
+**2. Earn.** Each video runs 60–75 seconds, so it qualifies for TikTok Creator Rewards (videos over 1 minute) and fills YouTube Shorts. It never claims to be advice, and every video gets cross-posted.
+
+**3. Lead somewhere: one next step per video, matched to the ladder** (`ceo.md`):
+- **Newsletter (most videos):** a pinned comment and the closing caption line point to the free guide in the bio ("The 10-minute money reset" now; a "Know your number" worksheet for Make more once Joe approves "The Ask"). The email list is the asset we own.
+- **Affiliate (about 1 in 3, once a programme is approved):** only where the product visibly fits the topic (a budgeting app on a budgeting video). Labelled as an ad on screen and in the caption, and never an investment, trading or crypto product without the firm's approved promotion and Joe's OK.
+- **Product:** the video whose topic matches a product (The Money Reset, The Ask) names it once at the end, labelled. Products earn about 90% margin, against about 6% on commission.
+- **Every video also logs** its email follow-up idea (a subject line for the weekly newsletter that continues the story) and which comments to answer, because the questions in the comments are the product research.
+
+Never: income promises, "I made $X", fake urgency, or a link we haven't checked on the day.

@@ -844,6 +844,21 @@
    }
   ],
   "status": "ready",
-  "poster_at": 1.2
+  "poster_at": 1.2,
+  "pillar": "Money drama",
+  "why": "A famous money story retold from the SEC's own report. Drama gets watched and shared, and it explains shorting in plain words.",
+  "formula": {
+   "hook": "A number (2,700%)",
+   "receipt": "The SEC staff report on January 2021",
+   "loop": "What really pushed the price up",
+   "catch": "It fell more than 86% in a week"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "The real story was in the SEC's report, not on Reddit. Want one money story like this every week? Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
+   "email": "What the SEC found out about GameStop",
+   "affiliate": "None. Never link a trading app without the firm's approved promotion.",
+   "product": "None: this one is for follows"
+  }
  }
 }

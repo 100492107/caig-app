@@ -812,6 +812,21 @@
    }
   ],
   "status": "ready",
-  "poster_at": 2.2
+  "poster_at": 2.2,
+  "pillar": "They're getting you",
+  "why": "An everyday rip-off people feel at the shop. High comments ('my snack shrank!') and it leads naturally into saving money.",
+  "formula": {
+   "hook": "They're getting you",
+   "receipt": "UK statistics office (ONS): 206 products shrank",
+   "loop": "How to catch it on the shelf",
+   "catch": "Some products got bigger too (79)"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "The unit price on the shelf label is the tell. For more checks like this, Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
+   "email": "The shelf label trick",
+   "affiliate": "Possible: a cashback site or a price-comparison app (labelled as an ad, once a programme is approved).",
+   "product": "The Money Reset, once it's on sale"
+  }
  }
 }

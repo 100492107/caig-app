@@ -555,6 +555,21 @@
     "text": "Switch on the platform's AI-content setting."
    }
   ],
-  "status": "ready"
+  "status": "ready",
+  "pillar": "Make more",
+  "why": "Protects viewers from a common scam with the government's own red flags. Highly shareable ('send this to your sister').",
+  "formula": {
+   "hook": "A secret (four lines)",
+   "receipt": "US FTC job-scam advice",
+   "loop": "What to do if you've already paid",
+   "catch": "US advice; elsewhere, use your country's fraud service"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Real jobs pay you. Scams ask you to pay. Save this, and send it to someone job-hunting. Free weekly money checks: link in bio 💌",
+   "email": "4 lines that mean the job is fake",
+   "affiliate": "None, on purpose. Trust builder.",
+   "product": "None: trust builder"
+  }
  }
 }

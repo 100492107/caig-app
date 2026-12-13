@@ -585,6 +585,21 @@
     "text": "Switch on the platform's AI-content setting."
    }
   ],
-  "status": "ready"
+  "status": "ready",
+  "pillar": "Make more",
+  "why": "The 'real side income vs scam' lane. Builds trust: we warn people before they lose money. Strong comments and shares.",
+  "formula": {
+   "hook": "A secret (the government's one line)",
+   "receipt": "US FTC consumer advice: 'little or no money'",
+   "loop": "The 10-second test",
+   "catch": "Some people do earn, just not most"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "The 10-second test: who pays you, and for what? We send one honest money check like this every week, free: link in bio 💌",
+   "email": "The government's one line on MLMs",
+   "affiliate": "None, on purpose. Selling in a scam-warning video kills trust.",
+   "product": "None: trust builder"
+  }
  }
 }

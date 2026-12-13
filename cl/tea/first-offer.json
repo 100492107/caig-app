@@ -689,6 +689,21 @@
     "text": "Switch on the platform's AI-content setting."
    }
   ],
-  "status": "ready"
+  "status": "ready",
+  "pillar": "Make more",
+  "why": "Busts viral salary advice with a real study. Sets up our 'The Ask' product: the scripts for saying your number.",
+  "formula": {
+   "hook": "A fight (the advice is backwards)",
+   "receipt": "Galinsky & Mussweiler, 2001: three experiments",
+   "loop": "The catch that cancels it",
+   "catch": "It stops working if the other side sticks to their own target"
+  },
+  "funnel": {
+   "next": "product",
+   "pinned": "Know your number, say it first, and if they go first, go back to yours. Free money checklist and one trick a week: link in bio 💌",
+   "email": "Say your number first (here's the study)",
+   "affiliate": "None",
+   "product": "The Ask (if Joe approves it): the exact words for a first offer"
+  }
  }
 }
