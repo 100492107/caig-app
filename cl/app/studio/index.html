@@ -254,7 +254,7 @@ const PNAME = Object.fromEntries(PLAT.map(([k, n]) => [k, n]));
 const METRICS = [['hold10', 'Still watching at 0:10, %'], ['views', 'Views'], ['likes', 'Likes'], ['comments', 'Comments'], ['shares', 'Shares'], ['saves', 'Saves'], ['follows', 'New follows'], ['watch', 'Watched to the end, %']];
 const LAUNCH = new Date(2026, 11, 14);
 const PER_DAY = 3, BANK_GOAL = 5, HOLD_GOAL = 90;
-const PILLARS = [['Make more', 55], ['They’re getting you', 12], ['Nobody told us', 12], ['Money drama', 8], ['Skint glow-up', 8], ['The feeling', 5]];
+const PILLARS = ['Make more', 'They’re getting you', 'Nobody told us', 'Money drama', 'Skint glow-up', 'The feeling'].map((n) => [n, 17]); // even shares (Joe, 13 Dec)
 const pkey = (s) => String(s || '').replace(/[’']/g, '').toLowerCase();
 const GOALS = [
   { label: '10 videos live', by: new Date(2026, 11, 24), val: (s) => s.live, goal: 10 },
@@ -386,9 +386,25 @@ function sum() {
 }
 
 /* ---------- TODAY ---------- */
+// Posting order: finish anything half-posted, then a random order that changes each day and never puts the same pillar twice in a row.
+const hash = (str) => { let h = 2166136261; for (let i = 0; i < str.length; i++) h = Math.imul(h ^ str.charCodeAt(i), 16777619); return (h >>> 0) / 4294967296; };
+function postOrder() {
+  const day = dayKey(new Date()), ready = posts.filter((p) => p.status === 'ready' && count(p) < PLAT.length);
+  const out = ready.filter((p) => count(p) > 0);
+  const rest = ready.filter((p) => count(p) === 0).sort((a, b) => hash(day + a.id) - hash(day + b.id));
+  const lastPost = Object.values(posted).sort((a, b) => (a.at < b.at ? 1 : -1))[0];
+  let last = out.length ? pkey(out.at(-1).pillar) : lastPost ? pkey(posts.find((p) => p.id === lastPost.video)?.pillar) : '';
+  // Each step: of the pillars that aren't the last one posted, take the one with the most videos waiting (ties go to the day's random order), so a big pillar is spread out, not bunched at the end.
+  while (rest.length) {
+    const left = {}; for (const p of rest) left[pkey(p.pillar)] = (left[pkey(p.pillar)] || 0) + 1;
+    let i = -1; rest.forEach((p, j) => { const k = pkey(p.pillar); if (k !== last && (i < 0 || left[k] > left[pkey(rest[i].pillar)])) i = j; });
+    if (i < 0) i = 0; const [p] = rest.splice(i, 1); out.push(p); last = pkey(p.pillar);
+  }
+  return out;
+}
 function nextUp() {
   const out = [];
-  for (const p of posts) { if (p.status !== 'ready') continue; for (const [k, n] of PLAT) if (!isPosted(p.id, k)) out.push({ p, k, n }); }
+  for (const p of postOrder()) for (const [k, n] of PLAT) if (!isPosted(p.id, k)) out.push({ p, k, n });
   return out;
 }
 function spark(hist) {
@@ -405,7 +421,7 @@ function mixHtml(f) {
     <ul class="mix">${PILLARS.map(([name, pct]) => { const n = pool.filter((p) => pkey(p.pillar) === pkey(name)).length, have = n / total * 100;
       return `<li><div class="top"><b>${esc(name)}</b><span>${n} · ${Math.round(have)}% (plan ${pct}%)</span></div>
         <div class="track" role="img" aria-label="${esc(name)}: ${Math.round(have)}%, plan ${pct}%"><i style="width:${have}%"></i><s style="left:${pct}%"></s></div></li>`; }).join('')}</ul>
-    <p class="hint">The red mark is the plan. Change the mix only on the Sunday numbers.</p>`;
+    <p class="hint">The red mark is the plan: about 1 in 6 each. New batches pick the pillar furthest behind, at random, and the posting order never repeats a pillar twice running.</p>`;
 }
 function today() {
   const f = figures(), now = new Date(), d = days(now, LAUNCH), todo = nextUp();
@@ -452,8 +468,8 @@ function today() {
         : '<p class="hint" style="margin:0">Views per video show here once they’re logged.</p>'}</section>
     <section class="card"><div class="sec"><h3>Platforms</h3><span>followers · posts</span></div>
       ${PLAT.map(([k, n]) => { const c = Object.values(posted).filter((v) => v.platform === k).length; return `<div class="prow"><b>${esc(n)}</b>${spark(counts[k]?.hist)}<span>${num(f.fol[k])} · ${plural(c, 'post')}</span></div>`; }).join('')}</section>
-    <section class="card full"><div class="sec"><h3>Still to post</h3><span>${todo.length} left</span></div>
-      ${todo.length ? `<ul class="todo">${posts.map((p) => ({ p, left: todo.filter((x) => x.p === p) })).filter((x) => x.left.length).map(({ p, left }) => `<li><button data-go="${esc(p.id)}" data-k="${left[0].k}"><span>${esc(p.title)}</span><em>${esc(p.pillar || '')}${p.funnel ? ' · leads to ' + esc(NEXT[p.funnel.next] || p.funnel.next) : ''} · ${left.length} of ${PLAT.length} platforms left</em></button></li>`).join('')}</ul>` : '<p class="hint" style="margin:0">Everything’s posted.</p>'}</section>
+    <section class="card full"><div class="sec"><h3>Still to post</h3><span>in posting order · ${todo.length} left</span></div>
+      ${todo.length ? `<ul class="todo">${postOrder().map((p) => ({ p, left: todo.filter((x) => x.p === p) })).filter((x) => x.left.length).map(({ p, left }) => `<li><button data-go="${esc(p.id)}" data-k="${left[0].k}"><span>${esc(p.title)}</span><em>${esc(p.pillar || '')}${p.funnel ? ' · leads to ' + esc(NEXT[p.funnel.next] || p.funnel.next) : ''} · ${left.length} of ${PLAT.length} platforms left</em></button></li>`).join('')}</ul>` : '<p class="hint" style="margin:0">Everything’s posted.</p>'}</section>
   </div>`;
 }
 

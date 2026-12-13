@@ -13,7 +13,7 @@ Pressing the button is Joe's go-ahead to write, voice and render that many video
 2. **Claim it.** Set the doc to `making` (or add the `making` label to the issue) before starting, so two runs never make the same batch.
 3. **Pick the topics.**
    - With a topic: make N different videos about it.
-   - Without one: follow the pillar mix in `cl/tea.md` and `cl/ceo.md`, weighted towards whichever pillars are furthest under their share in `cl/app/studio/posts.json`. Make more is 55%; `cl/make-more.md` has its playbook.
+   - Without one: the six pillars get even shares (about 1 in 6 each, `cl/tea.md`). For each video, count the pillars in `cl/app/studio/posts.json` plus the videos already picked for this batch, take the pillars that are furthest behind, and pick one of them **at random** (for example `shuf -n1`). Never the same pillar twice in a row. Then pick a topic in that pillar (`cl/make-more.md` for Make more, `cl/tea.md` and `cl/money-goldmine.md` for the rest).
    - Skip anything already in `cl/tea/`.
 4. **Write each video** as `cl/tea/<id>.json`, built like the existing ones. It needs a `post` block with pillar, why, formula and funnel, and the rules in `cl/tea.md` apply: the claim in the first frame, proof by 0:10, 60–75 seconds, one next step, plain words, no "tea" catchphrases.
 5. **Check every fact** on a primary source today, and log it in `cl/facts/<id>.md` with links. If a fact can't be checked, change the script or drop the topic. Never invent anything.

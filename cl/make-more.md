@@ -1,6 +1,6 @@
 # Make more: the main pillar (Joe, 12 Dec)
 
-**Make more is 55% of all videos.** This is the playbook for that pillar: who it's for, what's proven to work, the topic bank, and the selling ladder. The rules in `tea.md` still apply (plain words, facts checked, no income promises).
+**Make more is one of six pillars, about one video in six (Joe, 13 Dec).** This is the playbook for that pillar: who it's for, what's proven to work, the topic bank, and the selling ladder. The rules in `tea.md` still apply (plain words, facts checked, no income promises).
 
 ## THE WINNING FORMULA (from the 12 Dec research; every Make more script must pass it)
 
