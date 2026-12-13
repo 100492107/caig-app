@@ -111,6 +111,9 @@ main{max-width:1180px;margin:0 auto;padding:18px var(--r) 32px var(--l);display:
 .save{width:min(100%,340px);display:grid;gap:6px}
 .save button{width:100%}
 .note{font-size:14px;color:var(--soft);text-align:center;min-height:1.5em}
+a.btn{display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;min-height:52px;border-radius:14px;padding:12px 16px;text-align:center}
+.archived{position:absolute;inset:auto 16px 16px;margin:0;color:#fff;font-size:14px;text-align:center}
+.slate .noimg{display:block;width:56px;height:100px;border-radius:10px;background:#2c5146}
 .steps{display:grid;gap:14px;align-content:start}
 .head{display:grid;gap:10px}
 .head h2{font-size:clamp(24px,6vw,32px);text-wrap:balance}
@@ -310,8 +313,8 @@ const KILL = ['Any video at 3× the median views gets 3 remakes with new topics 
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
-const REPO = '100492107/caraandlila-studio'; // the public copy of Studio, and where batch requests go when it's opened outside Claude
-const BUILT = '12 Dec, 23:43';
+const REPO = '100492107/caraandlila-studio', WEB = 'https://100492107.github.io/caraandlila-studio/'; // the public copy of Studio, and where batch requests go when it's opened outside Claude
+const BUILT = '13 Dec, 08:49';
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const num = (n) => { n = Number(n) || 0; return n >= 10000 ? new Intl.NumberFormat('en-GB', { notation: 'compact', maximumFractionDigits: 1 }).format(n) : n.toLocaleString('en-GB'); };
 const gbp = (n) => { n = Number(n) || 0; return '£' + n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
@@ -325,6 +328,9 @@ let posts = [], cur = null, open = store.get('cl-tab', 'tiktok'), view = 'today'
 let batches = {}, ghBatches = [], local = false;
 let posted = {}, stats = {}, counts = {}, db = null, downloads = null, playing = false, dirty = false;
 const isPosted = (id, k) => !!posted[id + '__' + k];
+// Which files this copy holds (the Claude copy and the GitHub copy have different space; see studio.mjs). Older lists have no flags: assume all.
+const HERE = window.claude && window.claude.use ? 'app' : 'web';
+const has = (p, kind) => !p[HERE] || !!p[HERE][kind];
 const count = (p) => PLAT.filter(([k]) => isPosted(p.id, k)).length;
 let tt;
 const toast = (msg) => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 1800); };
@@ -503,15 +509,17 @@ function strip() {
   $('#strip').innerHTML = shown().map((p) => {
     const n = count(p);
     const tag = n === PLAT.length ? '<span class="tag done">All posted</span>' : p.status !== 'ready' ? '<span class="tag stop">Re-render first</span>' : n ? `<span class="tag ready">${n} of ${PLAT.length} posted</span>` : '<span class="tag ready">Ready</span>';
-    return `<button class="slate" data-id="${esc(p.id)}" aria-current="${cur && cur.id === p.id}"><img src="${esc(p.poster)}" alt="" loading="lazy" decoding="async"><span><b>${esc(p.title)}</b><small>${esc(p.pillar || '')} · ${esc(p.seconds)}s</small>${tag}</span></button>`;
+    return `<button class="slate" data-id="${esc(p.id)}" aria-current="${cur && cur.id === p.id}">${has(p, 'poster') ? `<img src="${esc(p.poster)}" alt="" loading="lazy" decoding="async">` : '<i class="noimg"></i>'}<span><b>${esc(p.title)}</b><small>${esc(p.pillar || '')} · ${esc(p.seconds)}s</small>${tag}</span></button>`;
   }).join('');
 }
 function watch() {
   const p = cur;
   return `<section class="watch" aria-label="Video">
-    <div class="screen" id="screen"><img src="${esc(p.poster)}" alt="" decoding="async"><button class="play" id="play" aria-label="Play preview of ${esc(p.title)}"><i></i><span>Tap to watch the preview</span></button></div>
-    <div class="save"><button class="go" id="save">Save video to phone${p.mb ? ` · ${esc(p.mb)} MB` : ''}</button>
-    <p class="note" id="saveNote">${downloads ? 'Full quality. On iPhone, choose “Save Video” to put it in Photos.' : 'Full quality. On iPhone, the video opens: tap Share, then “Save Video”.'}</p></div>
+    <div class="screen" id="screen">${has(p, 'poster') ? `<img src="${esc(p.poster)}" alt="" decoding="async">` : ''}${has(p, 'preview') || has(p, 'full') ? `<button class="play" id="play" aria-label="Play preview of ${esc(p.title)}"><i></i><span>Tap to watch the preview</span></button>` : (HERE === 'app' && p.web && p.web.preview ? `<a class="archived" href="${esc(WEB + '#' + p.id)}" target="_blank" rel="noopener">Older video: watch it in the GitHub copy</a>` : '<p class="archived">Older video. The full copy is on the Mac.</p>')}</div>
+    <div class="save">${has(p, 'full') ? `<button class="go" id="save">Save video to phone${p.mb ? ` · ${esc(p.mb)} MB` : ''}</button>`
+      : HERE === 'app' && p.web && p.web.full ? `<a class="go btn" href="${esc(WEB + p.video)}" target="_blank" rel="noopener">Open full video (GitHub copy)${p.mb ? ` · ${esc(p.mb)} MB` : ''}</a>`
+      : `<p class="note">The full video is kept on the Mac (cl/out/${esc(p.id)}.mp4). Ask Claude if you need it.</p>`}
+    <p class="note" id="saveNote"${has(p, 'full') ? '' : ' hidden'}>${downloads ? 'Full quality. On iPhone, choose “Save Video” to put it in Photos.' : 'Full quality. On iPhone, the video opens: tap Share, then “Save Video”.'}</p></div>
   </section>`;
 }
 function whyHtml() {
@@ -686,7 +694,7 @@ document.addEventListener('click', async (e) => {
   if (e.target.closest('#play')) {
     if (playing) return; playing = true;
     const v = document.createElement('video');
-    v.src = cur.preview || cur.video; v.poster = cur.poster; v.controls = true; v.playsInline = true; v.preload = 'auto';
+    v.src = has(cur, 'preview') ? cur.preview : cur.video; v.poster = cur.poster; v.controls = true; v.playsInline = true; v.preload = 'auto';
     v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
     const sc = $('#screen'); sc.innerHTML = ''; sc.appendChild(v);
     v.play().catch(() => {}); return;

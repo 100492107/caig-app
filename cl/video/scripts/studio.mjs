@@ -79,10 +79,37 @@ for (const f of readdirSync(path.join(CL, 'tea')).filter((n) => n.endsWith('.jso
   });
 }
 posts.sort((a, b) => (a.status === 'ready' ? 0 : 1) - (b.status === 'ready' ? 0 : 1) || b.rendered.localeCompare(a.rendered));
+
+// Space. Every file stays here in cl/app/studio (and the master in cl/out), but the two Studios have size limits:
+// the Claude artifact about 256 MiB, the GitHub Pages copy about 1 GB. Each gets the files that matter most, in this order:
+// every poster, the full video of the newest BANK videos (the ones being posted), every preview, then older full videos.
+// What doesn't fit is left out of that copy only; the page then links to the other copy, or says the file is on the Mac.
+const BANK = 10;
+const fileOf = (rel) => rel.split('?')[0];
+const bytes = (rel) => statSync(path.join(OUT, fileOf(rel))).size;
+const plan = (budgetMB, maxFiles) => {
+  const keep = new Set(['index.html', 'posts.json']);
+  let used = bytes('index.html') + 2e6; // room for posts.json
+  const add = (rel) => { if (keep.has(fileOf(rel))) return; const s = bytes(rel); if (keep.size < maxFiles && used + s <= budgetMB * 1048576) { keep.add(fileOf(rel)); used += s; } };
+  posts.forEach((p) => add(p.poster));
+  posts.slice(0, BANK).forEach((p) => add(p.video));
+  posts.forEach((p) => add(p.preview));
+  posts.forEach((p) => add(p.video));
+  return { keep, mb: Math.round(used / 1048576) };
+};
+const app = plan(240, 250), web = plan(950, 5000);
+for (const p of posts) for (const [k, t] of [['app', app], ['web', web]]) p[k] = { poster: t.keep.has(fileOf(p.poster)), preview: t.keep.has(fileOf(p.preview)), full: t.keep.has(fileOf(p.video)) };
 writeFileSync(path.join(OUT, 'posts.json'), JSON.stringify(posts, null, 1));
+// The file lists the two copies publish: Claude passes the app list to publish_files (mode "replace"); npm run studio-export reads the web list.
+mkdirSync(path.join(CL, 'out'), { recursive: true });
+writeFileSync(path.join(CL, 'out', 'studio-app-files.json'), JSON.stringify([...app.keep].map((f) => ({ as: f, path: path.join(OUT, f) })), null, 1));
+writeFileSync(path.join(CL, 'out', 'studio-web-files.json'), JSON.stringify([...web.keep], null, 1));
 // Stamp the page with when it was built, shown at the bottom of Studio, so it's easy to tell which version a phone has.
 const stamp = new Date().toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London' });
 const page = path.join(OUT, 'index.html');
 writeFileSync(page, readFileSync(page, 'utf8').replace(/const BUILT = '[^']*';/, `const BUILT = '${stamp}';`));
 console.log(`Studio: ${posts.length} videos in cl/app/studio/ (${posts.map((p) => `${p.id} ${p.status}`).join(', ')})`);
+const lacks = (k) => posts.filter((p) => !p[k].full).length;
+console.log(`Claude copy: ${app.keep.size} files, ${app.mb} MB (${lacks('app')} full videos left out). GitHub copy: ${web.keep.size} files, ${web.mb} MB (${lacks('web')} left out).`);
+console.log('Publish the Claude copy with publish_files, mode "replace", files from cl/out/studio-app-files.json. Then npm run studio-export.');
 for (const p of posts) for (const m of p.problems) console.log(`! ${p.id}: ${m}`);
