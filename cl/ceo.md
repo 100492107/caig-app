@@ -252,3 +252,53 @@ And the work means something. Millions of young people feel stupid about money. 
 8. **Make more has its own playbook (12 Dec; its 55% share replaced on 13 Dec by decision 10).** Modelled on how Shelby Haas sells: earning skills, blunt and personal, with mindset and spirituality done honestly. The playbook is `make-more.md`.
 9. **Every post holds, earns and leads somewhere (12 Dec).** The target is 90% of viewers still watching at 10 seconds; every video is over 60 seconds; every video has one next step (newsletter, affiliate or product). The rules are in `tea.md` ("The money post"), and the Studio shows each video's money path.
 10. **Even and random (Joe, 13 Dec):** each of the six pillars gets about one video in six (17%). Which pillar comes next is picked at random from the ones furthest behind, never the same pillar twice in a row, both when making a batch and in the order they're posted.
+
+## 14. The growth and selling playbook (Joe, 13 Dec)
+
+Taken from the articles and kit Joe shared on 13 Dec, filtered through our rules. Where this conflicts with sections 1–13, those win.
+
+### Sell the belief first, the product last
+People buy once they believe one idea. So every video plants or strengthens a belief, a few name the method, and the product comes last.
+
+| Layer | Ours | Where it shows up |
+| --- | --- | --- |
+| **Belief** (the idea) | "You're not bad with money. Nobody ever showed you the system, and companies are built to take it." | Every video, especially *They're getting you* and *Nobody told us* |
+| **Mechanism** (the how, named) | **Months of freedom**: your cash ÷ what you really spend a month. Every money move either adds months or takes them away. | Explained in its own videos, then referred back to ("that's two months of freedom, gone") |
+| **Vehicle** (the product) | **The Money Reset**, which works out your months of freedom and how to add more | The link, the email list, the end of some videos |
+
+Most viewers are *unaware* or only *problem-aware*. That's where the money is: teach first, sell to the people who already believe.
+
+### Find winners on purpose (the outlier rule)
+- **An outlier is a video with 10× its creator's own median views,** from accounts under about 20,000 followers. Big accounts get views on anything, so they teach us nothing.
+- Weekly, through vidIQ's outlier search: log each outlier's **hook, format and angle** in one line each. One outlier is luck; the same pattern three times is a recipe.
+- Copy structure, never words or footage (Instagram stopped recommending re-uploaded content in April 2026, and it's not ours to take).
+
+### Test like a scientist (EAAR: experiment, assess, adapt, repeat)
+- **One change per video,** so we know what moved the numbers. Note the hook, format and angle for every post in the Studio.
+- **10 hooks, make the best 5, post, then make 5 versions of the winner.** The script rarely fails; the hook usually does.
+- On Instagram, after 200 followers, use **Trial Reels** (shown only to non-followers) to test 3 first lines on the same video.
+- After 48 hours, read the gap and change one thing:
+
+| What you see | What's wrong | The fix |
+| --- | --- | --- |
+| Low watch time | The first second | New hook, nothing else |
+| Lots of views, few profile visits or follows | The idea lands, Cara and Lila don't stick | A stronger opinion, the next step shown earlier |
+| Profile visits, few link taps | The profile isn't doing its job | Fix the bio, the pinned post or the link page |
+| Fewer views but saves and DMs | This is the video that sells | Make 5 more like it the same day |
+
+### Build every video around one line worth sending
+Instagram's head (Adam Mosseri) names watch time, likes per reach and **sends per reach** as the signals that matter most, and sends matter most for reaching non-followers. Every script needs one line someone would forward to a friend. Every point must also read with the sound off.
+
+### Use the audience's own words
+Every two weeks, copy 50–100 comments from top money videos, plus 1-star and 5-star reviews of popular money books. Pull out their repeated pains, the things they want but rarely say, and phrases to reuse in hooks. Viewers trust people who sound like them.
+
+### Sell the moment something hits
+Most faceless pages get one or two big hits, then far fewer views. The ones that make money sell the moment they blow up. So **The Money Reset and the email sign-up must be live before launch day**, and a video at 3× our median gets its follow-ups the same week (section 10).
+
+### Be patient on Instagram
+TikTok can take off on post one; Instagram builds over weeks. Judge an account on 4 weeks of daily posting, never 3 days. Low views alone are never a reason to stop.
+
+### What we're not taking from these sources
+- **Running many accounts and dodging detection** (separate phones, IP switching, unique emails so accounts can't be linked, avoiding AI detection). That breaks platform rules and our rule to label AI everywhere. One honest @caraandlila per platform.
+- **The TAP "$100 for a $5 sale" offer.** We don't know what the $5 product is. Nothing goes in a link until Joe has read its terms and we'd be happy for a viewer to buy it; investment, trading or crypto stays under rule 3 of section 11.
+- **The self-install reel skill.** It's built for trades (a fan installing itself from job photos) and needs a paid Higgsfield or VidLab account. Not a fit for money tea. Revisit if we ever show physical products.
