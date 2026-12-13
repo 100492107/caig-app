@@ -14,7 +14,8 @@
     "post-studio": "node scripts/studio.mjs",
     "voices": "node scripts/voices.mjs",
     "toon": "node scripts/toon.mjs",
-    "studio-export": "node scripts/studio-export.mjs"
+    "studio-export": "node scripts/studio-export.mjs",
+    "money-summary": "node scripts/money-summary.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.549",

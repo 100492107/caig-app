@@ -57,3 +57,4 @@ cl/assets/sounds/
 cl/app/studio/videos/*.mp4
 cl/voices/*/raw/
 cl/out/studio-*.json
+cl/out/db-*.jsonl

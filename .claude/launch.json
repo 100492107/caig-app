@@ -14,6 +14,18 @@
       "port": 8790
     },
     {
+      "name": "new-life-8792",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8792",
+        "--directory",
+        "/Users/joseph/Business/new-life-game"
+      ],
+      "port": 8792
+    },
+    {
       "name": "studio-8791",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
