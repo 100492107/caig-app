@@ -233,6 +233,8 @@ This is a business that runs on **2 focused hours a day** and grows while it run
 
 **The finish line is a house bought in cash, £300,000, with no mortgage.** After that it's a media brand that can keep earning, be grown into new languages, or be sold.
 
+**It's one part of a bigger aim (Joe, 13 Dec).** Joe's New Life Game (the private `new-life-game` repo) is his own system for becoming a more complete man: spiritually, physically, mentally, in sales and communication, and more. **Cara & Lila is the money and financial side of that.** It earns, it builds owned assets, and its Make more pillar (sales, asking for more, mindset done honestly) trains the same skills New Life does. The two stay separate apps: New Life never holds Cara & Lila's business data, and Cara & Lila never holds Joe's personal life data.
+
 And the work means something. Millions of young people feel stupid about money. If two cartoon girls gossiping make even a few thousand of them open their banking app, build a small emergency fund, or dodge a free-trial trap, that's real.
 
 ## 13. Decisions (Joe, 10 Dec)
