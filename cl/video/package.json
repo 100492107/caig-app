@@ -13,7 +13,8 @@
     "post": "node scripts/post.mjs",
     "post-studio": "node scripts/studio.mjs",
     "voices": "node scripts/voices.mjs",
-    "toon": "node scripts/toon.mjs"
+    "toon": "node scripts/toon.mjs",
+    "studio-export": "node scripts/studio-export.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.549",
