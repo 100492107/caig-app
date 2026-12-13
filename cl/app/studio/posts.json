@@ -152,6 +152,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  },
  {
@@ -312,6 +322,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  },
  {
@@ -472,6 +492,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  },
  {
@@ -622,6 +652,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  },
  {
@@ -772,6 +812,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  },
  {
@@ -937,6 +987,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  },
  {
@@ -1087,6 +1147,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  },
  {
@@ -1237,6 +1307,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  },
  {
@@ -1387,6 +1467,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  },
  {
@@ -1560,6 +1650,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  },
  {
@@ -1725,6 +1825,16 @@
     "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
     "settings": "Post the credits as the first reply"
    }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
   }
  }
 ]
