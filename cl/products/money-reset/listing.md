@@ -4,7 +4,7 @@
 **Files to upload:** `The-Money-Reset.zip` (GBP, USD and EUR versions). **Cover:** `cover/cover.png` (1600×1200).
 **Rebuild:** `python3 build.py` (needs openpyxl), then re-zip.
 
-**Where to sell:** a store that handles worldwide sales tax for us (a "merchant of record"): Gumroad or Lemon Squeezy, as `ceo.md` says. **Joe: check each one's current fees and terms on the day, then sign up.** Etsy can come later as a second shop.
+**Where to sell (Joe, 14 Dec):** on our own site, caraandlila.com/money-reset, with Stripe taking payment (Managed Payments on, so Stripe handles the sales tax). Setup steps: `shop/README.md`. This text is reused on that page; Etsy or Gumroad can come later as second shops.
 
 ---
 
