@@ -8,7 +8,7 @@ import { bundleCL } from './bundle-cl.mjs';
 import { prepBeats } from './voice-prep.mjs';
 import { renderMedia, selectComposition } from '@remotion/renderer';
 import { existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -23,6 +23,12 @@ const props = JSON.parse(readFileSync(f, 'utf8'));
 props.id ??= id;
 
 const voiced = prepBeats(props, id);
+
+// The minimum standard (Joe, 14 Dec: "that needs to be the standard now"). Rules: cl/tea.md, "Pace and edit".
+const SLOW = /\[(whisper\w*|slowly|gently|calm\w*|softly|quietly|sigh\w*)\]/i;
+const slow = props.beats.filter((b) => SLOW.test(b.say ?? '')).map((b) => (b.line ?? '').slice(0, 40));
+if (slow.length) { console.error('Below the standard: whisper or slow-voice tags (normal voice only):\n  ' + slow.join('\n  ')); process.exit(1); }
+if (!props.beats[0]?.head) { console.error('Below the standard: the first beat needs a "head", the claim on screen in the first second.'); process.exit(1); }
 
 const files = [];
 for (const b of props.beats) {
@@ -50,6 +56,20 @@ rmSync(raw, { force: true });
 const secs = composition.durationInFrames / composition.fps;
 const lines = props.beats.filter((b) => b.line).length;
 console.log(`Done: cl/out/${id}.mp4 (${secs.toFixed(1)}s, ${props.beats.length} beats)`);
+{
+  // Standard check on the finished file: length, talking speed, how long each picture holds.
+  const words = props.beats.reduce((n, x) => n + (x.line ?? '').replace(/\*/g, '').split(/\s+/).filter(Boolean).length, 0);
+  const wps = words / secs;
+  const r = spawnSync('ffmpeg', ['-hide_banner', '-i', out, '-vf', "select='gt(scene,0.25)',showinfo", '-f', 'null', '-'], { encoding: 'utf8' });
+  const cutTimes = [...(r.stderr ?? '').matchAll(/pts_time:([\d.]+)/g)].map((m) => +m[1]);
+  const holds = [0, ...cutTimes].map((t, i, a) => (i + 1 < a.length ? a[i + 1] : secs) - t).sort((x, y) => x - y);
+  const median = holds[Math.floor(holds.length / 2)];
+  const fails = [];
+  if (secs < 60 || secs > 75) fails.push(`length ${secs.toFixed(1)}s (needs 60–75)`);
+  if (wps < 2.7 || wps > 3.9) fails.push(`talking speed ${wps.toFixed(2)} words/s (needs 2.7–3.9)`);
+  if (median < 2.2 || median > 4.5) fails.push(`pictures hold ${median.toFixed(1)}s on average (needs 2.2–4.5)`);
+  console.log(fails.length ? `! BELOW THE STANDARD: ${fails.join('; ')}` : `Standard: met (${secs.toFixed(0)}s, ${wps.toFixed(2)} words/s, pictures hold ${median.toFixed(1)}s, ${cutTimes.length} changes)`);
+}
 console.log(secs > 60 ? 'Length: over 1 minute, so it counts for Creator Rewards' : '! Length: under 1 minute, so it will NOT count for Creator Rewards');
 console.log(voiced === lines ? `Voices: all ${lines} lines voiced` : `! Voices: ${voiced} of ${lines} lines have a voice file. Run: npm run voices -- ${id}`);
 if (existsSync(path.join(CL, 'facts', `${id}.md`))) console.log(`Facts: cl/facts/${id}.md. Recheck every source today before posting.`);

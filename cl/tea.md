@@ -118,6 +118,21 @@ Every post covers making money, investing, insights and the rest of the pillars,
 Never: income promises, "I made $X", fake urgency, or a link we haven't checked on the day.
 
 
+## THE MINIMUM STANDARD (Joe, 14 Dec: "much better. that needs to be the standard now, the minimum standard")
+
+The 14 Dec cut is the floor for every video from now on. Never ship below it. `npm run tea` refuses to render whisper or slow-voice tags or a first beat without a headline, and after rendering it prints "Standard: met" or "! BELOW THE STANDARD" with the reason. A video below the standard is fixed and re-rendered, never posted.
+
+| Check | Standard |
+| --- | --- |
+| Length | 60–75 seconds |
+| Voice | normal and quick, never whispered or slowed; no gaps inside a line; 2.7–3.9 words a second |
+| Hook | the claim itself, spoken in the first second, with the claim as the headline on screen |
+| Pictures | each holds 2.2–4.5s (aim for 2.5–4); gentle pushes and reframes; no jumps on every word |
+| Captions | one short phrase at a time, small (58px), sentence case, key words in yellow, quiet fade |
+| Sound | the whole mix at -14 LUFS |
+
+Change the standard only when Joe says so, or when measured numbers from our own posts beat it.
+
 ## Pace and edit (Joe, 13 Dec: "videos are poor… voices too slow… huge pauses… just captions")
 
 - **Voice:** no `[whispers]`, `[slowly]`, `[gently]` or similar tags. `voice-prep.mjs` cuts every pause inside a line to a breath, speeds the voice up a little (pitch kept) and levels it to -14 LUFS; beats play back to back with no gap. Aim for 205–225 words so the faster cut still lands at 60–75 seconds.
