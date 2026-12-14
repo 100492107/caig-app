@@ -266,7 +266,7 @@ const Card: React.FC<{ s: Extract<TeaShot, { type: 'card' }>; bg?: string }> = (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
       <Blur src={bg} color={s.color ?? '#14302a'} light={0.72} />
       {bg ? <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 42%, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.15) 75%)` }} /> : null}
-      {s.big ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: Math.min(250, Math.round(1250 / longest)), letterSpacing: -4, color: YEL, WebkitTextStroke: '12px #000', paintOrder: 'stroke fill', textShadow: '0 18px 40px rgba(0,0,0,0.55)', textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.0, transform: `scale(${1.5 - 0.5 * k}) rotate(-3deg)`, opacity: Math.min(1, k * 1.5), marginTop: -160 }}>{shown}</div> : null}
+      {s.big ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: Math.min(250, Math.round(1250 / longest)), letterSpacing: -4, color: YEL, WebkitTextStroke: '12px #000', paintOrder: 'stroke fill', textShadow: '0 18px 40px rgba(0,0,0,0.55)', textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.0, transform: `scale(${1.15 - 0.15 * k}) rotate(-2deg)`, opacity: Math.min(1, k * 1.5), marginTop: -160 }}>{shown}</div> : null}
       {s.small ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 64, color: '#fff', marginTop: 34, textAlign: 'center', whiteSpace: 'pre-line', padding: '0 70px', lineHeight: 1.1, textShadow: '0 4px 14px rgba(0,0,0,0.6)', transform: `translateY(${(1 - k) * 40}px)`, opacity: k }}>{s.small}</div> : null}
       {c ? <Sequence durationInFrames={Math.round(0.55 * fps)}><Audio src={staticFile(SND.coins)} volume={0.3} /></Sequence> : null}
     </AbsoluteFill>
@@ -406,14 +406,14 @@ const Words: React.FC<{ words: Word[]; who?: Who }> = ({ words, who }) => {
   if (t < (chunks[0]?.[0]?.s ?? 0) - 0.1) return null;
   const chunk = chunks[ci];
   return (
-    <div style={{ position: 'absolute', left: 50, right: 50, top: 1390, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 44px' }}>
+    <div style={{ position: 'absolute', left: 50, right: 50, top: 1390, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 26px' }}>
       {chunk.map((w, i) => {
         if (t < w.s - 0.04) return null;
-        const k = spring({ frame: f - Math.round(w.s * fps), fps, config: { damping: 9, stiffness: 420 } });
+        const k = spring({ frame: f - Math.round(w.s * fps), fps, config: { damping: 20, stiffness: 220 } });
         const hot = w.w.includes('*');
         const live = t >= w.s - 0.04 && t < w.e + 0.02;
         return (
-          <span key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: hot ? 104 : 92, color: hot ? YEL : live ? CREAM : '#fff', WebkitTextStroke: '11px #000', paintOrder: 'stroke fill', textShadow: '0 6px 16px rgba(0,0,0,0.45)', display: 'inline-block', transform: `scale(${(0.5 + 0.5 * k) * (live ? 1.08 : 1)}) translateY(${(1 - k) * 24 + (live ? -6 : 0)}px) rotate(${hot ? -2 : 0}deg)`, textTransform: 'uppercase' }}>
+          <span key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: 70, color: hot ? YEL : '#fff', WebkitTextStroke: '8px #000', paintOrder: 'stroke fill', textShadow: '0 6px 16px rgba(0,0,0,0.45)', display: 'inline-block', opacity: Math.min(1, k * 1.4), transform: `scale(${0.9 + 0.1 * k}) translateY(${(1 - k) * 10}px)`, textTransform: 'uppercase' }}>
             {w.w.replace(/\*/g, '')}
           </span>
         );
@@ -427,8 +427,9 @@ const Words: React.FC<{ words: Word[]; who?: Who }> = ({ words, who }) => {
 // at most one reframe every `every` seconds (default 2.4), small zoom steps, with a jolt and a swish on each cut. Zooms centre on `focus` (the face).
 // 13 Dec (Joe: "the editing isn't great, just captions"): reframes land on the voice's phrase breaks,
 // at most one every ~1.3s, alternating wide / close / medium, each with a snap and a swish.
-const FRAMES = [1, 1.26, 1.1, 1.34];
-const phraseMarks = (words: Word[] | undefined, fps: number, dur: number, gap = 1.3): number[] => {
+// 14 Dec (Joe: "a tad too fast, you can't digest it"): one gentle reframe at most every ~3.5s, no swish.
+const FRAMES = [1, 1.12, 1.05, 1.16];
+const phraseMarks = (words: Word[] | undefined, fps: number, dur: number, gap = 3.5): number[] => {
   if (!words?.length) return [];
   const out: number[] = [];
   let last = 0;
@@ -436,7 +437,7 @@ const phraseMarks = (words: Word[] | undefined, fps: number, dur: number, gap = 
     if (!i) return;
     const prev = words[i - 1].w.replace(/\*/g, '');
     const fr = Math.round((w.s - 0.05) * fps);
-    if (/[.,!?…:;]$/.test(prev) && fr - last >= gap * fps && dur - fr >= 0.6 * fps) { out.push(fr); last = fr; }
+    if (/[.,!?…:;]$/.test(prev) && fr - last >= gap * fps && dur - fr >= 1.5 * fps) { out.push(fr); last = fr; }
   });
   return out;
 };
@@ -449,13 +450,13 @@ const Reframe: React.FC<{ focus?: [number, number]; every?: number | false; mark
   while (i < cuts.length && f >= cuts[i]) i++;
   const since = i ? f - cuts[i - 1] : f;
   const z = FRAMES[i % FRAMES.length];
-  const snap = i > 0 ? interpolate(since, [0, 5], [1, 0], { extrapolateRight: 'clamp' }) : 0;
+  const snap = i > 0 ? interpolate(since, [0, 8], [1, 0], { extrapolateRight: 'clamp' }) : 0;
   const drift = 0.012 * (since / fps);
   return (
     <AbsoluteFill style={{ overflow: 'hidden' }}>
-      <AbsoluteFill style={{ transformOrigin: `${focus[0] * 100}% ${focus[1] * 100}%`, transform: `scale(${z * (1 + 0.06 * snap) + drift}) translate(${snap * 10 * (i % 2 ? 1 : -1)}px, ${snap * 6}px)` }}>{children}</AbsoluteFill>
+      <AbsoluteFill style={{ transformOrigin: `${focus[0] * 100}% ${focus[1] * 100}%`, transform: `scale(${z * (1 + 0.025 * snap) + drift})` }}>{children}</AbsoluteFill>
       {cuts.map((at, k) => (
-        <Sequence key={k} from={at} durationInFrames={12}><Audio src={staticFile(SND.whoosh)} volume={0.22} /></Sequence>
+        null
       ))}
     </AbsoluteFill>
   );
@@ -477,11 +478,21 @@ const cutSegments = (b: TeaBeat, dur: number, fps: number): Seg[] => {
     if (c.at !== undefined) return Math.round(c.at * fps);
     return Math.round(((k + 1) * dur) / (cuts.length + 1));
   });
+  // 14 Dec (Joe: "too fast, you can't digest it"): every picture holds for at least HOLD seconds.
+  // A cut that comes too soon is dropped; if it carries information (a number card, chart, list)
+  // and the picture it would replace is only a still from an earlier cut, it takes that still's place.
+  const HOLD = 2.4 * fps, TAIL = 1.4 * fps;
+  const info = (x: TeaShot) => x.type !== 'still' && x.type !== 'face' && x.type !== 'clip';
   const segs: Seg[] = [{ from: 0, to: dur, shot: b.shot }];
   cuts.forEach((c, k) => {
-    const from = Math.min(dur - 1, Math.max(segs[segs.length - 1].from + 6, starts[k]));
-    segs[segs.length - 1].to = from;
-    segs.push({ from, to: dur, shot: c.shot, fx: c.fx, sound: c.sound });
+    const last = segs[segs.length - 1];
+    const from = Math.min(dur - 1, starts[k]);
+    if (from - last.from >= HOLD && dur - from >= TAIL) {
+      last.to = from;
+      segs.push({ from, to: dur, shot: c.shot, fx: c.fx, sound: c.sound });
+    } else if (segs.length > 1 && info(c.shot) && !info(last.shot)) {
+      last.shot = c.shot; last.fx = c.fx; last.sound = c.sound;
+    }
   });
   return segs;
 };
@@ -491,7 +502,7 @@ const CutIn: React.FC<{ first: boolean; children: React.ReactNode }> = ({ first,
   const f = useCurrentFrame();
   if (first) return <>{children}</>;
   const k = interpolate(f, [0, 6], [1, 0], { extrapolateRight: 'clamp' });
-  return <AbsoluteFill style={{ transform: `scale(${1 + 0.07 * k}) translateY(${-12 * k}px)` }}>{children}</AbsoluteFill>;
+  return <AbsoluteFill style={{ transform: `scale(${1 + 0.03 * k})` }}>{children}</AbsoluteFill>;
 };
 
 const ShotView: React.FC<{ s: TeaShot; dur: number; b: TeaBeat; lastStill?: string }> = ({ s, dur, b, lastStill }) => {
@@ -646,15 +657,15 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: bool
     const at = Math.round(w.s * fps);
     if (f < at) return acc;
     const k = spring({ frame: f - at, fps, config: { damping: 14, stiffness: 320 } });
-    return acc + 0.05 * (1 - k);
+    return acc + 0 * (1 - k);
   }, 0);
   const shake = allFx.filter((x) => x.type === 'stamp' || x.type === 'punch').reduce((acc, x) => {
     const since = f - Math.round((x.at ?? 0) * fps);
-    return since >= 0 && since < 10 ? acc + (10 - since) * 1.6 : acc;
+    return since >= 0 && since < 10 ? acc + (10 - since) * 0.7 : acc;
   }, 0);
   const sx = shake ? Math.sin(f * 2.7) * shake : 0, sy = shake ? Math.cos(f * 3.3) * shake * 0.7 : 0;
   // A beat that changes picture comes in with a quick zoom-blur.
-  const whip = enter ? interpolate(f, [0, 5], [1, 0], { extrapolateRight: 'clamp' }) : 0;
+  const whip = enter ? interpolate(f, [0, 7], [1, 0], { extrapolateRight: 'clamp' }) : 0;
   const sepiaAt = fx.find((x) => x.type === 'sepia');
   const sepia = sepiaAt ? interpolate(f, [Math.round((sepiaAt.at ?? 0) * fps), Math.round((sepiaAt.at ?? 0) * fps) + 8], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) : 0;
   const mv = b.move ?? (s.type === 'still' || s.type === 'clip' ? 'push' : 'none');
@@ -664,7 +675,7 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: bool
   const pictureNow = (segs.find((g) => f >= g.from && f < g.to) ?? segs[0]).shot;
   return (
     <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
-      <AbsoluteFill style={{ transform: `scale(${base + punch + hotPunch + 0.12 * whip}) translate(${tx + sx}px, ${sy}px)`, filter: [sepia ? `sepia(${sepia}) contrast(${1 + 0.1 * sepia})` : '', whip ? `blur(${(whip * 14).toFixed(1)}px)` : ''].join(' ').trim() || undefined }}>
+      <AbsoluteFill style={{ transform: `scale(${base + punch + hotPunch + 0.04 * whip}) translate(${tx + sx}px, ${sy}px)`, filter: [sepia ? `sepia(${sepia}) contrast(${1 + 0.1 * sepia})` : '', whip ? `blur(${(whip * 5).toFixed(1)}px)` : ''].join(' ').trim() || undefined }}>
         {segs.map((g, k) => (
           <Sequence key={k} from={g.from} durationInFrames={Math.max(1, g.to - g.from)}>
             <CutIn first={k === 0}><ShotView s={g.shot} dur={g.to - g.from} b={b} lastStill={lastStill} /></CutIn>
@@ -691,10 +702,7 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: bool
       {b.head || b.sub ? <Headline head={b.head} sub={b.sub} /> : null}
       {b.words?.length ? <Words words={b.words} who={b.who} /> : null}
       {b.voice ? <Audio src={staticFile(b.voice)} /> : null}
-      {enter ? <Sequence durationInFrames={12}><Audio src={staticFile(SND.whoosh)} volume={0.3} /></Sequence> : null}
-      {(b.words ?? []).filter((w) => w.w.includes('*')).map((w, i) => (
-        <Sequence key={`h${i}`} from={Math.max(0, Math.round(w.s * fps))} durationInFrames={10}><Audio src={staticFile(SND.pop)} volume={0.18} /></Sequence>
-      ))}
+      {enter ? <Sequence durationInFrames={12}><Audio src={staticFile(SND.whoosh)} volume={0.16} /></Sequence> : null}
       {(b.sfx ?? []).map((x, i) => (
         <Sequence key={`s${i}`} from={Math.round((x.at ?? 0) * fps)}>
           <Audio src={staticFile(x.src in SND ? SND[x.src as keyof typeof SND] : x.src)} volume={x.vol ?? 0.8} />
