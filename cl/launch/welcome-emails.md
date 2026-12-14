@@ -1,4 +1,6 @@
-# Welcome emails: 3 over 5 days (draft for Joe, 10 Dec 2026)
+# Welcome emails: 3 over 5 days (draft for Joe, 10 Dec 2026; restyled 14 Dec)
+
+**14 Dec:** all 3 emails rebuilt in the brand look (green, cream, mustard; the cara&lila wordmark; a green button for the PDF; Cara and Lila name tags). Edit the words in `cl/launch/emails/build.py`, run `python3 build.py`, then paste each `email-N.html` into Sender's HTML block. **Joe: paste the 3 new ones into the Sender automation before activating it.** The PDF is restyled too (`cl/launch/reset/reset.html`, printed with headless Chrome) and live at caraandlila.com/free/10-minute-money-reset.pdf.
 
 **Where they live now: Sender (free plan), not Kit.** Kit's free plan locks sequences (checked 10 Dec). Built in Sender on 10 Dec:
 - Group **"Money reset list"**.

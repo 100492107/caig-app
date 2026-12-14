@@ -4,86 +4,94 @@
 <meta charset="utf-8">
 <title>The 10-minute money reset | Cara &amp; Lila</title>
 <style>
-@font-face { font-family: "Mont"; src: url("montserrat-800.ttf"); font-weight: 800; }
+@font-face { font-family: "Inter"; src: url("inter-var.woff2") format("woff2"); font-weight: 100 900; }
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-:root { --ink: #22160b; --paper: #fff8ec; --mustard: #f2b705; --blush: #f6bec4; --tomato: #e4572e; --soft: #6b5a48; }
-body { font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-.page { width: 210mm; height: 297mm; padding: 14mm 15mm 12mm; position: relative; overflow: hidden; page-break-after: always; }
+:root { --ink: #15302a; --paper: #fbf6ee; --green: #1f6b4f; --mustard: #f2c14e; --blush: #f7dbe1; --muted: #56605a; --line: rgba(21,48,42,.14); }
+body { font-family: "Inter", sans-serif; color: var(--ink); background: var(--paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 210mm; height: 297mm; padding: 13mm 15mm 12mm; position: relative; overflow: hidden; page-break-after: always; }
 .page:last-child { page-break-after: auto; }
+.bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 7mm; }
+.logo { font-weight: 800; font-size: 15pt; letter-spacing: -.04em; }
+.logo span { color: var(--green); }
+.tag { font-size: 8pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--green); }
 .top { display: flex; align-items: center; gap: 7mm; }
-.top img { width: 34mm; height: 34mm; border-radius: 50%; border: 1.2mm solid var(--mustard); object-fit: cover; }
-.kicker { font: 800 9pt "Mont"; letter-spacing: .12em; text-transform: uppercase; color: var(--tomato); }
-h1 { font: 800 30pt/1.02 "Mont"; margin: 1.5mm 0 2mm; }
-h1 span { background: linear-gradient(transparent 58%, var(--mustard) 58%); }
-.sub { font-size: 11.5pt; color: var(--soft); max-width: 120mm; }
-.how { margin: 6mm 0 5mm; padding: 3.5mm 5mm; background: var(--blush); border-radius: 4mm; font-size: 10.5pt; }
-ol { list-style: none; counter-reset: s; display: grid; gap: 3.2mm; }
-li { counter-increment: s; display: grid; grid-template-columns: 9mm 6mm 1fr; gap: 3mm; align-items: start; padding: 3mm 4mm; background: #fff; border-radius: 3.5mm; border: .35mm solid #eadfcc; }
-li::before { content: counter(s); font: 800 15pt/1 "Mont"; color: var(--ink); background: var(--mustard); border-radius: 50%; width: 9mm; height: 9mm; display: grid; place-items: center; }
-.box { width: 5.5mm; height: 5.5mm; border: .6mm solid var(--ink); border-radius: 1.2mm; margin-top: 1.6mm; }
-li b { font: 800 11.5pt "Mont"; display: block; margin-bottom: .6mm; }
-li p { font-size: 10pt; line-height: 1.35; }
-li i { color: var(--soft); }
-.who { font: 800 8pt "Mont"; text-transform: uppercase; letter-spacing: .08em; padding: .4mm 1.6mm; border-radius: 1mm; margin-right: 1mm; }
+.top img { width: 38mm; height: 38mm; border-radius: 6mm; object-fit: cover; border: 1.2mm solid var(--mustard); }
+.kicker { font-weight: 700; font-size: 8.5pt; letter-spacing: .12em; text-transform: uppercase; color: var(--green); }
+h1 { font-weight: 800; font-size: 32pt; line-height: .98; letter-spacing: -.045em; margin: 2mm 0 3mm; }
+h1 em { font-style: normal; color: var(--green); }
+.sub { font-size: 11pt; line-height: 1.4; color: var(--muted); max-width: 112mm; }
+.how { margin: 6mm 0 5mm; padding: 3.5mm 5mm; background: var(--blush); border-radius: 4mm; font-size: 10.5pt; line-height: 1.45; }
+ol { list-style: none; counter-reset: s; display: grid; gap: 3mm; }
+li { counter-increment: s; display: grid; grid-template-columns: 9mm 1fr 6mm; gap: 3.5mm; align-items: start; padding: 3.2mm 4mm; background: #fffdf8; border-radius: 4mm; border: .35mm solid var(--line); }
+li::before { content: counter(s); font-weight: 800; font-size: 13pt; color: var(--ink); background: var(--mustard); border-radius: 50%; width: 9mm; height: 9mm; display: grid; place-items: center; }
+.box { width: 5.5mm; height: 5.5mm; border: .6mm solid var(--green); border-radius: 1.4mm; margin-top: 1.2mm; }
+li b { font-weight: 800; font-size: 11.5pt; letter-spacing: -.02em; display: block; margin-bottom: .7mm; }
+li p { font-size: 9.8pt; line-height: 1.4; }
+.say { display: block; margin-top: 1.2mm; color: var(--muted); }
+.who { font-weight: 800; font-size: 7.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .5mm 1.8mm; border-radius: 99px; margin-right: 1.2mm; color: var(--ink); }
 .cara { background: var(--mustard); }
-.lila { background: var(--blush); }
-table { width: 100%; border-collapse: collapse; margin: 1.5mm 0 .5mm; font-size: 9.5pt; }
-td { padding: .8mm 2mm; border-bottom: .3mm solid #eadfcc; }
+.lila { background: var(--blush); border: .3mm solid #e8bcc7; }
+table { width: 100%; border-collapse: collapse; margin: 1.5mm 0 1mm; font-size: 9.5pt; }
+td { padding: .9mm 2mm; border-bottom: .3mm solid var(--line); }
 td:last-child { text-align: right; font-weight: 700; }
-.foot { position: absolute; left: 15mm; right: 15mm; bottom: 9mm; font-size: 7.6pt; color: var(--soft); line-height: 1.4; border-top: .3mm solid #eadfcc; padding-top: 2.5mm; }
+.foot { position: absolute; left: 15mm; right: 15mm; bottom: 9mm; font-size: 7.4pt; color: var(--muted); line-height: 1.45; border-top: .3mm solid var(--line); padding-top: 2.5mm; }
 .foot b { color: var(--ink); }
-.end { margin-top: 6mm; padding: 5mm 6mm; background: var(--ink); color: var(--paper); border-radius: 4mm; }
-.end b { font: 800 14pt "Mont"; color: var(--mustard); display: block; margin-bottom: 1mm; }
-.end p { font-size: 10.5pt; }
+.end { margin-top: 6mm; padding: 5mm 6mm; background: var(--ink); color: var(--paper); border-radius: 5mm; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+.end b { font-weight: 800; font-size: 13pt; letter-spacing: -.02em; color: var(--mustard); display: block; margin-bottom: 1.2mm; }
+.end p { font-size: 9.8pt; line-height: 1.45; }
+.end a { color: var(--paper); font-weight: 700; }
+.p1 ol { gap: 4.6mm; } .p1 li { padding: 5.2mm 5mm; } .p1 li p { font-size: 10.6pt; } .p1 li b { font-size: 12.5pt; } .p1 .how { margin: 8mm 0 7mm; font-size: 11.5pt; }
 </style>
 </head>
 <body>
 
-<section class="page">
+<section class="page p1">
+  <div class="bar"><div class="logo">cara<span>&amp;</span>lila</div><div class="tag">Free · 10 minutes</div></div>
   <div class="top">
     <img src="duo.jpg" alt="Cara and Lila">
     <div>
-      <div class="kicker">Cara &amp; Lila · free checklist</div>
-      <h1>The <span>10-minute</span><br>money reset</h1>
+      <div class="kicker">Your free checklist</div>
+      <h1>The 10-minute<br><em>money reset</em></h1>
       <p class="sub">Ten one-minute jobs. No spreadsheet, no lecture. Just the stuff nobody told us to check.</p>
     </div>
   </div>
 
-  <p class="how"><span class="who lila">Lila</span> Put the kettle on, open your banking app and tick them off. By the time the tea's ready you'll know more about your money than most people do all year.</p>
+  <p class="how"><span class="who lila">Lila</span> Put the kettle on, open your banking app and tick these off. By the time the tea's ready, you'll know more about your money than most people do all year.</p>
 
   <ol>
-    <li><span class="box"></span><div><b>Look at the number.</b><p>Open your banking app and read your actual balance. Out loud if you're brave. Not a guess, not the vibes: the number.</p></div></li>
-    <li><span class="box"></span><div><b>The next seven days.</b><p>Write down every payment leaving your account this week: rent, bills, subscriptions, buy-now-pay-later. Now you know what's already spent.</p></div></li>
-    <li><span class="box"></span><div><b>Find the sneaky ones.</b><p>Scroll back two months and look for anything that repeats. <i><span class="who cara">Cara</span> It's never the big stuff. It's the £4.99s.</i></p></div></li>
-    <li><span class="box"></span><div><b>Cancel one.</b><p>Pick one subscription you forgot you had and cancel it today. Not "this weekend". Today.</p></div></li>
-    <li><span class="box"></span><div><b>Check the "free" trials.</b><p>Anything you signed up to for free that turns into a payment? Set a reminder for the day before it does.</p></div></li>
+    <li><div><b>Look at the number.</b><p>Open your banking app and read your actual balance. Not a guess, not the vibes: the number.</p></div><span class="box"></span></li>
+    <li><div><b>The next seven days.</b><p>Write down every payment leaving your account this week: rent, bills, subscriptions, pay-later plans. Now you know what's already spent.</p></div><span class="box"></span></li>
+    <li><div><b>Find the sneaky ones.</b><p>Scroll back two months and look for anything that repeats.<span class="say"><span class="who cara">Cara</span>It's never the big stuff. It's the £4.99s.</span></p></div><span class="box"></span></li>
+    <li><div><b>Cancel one.</b><p>Pick one subscription you forgot you had and cancel it today. Not "this weekend". Today.</p></div><span class="box"></span></li>
+    <li><div><b>Check the "free" trials.</b><p>Signed up to anything free that turns into a payment? Set a reminder for the day before it does.</p></div><span class="box"></span></li>
   </ol>
 
-  <p class="foot"><b>AI-generated characters. Not financial advice.</b> This is general information to help you look at your own money. It doesn't tell you what to buy, sell or invest in, and it isn't personal advice. © 2026 Cara &amp; Lila · caraandlila.com</p>
+  <p class="foot"><b>AI-generated characters. Not financial advice.</b> General information to help you look at your own money. It doesn't tell you what to buy, sell or invest in, and it isn't personal advice. © 2026 Cara &amp; Lila · caraandlila.com</p>
 </section>
 
 <section class="page">
-  <ol start="6" style="counter-reset: s 5">
-    <li><span class="box"></span><div><b>Who actually holds your money?</b><p>If a bank goes bust, savings are usually protected up to a limit, per person, per bank. Check yours is a bank that's covered:</p>
+  <div class="bar"><div class="logo">cara<span>&amp;</span>lila</div><div class="tag">The 10-minute money reset</div></div>
+  <ol style="counter-reset: s 5">
+    <li><div><b>Who actually holds your money?</b><p>If a bank goes bust, savings are usually protected up to a limit, per person, per bank. Check yours is covered:</p>
       <table>
         <tr><td>UK: FSCS</td><td>£120,000</td></tr>
         <tr><td>US: FDIC</td><td>$250,000</td></tr>
         <tr><td>EU: national schemes</td><td>€100,000</td></tr>
       </table>
-      <p><i>Some money apps aren't banks, and their protection works differently. Their website should say who protects your money. Elsewhere? Search "deposit protection" and your country.</i></p></div></li>
-    <li><span class="box"></span><div><b>Turn on the alerts.</b><p>Switch on a low-balance alert and a notification for every payment. Surprises are for birthdays, not bank accounts.</p></div></li>
-    <li><span class="box"></span><div><b>Name the pot.</b><p>If your bank lets you, make a savings pot and name it after what it's for. "Savings" is boring. "Escape fund" is not.</p></div></li>
-    <li><span class="box"></span><div><b>Payday autopilot.</b><p>Set one automatic transfer into that pot for the day after payday. Any amount. <i><span class="who cara">Cara</span> £5 counts. It's the habit, not the number.</i></p></div></li>
-    <li><span class="box"></span><div><b>One question.</b><p>Write down the one money thing you've never understood. Interest? Pensions? Why your rent went up? Reply to our email with it: it might become a video.</p></div></li>
+      <p class="say">Some money apps aren't banks, and their protection works differently. Their website should say who protects your money. Somewhere else? Search "deposit protection" and your country.</p></div><span class="box"></span></li>
+    <li><div><b>Turn on the alerts.</b><p>Switch on a low-balance alert and a notification for every payment. Surprises are for birthdays, not bank accounts.</p></div><span class="box"></span></li>
+    <li><div><b>Name the pot.</b><p>If your bank lets you, make a savings pot and name it after what it's for. "Savings" is boring. "Escape fund" is not.</p></div><span class="box"></span></li>
+    <li><div><b>Payday autopilot.</b><p>Set one automatic transfer into that pot for the day after payday. Any amount.<span class="say"><span class="who cara">Cara</span>£5 counts. It's the habit, not the number.</span></p></div><span class="box"></span></li>
+    <li><div><b>One question.</b><p>Write down the one money thing you've never understood. Interest? Pensions? Why your rent went up? Reply to our email with it: it might become a video.</p></div><span class="box"></span></li>
   </ol>
 
   <div class="end">
-    <b>Done. That's the reset.</b>
-    <p>Do it again on the first of every month. Ten minutes, and you'll never be scared of your banking app again. In between, we'll send you one money trick a week: the useful kind.</p>
+    <div><b>Done. That's the reset.</b><p>Do it again on the first of every month. Ten minutes, and your banking app stops being scary.</p></div>
+    <div><b>What's next</b><p>One money story a week, by email. And we're building a money reset template that does the maths for you: reply "me" to any of our emails for first look.</p></div>
   </div>
 
-  <p class="foot"><b>AI-generated characters. Not financial advice.</b> Protection limits checked 10 Dec 2026: FSCS (from 1 Dec 2025), FDIC standard maximum, EU Deposit Guarantee Schemes Directive. Limits can change: check your scheme's own website. © 2026 Cara &amp; Lila · caraandlila.com</p>
+  <p class="foot"><b>AI-generated characters. Not financial advice.</b> Protection limits checked 14 Dec 2026: FSCS £120,000 (from 1 Dec 2025), FDIC standard maximum $250,000, EU Deposit Guarantee Schemes Directive €100,000. Limits can change: check your scheme's own website. © 2026 Cara &amp; Lila · caraandlila.com</p>
 </section>
 
 </body>
