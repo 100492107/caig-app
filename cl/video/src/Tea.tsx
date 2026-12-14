@@ -398,7 +398,9 @@ const Words: React.FC<{ words: Word[]; who?: Who }> = ({ words, who }) => {
   let cur: Word[] = [];
   for (const w of words) {
     cur.push(w);
-    if (cur.length >= 3 || /[.,!?…:;]$/.test(w.w.replace(/\*/g, ''))) { chunks.push(cur); cur = []; }
+    // 14 Dec, measured on top money TikToks: one short phrase at a time (up to ~5 words), small and in sentence case.
+    const chars = cur.reduce((n, x) => n + x.w.replace(/\*/g, '').length + 1, 0);
+    if (cur.length >= 5 || chars > 24 || /[.,!?…:;]$/.test(w.w.replace(/\*/g, ''))) { chunks.push(cur); cur = []; }
   }
   if (cur.length) chunks.push(cur);
   let ci = chunks.findIndex((c) => t < c[c.length - 1].e + 0.05);
@@ -406,14 +408,14 @@ const Words: React.FC<{ words: Word[]; who?: Who }> = ({ words, who }) => {
   if (t < (chunks[0]?.[0]?.s ?? 0) - 0.1) return null;
   const chunk = chunks[ci];
   return (
-    <div style={{ position: 'absolute', left: 50, right: 50, top: 1390, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 26px' }}>
+    <div style={{ position: 'absolute', left: 50, right: 50, top: 1390, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 16px' }}>
       {chunk.map((w, i) => {
         if (t < w.s - 0.04) return null;
         const k = spring({ frame: f - Math.round(w.s * fps), fps, config: { damping: 20, stiffness: 220 } });
         const hot = w.w.includes('*');
         const live = t >= w.s - 0.04 && t < w.e + 0.02;
         return (
-          <span key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: 70, color: hot ? YEL : '#fff', WebkitTextStroke: '8px #000', paintOrder: 'stroke fill', textShadow: '0 6px 16px rgba(0,0,0,0.45)', display: 'inline-block', opacity: Math.min(1, k * 1.4), transform: `scale(${0.9 + 0.1 * k}) translateY(${(1 - k) * 10}px)`, textTransform: 'uppercase' }}>
+          <span key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: 58, color: hot ? YEL : '#fff', WebkitTextStroke: '7px #000', paintOrder: 'stroke fill', textShadow: '0 6px 16px rgba(0,0,0,0.45)', display: 'inline-block', opacity: Math.min(1, k * 1.4), transform: `translateY(${(1 - k) * 6}px)` }}>
             {w.w.replace(/\*/g, '')}
           </span>
         );
