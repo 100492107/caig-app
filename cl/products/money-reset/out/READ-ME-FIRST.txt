@@ -1,0 +1,9 @@
+THE MONEY RESET by Cara & Lila
+
+1. Pick the file in the currency you're paid in (GBP £, USD $ or EUR €).
+2. Google Sheets: upload it to Google Drive, open it with Google Sheets, then File > Make a copy.
+   Excel or Numbers: just open it.
+3. Start on the "Start here" tab. White cells: you type. Green cells: they do the maths.
+
+AI-generated characters. General information, not financial advice.
+For your personal use: please don't resell or share these files.  caraandlila.com
