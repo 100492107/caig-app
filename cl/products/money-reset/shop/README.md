@@ -6,7 +6,7 @@
 3. Stripe sends them back to caraandlila.com/thanks.
 4. Our site asks Stripe "was this paid?" (`api/download.js`). Only a paid order gets the zip. The zip sits inside that function, not as a public file, so the link can't be shared to get it free. Each link works for 30 days.
 
-Until `buyUrl` is filled in (`caraandlila/config.js`), the page says "On sale soon: get told first" and sells nothing. That is live now.
+**On sale since 18 Dec 2026.** Live payment link: https://buy.stripe.com/6oUdRbcco3l7eeJgv1fUQ00 (plink_1UmiKOQaMkzY6TEPsHP7xaIY, live account). Vercel has the live restricted key. A test purchase passed on 14 Dec (checkout, /thanks, zip matched byte for byte). To pause sales, set `buyUrl` back to "" in `caraandlila/config.js`: the page then says "On sale soon" and sells nothing.
 
 ## Joe's steps (Claude never signs up, pays or touches keys)
 
