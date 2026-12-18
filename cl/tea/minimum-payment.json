@@ -1,0 +1,599 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-scheming-weasel-faster.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shopping-bags-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "head": "Paying the minimum\nis fine… right?",
+   "chapter": "THE BET",
+   "line": "Lila's been paying the *minimum* on her credit card. For a *year*. And she thinks that's *fine*.",
+   "say": "[gossipy] Lila's been paying the minimum on her credit card. For a year. And she thinks that's fine.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "MINIMUM ONLY · 12 MONTHS",
+     "at": 0.15,
+     "pos": "upper"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "year",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-phone-bank-app-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "fine",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-scandalised-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "I pay it every month. On *time*. That's literally being *good* with money.",
+   "say": "[confident] I pay it every month. On time. That's literally being good with money.",
+   "cuts": [
+    {
+     "on": "time",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-point-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "mark",
+       "ok": true,
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "on": "good",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-notebook-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ],
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "score": "LILA 0 · CARA 0",
+   "line": "That's not paying it off, babe. That's *renting* it.",
+   "say": "[dry] That's not paying it off, babe. That's renting it.",
+   "cuts": [
+    {
+     "on": "renting",
+     "shot": {
+      "type": "card",
+      "big": "RENTING\nIT"
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "NOT PAYING",
+       "at": 0.3,
+       "pos": [
+        540,
+        1170
+       ]
+      }
+     ]
+    }
+   ],
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Fine. *Prove* it.",
+   "say": "[sassy] Fine. Prove it.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "£1,000",
+    "small": "on a credit card"
+   },
+   "chapter": "THE TEST",
+   "line": "A thousand pounds on a card. About twenty-one and a half *percent* a year. That's the Bank of England's *average* right now.",
+   "say": "[excited] A thousand pounds on a card. About twenty-one and a half percent a year. That's the Bank of England's average right now.",
+   "cuts": [
+    {
+     "on": "percent",
+     "shot": {
+      "type": "card",
+      "big": "21.5%",
+      "small": "a year"
+     }
+    },
+    {
+     "on": "average",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-bank-vault-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "BANK OF ENGLAND · OCT 2026",
+       "at": 0.05,
+       "pos": "upper"
+      }
+     ]
+    }
+   ],
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "£26",
+    "small": "month one minimum"
+   },
+   "line": "Month one, the minimum's about twenty-six quid. *Sixteen* of that is just interest. Only *ten* touches the debt.",
+   "say": "Month one, the minimum's about twenty-six quid. Sixteen of that is just interest. Only ten touches the debt.",
+   "cuts": [
+    {
+     "on": "Sixteen",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "Interest",
+       "value": "£16",
+       "color": "#c4291f"
+      },
+      "right": {
+       "label": "Debt",
+       "value": "£10"
+      }
+     }
+    }
+   ],
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So it goes down. Slowly. *Whatever*.",
+   "say": "[unbothered] So it goes down. Slowly. Whatever.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "chart",
+    "points": [
+     1000,
+     786,
+     617,
+     485,
+     381,
+     299,
+     235,
+     185,
+     127,
+     42,
+     0
+    ],
+    "title": "Balance, minimum only (every 2 years)",
+    "prefix": "£",
+    "color": "#c4291f"
+   },
+   "line": "Pay only the minimum, and the minimum *shrinks* as the debt shrinks. So it takes… *nineteen years*.",
+   "say": "[serious] Pay only the minimum, and the minimum shrinks as the debt shrinks. So it takes... nineteen years.",
+   "cuts": [
+    {
+     "on": "nineteen",
+     "shot": {
+      "type": "card",
+      "big": "19\nYEARS"
+     },
+     "fx": [
+      {
+       "type": "punch",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "score": "CARA 1 · LILA 0",
+   "line": "*Nineteen?!* I'll be *forty*.",
+   "say": "[shocked] Nineteen?! I'll be forty.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "£1,433",
+    "small": "in interest, on a £1,000 card"
+   },
+   "line": "And about one thousand *four hundred* in interest. On a thousand-pound card.",
+   "say": "And about one thousand four hundred in interest. On a thousand-pound card.",
+   "fx": [],
+   "cuts": [],
+   "sec": 1
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE RECEIPT",
+   "line": "Okay, but the bank wouldn't *let* that happen.",
+   "say": "[disbelieving] Okay, but the bank wouldn't let that happen.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "They're *allowed* to set it that low. UK rules: the interest, plus just *one percent* of what you owe.",
+   "say": "They're allowed to set it that low. UK rules: the interest, plus just one percent of what you owe.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "UK · FCA RULES",
+     "at": 0.1,
+     "pos": [
+      540,
+      330
+     ]
+    }
+   ],
+   "cuts": [
+    {
+     "on": "one",
+     "shot": {
+      "type": "card",
+      "big": "+ 1%",
+      "small": "the interest, plus 1% of what you owe"
+     }
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And in the US, your statement *has* to show how long the minimum takes. Find that *box*.",
+   "say": "And in the US, your statement has to show how long the minimum takes. Find that box.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "US · ON YOUR STATEMENT",
+     "at": 0.1,
+     "pos": "upper"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "box",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-doormat-bills-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "ring",
+       "box": [
+        0.25,
+        0.4,
+        0.5,
+        0.25
+       ]
+      }
+     ]
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE TWIST",
+   "line": "The fix is boring. Pay the *same* twenty-six every month, even when the minimum *drops*.",
+   "say": "The fix is boring. Pay the same twenty-six every month, even when the minimum drops.",
+   "fx": [
+    {
+     "type": "pill",
+     "text": "£26 · EVERY MONTH",
+     "at": 0.35,
+     "pos": "upper"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "drops",
+     "shot": {
+      "type": "card",
+      "big": "SAME £26\nEVERY MONTH"
+     }
+    }
+   ],
+   "sec": 1
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Minimum",
+     "value": "19 yrs",
+     "color": "#c4291f"
+    },
+    "right": {
+     "label": "Same £26",
+     "value": "5 yrs",
+     "color": "#1f8a4c"
+    }
+   },
+   "score": "CARA WINS",
+   "line": "Five years, not nineteen. And under *six hundred* in interest.",
+   "say": "[triumphant] Five years, not nineteen. And under six hundred in interest.",
+   "cuts": [
+    {
+     "on": "six",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "Interest",
+       "value": "£1,433",
+       "color": "#c4291f"
+      },
+      "right": {
+       "label": "Interest",
+       "value": "£589",
+       "color": "#1f8a4c"
+      }
+     }
+    }
+   ],
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shopping-bags-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Fine. Twenty-six. *Fixed*. …Can I still use it for *Shein*?",
+   "say": "[reluctant] Fine. Twenty-six. Fixed. ...Can I still use it for Shein?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*No.*",
+   "say": "[deadpan] No.",
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.1,
+     "sound": "rimshot"
+    }
+   ],
+   "sec": 1
+  }
+ ],
+ "end": {
+  "title": "Be honest:\nwhat do you pay?",
+  "sub": "Vote below.",
+  "sec": 3,
+  "bg": "assets/library/both-laugh-a.jpg",
+  "poll": [
+   "The whole thing",
+   "A fixed amount",
+   "The minimum",
+   "Card? I live off vibes"
+  ]
+ },
+ "post": {
+  "title": "Paying the minimum on your credit card takes HOW long?",
+  "hook": "Lila's been paying the minimum on her credit card. For a year.",
+  "caption": "Lila thought paying the minimum on time was \"being good with money\" 💀 We did the maths on £1,000 at the UK's average card rate (21.5%, Bank of England, Oct 2026): minimum only is about 19 years and £1,433 interest. The same £26 every month: about 5 years and £589. Maths, not advice: your card's rate and minimum may differ.",
+  "question": "Be honest: what do you pay on your card?",
+  "hashtags": [
+   "money",
+   "creditcard",
+   "debt",
+   "moneytips",
+   "personalfinance"
+  ],
+  "youtube_title": "Paying the minimum on your credit card takes HOW long?",
+  "pinterest_title": "How long the credit card minimum really takes",
+  "pinterest_desc": "£1,000 at 21.5% a year, minimum only: about 19 years and £1,433 interest. The same £26 every month: about 5 years and £589. AI characters. Maths, not advice.",
+  "x": "Paying only the minimum on a £1,000 card: about 19 years. Paying the same £26 every month: about 5. We did the maths 👇",
+  "checks": [
+   {
+    "text": "Check the Bank of England's latest effective rate on interest-charging credit cards (21.48% in Oct 2026). If it has moved a lot, tell Claude to redo the maths.",
+    "url": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026"
+   },
+   {
+    "text": "Check FCA CONC 6.7.5R still says interest, fees and charges plus 1% of the balance.",
+    "url": "https://www.handbook.fca.org.uk/handbook/CONC/6/7.html"
+   },
+   {
+    "text": "Check the CFPB page still says US statements show how long the minimum takes.",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-minimum-payment-on-a-credit-card-en-36/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "status": "ready",
+  "poster_at": 1.2,
+  "pillar": "Nobody told us",
+  "format": "THE BET",
+  "why": "Millions pay the minimum thinking it's responsible. A friendly argument with maths anyone can redo, a shock number (19 years), and a fix that costs nothing.",
+  "formula": {
+   "hook": "Nobody told us",
+   "receipt": "FCA rule: interest + 1%; Bank of England average rate",
+   "loop": "The fixed-amount fix",
+   "catch": "Your card's rate and minimum may differ"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "The fix: pick a fixed amount and never let it drop with the minimum. For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The minimum payment trap",
+   "affiliate": "None. Don't link card or debt products without Joe's say-so.",
+   "product": "The Money Reset (it has a debt tab)"
+  }
+ }
+}
