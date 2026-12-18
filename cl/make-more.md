@@ -112,6 +112,16 @@ Joe wants this in, and it's huge: TikTok's #manifest hashtag had 26 billion view
 
 **Product idea for Joe to decide:** "The Ask", a pack of word-for-word scripts for raises, first offers and side-gig pricing, with a one-page "know your number" worksheet. It's priced at $12 so it fits our existing $12 / $29 / $49 ladder. It would sit next to "The Money Reset", not replace it. Every script in it must be backed by the sources we cite.
 
+## From Joe's saved videos (18 Dec): scripts to write
+
+Structure only, never their words. Each video still has to pass the scorecard above, and every fact is checked on the day.
+
+- **"The best salesperson barely talks"** (lane 1, from an Acquisition.com clip). The idea: people believe what they say themselves more than what you tell them, so a good seller asks questions. The clip spells out C-L-O-S: clarify why they're here, label the problem, go over what they've already tried, then sell. Before scripting, check the full framework and its letters on Acquisition.com's own material. **Make it small:** the letters fill in one at a time. **The catch:** questions only work if you actually listen. **Lila's line to copy:** "What have you already tried?"
+- **"When a salesperson says 'is that how you usually make decisions?'"** (lanes 1 and 4, also *They're getting you*). Sales trainers teach turning "I'll think about it" or "I need to ask my partner" back on the buyer, framing waiting as the habit that kept them stuck. Lila explains the move. Cara gives the defence: **you're allowed to think it over, and checking with your partner is not a flaw**, and for some purchases UK law gives you a cooling-off period (check gov.uk and name the country). It's two-sided, it gives the viewer exact words, and it's on the viewer's side.
+- **"The pay staircase"** (lane 2): no job → paid by the hour → salaried job → a skill that's hard to replace → your own business. **Make it small:** five steps. **The receipt:** real pay for each step from the ONS or BLS. **The catch:** the top step has the most upside *and* the most risk, because most new businesses earn less than a job at first. Never present it as "only sales and business can make you rich".
+- **"Pick one skill and give it four years"** (lane 5). The idea from a 23-year-old creator: a skill compounds like money does. Our version has no cars, no "I bought", and states the catch plainly: we only hear from the ones it worked for (survivorship), so it's a bet worth making, not a promise. Make it small with what learning one thing a day adds up to over four years (maths on screen).
+- **"Your results lag behind your habits"** (lane 5, Mindset). Keep the useful part (how you see yourself shapes what you try, which shapes what happens, and results show up last). Drop the claim that being sure you'll be rich proves you will. It ends on a real action, as the mindset rules require.
+
 ## Topic bank: Make more (each fact checked on the day before scripting)
 
 **New formats from the 12 Dec research**

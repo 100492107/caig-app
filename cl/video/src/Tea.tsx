@@ -71,6 +71,8 @@ export type TeaBeat = {
   voice?: string; // filled in by the render script
   words?: Word[]; // filled in by the render script (timed from the voice)
   head?: string; // headline at the top
+  chapter?: string; // section label, top left ("THE BET", "THE RECEIPT"); stays until a later beat changes it ("" clears it)
+  score?: string; // running tag, top right ("DAY 3", "CARA WINS"); stays until changed ("" clears it); pops with a ding when it changes
   sub?: string; // smaller line under the headline
   move?: 'push' | 'pull' | 'left' | 'right' | 'none';
   quiet?: boolean; // music cuts out on this beat
@@ -85,7 +87,7 @@ export type TeaProps = {
   is_ad: boolean;
   music?: { src: string; vol?: number; from?: number };
   beats: TeaBeat[];
-  end?: { title: string; sub?: string; bg?: string; sec?: number };
+  end?: { title: string; sub?: string; bg?: string; sec?: number; poll?: string[] }; // poll: 2-4 answer rows under the question (the real poll goes on in TikTok)
   credits?: string;
   inset?: boolean; // false: no talking-face circle over pictures (the voice alone carries it)
   gap?: number; // seconds after each voiced line (render script)
@@ -722,6 +724,47 @@ const Progress: React.FC<{ total: number }> = ({ total }) => {
   return f < total ? <div style={{ position: 'absolute', left: 0, top: 0, height: 12, width: `${w * 100}%`, background: YEL, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }} /> : null;
 };
 
+// The top row (18 Dec, from the 'boyfriend's legs' reference): a section label on the left and a running
+// score tag on the right. Both stay put across shots so a viewer always knows where the story is.
+const keep = (beats: TeaBeat[], k: 'chapter' | 'score') => { let v = ''; return beats.map((b) => (v = b[k] ?? v)); };
+const TagPill: React.FC<{ text: string; side: 'left' | 'right'; pop: boolean }> = ({ text, side, pop }) => {
+  const k = usePop(0, 260, 12);
+  const s = pop ? 0.6 + 0.4 * k : 1;
+  return (
+    <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 30, letterSpacing: 2, textTransform: 'uppercase', padding: '8px 20px', borderRadius: 12, border: `4px solid ${INK}`,
+      background: side === 'left' ? INK : CREAM, color: side === 'left' ? CREAM : INK, boxShadow: side === 'right' ? `6px 6px 0 ${YEL}` : undefined,
+      transform: `scale(${s})`, transformOrigin: side === 'left' ? 'left center' : 'right center', opacity: pop ? k : 1 }}>{text}</div>
+  );
+};
+const TopRow: React.FC<{ beats: TeaBeat[]; spans: { from: number; to: number }[]; is_ad: boolean }> = ({ beats, spans, is_ad }) => {
+  const runs = (k: 'chapter' | 'score') => {
+    const vals = keep(beats, k);
+    const out: { text: string; from: number; to: number; first: boolean }[] = [];
+    vals.forEach((v, i) => {
+      const last = out[out.length - 1];
+      if (last && last.text === v) last.to = spans[i].to;
+      else if (v) out.push({ text: v, from: spans[i].from, to: spans[i].to, first: !last || last.text !== v });
+      else if (last) out.push({ text: '', from: spans[i].from, to: spans[i].to, first: false });
+    });
+    return out.filter((r) => r.text);
+  };
+  const row = (side: 'left' | 'right', k: 'chapter' | 'score') => runs(k).map((r, i) => (
+    <Sequence key={k + i} from={r.from} durationInFrames={Math.max(1, r.to - r.from)} layout="none">
+      <TagPill text={r.text} side={side} pop={side === 'right' || i === 0} />
+      {side === 'right' ? <Sequence durationInFrames={20} layout="none"><Audio src={staticFile(SND.ding)} volume={0.5} /></Sequence> : null}
+    </Sequence>
+  ));
+  return (
+    <div style={{ position: 'absolute', top: 96, left: 40, right: 40, display: 'flex', alignItems: 'center', justifyContent: 'space-between', pointerEvents: 'none' }}>
+      <div style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
+        {is_ad ? <div style={{ background: 'rgba(20,16,14,0.75)', color: '#fff', fontFamily: FONT, fontWeight: 700, fontSize: 30, padding: '8px 20px', borderRadius: 30 }}>Ad</div> : null}
+        {row('left', 'chapter')}
+      </div>
+      <div>{row('right', 'score')}</div>
+    </div>
+  );
+};
+
 export const Tea: React.FC<TeaProps> = ({ beats, music, is_ad, end, inset = true }) => {
   const { durationInFrames } = useVideoConfig();
   let at = 0;
@@ -756,7 +799,7 @@ export const Tea: React.FC<TeaProps> = ({ beats, music, is_ad, end, inset = true
           }}
         />
       ) : null}
-      {is_ad ? <div style={{ position: 'absolute', left: 40, top: 140, background: 'rgba(20,16,14,0.75)', color: '#fff', fontFamily: FONT, fontWeight: 700, fontSize: 30, padding: '8px 20px', borderRadius: 30 }}>Ad</div> : null}
+      {endFrom > 0 ? <Sequence durationInFrames={endFrom}><TopRow beats={beats} spans={spans} is_ad={is_ad} /></Sequence> : null}
     </AbsoluteFill>
   );
 };
@@ -768,8 +811,23 @@ const EndCard: React.FC<{ e: NonNullable<TeaProps['end']> }> = ({ e }) => {
       <Blur src={e.bg} color="#0f2a23" />
       <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 104, letterSpacing: -3, color: CREAM, textShadow: '0 8px 24px rgba(0,0,0,0.6)', textAlign: 'center', whiteSpace: 'pre-line', padding: '0 70px', lineHeight: 1.02, transform: `scale(${0.7 + 0.3 * k})`, opacity: k }}>{e.title}</div>
       {e.sub ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 800, fontSize: 50, color: '#fff', marginTop: 34, textAlign: 'center', whiteSpace: 'pre-line', padding: '0 80px' }}>{e.sub}</div> : null}
+      {e.poll?.length ? (
+        <div style={{ position: 'relative', display: 'flex', flexDirection: 'column', gap: 18, marginTop: 40, width: 760 }}>
+          {e.poll.slice(0, 4).map((o, i) => <PollRow key={i} text={o} delay={8 + i * 5} />)}
+        </div>
+      ) : null}
       <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 46, color: INK, background: YEL, padding: '10px 30px', borderRadius: 999, marginTop: 50 }}>@caraandlila</div>
       <Sequence durationInFrames={20}><Audio src={staticFile(SND.ding)} volume={0.7} /></Sequence>
     </AbsoluteFill>
+  );
+};
+
+const PollRow: React.FC<{ text: string; delay: number }> = ({ text, delay }) => {
+  const k = usePop(delay, 260, 13);
+  return (
+    <div style={{ display: 'flex', alignItems: 'center', gap: 22, background: CREAM, color: INK, border: `4px solid ${INK}`, borderRadius: 999, padding: '16px 30px',
+      fontFamily: FONT, fontWeight: 800, fontSize: 40, transform: `translateX(${(1 - k) * 80}px)`, opacity: k }}>
+      <div style={{ width: 34, height: 34, borderRadius: 999, border: `4px solid ${INK}`, flexShrink: 0 }} />{text}
+    </div>
   );
 };

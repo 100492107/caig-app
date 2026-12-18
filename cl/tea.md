@@ -33,6 +33,25 @@ They never claim to be experts or to have done anything they haven't, and they n
 7. **The button:** a one-line exchange between the two of them.
 8. **The ending:** a question viewers want to answer in the comments, or the line that makes them send it to a friend. No "comment X" catchphrase.
 
+## THE BET: a story format (Joe's saved videos, 18 Dec)
+
+From the "my boyfriend doesn't wash his legs" video (@amytalksbeauty, drawn characters, about 65 seconds). It's the closest thing on TikTok to what Cara and Lila are, and it uses the gossip shape on an everyday argument:
+
+1. **The discovery (0–3s), first person and specific:** "I just found out Lila has never once checked her bank's savings rate."
+2. **The disagreement:** her excuse in one line, then the other's comeback ("That's not saving, that's a *rumour* of saving").
+3. **The test:** "So we ran the numbers" or "7 days". Day pills move it on (Day 1, Day 3, Day 7).
+4. **The receipt:** "So I looked it up to prove her wrong." The official source settles it, and often the loser was right.
+5. **The twist:** the loser keeps doing their thing anyway ("I still wash mine. Every. Single. Shower.").
+6. **The poll:** "So, do you…?" with 3–4 answers, one of them funny ("Wait, people don't?").
+
+**Our rule for the test:** Cara and Lila never claim a real-life result they didn't have. The test is either **maths on screen anyone can redo** ("£3 a day for a year is £1,095") or **a source's finding**. The argument is a sketch; every number in it is real.
+
+**On screen** (built 18 Dec): `chapter` on a beat puts a section label top left (THE BET, THE TEST, THE RECEIPT) and `score` puts a running tag top right (DAY 3, CARA WINS). Both stay until changed, and the score pops with a ding. `end.poll` adds the answer rows under the closing question; post the real TikTok poll with the same answers.
+
+**Fits these pillars best:** Skint glow-up, Nobody told us, They're getting you. It's also the friendship rule in action: they disagree about things, never about each other.
+
+**Topics to try first** (each checked on the day): rounding-up apps vs a plain standing order · is the big pack really cheaper (unit prices) · "0% finance is free" · Lila's forgotten subscriptions · does paying the minimum on a card count as paying it off.
+
 ## Look: copy the reference videos (the haircut and mould videos, 10 Dec)
 
 - **Few pictures, constant edits.** About 6–10 pictures a video. Something changes every 0.7–1.5 seconds.
@@ -106,6 +125,16 @@ Every post covers making money, investing, insights and the rest of the pillars,
 - **An open loop before 10 seconds**, something we promise and pay off later: "and the catch is…", "number one will annoy you".
 - **Change the picture every 1–2 seconds,** with captions from frame 1 and a sound on every change.
 - **Measure it:** after posting, read the "% still watching at 0:10" off TikTok Studio's retention graph and log it in the Studio's Numbers. A video under 70% at 10 seconds gets a new hook before it's remade.
+- **YouTube Shorts yardsticks** (from one Shorts-growth creator, 18 Dec; YouTube publishes no targets, so these are his figures to test against our own, not facts):
+  - average % viewed 80%+ for Shorts over 40 seconds
+  - likes 3%+ of engaged views
+  - comments plus shares 0.5%+ of views
+  - subscribes 0.1%+ of viewers
+  - the retention graph should only drop in the last 1–5 seconds. A drop in the first 3 seconds means the hook; a drop in the middle means the pace slowed or the payoff came too early.
+- **Why a Short stalls, by that creator's account:**
+  - **Stuck at 0–100 views:** it failed YouTube's automatic checks: copied footage or voice, poor sound, or AI clips posted without editing. Ours are edited and original, but never re-upload the same cut twice.
+  - **Stuck around 500:** the numbers above were too low, or the topic's audience is small.
+  - **Every post teaches YouTube who to show the next one to,** so one strong video is worth more than many weak ones. Fill in the title, description and tags every time, and post at the same times each day.
 
 **2. Earn.** Each video runs 60–75 seconds, so it qualifies for TikTok Creator Rewards (videos over 1 minute) and fills YouTube Shorts. It never claims to be advice, and every video gets cross-posted.
 
