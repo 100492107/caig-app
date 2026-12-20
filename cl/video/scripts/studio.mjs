@@ -62,6 +62,9 @@ for (const f of readdirSync(path.join(CL, 'tea')).filter((n) => n.endsWith('.jso
     poster: v(`videos/${id}.jpg`),
     checks: props.post.checks ?? [],
     pillar: props.post.pillar ?? '',
+    series: props.post.series ?? '', // a folder in the Videos tab (e.g. "New Year Money Reset"); empty = the main bank
+    episode: props.post.episode ?? null,
+    postDay: props.post.post_day ?? '',
     why: props.post.why ?? '',
     question: props.post.question ?? '',
     formula: props.post.formula ?? null,

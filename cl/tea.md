@@ -169,3 +169,9 @@ Change the standard only when Joe says so, or when measured numbers from our own
 - **Captions:** one short phrase at a time (up to ~5 words), small (58px), sentence case, white with the key words in yellow, a quiet fade-up. No bouncing, tilting, growing or all-caps words.
 - **Measured on 14 Dec** (8 of the most-liked money TikToks from the last 6 months, via Monid): they speak at about 2.5–4.4 words a second, mostly around 3 (ours: 3–3.6). Videos cut from moving footage change shot every 1.3–1.9s, one shot per spoken phrase; drawn or animated ones hold a scene for 3–4s or longer. Because ours are stills, the 2.5–4s hold is the right match. All of them use small, plain phrase captions; big words appear only on a few hook words in the first 3 seconds.
 - **Lines are named by their words** (`cl/voices/<id>/<who>-<hash>.mp3`), so changing or adding a line only records that line again.
+
+## Series (Joe, 20 Dec)
+
+A run of videos made together (the first is the **New Year Money Reset**, 26 Dec – 1 Jan) gets `"series"`, `"episode"` and `"post_day"` in its `post` block. The Studio puts each series in its own folder under Videos, in episode order; videos with no series stay in "All videos". Every episode still stands alone.
+
+**Joe, 20 Dec: "more drama, more gossip like this time with the script."** For the series and from now on: Lila opens on the most scandalous fact, the two of them react to each other more (gasps, "shut up", jokes at each other), a section label (THE SCANDAL, THE RECEIPT, THE TWIST, THE VERDICT) marks each turn, and it closes on a one-line exchange before the poll. The facts stay exactly as strict.

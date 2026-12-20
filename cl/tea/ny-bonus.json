@@ -1,0 +1,407 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-hitman.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "head": "The average Wall Street\nbonus: $246,900",
+   "chapter": "THE SCANDAL",
+   "line": "The *average* bonus on Wall Street last year was two hundred and forty-six *thousand*, nine hundred dollars. The *bonus*. Not the *salary*.",
+   "say": "[gossipy] The average bonus on Wall Street last year was two hundred and forty-six thousand, nine hundred dollars. The bonus. Not the salary.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "thousand",
+     "shot": {
+      "type": "card",
+      "big": "$246,900",
+      "small": "average bonus, NYC securities industry, 2025"
+     }
+    },
+    {
+     "on": "bonus",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-trading-floor-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's the New York State *Comptroller's* own estimate. The state's money watchdog. For 2025.",
+   "say": "[dry] That's the New York State Comptroller's own estimate. The state's money watchdog. For 2025.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "NY STATE COMPTROLLER · MARCH 2026",
+     "at": 0.1,
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "I got a *candle*. And a card that said \"great year, *team*\".",
+   "say": "[scandalised] I got a candle. And a card that said \"great year, team\".",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Technically, a candle *is* a bonus.",
+   "say": "[dry] Technically, a candle is a bonus.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Don't*.",
+   "say": "[outraged] Don't.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "$49.2B",
+    "small": "the whole bonus pool, a record"
+   },
+   "line": "The whole bonus pot was a record *forty-nine point two billion* dollars.",
+   "say": "[flat] The whole bonus pot was a record forty-nine point two billion dollars.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE RECEIPT",
+   "line": "*Why* do they get that much? Are they *special*?",
+   "say": "[outraged] Why do they get that much? Are they special?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-trading-floor-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The comptroller says profits jumped more than *thirty percent*. Trading, deals and *fees*.",
+   "say": "[dry] The comptroller says profits jumped more than thirty percent. Trading, deals and fees.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "count",
+     "from": 0,
+     "to": 30,
+     "prefix": "+",
+     "suffix": "%",
+     "dur": 0.8,
+     "pos": "mid"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "42%",
+    "small": "of their pay was bonus"
+   },
+   "line": "And bonuses were about *forty-two percent* of their pay. So their pay *moves* when the money they bring in *moves*.",
+   "say": "[flat] And bonuses were about forty-two percent of their pay. So their pay moves when the money they bring in moves.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE BIT FOR YOU",
+   "line": "So they're not *special*. Their pay is *tied to results*.",
+   "say": "[thoughtful] So they're not special. Their pay is tied to results.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Exactly. So ask *one* question about any job. Does my pay go *up* when I bring in *more*?",
+   "say": "[firm] Exactly. So ask one question about any job. Does my pay go up when I bring in more?",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "check",
+     "title": "Pay tied to results",
+     "items": [
+      "Sales and commission",
+      "Bonuses with a target",
+      "Your own clients"
+     ],
+     "every": 0.6
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE CATCH",
+   "line": "The *catch*. That's an *average*, pulled up by *huge* payouts, across about two hundred thousand jobs. And when markets *fall*, bonuses *fall* too.",
+   "say": "[even] The catch. That's an average, pulled up by huge payouts, across about two hundred thousand jobs. And when markets fall, bonuses fall too.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "fall",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-city-night-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "IT GOES BOTH WAYS",
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So tied pay goes up *and* down.",
+   "say": "[curious] So tied pay goes up and down.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Both ways. Know which kind *you've* got.",
+   "say": "[dry] Both ways. Know which kind you've got.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Mine's tied to *vibes*. And *candles*.",
+   "say": "[cheeky] Mine's tied to vibes. And candles.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Then that's your *answer*.",
+   "say": "[deadpan] Then that's your answer.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.1,
+     "sound": "rimshot"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "title": "What's your pay\ntied to?",
+  "sub": "Vote below.",
+  "sec": 3,
+  "bg": "assets/library/both-laugh-b.jpg",
+  "poll": [
+   "Hours worked",
+   "What I bring in",
+   "A bit of both",
+   "Vibes, apparently"
+  ]
+ },
+ "post": {
+  "title": "The average Wall Street bonus was $246,900. Here's why.",
+  "hook": "The average bonus on Wall Street last year was $246,900. The bonus. Not the salary.",
+  "caption": "The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay, so pay moves with results. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall. The question for any job: does my pay go up when I bring in more? Not advice, no income promises.",
+  "question": "What's your pay tied to?",
+  "hashtags": [
+   "money",
+   "wallstreet",
+   "salary",
+   "careers",
+   "makemoney"
+  ],
+  "youtube_title": "The average Wall Street BONUS was $246,900",
+  "pinterest_title": "Why Wall Street bonuses are so big (and the question to ask)",
+  "pinterest_desc": "Average NYC securities bonus for 2025: $246,900 (NY State Comptroller). Bonuses were about 42% of pay. Ask of any job: does my pay go up when I bring in more? AI characters. No income promises.",
+  "x": "The average Wall Street bonus for 2025: $246,900. Not salary. Bonus. Here's the bit that matters for the rest of us 👇",
+  "checks": [
+   {
+    "text": "Check the Comptroller's release (26 Mar 2026): average bonus $246,900; pool $49.2 billion (record); profits up more than 30%; bonuses about 42% of securities wages; employment 198,200. A newer estimate comes out each March.",
+    "url": "https://content.govdelivery.com/accounts/NYOSC/bulletins/4101147"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "why": "A jaw-drop number from a state watchdog, the week everyone is skint. The Make more lesson: pay tied to results moves, both ways, and you can ask about it in any job.",
+  "formula": {
+   "hook": "A number",
+   "receipt": "NY State Comptroller's estimate, March 2026",
+   "loop": "Are they special?",
+   "catch": "An average pulled up by huge payouts; bonuses fall with markets"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Ask it of your job this week: does my pay go up when I bring in more? For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The $246,900 bonus",
+   "affiliate": "None.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "status": "ready",
+  "poster_at": 1.2,
+  "pillar": "Make more",
+  "format": "Money tea",
+  "series": "New Year Money Reset",
+  "episode": 6,
+  "post_day": "31 Dec"
+ }
+}

@@ -49,6 +49,12 @@ html.embedded .toast{bottom:16px}
 .pf::-webkit-scrollbar,.strip::-webkit-scrollbar,.chips::-webkit-scrollbar{display:none}
 .pf button{flex:none;min-height:36px;padding:4px 14px;border-radius:99px;font-size:14px;background:#1d3f36;border-color:#2c5146;color:#fff}
 .pf button[aria-pressed=true]{background:var(--mustard);border-color:var(--mustard);color:#15302a}
+.folders{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:0 var(--r) 10px var(--l)}
+.folders::-webkit-scrollbar{display:none}
+.folders button{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border-radius:12px;font:700 14px Inter,sans-serif;background:#15302a;border:2px solid #2c5146;color:#fff}
+.folders button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.folders button[aria-pressed=true]{border-color:var(--mustard);color:var(--mustard)}
+.folders small{font-weight:600;color:var(--soft)}
 .strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--r) 0 var(--l);scrollbar-width:none}
 .slate{flex:none;scroll-snap-align:start;width:min(270px,74vw);display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;align-items:center;text-align:left;padding:8px;border-radius:16px;background:#1d3f36;border:2px solid #2c5146;color:#fff;justify-content:stretch}
 .slate[aria-current=true]{border-color:var(--mustard)}
@@ -241,7 +247,7 @@ details.more[open]>summary::after{content:"–"}
 </head>
 <body>
 <header class="bar"><h1>Cara <b>&amp;</b> Lila Studio</h1><p id="sum">Loading…</p></header>
-<div class="strip-wrap" id="stripWrap" hidden><div class="pf" id="pf" role="group" aria-label="Filter by pillar"></div><nav class="strip" id="strip" aria-label="Videos"></nav></div>
+<div class="strip-wrap" id="stripWrap" hidden><div class="folders" id="folders" role="group" aria-label="Folders"></div><div class="pf" id="pf" role="group" aria-label="Filter by pillar"></div><nav class="strip" id="strip" aria-label="Videos"></nav></div>
 <main id="main"><div class="empty">Loading…</div></main>
 <p class="saved" id="built"></p>
 <nav class="tabs" aria-label="Sections">
@@ -322,7 +328,7 @@ const KILL = ['Any video at 3× the median views gets 3 remakes with new topics 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
 const REPO = '100492107/caraandlila-studio', WEB = 'https://100492107.github.io/caraandlila-studio/'; // the public copy of Studio, and where batch requests go when it's opened outside Claude
-const BUILT = '14 Dec, 07:32';
+const BUILT = '20 Dec, 19:27';
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const num = (n) => { n = Number(n) || 0; return n >= 10000 ? new Intl.NumberFormat('en-GB', { notation: 'compact', maximumFractionDigits: 1 }).format(n) : n.toLocaleString('en-GB'); };
 const gbp = (n) => { n = Number(n) || 0; return '£' + n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
@@ -332,7 +338,7 @@ const when = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : d.toLoca
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 const secs = (t) => `0:${String(Math.floor(t)).padStart(2, '0')}`;
 
-let posts = [], cur = null, open = store.get('cl-tab', 'tiktok'), view = 'today', numVid = null, pf = store.get('cl-pf', '');
+let posts = [], cur = null, open = store.get('cl-tab', 'tiktok'), view = 'today', numVid = null, pf = store.get('cl-pf', ''), folder = store.get('cl-folder', '');
 let batches = {}, ghBatches = [], local = false;
 let posted = {}, stats = {}, counts = {}, db = null, downloads = null, playing = false, dirty = false;
 const isPosted = (id, k) => !!posted[id + '__' + k];
@@ -514,14 +520,22 @@ const loadGh = () => fetch(`https://api.github.com/repos/${REPO}/issues?labels=b
 }).catch(() => {});
 
 /* ---------- VIDEOS ---------- */
-const shown = () => posts.filter((p) => !pf || pkey(p.pillar) === pkey(pf));
+// Folders (Joe, 20 Dec): the main bank, plus one folder per series (post.series in the video file). A series shows in episode order.
+const SERIES = () => [...new Set(posts.map((p) => p.series).filter(Boolean))];
+const inFolder = () => posts.filter((p) => (p.series || '') === folder).sort((a, b) => folder ? (a.episode ?? 99) - (b.episode ?? 99) : 0);
+const shown = () => inFolder().filter((p) => !pf || pkey(p.pillar) === pkey(pf));
+const FOLDER_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2.5h8.5A1.5 1.5 0 0 1 21 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/></svg>';
 function strip() {
-  const have = PILLARS.filter(([n]) => posts.some((p) => pkey(p.pillar) === pkey(n)));
-  $('#pf').innerHTML = `<button data-pf="" aria-pressed="${!pf}">All ${posts.length}</button>` + have.map(([n]) => `<button data-pf="${esc(n)}" aria-pressed="${pkey(pf) === pkey(n)}">${esc(n)} ${posts.filter((p) => pkey(p.pillar) === pkey(n)).length}</button>`).join('');
+  if (folder && !SERIES().includes(folder)) folder = '';
+  const main = posts.filter((p) => !p.series).length;
+  $('#folders').innerHTML = `<button data-folder="" aria-pressed="${!folder}">${FOLDER_SVG}All videos <small>${main}</small></button>` + SERIES().map((n) => `<button data-folder="${esc(n)}" aria-pressed="${folder === n}">${FOLDER_SVG}${esc(n)} <small>${posts.filter((p) => p.series === n).length}</small></button>`).join('');
+  const box = inFolder();
+  const have = PILLARS.filter(([n]) => box.some((p) => pkey(p.pillar) === pkey(n)));
+  $('#pf').innerHTML = `<button data-pf="" aria-pressed="${!pf}">All ${box.length}</button>` + have.map(([n]) => `<button data-pf="${esc(n)}" aria-pressed="${pkey(pf) === pkey(n)}">${esc(n)} ${box.filter((p) => pkey(p.pillar) === pkey(n)).length}</button>`).join('');
   $('#strip').innerHTML = shown().map((p) => {
     const n = count(p);
     const tag = n === PLAT.length ? '<span class="tag done">All posted</span>' : p.status !== 'ready' ? '<span class="tag stop">Re-render first</span>' : n ? `<span class="tag ready">${n} of ${PLAT.length} posted</span>` : '<span class="tag ready">Ready</span>';
-    return `<button class="slate" data-id="${esc(p.id)}" aria-current="${cur && cur.id === p.id}">${src(p, 'poster') ? `<img src="${esc(src(p, 'poster'))}" alt="" loading="lazy" decoding="async">` : '<i class="noimg"></i>'}<span><b>${esc(p.title)}</b><small>${esc(p.pillar || '')} · ${esc(p.seconds)}s</small>${tag}</span></button>`;
+    return `<button class="slate" data-id="${esc(p.id)}" aria-current="${cur && cur.id === p.id}">${src(p, 'poster') ? `<img src="${esc(src(p, 'poster'))}" alt="" loading="lazy" decoding="async">` : '<i class="noimg"></i>'}<span><b>${esc(p.title)}</b><small>${p.series && p.episode ? `Ep ${esc(p.episode)}${p.postDay ? ' · post ' + esc(p.postDay) : ''} · ` : ''}${esc(p.pillar || '')} · ${esc(p.seconds)}s</small>${tag}</span></button>`;
   }).join('');
 }
 function watch() {
@@ -668,6 +682,7 @@ function show(v, id) {
   $('#stripWrap').hidden = v !== 'videos';
   if (v === 'videos') {
     const byId = posts.find((p) => p.id === id);
+    if (byId && (byId.series || '') !== folder) { folder = byId.series || ''; store.set('cl-folder', folder); }
     if (byId && pf && pkey(byId.pillar) !== pkey(pf)) { pf = ''; store.set('cl-pf', ''); }
     cur = byId ?? (cur && shown().includes(cur) ? cur : null) ?? shown()[0] ?? posts[0] ?? null;
     strip(); videos();
@@ -701,6 +716,7 @@ document.addEventListener('click', async (e) => {
   const g = e.target.closest('[data-go]'); if (g) { open = g.dataset.k; store.set('cl-tab', open); go('#v/' + g.dataset.go); setTimeout(() => $(`[data-plat="${open}"]`)?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 80); return; }
   const o = e.target.closest('[data-open]'); if (o) { go('#v/' + o.dataset.open); return; }
   const sl = e.target.closest('.slate'); if (sl) { go('#v/' + sl.dataset.id); return; }
+  const fo = e.target.closest('[data-folder]'); if (fo) { folder = fo.dataset.folder; store.set('cl-folder', folder); pf = ''; store.set('cl-pf', ''); cur = shown()[0] ?? null; strip(); videos(); return; }
   const fb = e.target.closest('[data-pf]'); if (fb) { pf = fb.dataset.pf; store.set('cl-pf', pf); if (!cur || !shown().includes(cur)) cur = shown()[0] ?? null; strip(); videos(); return; }
   const nv = e.target.closest('[data-num]'); if (nv) { numVid = nv.dataset.num; numbers(); return; }
   if (e.target.closest('#play')) {

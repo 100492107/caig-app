@@ -1,0 +1,406 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-sneaky-snitch.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "head": "70% of lottery winners\ngo broke?",
+   "chapter": "THE RUMOUR",
+   "line": "*Seventy percent* of lottery winners go *bankrupt*. Everyone knows that. It's literally *everywhere*.",
+   "say": "[gossipy] Seventy percent of lottery winners go bankrupt. Everyone knows that. It's literally everywhere.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "everywhere",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-phone-bank-app-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "score": "RUMOUR: UNCHECKED",
+   "line": "Everyone *knows* it. Nobody's *checked* it.",
+   "say": "[dry] Everyone knows it. Nobody's checked it.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Babe, it's from a *proper* American money charity. It has a *name*.",
+   "say": "[scandalised] Babe, it's from a proper American money charity. It has a name.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE RECEIPT",
+   "line": "It does. And in *2018*, that charity put out a statement saying the number *isn't theirs*.",
+   "say": "[flat] It does. And in 2018, that charity put out a statement saying the number isn't theirs.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "isn't",
+     "shot": {
+      "type": "card",
+      "big": "\"NOT BACKED\nBY RESEARCH\"",
+      "small": "NEFE statement, January 2018"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Shut *up*. So where did it come *from*?",
+   "say": "[gasps] Shut up. So where did it come from?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "A meeting in *2001*. They think *one* person in the room said it. Nobody checked. And the internet just… *kept* it.",
+   "say": "[deadpan] A meeting in 2001. They think one person in the room said it. Nobody checked. And the internet just… kept it.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "kept",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-city-night-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "2001 · ONE PERSON SAID IT",
+       "at": 0.1,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "score": "RUMOUR: FAKE",
+   "line": "So lottery winners are *fine*! Cara, I'm buying a ticket for *New Year*.",
+   "say": "[delighted] So lottery winners are fine! Cara, I'm buying a ticket for New Year.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE TWIST",
+   "line": "Not so fast. Economists tracked *Florida* lottery winners. Against real *bankruptcy* records.",
+   "say": "[dry] Not so fast. Economists tracked Florida lottery winners. Against real bankruptcy records.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "FLORIDA · BANKRUPTCY RECORDS",
+     "at": 0.1,
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "split",
+    "left": {
+     "label": "Big win",
+     "value": "$50K–$150K",
+     "color": "#1f8a4c"
+    },
+    "right": {
+     "label": "Tiny win",
+     "value": "Same risk by year 5",
+     "color": "#c4291f"
+    }
+   },
+   "line": "People who won *fifty* to a *hundred and fifty thousand* dollars were *less* likely to go bankrupt at first. But within *five years*? About as likely as people who won *almost nothing*.",
+   "say": "[flat] People who won fifty to a hundred and fifty thousand dollars were less likely to go bankrupt at first. But within five years? About as likely as people who won almost nothing.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "five",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-doormat-bills-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the money just… *delayed* it?",
+   "say": "[shocked] So the money just… delayed it?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-scandalised-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's what the paper says. It *postponed* bankruptcy. It didn't *prevent* it.",
+   "say": "[firm] That's what the paper says. It postponed bankruptcy. It didn't prevent it.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "POSTPONED, NOT PREVENTED",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE BIT FOR YOU",
+   "line": "So it's not *how much* you get. It's what happens *after*.",
+   "say": "[thoughtful] So it's not how much you get. It's what happens after.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Which is why a *plan* beats a *jackpot*. Ten minutes. *Free*. It's in our bio.",
+   "say": "[dry] Which is why a plan beats a jackpot. Ten minutes. Free. It's in our bio.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "I'm *still* buying the ticket.",
+   "say": "[cheeky] I'm still buying the ticket.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Of *course* you are.",
+   "say": "[deadpan] Of course you are.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.1,
+     "sound": "rimshot"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "title": "Jackpot tomorrow.\nWhat do you do?",
+  "sub": "Vote below.",
+  "sec": 3,
+  "bg": "assets/library/both-shock-b.jpg",
+  "poll": [
+   "Tell nobody. Move.",
+   "Pay off everything",
+   "Get a plan first",
+   "Lose it by Tuesday"
+  ]
+ },
+ "post": {
+  "title": "\"70% of lottery winners go broke\" is fake. The real study is worse.",
+  "hook": "Seventy percent of lottery winners go bankrupt. Everyone knows that.",
+  "caption": "\"70% of lottery winners go bankrupt\" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners. A plan beats a jackpot. Not financial advice.",
+  "question": "Jackpot tomorrow. What do you do first?",
+  "hashtags": [
+   "money",
+   "lottery",
+   "moneytok",
+   "myths",
+   "personalfinance"
+  ],
+  "youtube_title": "\"70% of lottery winners go broke\" is fake. The real study is worse.",
+  "pinterest_title": "The lottery bankruptcy myth (and the real study)",
+  "pinterest_desc": "The 70% stat isn't backed by research, says the charity it's credited to. A real Florida study: big wins postponed bankruptcy, didn't prevent it. AI characters.",
+  "x": "The \"70% of lottery winners go broke\" stat? The charity it's credited to says it isn't theirs. The real study is worse 👇",
+  "checks": [
+   {
+    "text": "Check NEFE's statement (12 Jan 2018): the 70% statistic is not backed by NEFE research; believed to be said by a participant at a 2001 think tank.",
+    "url": "https://www.nefe.org/news/2018/01/research-statistic-on-financial-windfalls-and-bankruptcy.aspx"
+   },
+   {
+    "text": "Check the study's abstract (Hankins, Hoekstra and Skiba, Review of Economics and Statistics, 2011): Florida winners of $50,000 to $150,000 vs small winners; transfers only postpone bankruptcy rather than prevent it.",
+    "url": "https://ideas.repec.org/a/tpr/restat/v93y2011i3p961-969.html"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "why": "Big New Year draws are everywhere, and so is the 70% 'fact'. Busting a famous stat with the source's own statement, then a real study twist, is perfect gossip with a receipt.",
+  "formula": {
+   "hook": "A rumour",
+   "receipt": "NEFE's own 2018 statement; the Florida study",
+   "loop": "So where did it come from?",
+   "catch": "Big wins didn't prevent bankruptcy, they delayed it"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "A plan beats a jackpot. For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The lottery stat nobody checked",
+   "affiliate": "None. Never link gambling or lottery products.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "status": "ready",
+  "poster_at": 1.2,
+  "pillar": "Money drama",
+  "format": "Money tea",
+  "series": "New Year Money Reset",
+  "episode": 5,
+  "post_day": "30 Dec"
+ }
+}

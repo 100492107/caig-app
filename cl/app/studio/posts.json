@@ -1,5 +1,1333 @@
 [
  {
+  "id": "ny-52-weeks",
+  "title": "The 52-week challenge has a December problem",
+  "hook": "Lila wants to do the fifty-two week challenge. One in week one, all the way to fifty-two.",
+  "status": "ready",
+  "seconds": 65,
+  "rendered": "2026-12-20",
+  "video": "videos/ny-52-weeks.mp4?v=4650f4a4",
+  "preview": "videos/ny-52-weeks.preview.mp4?v=e96d7b24",
+  "mb": 26,
+  "poster": "videos/ny-52-weeks.jpg?v=33e4f96e",
+  "checks": [
+   {
+    "text": "Maths only (see cl/facts/ny-52-weeks.md): 1+2+…+52 = 1,378; 49+50+51+52 = 202. Nothing to recheck online."
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "pillar": "Skint glow-up",
+  "series": "New Year Money Reset",
+  "episode": 3,
+  "postDay": "28 Dec",
+  "why": "A savings challenge everyone sees in January, with a catch nobody mentions and a fix that costs nothing. Maths anyone can redo, told as a friendly bet.",
+  "question": "Which way would you do it?",
+  "formula": {
+   "hook": "A bet",
+   "receipt": "The sum, on screen",
+   "loop": "When do the big weeks land?",
+   "catch": "Reverse is harder at the start"
+  },
+  "funnel": {
+   "next": "product",
+   "pinned": "Doing the reverse one with us? Our Money Reset template has a savings tab that tracks it for you (link in bio). Or start free: For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The 52-week challenge, flipped",
+   "affiliate": "None.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "cara",
+    "line": "Lila wants to do the fifty-two week challenge. One in week one, two in week two, all the way to fifty-two."
+   },
+   {
+    "at": 6.1,
+    "who": "lila",
+    "line": "It starts at one! I've lost more than that down the sofa."
+   },
+   {
+    "at": 9.2,
+    "who": "cara",
+    "line": "Add it up. One plus two plus three, all the way to fifty-two."
+   },
+   {
+    "at": 13.3,
+    "who": "cara",
+    "line": "One thousand, three hundred and seventy-eight. Pounds, dollars, whatever you use."
+   },
+   {
+    "at": 17.6,
+    "who": "lila",
+    "line": "I'm rich. Lila is rich. Lila is buying a boat."
+   },
+   {
+    "at": 21.9,
+    "who": "cara",
+    "line": "Here's the catch. When do the big weeks land?"
+   },
+   {
+    "at": 24.3,
+    "who": "cara",
+    "line": "Week forty-seven, you put in forty-seven. Week fifty-two, fifty-two. That's December."
+   },
+   {
+    "at": 29,
+    "who": "lila",
+    "line": "During Christmas?!"
+   },
+   {
+    "at": 30.4,
+    "who": "cara",
+    "line": "During Christmas. When you're buying presents, food, and a dress for a party you don't even want to go to."
+   },
+   {
+    "at": 35.7,
+    "who": "cara",
+    "line": "The last four weeks alone are two hundred and two."
+   },
+   {
+    "at": 38.5,
+    "who": "lila",
+    "line": "So it gets hardest exactly when I'm skintest."
+   },
+   {
+    "at": 41.3,
+    "who": "cara",
+    "line": "So flip it. Start at fifty-two in January, when you're keen. Finish at one in December."
+   },
+   {
+    "at": 46,
+    "who": "cara",
+    "line": "Same 1,378. The hard part's done before you get bored."
+   },
+   {
+    "at": 50.1,
+    "who": "lila",
+    "line": "Wait. So everyone who quits in November…"
+   },
+   {
+    "at": 53.3,
+    "who": "cara",
+    "line": "…quits right before the expensive bit. Every year."
+   },
+   {
+    "at": 56.2,
+    "who": "lila",
+    "line": "Fine. Reverse. Week one, fifty-two. …Oh. That's a lot."
+   },
+   {
+    "at": 61,
+    "who": "cara",
+    "line": "Welcome to January."
+   }
+  ],
+  "facts": "# Fact log: New Year Money Reset #3, the 52-week challenge\n\nMaths only, checked 20 Dec 2026. No currency assumed (the video says \"pounds, dollars, whatever you use\").\n\n| Claim | Working |\n| --- | --- |\n| 1 + 2 + … + 52 = 1,378 | 52 × 53 ÷ 2 = 1,378 |\n| Week 47 puts in 47, week 52 puts in 52, in December | The challenge puts in the week number. Weeks 48–52 fall in December for a challenge started in the first week of January. |\n| The last four weeks are 202 | 49 + 50 + 51 + 52 = 202 |\n| Reverse (52 down to 1) gives the same total | Same numbers, other order: 1,378 |\n\n**Careful:** \"everyone who quits in November\" is the girls' joke, not a statistic.\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "The 52-week challenge: put in 1 in week one, 2 in week two… 52 in week fifty-two. Total: 1,378 🐷 The catch: the last four weeks alone are 202, right in December. Flip it: start at 52 in January and finish at 1. Same total, hard part done first. Maths, not advice.\n\nWhich way would you do it?\n\nAI-generated characters. Not financial advice.\n\n#money #savingmoney #52weekchallenge #newyear #budgeting\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "The 52-week challenge: put in 1 in week one, 2 in week two… 52 in week fifty-two. Total: 1,378 🐷 The catch: the last four weeks alone are 202, right in December. Flip it: start at 52 in January and finish at 1. Same total, hard part done first. Maths, not advice.\n\nWhich way would you do it?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #savingmoney #52weekchallenge #newyear #budgeting",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The 52-week savings challenge has a December problem",
+    "caption": "The 52-week challenge: put in 1 in week one, 2 in week two… 52 in week fifty-two. Total: 1,378 🐷 The catch: the last four weeks alone are 202, right in December. Flip it: start at 52 in January and finish at 1. Same total, hard part done first. Maths, not advice.\n\nWhich way would you do it?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #savingmoney #52weekchallenge",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "The 52-week challenge: put in 1 in week one, 2 in week two… 52 in week fifty-two. Total: 1,378 🐷 The catch: the last four weeks alone are 202, right in December. Flip it: start at 52 in January and finish at 1. Same total, hard part done first. Maths, not advice.\n\nWhich way would you do it?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "The reverse 52-week savings challenge",
+    "caption": "1 + 2 + … + 52 = 1,378 saved in a year. But the last 4 weeks are 202, in December. Start at 52 in January instead: same total, hard part first. AI characters. Maths, not advice. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "The 52-week challenge saves 1,378. The catch: 202 of it lands in the last four weeks. December. 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
+  "id": "ny-bonus",
+  "title": "The average Wall Street bonus was $246,900. Here's why.",
+  "hook": "The average bonus on Wall Street last year was $246,900. The bonus. Not the salary.",
+  "status": "ready",
+  "seconds": 62,
+  "rendered": "2026-12-20",
+  "video": "videos/ny-bonus.mp4?v=2b992960",
+  "preview": "videos/ny-bonus.preview.mp4?v=d1a45e50",
+  "mb": 26,
+  "poster": "videos/ny-bonus.jpg?v=e3729447",
+  "checks": [
+   {
+    "text": "Check the Comptroller's release (26 Mar 2026): average bonus $246,900; pool $49.2 billion (record); profits up more than 30%; bonuses about 42% of securities wages; employment 198,200. A newer estimate comes out each March.",
+    "url": "https://content.govdelivery.com/accounts/NYOSC/bulletins/4101147"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "pillar": "Make more",
+  "series": "New Year Money Reset",
+  "episode": 6,
+  "postDay": "31 Dec",
+  "why": "A jaw-drop number from a state watchdog, the week everyone is skint. The Make more lesson: pay tied to results moves, both ways, and you can ask about it in any job.",
+  "question": "What's your pay tied to?",
+  "formula": {
+   "hook": "A number",
+   "receipt": "NY State Comptroller's estimate, March 2026",
+   "loop": "Are they special?",
+   "catch": "An average pulled up by huge payouts; bonuses fall with markets"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Ask it of your job this week: does my pay go up when I bring in more? For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The $246,900 bonus",
+   "affiliate": "None.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "The average bonus on Wall Street last year was two hundred and forty-six thousand, nine hundred dollars. The bonus. Not the salary."
+   },
+   {
+    "at": 7.3,
+    "who": "cara",
+    "line": "That's the New York State Comptroller's own estimate. The state's money watchdog. For 2025."
+   },
+   {
+    "at": 12.2,
+    "who": "lila",
+    "line": "I got a candle. And a card that said \"great year, team\"."
+   },
+   {
+    "at": 16,
+    "who": "cara",
+    "line": "Technically, a candle is a bonus."
+   },
+   {
+    "at": 18.2,
+    "who": "lila",
+    "line": "Don't."
+   },
+   {
+    "at": 19,
+    "who": "cara",
+    "line": "The whole bonus pot was a record forty-nine point two billion dollars."
+   },
+   {
+    "at": 22.9,
+    "who": "lila",
+    "line": "Why do they get that much? Are they special?"
+   },
+   {
+    "at": 25.4,
+    "who": "cara",
+    "line": "The comptroller says profits jumped more than thirty percent. Trading, deals and fees."
+   },
+   {
+    "at": 30.2,
+    "who": "cara",
+    "line": "And bonuses were about forty-two percent of their pay. So their pay moves when the money they bring in moves."
+   },
+   {
+    "at": 35.4,
+    "who": "lila",
+    "line": "So they're not special. Their pay is tied to results."
+   },
+   {
+    "at": 38.7,
+    "who": "cara",
+    "line": "Exactly. So ask one question about any job. Does my pay go up when I bring in more?"
+   },
+   {
+    "at": 43.4,
+    "who": "cara",
+    "line": "The catch. That's an average, pulled up by huge payouts, across about two hundred thousand jobs. And when markets fall, bonuses fall too."
+   },
+   {
+    "at": 51.1,
+    "who": "lila",
+    "line": "So tied pay goes up and down."
+   },
+   {
+    "at": 53.4,
+    "who": "cara",
+    "line": "Both ways. Know which kind you've got."
+   },
+   {
+    "at": 55.4,
+    "who": "lila",
+    "line": "Mine's tied to vibes. And candles."
+   },
+   {
+    "at": 57.9,
+    "who": "cara",
+    "line": "Then that's your answer."
+   }
+  ],
+  "facts": "# Fact log: New Year Money Reset #6, the Wall Street bonus\n\nChecked 20 Dec 2026. **A new estimate comes out each March; recheck if posting after March 2027.**\n\nSource for every line: New York State Comptroller, \"DiNapoli: $246,900 Average Bonus on Wall Street, up 6% in 2025\", 26 Mar 2026 (official bulletin copy; the osc.ny.gov page blocks automated reading). https://content.govdelivery.com/accounts/NYOSC/bulletins/4101147\n\n| Claim in the video | Source wording |\n| --- | --- |\n| Average bonus $246,900, for 2025 | \"the average bonus rose 6% to $246,900\" |\n| NYC securities industry | \"Record for NYC Securities Industry\" |\n| Pool a record $49.2 billion | \"bonus pool reached a record $49.2 billion in 2025\" |\n| Profits jumped more than 30% | \"a rise of more than 30% in Wall Street's profits\" |\n| Trading, deals and fees | \"strong trading activity, underwriting, and fees charged to manage client accounts drove profits\" (\"deals\" = underwriting, in plain words) |\n| Bonuses about 42% of pay | \"Bonuses accounted for about 42% of securities industry wages\" (2024 wages) |\n| About two hundred thousand jobs | \"Securities industry employment… 198,200 in 2025\" |\n| Comptroller = the state's money watchdog | Plain-words description of the State Comptroller's role (chief fiscal officer and auditor). |\n\n**Careful:** \"pulled up by huge payouts\" is how an average works with a few very large bonuses; the release gives only the average. No income promises: the lesson is a question to ask, not a job to chase.\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay, so pay moves with results. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall. The question for any job: does my pay go up when I bring in more? Not advice, no income promises.\n\nWhat's your pay tied to?\n\nAI-generated characters. Not financial advice.\n\n#money #wallstreet #salary #careers #makemoney\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay, so pay moves with results. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall. The question for any job: does my pay go up when I bring in more? Not advice, no income promises.\n\nWhat's your pay tied to?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #wallstreet #salary #careers #makemoney",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The average Wall Street BONUS was $246,900",
+    "caption": "The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay, so pay moves with results. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall. The question for any job: does my pay go up when I bring in more? Not advice, no income promises.\n\nWhat's your pay tied to?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #wallstreet #salary",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay, so pay moves with results. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall. The question for any job: does my pay go up when I bring in more? Not advice, no income promises.\n\nWhat's your pay tied to?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Why Wall Street bonuses are so big (and the question to ask)",
+    "caption": "Average NYC securities bonus for 2025: $246,900 (NY State Comptroller). Bonuses were about 42% of pay. Ask of any job: does my pay go up when I bring in more? AI characters. No income promises. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "The average Wall Street bonus for 2025: $246,900. Not salary. Bonus. Here's the bit that matters for the rest of us 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
+  "id": "ny-gym-trap",
+  "title": "The FTC is suing LA Fitness over cancelling (here's what it says)",
+  "hook": "Joining the gym takes two minutes. Cancelling it? That's a whole quest.",
+  "status": "ready",
+  "seconds": 63,
+  "rendered": "2026-12-20",
+  "video": "videos/ny-gym-trap.mp4?v=52a8cd16",
+  "preview": "videos/ny-gym-trap.preview.mp4?v=fd2a37d4",
+  "mb": 26,
+  "poster": "videos/ny-gym-trap.jpg?v=e92905f3",
+  "checks": [
+   {
+    "text": "Check the FTC case page still says Pending (no settlement or ruling since). If it changed, tell Claude before posting.",
+    "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/la-fitness"
+   },
+   {
+    "text": "Check the FTC press release (20 Aug 2025): one specific employee, certified or registered mail, rebilled after stopping payment at the bank, 3.7 million members, tens of thousands reported difficulties.",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2025/08/ftc-sues-la-fitness-making-it-difficult-consumers-cancel-gym-memberships"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "pillar": "They're getting you",
+  "series": "New Year Money Reset",
+  "episode": 1,
+  "postDay": "26 Dec",
+  "why": "Everyone joins something in January and everyone has a cancelling horror story. A live government lawsuit gives us the receipts, and we show the company's side so it stays fair.",
+  "question": "Be honest: how did cancelling go?",
+  "formula": {
+   "hook": "They're getting you",
+   "receipt": "FTC lawsuit, August 2025",
+   "loop": "How many people are in this?",
+   "catch": "The company denies it; the case is still going"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Rule for January: find out how to cancel BEFORE you pay. For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The gym that only one person could cancel",
+   "affiliate": "None.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "Joining the gym takes two minutes. Cancelling it? Apparently that's a whole quest."
+   },
+   {
+    "at": 4.8,
+    "who": "cara",
+    "line": "In America, the FTC, the government's consumer watchdog, is suing the company behind LA Fitness over exactly that."
+   },
+   {
+    "at": 11.6,
+    "who": "lila",
+    "line": "Stop. What did they do?"
+   },
+   {
+    "at": 13.9,
+    "who": "cara",
+    "line": "The FTC says you could only cancel in person, with one specific employee. Often not there. Often during work hours."
+   },
+   {
+    "at": 20.6,
+    "who": "lila",
+    "line": "So anyone can sign you up…"
+   },
+   {
+    "at": 22.6,
+    "who": "cara",
+    "line": "…but only one person can let you leave."
+   },
+   {
+    "at": 24.7,
+    "who": "lila",
+    "line": "That's not a gym. That's a hostage situation."
+   },
+   {
+    "at": 27.4,
+    "who": "cara",
+    "line": "Or post it. Certified mail, which costs you extra. And people who stopped paying at the bank? The FTC says they got billed again."
+   },
+   {
+    "at": 34.2,
+    "who": "lila",
+    "line": "How many people are in this?"
+   },
+   {
+    "at": 36,
+    "who": "cara",
+    "line": "Over 3.7 million members. And tens of thousands reported trouble cancelling, the FTC says."
+   },
+   {
+    "at": 42,
+    "who": "cara",
+    "line": "To be fair: the company says the claims have no merit, and that it offers cancelling online. The case is still going."
+   },
+   {
+    "at": 48,
+    "who": "lila",
+    "line": "January's when everyone signs up for something. So before you join anything…"
+   },
+   {
+    "at": 51.9,
+    "who": "cara",
+    "line": "Find out how to cancel before you pay. Screenshot it. Then decide."
+   },
+   {
+    "at": 55.7,
+    "who": "lila",
+    "line": "And if it's \"in person, Tuesdays, ask for Gary\"?"
+   },
+   {
+    "at": 58.9,
+    "who": "cara",
+    "line": "Walk away."
+   }
+  ],
+  "facts": "# Fact log: New Year Money Reset #1, the gym you can't cancel\n\nChecked 20 Dec 2026 (FTC press release, FTC case page, and a news search for any settlement). **Recheck the case page on posting day.**\n\n| Claim in the video | Source |\n| --- | --- |\n| The FTC (US consumer watchdog) is suing the company behind LA Fitness over cancelling | FTC press release, 20 Aug 2025: \"sued the operators of LA Fitness and other gyms over allegations they make it exceedingly difficult for consumers to cancel\". https://www.ftc.gov/news-events/news/press-releases/2025/08/ftc-sues-la-fitness-making-it-difficult-consumers-cancel-gym-memberships |\n| Cancel only in person, with one specific employee, often not there, often during work hours | Same release: \"Consumers could only cancel with one specific employee… This restricted cancellation hours to times when consumers are typically at work\". The Bureau director's quote: managers \"who were often not present or available\". |\n| Anyone can sign you up, only one can cancel | Same release: \"even though LA Fitness authorized several employees to sign consumers up\". Said as \"anyone\"; strictly \"several employees\". |\n| By post: certified mail, extra cost | Same release: \"should be sent certified or registered mail, causing the consumers to incur additional costs\". |\n| Stopped paying at the bank, billed again | Same release: \"Consumers who try to cancel… by stopping charges to their bank or credit card find they are rebilled\". |\n| 3.7 million members; tens of thousands reported trouble | Same release: \"over 3.7 million members nationwide\"; \"Tens of thousands of LA Fitness customers reported difficulties\". |\n| Company says the claims have no merit and it offers online cancellation | Fitness International's public response as reported in coverage of the suit (search 20 Dec 2026). |\n| The case is still going | FTC case page: \"Case Status Pending\", amended complaint 26 Jan 2026. https://www.ftc.gov/legal-library/browse/cases-proceedings/la-fitness |\n\n**Careful:** everything is \"the FTC says\". These are allegations; the court hasn't decided. \"In America\" is said up front.\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going. The fix for anything you join this January: find out how to cancel before you pay.\n\nBe honest: how did cancelling go?\n\nAI-generated characters. Not financial advice.\n\n#money #gym #newyear #moneytips #consumerrights\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going. The fix for anything you join this January: find out how to cancel before you pay.\n\nBe honest: how did cancelling go?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #gym #newyear #moneytips #consumerrights",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "The FTC says cancelling this gym took ONE specific employee",
+    "caption": "Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going. The fix for anything you join this January: find out how to cancel before you pay.\n\nBe honest: how did cancelling go?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #gym #newyear",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going. The fix for anything you join this January: find out how to cancel before you pay.\n\nBe honest: how did cancelling go?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Before you join a gym in January, check this",
+    "caption": "The FTC is suing the company behind LA Fitness over how hard it is to cancel (the company disputes it). Before you join anything: find out how to cancel, screenshot it, then decide. AI characters. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Joining the gym: 2 minutes. Cancelling, per the FTC's lawsuit: in person, with one specific employee, often not there 👀\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
+  "id": "ny-lottery",
+  "title": "\"70% of lottery winners go broke\" is fake. The real study is worse.",
+  "hook": "Seventy percent of lottery winners go bankrupt. Everyone knows that.",
+  "status": "ready",
+  "seconds": 63,
+  "rendered": "2026-12-20",
+  "video": "videos/ny-lottery.mp4?v=cdeb252d",
+  "preview": "videos/ny-lottery.preview.mp4?v=9407ca3e",
+  "mb": 26,
+  "poster": "videos/ny-lottery.jpg?v=b719b267",
+  "checks": [
+   {
+    "text": "Check NEFE's statement (12 Jan 2018): the 70% statistic is not backed by NEFE research; believed to be said by a participant at a 2001 think tank.",
+    "url": "https://www.nefe.org/news/2018/01/research-statistic-on-financial-windfalls-and-bankruptcy.aspx"
+   },
+   {
+    "text": "Check the study's abstract (Hankins, Hoekstra and Skiba, Review of Economics and Statistics, 2011): Florida winners of $50,000 to $150,000 vs small winners; transfers only postpone bankruptcy rather than prevent it.",
+    "url": "https://ideas.repec.org/a/tpr/restat/v93y2011i3p961-969.html"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "pillar": "Money drama",
+  "series": "New Year Money Reset",
+  "episode": 5,
+  "postDay": "30 Dec",
+  "why": "Big New Year draws are everywhere, and so is the 70% 'fact'. Busting a famous stat with the source's own statement, then a real study twist, is perfect gossip with a receipt.",
+  "question": "Jackpot tomorrow. What do you do first?",
+  "formula": {
+   "hook": "A rumour",
+   "receipt": "NEFE's own 2018 statement; the Florida study",
+   "loop": "So where did it come from?",
+   "catch": "Big wins didn't prevent bankruptcy, they delayed it"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "A plan beats a jackpot. For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The lottery stat nobody checked",
+   "affiliate": "None. Never link gambling or lottery products.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "Seventy percent of lottery winners go bankrupt. Everyone knows that. It's literally everywhere."
+   },
+   {
+    "at": 5.5,
+    "who": "cara",
+    "line": "Everyone knows it. Nobody's checked it."
+   },
+   {
+    "at": 7.5,
+    "who": "lila",
+    "line": "Babe, it's from a proper American money charity. It has a name."
+   },
+   {
+    "at": 11.6,
+    "who": "cara",
+    "line": "It does. And in 2018, that charity put out a statement saying the number isn't theirs."
+   },
+   {
+    "at": 16.4,
+    "who": "lila",
+    "line": "Shut up. So where did it come from?"
+   },
+   {
+    "at": 19.6,
+    "who": "cara",
+    "line": "A meeting in 2001. They think one person in the room said it. Nobody checked. And the internet just… kept it."
+   },
+   {
+    "at": 25.8,
+    "who": "lila",
+    "line": "So lottery winners are fine! Cara, I'm buying a ticket for New Year."
+   },
+   {
+    "at": 29.7,
+    "who": "cara",
+    "line": "Not so fast. Economists tracked Florida lottery winners. Against real bankruptcy records."
+   },
+   {
+    "at": 35.2,
+    "who": "cara",
+    "line": "People who won fifty to a hundred and fifty thousand dollars were less likely to go bankrupt at first. But within five years? About as likely as people who won almost nothing."
+   },
+   {
+    "at": 43.8,
+    "who": "lila",
+    "line": "So the money just… delayed it?"
+   },
+   {
+    "at": 45.9,
+    "who": "cara",
+    "line": "That's what the paper says. It postponed bankruptcy. It didn't prevent it."
+   },
+   {
+    "at": 50,
+    "who": "lila",
+    "line": "So it's not how much you get. It's what happens after."
+   },
+   {
+    "at": 53.6,
+    "who": "cara",
+    "line": "Which is why a plan beats a jackpot. Ten minutes. Free. It's in our bio."
+   },
+   {
+    "at": 57.7,
+    "who": "lila",
+    "line": "I'm still buying the ticket."
+   },
+   {
+    "at": 59.2,
+    "who": "cara",
+    "line": "Of course you are."
+   }
+  ],
+  "facts": "# Fact log: New Year Money Reset #5, the lottery myth\n\nChecked 20 Dec 2026.\n\n| Claim in the video | Source |\n| --- | --- |\n| \"70% of lottery winners go bankrupt\" is credited to an American money charity | NEFE statement, 12 Jan 2018: \"several news organizations have attributed a statistic to the National Endowment for Financial Education (NEFE) stating that 70 percent of lottery winners end up bankrupt\". https://www.nefe.org/news/2018/01/research-statistic-on-financial-windfalls-and-bankruptcy.aspx |\n| The charity said it isn't theirs / not backed by research | Same: \"This statistic is not backed by research from NEFE, nor can it be confirmed by the organization.\" |\n| A 2001 meeting; they think one person said it | Same: \"In 2001, NEFE conducted a think tank… where it is believed that a participant stated the 70 percent statistic.\" |\n| Economists tracked Florida lottery winners against bankruptcy records | Hankins, Hoekstra & Skiba, \"The Ticket to Easy Street?\", Review of Economics and Statistics 93(3), 2011: Florida Lottery winners linked to bankruptcy records. https://ideas.repec.org/a/tpr/restat/v93y2011i3p961-969.html |\n| $50K–$150K winners less likely to file at first, about as likely as small winners within five years | Abstract: \"winners who randomly received $50,000 to $150,000\" vs \"small winners… such transfers only postpone bankruptcy rather than prevent it\". Paper's finding (per the Vanderbilt release and the paper): large winners less likely to file in the first two years, more likely in years three to five, so similar by five years. |\n| \"Postponed, not prevented\" | Abstract wording. |\n\n**Careful:** the paper's sample is Florida Fantasy 5 winners, 1993–2002. \"About as likely\" is the paper's five-year result, not \"they all go broke\".\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "\"70% of lottery winners go bankrupt\" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners. A plan beats a jackpot. Not financial advice.\n\nJackpot tomorrow. What do you do first?\n\nAI-generated characters. Not financial advice.\n\n#money #lottery #moneytok #myths #personalfinance\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "\"70% of lottery winners go bankrupt\" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners. A plan beats a jackpot. Not financial advice.\n\nJackpot tomorrow. What do you do first?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #lottery #moneytok #myths #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "\"70% of lottery winners go broke\" is fake. The real study is worse.",
+    "caption": "\"70% of lottery winners go bankrupt\" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners. A plan beats a jackpot. Not financial advice.\n\nJackpot tomorrow. What do you do first?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #lottery #moneytok",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "\"70% of lottery winners go bankrupt\" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners. A plan beats a jackpot. Not financial advice.\n\nJackpot tomorrow. What do you do first?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "The lottery bankruptcy myth (and the real study)",
+    "caption": "The 70% stat isn't backed by research, says the charity it's credited to. A real Florida study: big wins postponed bankruptcy, didn't prevent it. AI characters. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "The \"70% of lottery winners go broke\" stat? The charity it's credited to says it isn't theirs. The real study is worse 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
+  "id": "ny-pay-later",
+  "title": "Christmas on pay later? Here's what the regulator found",
+  "hook": "Lila bought every Christmas present on pay later. On four different apps.",
+  "status": "ready",
+  "seconds": 62,
+  "rendered": "2026-12-20",
+  "video": "videos/ny-pay-later.mp4?v=d5d0c8fd",
+  "preview": "videos/ny-pay-later.preview.mp4?v=96fc2a47",
+  "mb": 23,
+  "poster": "videos/ny-pay-later.jpg?v=028c6992",
+  "checks": [
+   {
+    "text": "Check the CFPB release (13 Jan 2025, now in its archive): about 63% had multiple simultaneous loans, 33% used multiple lenders, lenders don't typically report these loans to credit bureaus.",
+    "url": "https://www.consumerfinance.gov/archive/newsroom/cfpb-research-reveals-heavy-buy-now-pay-later-use-among-borrowers-with-high-credit-balances-and-multiple-pay-in-four-loans/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "pillar": "Nobody told us",
+  "series": "New Year Money Reset",
+  "episode": 4,
+  "postDay": "29 Dec",
+  "why": "Pay later is how a lot of people bought Christmas, and the bills land in January. A regulator's study, a name for the problem (loan stacking) and a free fix.",
+  "question": "How many pay-later plans are you on right now?",
+  "formula": {
+   "hook": "Nobody told us",
+   "receipt": "CFPB study, 2022 data",
+   "loop": "Why does it matter if each one's small?",
+   "catch": "US data; some lenders now report to credit files"
+  },
+  "funnel": {
+   "next": "product",
+   "pinned": "Make the one list tonight. Our Money Reset template has a debts tab for exactly this (link in bio). Or start free: For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "January's money",
+   "affiliate": "None. No credit or pay-later products.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "cara",
+    "line": "Lila bought every Christmas present on pay later. Four easy payments. On four different apps."
+   },
+   {
+    "at": 5.3,
+    "who": "lila",
+    "line": "No interest. It's basically free money. I'm a genius."
+   },
+   {
+    "at": 9,
+    "who": "cara",
+    "line": "It's not free money, babe. It's January's money."
+   },
+   {
+    "at": 11.6,
+    "who": "lila",
+    "line": "They're tiny little bits though!"
+   },
+   {
+    "at": 13.7,
+    "who": "cara",
+    "line": "Tiny bits stack. America's consumer watchdog literally has a name for it. Loan stacking."
+   },
+   {
+    "at": 18.5,
+    "who": "cara",
+    "line": "They studied millions of these loans from 2022. About sixty-three percent of borrowers had more than one going at the same time."
+   },
+   {
+    "at": 24.9,
+    "who": "lila",
+    "line": "That's me. I'm the sixty-three percent. Lila is a statistic."
+   },
+   {
+    "at": 29.2,
+    "who": "cara",
+    "line": "And one in three borrowed from more than one company."
+   },
+   {
+    "at": 32,
+    "who": "lila",
+    "line": "But if each one's small, why does it matter?"
+   },
+   {
+    "at": 34.6,
+    "who": "cara",
+    "line": "Because they usually don't show up on your credit report. So nobody sees the whole pile. Including you."
+   },
+   {
+    "at": 39.8,
+    "who": "lila",
+    "line": "So January Lila gets the bill for December Lila."
+   },
+   {
+    "at": 43.1,
+    "who": "cara",
+    "line": "Four apps, four payments each. That's sixteen payments, on different days, from four companies that don't talk to each other."
+   },
+   {
+    "at": 49.6,
+    "who": "cara",
+    "line": "The fix. Write every payment on one list. Dates and amounts. Before you buy anything else."
+   },
+   {
+    "at": 55.4,
+    "who": "lila",
+    "line": "Fine. Can I pay for the notebook in four payments?"
+   },
+   {
+    "at": 58.4,
+    "who": "cara",
+    "line": "Lila."
+   }
+  ],
+  "facts": "# Fact log: New Year Money Reset #4, Christmas on pay later\n\nChecked 20 Dec 2026. US data from 2022; the video says \"America's consumer watchdog\" and \"from 2022\".\n\n| Claim in the video | Source |\n| --- | --- |\n| The regulator calls it \"loan stacking\" | CFPB report, Jan 2025, \"Consumer Use of Buy Now, Pay Later and Other Unsecured Debt\", uses \"loan stacking\" for borrowers with multiple active BNPL loans. https://files.consumerfinance.gov/f/documents/cfpb_BNPL_Report_2025_01.pdf |\n| Studied these loans from 2022; about 63% of borrowers had more than one at the same time | CFPB release, 13 Jan 2025 (archive): \"Approximately 63 percent of borrowers originated multiple simultaneous loans at some point during the year\". https://www.consumerfinance.gov/archive/newsroom/cfpb-research-reveals-heavy-buy-now-pay-later-use-among-borrowers-with-high-credit-balances-and-multiple-pay-in-four-loans/ |\n| One in three used more than one company | Same: \"33 percent took out loans from multiple BNPL lenders\". |\n| Usually not on your credit report | Same: \"lenders do not typically report BNPL loans to nationwide consumer reporting companies\". |\n| No interest | Same: \"the product often comes with no interest\". The video has Lila say it as her belief. |\n| 4 apps × 4 payments = 16 | Arithmetic on Lila's example. |\n\n**Careful:** \"millions of these loans\" is fair (the study matched loan-level data from six large firms); some lenders have since started reporting to credit files, so the video says \"usually\".\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "Pay later feels like free money. It's January's money 💀 The US consumer watchdog (CFPB) studied pay-later loans from 2022: about 63% of borrowers had more than one going at once, 1 in 3 used more than one company, and these loans usually aren't on your credit report, so nobody sees the whole pile. The fix: one list, every app, every date. Not financial advice.\n\nHow many pay-later plans are you on right now?\n\nAI-generated characters. Not financial advice.\n\n#money #buynowpaylater #christmas #debt #moneytips\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "Pay later feels like free money. It's January's money 💀 The US consumer watchdog (CFPB) studied pay-later loans from 2022: about 63% of borrowers had more than one going at once, 1 in 3 used more than one company, and these loans usually aren't on your credit report, so nobody sees the whole pile. The fix: one list, every app, every date. Not financial advice.\n\nHow many pay-later plans are you on right now?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #buynowpaylater #christmas #debt #moneytips",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Christmas on pay later? The regulator found THIS",
+    "caption": "Pay later feels like free money. It's January's money 💀 The US consumer watchdog (CFPB) studied pay-later loans from 2022: about 63% of borrowers had more than one going at once, 1 in 3 used more than one company, and these loans usually aren't on your credit report, so nobody sees the whole pile. The fix: one list, every app, every date. Not financial advice.\n\nHow many pay-later plans are you on right now?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #buynowpaylater #christmas",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "Pay later feels like free money. It's January's money 💀 The US consumer watchdog (CFPB) studied pay-later loans from 2022: about 63% of borrowers had more than one going at once, 1 in 3 used more than one company, and these loans usually aren't on your credit report, so nobody sees the whole pile. The fix: one list, every app, every date. Not financial advice.\n\nHow many pay-later plans are you on right now?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Pay later after Christmas: the one-list fix",
+    "caption": "CFPB (US, 2022 data): about 63% of pay-later borrowers had more than one loan at once, and 1 in 3 used more than one company. The fix: one list of every payment, date and amount. AI characters. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "About 63% of pay-later borrowers had more than one loan going at once (CFPB, 2022 data). Christmas → January 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
+  "id": "ny-resolutions",
+  "title": "Most New Year's resolutions DON'T fail (the study)",
+  "hook": "Everyone says resolutions fail by February. The biggest study found the opposite.",
+  "status": "ready",
+  "seconds": 64,
+  "rendered": "2026-12-20",
+  "video": "videos/ny-resolutions.mp4?v=b74d51a4",
+  "preview": "videos/ny-resolutions.preview.mp4?v=416833e0",
+  "mb": 28,
+  "poster": "videos/ny-resolutions.jpg?v=50bcefc6",
+  "checks": [
+   {
+    "text": "Check the study (Oscarsson et al., PLOS ONE, 2020): 1,066 participants; 55% considered themselves successful at one year; approach goals 58.9% vs avoidance 47.1%; the 'some support' group did best.",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "pillar": "The feeling",
+  "series": "New Year Money Reset",
+  "episode": 7,
+  "postDay": "1 Jan",
+  "why": "Day one of the year, everyone is setting money goals and expecting to fail. A real study takes the shame away (it was the goal, not you) and gives one fix that works.",
+  "question": "What's your money resolution?",
+  "formula": {
+   "hook": "A rumour busted",
+   "receipt": "PLOS ONE one-year study, 2020",
+   "loop": "The twist is which ones",
+   "catch": "Self-reported success; 'stop' goals still worked for nearly half"
+  },
+  "funnel": {
+   "next": "product",
+   "pinned": "Write yours as a DO goal: 'move ___ to savings every payday'. Want the whole year set up? The Money Reset template is in our bio. Or start free: For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "It wasn't you, it was the goal",
+   "affiliate": "None.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "Everyone says resolutions fail by February. A huge study found the opposite."
+   },
+   {
+    "at": 4.6,
+    "who": "cara",
+    "line": "A Swedish study followed over a thousand people for a whole year. Fifty-five percent said they'd kept their resolution."
+   },
+   {
+    "at": 10.4,
+    "who": "lila",
+    "line": "More than half?! So the girls who quit in week two have been lying to us?"
+   },
+   {
+    "at": 14.4,
+    "who": "cara",
+    "line": "Some fail. But the twist is which ones."
+   },
+   {
+    "at": 17,
+    "who": "cara",
+    "line": "Goals about doing something new worked better than goals about stopping something."
+   },
+   {
+    "at": 20.9,
+    "who": "cara",
+    "line": "Fifty-nine percent of the \"do\" goals stuck. Forty-seven percent of the \"stop\" goals."
+   },
+   {
+    "at": 25.2,
+    "who": "lila",
+    "line": "So \"stop wasting money on takeaways\"…"
+   },
+   {
+    "at": 27.7,
+    "who": "cara",
+    "line": "…is a stop goal. The weaker kind."
+   },
+   {
+    "at": 29.6,
+    "who": "lila",
+    "line": "\"Stop buying coffee\"? \"Stop shopping online at 2am\"?"
+   },
+   {
+    "at": 32.9,
+    "who": "cara",
+    "line": "Stop goal. Stop goal."
+   },
+   {
+    "at": 34.5,
+    "who": "lila",
+    "line": "That's literally every resolution I've ever made. So it wasn't me. It was the goal."
+   },
+   {
+    "at": 39.8,
+    "who": "cara",
+    "line": "Mostly the goal. So flip it. \"Move twenty into savings every payday.\" You're doing, not stopping."
+   },
+   {
+    "at": 45.5,
+    "who": "cara",
+    "line": "And the group that got a bit of goal-setting help did best. So consider this your help. Send it to a friend."
+   },
+   {
+    "at": 50.6,
+    "who": "lila",
+    "line": "Cara's my support. She just doesn't know it yet."
+   },
+   {
+    "at": 53.2,
+    "who": "cara",
+    "line": "I know it. I'm tired already."
+   },
+   {
+    "at": 55.2,
+    "who": "lila",
+    "line": "New resolution. Save every payday. Starting now."
+   },
+   {
+    "at": 58.8,
+    "who": "cara",
+    "line": "That one might actually work."
+   }
+  ],
+  "facts": "# Fact log: New Year Money Reset #7, resolutions\n\nChecked 20 Dec 2026.\n\nSource: Oscarsson, Carlbring, Andersson & Rozental, \"A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals\", PLOS ONE, 2020. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097\n\n| Claim in the video | Source wording |\n| --- | --- |\n| Swedish study, over a thousand people, a whole year | \"Participants (N = 1066) from the general public\"; \"one-year follow-up\" (Stockholm University study). |\n| 55% kept their resolution | \"At a one-year follow-up, 55% of responders considered themselves successful\" |\n| \"Do\" goals 59%, \"stop\" goals 47% | \"approach-oriented goals were significantly more successful than those with avoidance-oriented goals (58.9% vs. 47.1%)\" |\n| People with a bit of support did best | \"The group that received some support was exclusively and significantly more successful compared to the other two.\" (Support = information and goal-setting exercises, so the video says \"goal-setting help\".) |\n| \"A huge study\" | 1,066 people; the paper calls itself \"probably the largest and most comprehensive study on New Year's resolutions conducted thus far\". |\n\n**Careful:** success was self-reported, and 55% is \"of responders\". The video says \"huge\", not \"the biggest\".\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "\"Resolutions fail by February\"? A Swedish study (PLOS ONE, 2020) followed 1,066 people for a year: 55% said they'd kept theirs 👀 The twist: goals about DOING something stuck better than goals about STOPPING something (59% vs 47%), and the group given a bit of goal-setting help did best. So it wasn't you, it was the goal. Not financial advice.\n\nWhat's your money resolution?\n\nAI-generated characters. Not financial advice.\n\n#money #newyear #resolutions #savingmoney #moneymindset\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "\"Resolutions fail by February\"? A Swedish study (PLOS ONE, 2020) followed 1,066 people for a year: 55% said they'd kept theirs 👀 The twist: goals about DOING something stuck better than goals about STOPPING something (59% vs 47%), and the group given a bit of goal-setting help did best. So it wasn't you, it was the goal. Not financial advice.\n\nWhat's your money resolution?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #newyear #resolutions #savingmoney #moneymindset",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Most New Year's resolutions DON'T fail (the study)",
+    "caption": "\"Resolutions fail by February\"? A Swedish study (PLOS ONE, 2020) followed 1,066 people for a year: 55% said they'd kept theirs 👀 The twist: goals about DOING something stuck better than goals about STOPPING something (59% vs 47%), and the group given a bit of goal-setting help did best. So it wasn't you, it was the goal. Not financial advice.\n\nWhat's your money resolution?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #newyear #resolutions",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "\"Resolutions fail by February\"? A Swedish study (PLOS ONE, 2020) followed 1,066 people for a year: 55% said they'd kept theirs 👀 The twist: goals about DOING something stuck better than goals about STOPPING something (59% vs 47%), and the group given a bit of goal-setting help did best. So it wasn't you, it was the goal. Not financial advice.\n\nWhat's your money resolution?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "How to write a money resolution that sticks",
+    "caption": "A one-year study (PLOS ONE, 2020): 55% kept their resolution. 'Do' goals beat 'stop' goals, 59% to 47%. Write it as something to do, every payday, with a friend. AI characters. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "\"Resolutions fail by February\" — a one-year study of 1,066 people found 55% kept theirs. The twist is which ones 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
+  "id": "ny-theranos",
+  "title": "She promised $100 million and made $100 thousand (Theranos)",
+  "hook": "She told investors she'd make a hundred million dollars. She made about a hundred thousand.",
+  "status": "ready",
+  "seconds": 66,
+  "rendered": "2026-12-20",
+  "video": "videos/ny-theranos.mp4?v=724c18a1",
+  "preview": "videos/ny-theranos.preview.mp4?v=7427e86b",
+  "mb": 29,
+  "poster": "videos/ny-theranos.jpg?v=b54c01f4",
+  "checks": [
+   {
+    "text": "Check the SEC release: raised more than $700 million; claimed over $100 million revenue in 2014; a little more than $100,000 from operations; never deployed by the Defense Department; most patient tests on analyzers made by others.",
+    "url": "https://www.sec.gov/newsroom/press-releases/2018-41"
+   },
+   {
+    "text": "Check the DOJ case page: convicted 3 January 2022 of investor fraud counts; sentenced 18 Nov 2022 to 135 months (11 years 3 months).",
+    "url": "https://www.justice.gov/usao-ndca/us-v-elizabeth-holmes-et-al"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "pillar": "Money drama",
+  "series": "New Year Money Reset",
+  "episode": 2,
+  "postDay": "27 Dec",
+  "why": "The most gossiped-about fraud of the decade, and its verdict landed in the first week of a new year. Pure drama with a lesson anyone can use: ask for the numbers.",
+  "question": "Would you have invested?",
+  "formula": {
+   "hook": "A number",
+   "receipt": "SEC release and the DOJ case page",
+   "loop": "And the machine?",
+   "catch": "She was acquitted of the patient counts; the video only says investors"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "The rule we live by now: a confident story isn't proof. For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The $100 million promise",
+   "affiliate": "None.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "lila",
+    "line": "She told investors she'd make a hundred million dollars in a year. She made about a hundred thousand."
+   },
+   {
+    "at": 5.1,
+    "who": "cara",
+    "line": "That's not a miss. That's a different number."
+   },
+   {
+    "at": 7.3,
+    "who": "lila",
+    "line": "And people believed her. For years."
+   },
+   {
+    "at": 9.7,
+    "who": "lila",
+    "line": "Elizabeth Holmes. Theranos. She said one finger prick of blood could run a full range of tests. On her own little machine."
+   },
+   {
+    "at": 16.9,
+    "who": "cara",
+    "line": "Investors put in more than seven hundred million dollars. That's the SEC, America's markets regulator."
+   },
+   {
+    "at": 22.2,
+    "who": "lila",
+    "line": "And the machine? Tell me it worked."
+   },
+   {
+    "at": 24.1,
+    "who": "cara",
+    "line": "It ran a small number of tests. Most patient tests ran on normal machines, bought from other companies."
+   },
+   {
+    "at": 29.2,
+    "who": "lila",
+    "line": "She even said the army used it. On the battlefield."
+   },
+   {
+    "at": 32.3,
+    "who": "cara",
+    "line": "The SEC says it was never deployed by the Defense Department. Never."
+   },
+   {
+    "at": 36.1,
+    "who": "lila",
+    "line": "So the whole thing was… a vibe?"
+   },
+   {
+    "at": 38.4,
+    "who": "cara",
+    "line": "A vibe with seven hundred million dollars in it."
+   },
+   {
+    "at": 41.2,
+    "who": "lila",
+    "line": "And then. January. Twenty twenty-two…"
+   },
+   {
+    "at": 43.8,
+    "who": "cara",
+    "line": "After a fifteen-week trial, a jury found her guilty of defrauding investors. Eleven years and three months in federal prison."
+   },
+   {
+    "at": 50.4,
+    "who": "lila",
+    "line": "Over New Year. Imagine your resolution being \"stay out of prison\"."
+   },
+   {
+    "at": 54.7,
+    "who": "cara",
+    "line": "The bit for you. A confident story isn't proof. Ask to see the numbers. Every time."
+   },
+   {
+    "at": 59.5,
+    "who": "lila",
+    "line": "Even with your cousin's business idea?"
+   },
+   {
+    "at": 61.5,
+    "who": "cara",
+    "line": "Especially your cousin's."
+   }
+  ],
+  "facts": "# Fact log: New Year Money Reset #2, Theranos\n\nChecked 20 Dec 2026.\n\n| Claim in the video | Source |\n| --- | --- |\n| Told investors over $100 million revenue (2014); made a little over $100,000 | SEC press release 2018-41 (14 Mar 2018): claimed \"the company would generate more than $100 million in revenue in 2014. In truth… generated a little more than $100,000 in revenue from operations in 2014.\" https://www.sec.gov/newsroom/press-releases/2018-41 |\n| One finger prick, full range of tests, on her own machine | DOJ, 4 Jan 2022: \"She claimed the analyzer was able to perform a full range of clinical tests using small blood samples drawn from a finger stick.\" https://www.justice.gov/usao-ndca/pr/theranos-founder-elizabeth-holmes-found-guilty-investor-fraud |\n| Investors put in more than $700 million | SEC 2018-41: \"raising more than $700 million from investors\". |\n| Small number of tests; most patient tests on machines made by others | SEC 2018-41: \"could complete only a small number of tests, and the company conducted the vast majority of patient tests on modified and industry-standard commercial analyzers manufactured by others.\" |\n| Said the army used it on the battlefield; never deployed | SEC 2018-41: claimed deployed \"on the battlefield in Afghanistan\"; \"never deployed by the U.S. Department of Defense\". |\n| 15-week trial; 3 Jan 2022 guilty of defrauding investors | DOJ: \"15-week trial\"; case page: \"On January 3, 2022… convicted Holmes of one count of conspiracy to commit fraud on investors and three counts of committing fraud on individual investors\". https://www.justice.gov/usao-ndca/us-v-elizabeth-holmes-et-al |\n| 11 years 3 months in federal prison | DOJ case page: sentenced 18 Nov 2022 to 135 months (11 years, 3 months). |\n\n**Careful:** she was acquitted of the patient counts, so the video says \"defrauding investors\" only. \"A vibe\" is the girls' joke, not a claim.\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "Theranos told investors it would make over $100 million in 2014. The SEC says it made a little over $100,000 💀 Investors put in $700M+, the machine ran a small number of tests, and on 3 Jan 2022 a jury found Elizabeth Holmes guilty of defrauding investors (11 years 3 months). The lesson: a confident story isn't proof. Ask for the numbers.\n\nWould you have invested?\n\nAI-generated characters. Not financial advice.\n\n#money #theranos #scandal #moneytok #investing\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "Theranos told investors it would make over $100 million in 2014. The SEC says it made a little over $100,000 💀 Investors put in $700M+, the machine ran a small number of tests, and on 3 Jan 2022 a jury found Elizabeth Holmes guilty of defrauding investors (11 years 3 months). The lesson: a confident story isn't proof. Ask for the numbers.\n\nWould you have invested?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #theranos #scandal #moneytok #investing",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "She promised $100 million. She made $100 thousand.",
+    "caption": "Theranos told investors it would make over $100 million in 2014. The SEC says it made a little over $100,000 💀 Investors put in $700M+, the machine ran a small number of tests, and on 3 Jan 2022 a jury found Elizabeth Holmes guilty of defrauding investors (11 years 3 months). The lesson: a confident story isn't proof. Ask for the numbers.\n\nWould you have invested?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #theranos #scandal",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "Theranos told investors it would make over $100 million in 2014. The SEC says it made a little over $100,000 💀 Investors put in $700M+, the machine ran a small number of tests, and on 3 Jan 2022 a jury found Elizabeth Holmes guilty of defrauding investors (11 years 3 months). The lesson: a confident story isn't proof. Ask for the numbers.\n\nWould you have invested?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "Theranos: the $100 million promise in 60 seconds",
+    "caption": "Promised investors $100M+ in revenue for 2014; made a little over $100,000 (SEC). Convicted of investor fraud in January 2022. The lesson: ask for the numbers. AI characters. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Theranos promised investors $100M in 2014 revenue. The SEC says it made a little over $100,000. Then came January 2022 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
+  "id": "minimum-payment",
+  "title": "Paying the minimum on your credit card takes HOW long?",
+  "hook": "Lila's been paying the minimum on her credit card. For a year.",
+  "status": "ready",
+  "seconds": 69,
+  "rendered": "2026-12-18",
+  "video": "videos/minimum-payment.mp4?v=13d3ef66",
+  "preview": "videos/minimum-payment.preview.mp4?v=16306477",
+  "mb": 24,
+  "poster": "videos/minimum-payment.jpg?v=33c63823",
+  "checks": [
+   {
+    "text": "Check the Bank of England's latest effective rate on interest-charging credit cards (21.48% in Oct 2026). If it has moved a lot, tell Claude to redo the maths.",
+    "url": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026"
+   },
+   {
+    "text": "Check FCA CONC 6.7.5R still says interest, fees and charges plus 1% of the balance.",
+    "url": "https://www.handbook.fca.org.uk/handbook/CONC/6/7.html"
+   },
+   {
+    "text": "Check the CFPB page still says US statements show how long the minimum takes.",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-minimum-payment-on-a-credit-card-en-36/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "pillar": "Nobody told us",
+  "series": "",
+  "episode": null,
+  "postDay": "",
+  "why": "Millions pay the minimum thinking it's responsible. A friendly argument with maths anyone can redo, a shock number (19 years), and a fix that costs nothing.",
+  "question": "Be honest: what do you pay on your card?",
+  "formula": {
+   "hook": "Nobody told us",
+   "receipt": "FCA rule: interest + 1%; Bank of England average rate",
+   "loop": "The fixed-amount fix",
+   "catch": "Your card's rate and minimum may differ"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "The fix: pick a fixed amount and never let it drop with the minimum. For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The minimum payment trap",
+   "affiliate": "None. Don't link card or debt products without Joe's say-so.",
+   "product": "The Money Reset (it has a debt tab)"
+  },
+  "script": [
+   {
+    "at": 0,
+    "who": "cara",
+    "line": "Lila's been paying the minimum on her credit card. For a year. And she thinks that's fine."
+   },
+   {
+    "at": 4.8,
+    "who": "lila",
+    "line": "I pay it every month. On time. That's literally being good with money."
+   },
+   {
+    "at": 8.7,
+    "who": "cara",
+    "line": "That's not paying it off, babe. That's renting it."
+   },
+   {
+    "at": 11.1,
+    "who": "lila",
+    "line": "Fine. Prove it."
+   },
+   {
+    "at": 12.3,
+    "who": "cara",
+    "line": "A thousand pounds on a card. About twenty-one and a half percent a year. That's the Bank of England's average right now."
+   },
+   {
+    "at": 18.3,
+    "who": "cara",
+    "line": "Month one, the minimum's about twenty-six quid. Sixteen of that is just interest. Only ten touches the debt."
+   },
+   {
+    "at": 24.2,
+    "who": "lila",
+    "line": "So it goes down. Slowly. Whatever."
+   },
+   {
+    "at": 26.6,
+    "who": "cara",
+    "line": "Pay only the minimum, and the minimum shrinks as the debt shrinks. So it takes… nineteen years."
+   },
+   {
+    "at": 32.5,
+    "who": "lila",
+    "line": "Nineteen?! I'll be forty."
+   },
+   {
+    "at": 34.9,
+    "who": "cara",
+    "line": "And about one thousand four hundred in interest. On a thousand-pound card."
+   },
+   {
+    "at": 39.1,
+    "who": "lila",
+    "line": "Okay, but the bank wouldn't let that happen."
+   },
+   {
+    "at": 42.1,
+    "who": "cara",
+    "line": "They're allowed to set it that low. UK rules: the interest, plus just one percent of what you owe."
+   },
+   {
+    "at": 47.3,
+    "who": "cara",
+    "line": "And in the US, your statement has to show how long the minimum takes. Find that box."
+   },
+   {
+    "at": 51.9,
+    "who": "cara",
+    "line": "The fix is boring. Pay the same twenty-six every month, even when the minimum drops."
+   },
+   {
+    "at": 56.8,
+    "who": "cara",
+    "line": "Five years, not nineteen. And under six hundred in interest."
+   },
+   {
+    "at": 61.1,
+    "who": "lila",
+    "line": "Fine. Twenty-six. Fixed. …Can I still use it for Shein?"
+   },
+   {
+    "at": 65.2,
+    "who": "cara",
+    "line": "No."
+   }
+  ],
+  "facts": "# Fact log: THE BET #1, paying the minimum\n\nChecked 18 Dec 2026. **Recheck the Bank of England rate on posting day** (a new Money and Credit release comes out each month).\n\n| Claim in the video | Source |\n| --- | --- |\n| About 21.5% a year is the average UK card rate right now | Bank of England, Money and Credit, October 2026: \"The effective rate on interest-charging credit cards decreased in October, to 21.48% from 21.71%.\" https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026 |\n| UK minimum = interest (plus fees) + 1% of what you owe | FCA Handbook CONC 6.7.5R(1): a firm must set the minimum repayment \"at an amount equal to at least that amount which repays the interest, fees and charges that have been applied to the customer's account, plus one percentage of the amount outstanding.\" Applies to agreements from 1 April 2011. https://www.handbook.fca.org.uk/handbook/CONC/6/7.html |\n| \"They're allowed to set it that low\" | Same rule: it is a floor (\"at least\"), so cards may set it higher. The video says \"allowed\", not \"all cards do\". |\n| US statements show how long the minimum takes | CFPB, \"What is the minimum payment on a credit card?\" (reviewed 22 Jan 2024): card issuers must tell you \"how long it will take you to pay off your current balance\" if you pay only the minimum, and \"how much you need to pay each month to pay off your current balance in 36 months.\" https://www.consumerfinance.gov/ask-cfpb/what-is-the-minimum-payment-on-a-credit-card-en-36/ |\n| Month one: minimum about £26, £16 interest, £10 debt | Arithmetic: 21.48% a year is 1.635% a month; £1,000 × 1.635% = £16.35 interest; 1% of £1,000 = £10; total £26.35. |\n| Minimum only: about 19 years, about £1,433 interest | Arithmetic: £1,000, 21.48% a year compounded monthly, payment = interest + 1% of the balance, lowest payment £5, no new spending. Paid off in month 226 (18.8 years); total interest £1,433. |\n| Same £26 every month: about 5 years, under £600 interest | Same assumptions, fixed £26: paid off in month 62 (5.2 years); total interest £589. |\n| Lila is 21, so 19 years makes her 40 | CLAUDE.md: Lila is 21. |\n\n**Careful:**\n- The £5 lowest payment is our assumption, common on UK cards but not in the FCA rule. It only changes the last few months.\n- Real cards charge interest daily, and their rates differ, so the video says \"about\".\n- Persistent debt (for background, not in the script): CONC 6.7.27R, where over 18 months someone has paid less towards the balance than in interest, fees and charges, the card company must contact them.\n",
+  "problems": [],
+  "platforms": {
+   "tiktok": {
+    "caption": "Lila thought paying the minimum on time was \"being good with money\" 💀 We did the maths on £1,000 at the UK's average card rate (21.5%, Bank of England, Oct 2026): minimum only is about 19 years and £1,433 interest. The same £26 every month: about 5 years and £589. Maths, not advice: your card's rate and minimum may differ.\n\nBe honest: what do you pay on your card?\n\nAI-generated characters. Not financial advice.\n\n#money #creditcard #debt #moneytips #personalfinance\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "AI-generated content: ON"
+   },
+   "instagram": {
+    "caption": "Lila thought paying the minimum on time was \"being good with money\" 💀 We did the maths on £1,000 at the UK's average card rate (21.5%, Bank of England, Oct 2026): minimum only is about 19 years and £1,433 interest. The same £26 every month: about 5 years and £589. Maths, not advice: your card's rate and minimum may differ.\n\nBe honest: what do you pay on your card?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #creditcard #debt #moneytips #personalfinance",
+    "settings": "Reel, share to feed. AI info label: ON"
+   },
+   "youtube": {
+    "title": "Paying the minimum on your credit card takes HOW long?",
+    "caption": "Lila thought paying the minimum on time was \"being good with money\" 💀 We did the maths on £1,000 at the UK's average card rate (21.5%, Bank of England, Oct 2026): minimum only is about 19 years and £1,433 interest. The same £26 every month: about 5 years and £589. Maths, not advice: your card's rate and minimum may differ.\n\nBe honest: what do you pay on your card?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).\n\n#money #creditcard #debt",
+    "settings": "Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education"
+   },
+   "facebook": {
+    "caption": "Lila thought paying the minimum on time was \"being good with money\" 💀 We did the maths on £1,000 at the UK's average card rate (21.5%, Bank of England, Oct 2026): minimum only is about 19 years and £1,433 interest. The same £26 every month: about 5 years and £589. Maths, not advice: your card's rate and minimum may differ.\n\nBe honest: what do you pay on your card?\n\nAI-generated characters. Not financial advice.\n\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Reel. AI label: ON"
+   },
+   "pinterest": {
+    "title": "How long the credit card minimum really takes",
+    "caption": "£1,000 at 21.5% a year, minimum only: about 19 years and £1,433 interest. The same £26 every month: about 5 years and £589. AI characters. Maths, not advice. AI-generated characters. Not financial advice.",
+    "settings": "Idea or video pin; link to caraandlila.com"
+   },
+   "x": {
+    "caption": "Paying only the minimum on a £1,000 card: about 19 years. Paying the same £26 every month: about 5. We did the maths 👇\n\nAI-generated characters. Not financial advice.",
+    "reply": "Credits: Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+    "settings": "Post the credits as the first reply"
+   }
+  },
+  "app": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  },
+  "web": {
+   "poster": true,
+   "preview": true,
+   "full": true
+  }
+ },
+ {
   "id": "fees",
   "title": "A 1% fee can cost nearly $30,000 (the SEC's own example)",
   "hook": "One percent sounds tiny. It can cost you nearly $30,000.",
@@ -20,6 +1348,9 @@
    }
   ],
   "pillar": "They're getting you",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "A hidden cost, shown with a regulator's own worked example. It gets saves (people check their own fee) and shows we're careful with investing.",
   "question": "Do you actually know your fee?",
   "formula": {
@@ -199,6 +1530,9 @@
    }
   ],
   "pillar": "Skint glow-up",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "Their own tight budget meets the most famous budget rule, and the rule loses. It makes skint viewers feel normal, not judged, and the homework is one number, so it gets comments and saves.",
   "question": "Are your needs over 50%?",
   "formula": {
@@ -389,6 +1723,9 @@
    }
   ],
   "pillar": "Make more",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "Busts viral salary advice with a real study. Sets up our 'The Ask' product: the scripts for saying your number.",
   "question": "Team say it first, or team never say a number?",
   "formula": {
@@ -588,6 +1925,9 @@
    }
   ],
   "pillar": "Nobody told us",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "Explains what a share actually is through a true 1602 story with a named maid, so a scary word becomes a person. The twist (your pension may already own shares) makes it personal and saveable.",
   "question": "Did you know you might already own shares?",
   "formula": {
@@ -773,6 +2113,9 @@
    }
   ],
   "pillar": "Money drama",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "A famous money story retold from the SEC's own report. Drama gets watched and shared, and it explains shorting in plain words.",
   "question": "Would you have held GameStop?",
   "formula": {
@@ -943,6 +2286,9 @@
    }
   ],
   "pillar": "Make more",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "Turns a salary into an hourly number, the most shared money trick in our research. Leads into pricing purchases and asking for a raise.",
   "question": "Will you price things in hours now?",
   "formula": {
@@ -1133,6 +2479,9 @@
    }
   ],
   "pillar": "Make more",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "Protects viewers from a common scam with the government's own red flags. Highly shareable ('send this to your sister').",
   "question": "Have you been sent one of these yet?",
   "formula": {
@@ -1313,6 +2662,9 @@
    }
   ],
   "pillar": "Make more",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "The biggest-searched Make more topic: better pay without a degree, with US government pay figures. Gets saves and follows from people wanting a change.",
   "question": "Team electrician or team sales?",
   "formula": {
@@ -1469,7 +2821,7 @@
   "app": {
    "poster": true,
    "preview": true,
-   "full": true
+   "full": false
   },
   "web": {
    "poster": true,
@@ -1498,6 +2850,9 @@
    }
   ],
   "pillar": "Make more",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "Money mindset done honestly: the research on daydreaming vs planning. Reaches the huge manifesting audience without mocking it, and ends on an action.",
   "question": "Team vision board, or team to-do list?",
   "formula": {
@@ -1649,7 +3004,7 @@
   "app": {
    "poster": true,
    "preview": true,
-   "full": true
+   "full": false
   },
   "web": {
    "poster": true,
@@ -1678,6 +3033,9 @@
    }
   ],
   "pillar": "Make more",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "Our version of Shelby Haas's most-shared idea ('the money is in the middle'), proved with the companies' own annual reports. Teaches how businesses earn.",
   "question": "Would you rather own the thing, or be the middle?",
   "formula": {
@@ -1829,7 +3187,7 @@
   "app": {
    "poster": true,
    "preview": true,
-   "full": true
+   "full": false
   },
   "web": {
    "poster": true,
@@ -1858,6 +3216,9 @@
    }
   ],
   "pillar": "Make more",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "The 'real side income vs scam' lane. Builds trust: we warn people before they lose money. Strong comments and shares.",
   "question": "Real side hustle, or hard pass?",
   "formula": {
@@ -2009,7 +3370,7 @@
   "app": {
    "poster": true,
    "preview": true,
-   "full": true
+   "full": false
   },
   "web": {
    "poster": true,
@@ -2038,6 +3399,9 @@
    }
   ],
   "pillar": "The feeling",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "It names the thing people are ashamed of (not looking) and tells them it's normal, with a real study. It gets confessions in the comments and a ten-second step anyone can do today.",
   "question": "Be honest: how long since you opened your banking app?",
   "formula": {
@@ -2189,7 +3553,7 @@
   "app": {
    "poster": true,
    "preview": true,
-   "full": true
+   "full": false
   },
   "web": {
    "poster": true,
@@ -2226,6 +3590,9 @@
    }
   ],
   "pillar": "They're getting you",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "An everyday rip-off people feel at the shop. High comments ('my snack shrank!') and it leads naturally into saving money.",
   "question": "Which snack do you swear got smaller?",
   "formula": {
@@ -2397,7 +3764,7 @@
   "app": {
    "poster": true,
    "preview": true,
-   "full": true
+   "full": false
   },
   "web": {
    "poster": true,
@@ -2426,6 +3793,9 @@
    }
   ],
   "pillar": "Money drama",
+  "series": "",
+  "episode": null,
+  "postDay": "",
   "why": "A money myth busted from a historian's archive work. Pure follow-bait: surprising and shareable.",
   "question": "What money 'fact' did you grow up believing?",
   "formula": {
@@ -2587,7 +3957,7 @@
   "app": {
    "poster": true,
    "preview": true,
-   "full": true
+   "full": false
   },
   "web": {
    "poster": true,

@@ -153,7 +153,7 @@ If anything else is late, **we launch anyway.**
 | ✓ | Task | Who |
 | --- | --- | --- |
 | ☐ | Build the **$29 "30-Day Money Reset"**: the template, a day-by-day plan and 30 short daily emails | Claude |
-| ☐ | A "New Year money reset" video series, 7 videos for 26 Dec – 1 Jan, each standalone, leading to the reset | Claude |
+| ☑ | A "New Year money reset" video series, 7 videos for 26 Dec – 1 Jan, each standalone, leading to the reset. **Made 20 Dec**, more drama and gossip (Joe): gym you can't cancel (26), Theranos (27), the 52-week challenge (28), Christmas on pay later (29), the lottery myth (30), the Wall Street bonus (31), resolutions (1 Jan). In Studio → Videos → the "New Year Money Reset" folder, in posting order; fact logs in `facts/ny-*.md`. | Claude |
 | ☐ | Launch email to the list on 1 Jan | Joe sends |
 | ☐ | A "no-buy January" content run, with Cara and Lila doing it on screen | Claude |
 

@@ -1,0 +1,482 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-sneaky-adventure.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "head": "Joining: 2 minutes.\nLeaving: good luck.",
+   "chapter": "THE SCANDAL",
+   "line": "Joining the gym takes two *minutes*. Cancelling it? Apparently that's a whole *quest*.",
+   "say": "[gossipy] Joining the gym takes two minutes. Cancelling it? Apparently that's a whole quest.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "SIGN UP: 2 MINUTES",
+     "at": 0.15,
+     "pos": "upper"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "quest",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-city-night-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "In America, the *FTC*, the government's consumer watchdog, is *suing* the company behind LA Fitness over exactly that.",
+   "say": "[dry] In America, the FTC, the government's consumer watchdog, is suing the company behind LA Fitness over exactly that.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "suing",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-courtroom-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "FTC · AUGUST 2025",
+       "at": 0.1,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Stop. What did they *do*?",
+   "say": "[gasps] Stop. What did they do?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The FTC says you could only cancel *in person*, with *one* specific employee. Often not there. Often during *work hours*.",
+   "say": "[flat] The FTC says you could only cancel in person, with one specific employee. Often not there. Often during work hours.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "one",
+     "shot": {
+      "type": "card",
+      "big": "ONE\nEMPLOYEE",
+      "small": "the only one who could cancel you"
+     }
+    },
+    {
+     "on": "work",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-city-night-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "check",
+       "title": "To cancel in person",
+       "items": [
+        "Go to the gym",
+        "Find one specific employee",
+        "During their hours"
+       ],
+       "every": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So *anyone* can sign you up…",
+   "say": "[scandalised] So anyone can sign you up…",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "…but only *one* person can let you *leave*.",
+   "say": "[deadpan] …but only one person can let you leave.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "ONE WAY IN",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's not a gym. That's a *hostage* situation.",
+   "say": "[outraged] That's not a gym. That's a hostage situation.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "punch",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-doormat-bills-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Or post it. *Certified* mail, which costs you extra. And people who stopped paying at the bank? The FTC says they got *billed again*.",
+   "say": "[dry] Or post it. Certified mail, which costs you extra. And people who stopped paying at the bank? The FTC says they got billed again.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "billed",
+     "shot": {
+      "type": "receipt",
+      "title": "Cancelling, the FTC's version",
+      "rows": [
+       {
+        "text": "Print a form",
+        "amount": "online"
+       },
+       {
+        "text": "Certified mail",
+        "amount": "extra cost",
+        "hot": true
+       },
+       {
+        "text": "Stop it at the bank",
+        "amount": "billed again",
+        "hot": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "How many people are *in* this?",
+   "say": "[shocked] How many people are in this?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "3.7M",
+    "small": "members, US gyms"
+   },
+   "line": "Over *3.7 million* members. And *tens of thousands* reported trouble cancelling, the FTC says.",
+   "say": "[flat] Over 3.7 million members. And tens of thousands reported trouble cancelling, the FTC says.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "tens",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-scandalised-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE OTHER SIDE",
+   "line": "To be *fair*: the company says the claims have *no merit*, and that it offers cancelling *online*. The case is *still going*.",
+   "say": "[even] To be fair: the company says the claims have no merit, and that it offers cancelling online. The case is still going.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "online",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-laptop-bed-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "CASE STATUS: PENDING",
+       "at": 0.1,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE BIT FOR YOU",
+   "line": "January's when *everyone* signs up for something. So before you join *anything*…",
+   "say": "[urgent] January's when everyone signs up for something. So before you join anything…",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Find out how to *cancel* before you *pay*. Screenshot it. *Then* decide.",
+   "say": "[firm] Find out how to cancel before you pay. Screenshot it. Then decide.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "check",
+     "title": "Before you join",
+     "items": [
+      "How do I cancel?",
+      "Screenshot the answer",
+      "Then decide"
+     ],
+     "every": 0.6
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And if it's \"in person, *Tuesdays*, ask for *Gary*\"?",
+   "say": "[cheeky] And if it's \"in person, Tuesdays, ask for Gary\"?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Walk *away*.",
+   "say": "[deadpan] Walk away.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.1,
+     "sound": "rimshot"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "title": "Be honest:\nhow did cancelling go?",
+  "sub": "Vote below.",
+  "sec": 3,
+  "bg": "assets/library/both-laugh-a.jpg",
+  "poll": [
+   "One click, easy",
+   "It took weeks",
+   "Still paying",
+   "I moved house instead"
+  ]
+ },
+ "post": {
+  "title": "The FTC is suing LA Fitness over cancelling (here's what it says)",
+  "hook": "Joining the gym takes two minutes. Cancelling it? That's a whole quest.",
+  "caption": "Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going. The fix for anything you join this January: find out how to cancel before you pay.",
+  "question": "Be honest: how did cancelling go?",
+  "hashtags": [
+   "money",
+   "gym",
+   "newyear",
+   "moneytips",
+   "consumerrights"
+  ],
+  "youtube_title": "The FTC says cancelling this gym took ONE specific employee",
+  "pinterest_title": "Before you join a gym in January, check this",
+  "pinterest_desc": "The FTC is suing the company behind LA Fitness over how hard it is to cancel (the company disputes it). Before you join anything: find out how to cancel, screenshot it, then decide. AI characters.",
+  "x": "Joining the gym: 2 minutes. Cancelling, per the FTC's lawsuit: in person, with one specific employee, often not there 👀",
+  "checks": [
+   {
+    "text": "Check the FTC case page still says Pending (no settlement or ruling since). If it changed, tell Claude before posting.",
+    "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/la-fitness"
+   },
+   {
+    "text": "Check the FTC press release (20 Aug 2025): one specific employee, certified or registered mail, rebilled after stopping payment at the bank, 3.7 million members, tens of thousands reported difficulties.",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2025/08/ftc-sues-la-fitness-making-it-difficult-consumers-cancel-gym-memberships"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "why": "Everyone joins something in January and everyone has a cancelling horror story. A live government lawsuit gives us the receipts, and we show the company's side so it stays fair.",
+  "formula": {
+   "hook": "They're getting you",
+   "receipt": "FTC lawsuit, August 2025",
+   "loop": "How many people are in this?",
+   "catch": "The company denies it; the case is still going"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Rule for January: find out how to cancel BEFORE you pay. For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The gym that only one person could cancel",
+   "affiliate": "None.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "status": "ready",
+  "poster_at": 1.2,
+  "pillar": "They're getting you",
+  "format": "Money tea",
+  "series": "New Year Money Reset",
+  "episode": 1,
+  "post_day": "26 Dec"
+ }
+}

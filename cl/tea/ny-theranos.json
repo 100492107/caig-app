@@ -1,0 +1,480 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-investigations.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-shock-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "head": "Promised $100 million.\nMade $100 thousand.",
+   "chapter": "THE SCANDAL",
+   "line": "She told investors she'd make a *hundred million* dollars in a year. She made about a hundred *thousand*.",
+   "say": "[gossipy] She told investors she'd make a hundred million dollars in a year. She made about a hundred thousand.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "thousand",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "Promised, 2014",
+       "value": "$100M",
+       "color": "#1f8a4c"
+      },
+      "right": {
+       "label": "Real, 2014",
+       "value": "~$100K",
+       "color": "#c4291f"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's not a *miss*. That's a *different number*.",
+   "say": "[dry] That's not a miss. That's a different number.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And people *believed* her. For *years*.",
+   "say": "[gossipy] And people believed her. For years.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Elizabeth *Holmes*. *Theranos*. She said one *finger prick* of blood could run a full range of tests. On her *own* little machine.",
+   "say": "[scandalised] Elizabeth Holmes. Theranos. She said one finger prick of blood could run a full range of tests. On her own little machine.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "finger",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-laptop-bed-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    },
+    {
+     "on": "own",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/lila-point-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "$700M+",
+    "small": "raised from investors · SEC, 2018"
+   },
+   "line": "Investors put in more than *seven hundred million* dollars. That's the SEC, America's markets regulator.",
+   "say": "[flat] Investors put in more than seven hundred million dollars. That's the SEC, America's markets regulator.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "SEC",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-phone-read-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "pill",
+       "text": "SEC · MARCH 2018",
+       "at": 0.1,
+       "pos": "upper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And the machine? Tell me it *worked*.",
+   "say": "[urgent] And the machine? Tell me it worked.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "It ran a *small* number of tests. Most patient tests ran on normal machines, bought from *other* companies.",
+   "say": "[dry] It ran a small number of tests. Most patient tests ran on normal machines, bought from other companies.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "other",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-shop-till-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "NOT HER MACHINE",
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "She even said the *army* used it. On the *battlefield*.",
+   "say": "[shocked] She even said the army used it. On the battlefield.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-scandalised-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The SEC says it was *never* deployed by the Defense Department. *Never*.",
+   "say": "[deadpan] The SEC says it was never deployed by the Defense Department. Never.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the whole thing was… a *vibe*?",
+   "say": "[shocked] So the whole thing was… a vibe?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "A vibe with *seven hundred million dollars* in it.",
+   "say": "[deadpan] A vibe with seven hundred million dollars in it.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE VERDICT",
+   "line": "And then. *January*. Twenty twenty-*two*…",
+   "say": "[dramatic] And then. January. Twenty twenty-two…",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "3 JANUARY 2022",
+     "at": 0.1,
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-courtroom-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "After a *fifteen-week* trial, a jury found her *guilty* of defrauding investors. *Eleven years* and three months in federal prison.",
+   "say": "[flat] After a fifteen-week trial, a jury found her guilty of defrauding investors. Eleven years and three months in federal prison.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.2
+    }
+   ],
+   "cuts": [
+    {
+     "on": "Eleven",
+     "shot": {
+      "type": "card",
+      "big": "11 YRS\n3 MOS",
+      "small": "federal prison · US Justice Dept"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Over *New Year*. Imagine your resolution being \"stay out of *prison*\".",
+   "say": "[delighted] Over New Year. Imagine your resolution being \"stay out of prison\".",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE BIT FOR YOU",
+   "line": "The bit for you. A *confident story* isn't *proof*. Ask to see the *numbers*. Every time.",
+   "say": "[firm] The bit for you. A confident story isn't proof. Ask to see the numbers. Every time.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "check",
+     "title": "Before you believe it",
+     "items": [
+      "What are the real numbers?",
+      "Who checked them?",
+      "Can I see it work?"
+     ],
+     "every": 0.6
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Even with your cousin's *business idea*?",
+   "say": "[cheeky] Even with your cousin's business idea?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Especially* your cousin's.",
+   "say": "[deadpan] Especially your cousin's.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "mark",
+     "ok": false,
+     "at": 0.1,
+     "sound": "rimshot"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "title": "Would you have\ninvested?",
+  "sub": "Vote below.",
+  "sec": 3,
+  "bg": "assets/library/both-shock-a.jpg",
+  "poll": [
+   "Instantly, take my money",
+   "Show me the numbers",
+   "Finger prick? No thanks",
+   "I'd be on the board"
+  ]
+ },
+ "post": {
+  "title": "She promised $100 million and made $100 thousand (Theranos)",
+  "hook": "She told investors she'd make a hundred million dollars. She made about a hundred thousand.",
+  "caption": "Theranos told investors it would make over $100 million in 2014. The SEC says it made a little over $100,000 💀 Investors put in $700M+, the machine ran a small number of tests, and on 3 Jan 2022 a jury found Elizabeth Holmes guilty of defrauding investors (11 years 3 months). The lesson: a confident story isn't proof. Ask for the numbers.",
+  "question": "Would you have invested?",
+  "hashtags": [
+   "money",
+   "theranos",
+   "scandal",
+   "moneytok",
+   "investing"
+  ],
+  "youtube_title": "She promised $100 million. She made $100 thousand.",
+  "pinterest_title": "Theranos: the $100 million promise in 60 seconds",
+  "pinterest_desc": "Promised investors $100M+ in revenue for 2014; made a little over $100,000 (SEC). Convicted of investor fraud in January 2022. The lesson: ask for the numbers. AI characters.",
+  "x": "Theranos promised investors $100M in 2014 revenue. The SEC says it made a little over $100,000. Then came January 2022 👇",
+  "checks": [
+   {
+    "text": "Check the SEC release: raised more than $700 million; claimed over $100 million revenue in 2014; a little more than $100,000 from operations; never deployed by the Defense Department; most patient tests on analyzers made by others.",
+    "url": "https://www.sec.gov/newsroom/press-releases/2018-41"
+   },
+   {
+    "text": "Check the DOJ case page: convicted 3 January 2022 of investor fraud counts; sentenced 18 Nov 2022 to 135 months (11 years 3 months).",
+    "url": "https://www.justice.gov/usao-ndca/us-v-elizabeth-holmes-et-al"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "why": "The most gossiped-about fraud of the decade, and its verdict landed in the first week of a new year. Pure drama with a lesson anyone can use: ask for the numbers.",
+  "formula": {
+   "hook": "A number",
+   "receipt": "SEC release and the DOJ case page",
+   "loop": "And the machine?",
+   "catch": "She was acquitted of the patient counts; the video only says investors"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "The rule we live by now: a confident story isn't proof. For more like this, the free 10-minute money reset is in our bio 💌",
+   "email": "The $100 million promise",
+   "affiliate": "None.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "status": "ready",
+  "poster_at": 1.2,
+  "pillar": "Money drama",
+  "format": "Money tea",
+  "series": "New Year Money Reset",
+  "episode": 2,
+  "post_day": "27 Dec"
+ }
+}
