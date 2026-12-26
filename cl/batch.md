@@ -7,6 +7,10 @@ Joe asks for videos from the Studio's **Make more videos** card: how many, and a
 
 Pressing the button is Joe's go-ahead to write, voice and render that many videos. It is **not** a go-ahead to post: Joe still checks every video and posts it himself.
 
+## Remakes
+
+A request with `kind: "remake"` (or an issue whose body has a `Remake:` line) is one short remake, not a normal batch. Skip steps 3 to 6 below and follow **"When Joe asks for one"** in `cl/remake.md`; claim it, ship it and close it the same way as any other.
+
 ## Each run
 
 1. **Find work.** List `batches` docs with status `queued`, and open issues labelled `batch` without `making`. If there are none, stop.

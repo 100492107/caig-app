@@ -8,6 +8,8 @@
     "studio": "remotion studio src/index.ts --public-dir=..",
     "export": "node scripts/export.mjs",
     "episode": "node scripts/episode.mjs",
+    "shots": "node scripts/shots.mjs",
+    "remake": "node scripts/remake.mjs",
     "cut": "node scripts/cut.mjs",
     "tea": "node scripts/tea.mjs",
     "post": "node scripts/post.mjs",

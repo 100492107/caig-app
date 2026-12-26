@@ -1,16 +1,18 @@
 import React from 'react';
-import { AbsoluteFill, OffthreadVideo, Sequence, staticFile, useCurrentFrame, interpolate, spring, useVideoConfig, Img } from 'remotion';
+import { AbsoluteFill, Audio, OffthreadVideo, Sequence, staticFile, useCurrentFrame, interpolate, spring, useVideoConfig, Img } from 'remotion';
 
 // An animated episode: AI video clips (with their own sound) cut together,
 // with TikTok-style captions that pop in, an optional Ad label and an end card.
 // Each episode is cl/episodes/<id>.json. Render: npm run episode -- <id>
 
 export type Cap = { text: string; from: number; to: number; who?: 'cara' | 'lila' | 'dev' }; // seconds within the clip
-export type Clip = { src: string; seconds: number; trimStart?: number; captions?: Cap[] };
+export type Clip = { src: string; seconds: number; trimStart?: number; captions?: Cap[]; vol?: number };
 export type EpisodeProps = {
   id: string;
   is_ad: boolean;
   clips: Clip[];
+  quiet?: boolean; // remakes: small captions that fade, like our long videos
+  music?: { src: string; vol?: number };
   endCard?: { title: string; sub?: string; image?: string; seconds?: number };
 };
 
@@ -43,6 +45,17 @@ export const Caption: React.FC<{ c: Cap }> = ({ c }) => {
   );
 };
 
+// Remakes (cl/remakes): one short line, small, white with key words in yellow, a quiet fade.
+const QuietCaption: React.FC<{ c: Cap }> = ({ c }) => {
+  const f = useCurrentFrame();
+  const o = c.from === 0 ? 1 : interpolate(f, [0, 6], [0, 1], { extrapolateRight: 'clamp' }); // the hook is there from frame 1
+  return (
+    <div style={{ position: 'absolute', left: 90, right: 90, top: 400, opacity: o, fontFamily: FONT, fontWeight: 800, fontSize: 62, lineHeight: 1.22, textAlign: 'center', color: '#fff', whiteSpace: 'pre-line', WebkitTextStroke: '6px rgba(0,0,0,0.75)', paintOrder: 'stroke fill' }}>
+      {c.text.split(/(\*[^*]+\*)/g).filter(Boolean).map((p, i) => (p.startsWith('*') ? <span key={i} style={{ color: '#FFD60A' }}>{p.slice(1, -1)}</span> : <span key={i}>{p}</span>))}
+    </div>
+  );
+};
+
 const EndCard: React.FC<{ e: NonNullable<EpisodeProps['endCard']> }> = ({ e }) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 10], [0, 1], { extrapolateRight: 'clamp' });
@@ -56,7 +69,7 @@ const EndCard: React.FC<{ e: NonNullable<EpisodeProps['endCard']> }> = ({ e }) =
   );
 };
 
-export const Episode: React.FC<EpisodeProps> = ({ clips, is_ad, endCard }) => {
+export const Episode: React.FC<EpisodeProps> = ({ clips, is_ad, endCard, quiet, music }) => {
   let at = 0;
   const seqs = clips.map((c, i) => {
     const from = Math.round(at * EP_FPS);
@@ -64,10 +77,10 @@ export const Episode: React.FC<EpisodeProps> = ({ clips, is_ad, endCard }) => {
     at += c.seconds;
     return (
       <Sequence key={i} from={from} durationInFrames={dur}>
-        <OffthreadVideo src={staticFile(c.src)} startFrom={Math.round((c.trimStart ?? 0) * EP_FPS)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+        <OffthreadVideo src={staticFile(c.src)} startFrom={Math.round((c.trimStart ?? 0) * EP_FPS)} volume={c.vol ?? 1} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
         {(c.captions ?? []).map((cap, j) => (
           <Sequence key={j} from={Math.round(cap.from * EP_FPS)} durationInFrames={Math.max(1, Math.round((cap.to - cap.from) * EP_FPS))}>
-            <Caption c={cap} />
+            {quiet ? <QuietCaption c={cap} /> : <Caption c={cap} />}
           </Sequence>
         ))}
       </Sequence>
@@ -76,6 +89,7 @@ export const Episode: React.FC<EpisodeProps> = ({ clips, is_ad, endCard }) => {
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       {seqs}
+      {music ? <Audio src={staticFile(music.src)} volume={music.vol ?? 0.18} /> : null}
       {endCard ? (
         <Sequence from={Math.round(at * EP_FPS)} durationInFrames={Math.round((endCard.seconds ?? 2.5) * EP_FPS)}>
           <EndCard e={endCard} />

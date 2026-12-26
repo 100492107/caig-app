@@ -9,10 +9,10 @@ import { fileURLToPath } from 'node:url';
 const CL = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const LABEL = 'AI-generated characters. Not financial advice.';
 
-export function buildPost(id) {
-  const props = JSON.parse(readFileSync(path.join(CL, 'tea', `${id}.json`), 'utf8'));
+export function buildPost(id, dir = 'tea') {
+  const props = JSON.parse(readFileSync(path.join(CL, dir, `${id}.json`), 'utf8'));
   const p = props.post;
-  if (!p) return { ok: false, problems: [`No "post" block in cl/tea/${id}.json, so no captions were written.`] };
+  if (!p) return { ok: false, problems: [`No "post" block in cl/${dir}/${id}.json, so no captions were written.`] };
   const tags = (p.hashtags ?? []).map((t) => '#' + t.replace(/^#/, ''));
   const ad = props.is_ad ? 'Ad. ' : '';
   const credits = props.credits ? `\n\n${props.credits}` : '';

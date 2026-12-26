@@ -328,7 +328,7 @@ const KILL = ['Any video at 3× the median views gets 3 remakes with new topics 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
 const REPO = '100492107/caraandlila-studio', WEB = 'https://100492107.github.io/caraandlila-studio/'; // the public copy of Studio, and where batch requests go when it's opened outside Claude
-const BUILT = '20 Dec, 19:27';
+const BUILT = '26 Dec, 10:32';
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const num = (n) => { n = Number(n) || 0; return n >= 10000 ? new Intl.NumberFormat('en-GB', { notation: 'compact', maximumFractionDigits: 1 }).format(n) : n.toLocaleString('en-GB'); };
 const gbp = (n) => { n = Number(n) || 0; return '£' + n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
@@ -499,16 +499,50 @@ function today() {
 
 /* ---------- MAKE MORE (batch requests) ---------- */
 const BSTATE = { queued: 'Waiting for Claude', making: 'Being made', done: 'Done', failed: 'Stuck: see note' };
+// Remakes (26 Dec): a viral video's shape, with our characters and our story. Recipe: cl/remake.md.
+let boards = [];
+function remakeHtml() {
+  const asked = (id) => Object.values(batches).some((b) => b && b.remake === id && ['queued', 'making'].includes(b.status));
+  return `<div class="sec"><h3>Remake a viral video</h3><span>8 to 20 seconds</span></div>
+    <form class="batch" data-remake>
+      <label style="grid-column:1/-1">Link to the video<input name="link" type="url" inputmode="url" maxlength="400" required placeholder="TikTok, Instagram or YouTube" style="max-width:none;text-align:left;font-size:17px;font-weight:600"></label>
+      <label style="grid-column:1/-1">Make ours about <span style="font-weight:400">(optional)</span><textarea name="topic" rows="2" maxlength="600" placeholder="Leave empty and Claude picks"></textarea></label>
+      <button class="go" type="submit">Remake it</button>
+    </form>
+    ${boards.map((b) => `<div class="copybox" style="margin-top:14px"><b>${esc(b.title)} \u00b7 ${esc(b.seconds)} seconds</b><ol class="flow">${b.shots.map((s, i) => `<li><i>${i + 1}</i><div><b>${esc(s.words || 'No words')}</b><p>${esc(s.motion)}</p></div></li>`).join('')}</ol>
+      <button class="go" data-board="${esc(b.id)}" ${asked(b.id) ? 'disabled' : ''}>${asked(b.id) ? 'Sent to Claude' : 'Make it'}</button></div>`).join('')}`;
+}
+async function sendRemake(doc, btn) {
+  if (db && !local) {
+    btn.disabled = true; const id = 'b' + Date.now();
+    try { await db.doc('batches/' + id).set(doc); batches[id] = doc; toast('Sent. Claude will make it'); refresh(); } catch { btn.disabled = false; toast('Couldn\u2019t send. Try again'); }
+    return;
+  }
+  const body = `How many: 1\nRemake: ${doc.remake || '(new)'}\nLink: ${doc.link || '(none)'}\nTopic: ${doc.topic || '(Claude picks)'}\n\nSent from Studio. Recipe: cl/remake.md.`;
+  window.open(`https://github.com/${REPO}/issues/new?labels=batch&title=${encodeURIComponent('Remake: ' + (doc.topic || doc.remake || doc.link).slice(0, 60))}&body=${encodeURIComponent(body)}`, '_blank', 'noopener');
+  toast('Press Create on GitHub to send'); setTimeout(loadGh, 60000);
+}
+document.addEventListener('submit', (e) => {
+  const f = e.target.closest('[data-remake]'); if (!f) return; e.preventDefault();
+  let host = ''; try { const u = new URL(f.link.value.trim()); host = u.protocol === 'https:' ? u.hostname : ''; } catch {}
+  if (!/(^|\.)(tiktok\.com|instagram\.com|youtube\.com|youtu\.be)$/.test(host)) { f.link.style.borderColor = 'var(--tomato)'; toast('Paste a TikTok, Instagram or YouTube link'); return; }
+  f.link.style.borderColor = '';
+  sendRemake({ kind: 'remake', n: 1, link: f.link.value.trim(), topic: f.topic.value.trim(), at: new Date().toISOString(), status: 'queued' }, f.querySelector('button'));
+});
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-board]'); if (!b) return; const x = boards.find((y) => y.id === b.dataset.board); if (!x) return;
+  sendRemake({ kind: 'remake', n: 1, remake: x.id, topic: x.title, at: new Date().toISOString(), status: 'queued' }, b);
+});
 function batchHtml() {
   const list = [...Object.values(batches), ...ghBatches].filter((b) => b && b.at).sort((a, b) => (a.at < b.at ? 1 : -1)).slice(0, 5);
-  return `<div class="sec"><h3>Make more videos</h3><span>${db && !local ? 'Claude checks every hour' : 'Opens GitHub to send'}</span></div>
+  return `${remakeHtml()}<div class="sec" style="margin-top:28px"><h3>Make more videos</h3><span>${db && !local ? 'Claude checks every hour' : 'Opens GitHub to send'}</span></div>
     <form class="batch" data-batch>
       <label>How many<input name="n" type="number" min="1" max="10" value="3" inputmode="numeric" required></label>
       <label>What about? <span style="font-weight:400">(optional)</span><textarea name="topic" rows="2" maxlength="600" placeholder="Leave empty for the usual mix of pillars"></textarea></label>
       <button class="go" type="submit">Make them</button>
     </form>
     <p class="hint">Empty means the plan’s mix: Make more, They’re getting you, Nobody told us, Money drama, Skint glow-up, The feeling. New videos land in Videos for you to check before posting.${db && !local ? ' Your Mac needs the Claude app open.' : ' On GitHub, press “Create” to send it.'}</p>
-    ${list.length ? `<ul class="reqs">${list.map((b) => `<li class="${esc(b.status)}"><b>${plural(Number(b.n) || 0, 'video')}${b.topic ? ': ' + esc(b.topic.length > 60 ? b.topic.slice(0, 60) + '…' : b.topic) : ''}</b><em>${esc(BSTATE[b.status] || b.status)}${b.note ? ' · ' + esc(b.note) : ''}</em></li>`).join('')}</ul>` : ''}`;
+    ${list.length ? `<ul class="reqs">${list.map((b) => `<li class="${esc(b.status)}"><b>${b.kind === 'remake' ? 'Remake' : plural(Number(b.n) || 0, 'video')}${b.topic ? ': ' + esc(b.topic.length > 60 ? b.topic.slice(0, 60) + '…' : b.topic) : ''}</b><em>${esc(BSTATE[b.status] || b.status)}${b.note ? ' · ' + esc(b.note) : ''}</em></li>`).join('')}</ul>` : ''}`;
 }
 const loadGh = () => fetch(`https://api.github.com/repos/${REPO}/issues?labels=batch&state=all&per_page=10`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : [])).then((list) => {
   ghBatches = (Array.isArray(list) ? list : []).map((i) => {
@@ -817,6 +851,7 @@ const loadPosts = (first) => { postsAt = Date.now();
     if (t === postsText) return; postsText = t; const list = JSON.parse(t); posts = Array.isArray(list) ? list : [];
     route(); if (!first) toast('Videos updated');
   }).catch(() => { if (!first) return; $('#sum').textContent = 'Didn’t load'; $('#main').innerHTML = '<div class="empty">The video list didn’t load. Pull down to reload.</div>'; }); };
+fetch('remakes.json?t=' + Date.now(), { cache: 'no-store' }).then((r) => (r.ok ? r.json() : [])).then((l) => { boards = Array.isArray(l) ? l : []; if (view === 'today') refresh(); }).catch(() => {});
 loadPosts(true);
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - postsAt > 20000) loadPosts(false); });
 { const b = $('#built'); if (b) b.textContent = 'Studio version ' + BUILT; }

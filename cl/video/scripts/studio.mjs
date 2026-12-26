@@ -21,6 +21,7 @@ const posts = [];
 // The script with start times, from the voice files (the render uses the same lengths), so the Studio can show what plays in the first 10 seconds.
 const scriptOf = (id, props) => {
   let t = 0;
+  if (props.shots) return props.shots.flatMap((s) => { const at = t; t += s.seconds; return (s.captions ?? []).map((c) => ({ at: Math.round((at + c.from) * 10) / 10, who: 'text', line: c.text.replace(/\*/g, '').replace(/\n/g, ' ') })); });
   const p = JSON.parse(JSON.stringify(props));
   prepBeats(p, id, { words: false });
   return p.beats.map((b) => {
@@ -29,12 +30,15 @@ const scriptOf = (id, props) => {
     return row;
   });
 };
-for (const f of readdirSync(path.join(CL, 'tea')).filter((n) => n.endsWith('.json'))) {
+const jsons = (dir) => (existsSync(path.join(CL, dir)) ? readdirSync(path.join(CL, dir)).filter((n) => n.endsWith('.json')).map((f) => [dir, f]) : []);
+const boards = []; // remakes with a storyboard but no video yet: the Studio lists them with a Make it button
+for (const [dir, f] of [...jsons('tea'), ...jsons('remakes')]) {
   const id = f.replace(/\.json$/, '');
-  const props = JSON.parse(readFileSync(path.join(CL, 'tea', f), 'utf8'));
+  const props = JSON.parse(readFileSync(path.join(CL, dir, f), 'utf8'));
   const mp4 = path.join(CL, 'out', `${id}.mp4`);
+  if (dir === 'remakes' && !existsSync(mp4)) { boards.push({ id, title: props.title, pillar: props.post?.pillar ?? '', seconds: props.shots.reduce((n, s) => n + s.seconds, 0), shots: props.shots.map((s) => ({ seconds: s.seconds, motion: s.motion, words: (s.captions ?? []).map((c) => c.text.replace(/\*/g, '').replace(/\n/g, ' ')).join(' ') })) }); continue; }
   if (!props.post || props.post.studio === false || !existsSync(mp4)) continue; // post.studio: false keeps a video out of the Studio
-  const pack = buildPost(id);
+  const pack = buildPost(id, dir);
   const post = JSON.parse(readFileSync(path.join(CL, 'out', `${id}.post.json`), 'utf8'));
   const secs = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4]).toString().trim());
   // Studio holds at most 256 MiB, so its copy is re-encoded (visually the same, about a third smaller).
@@ -92,7 +96,7 @@ const BANK = 10;
 const fileOf = (rel) => rel.split('?')[0];
 const bytes = (rel) => statSync(path.join(OUT, fileOf(rel))).size;
 const plan = (budgetMB, maxFiles, skip = new Set(), base = true) => {
-  const keep = new Set(base ? ['index.html', 'posts.json'] : []);
+  const keep = new Set(base ? ['index.html', 'posts.json', 'remakes.json'] : []);
   let used = base ? bytes('index.html') + 2e6 : 0; // room for posts.json
   const add = (rel) => { if (keep.has(fileOf(rel)) || skip.has(fileOf(rel))) return; const s = bytes(rel); if (keep.size < maxFiles && used + s <= budgetMB * 1048576) { keep.add(fileOf(rel)); used += s; } };
   posts.forEach((p) => add(p.poster));
@@ -107,6 +111,7 @@ const app = plan(240, 250), web = plan(950, 5000);
 const extra = plan(1000, 4900, app.keep, false);
 for (const p of posts) for (const [k, t] of [['app', app], ['web', web]]) p[k] = { poster: t.keep.has(fileOf(p.poster)), preview: t.keep.has(fileOf(p.preview)), full: t.keep.has(fileOf(p.video)) };
 writeFileSync(path.join(OUT, 'posts.json'), JSON.stringify(posts, null, 1));
+writeFileSync(path.join(OUT, 'remakes.json'), JSON.stringify(boards, null, 1));
 // The file lists the two copies publish: Claude passes the app list to publish_files (mode "replace"); npm run studio-export reads the web list.
 mkdirSync(path.join(CL, 'out'), { recursive: true });
 writeFileSync(path.join(CL, 'out', 'studio-app-files.json'), JSON.stringify([...app.keep].map((f) => ({ as: f, path: path.join(OUT, f) })), null, 1));

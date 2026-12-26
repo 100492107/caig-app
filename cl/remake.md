@@ -1,6 +1,6 @@
 # Remakes: our own version of what Pamelys sells (26 Dec 2026)
 
-**Status: proposed. Waiting for Joe's yes on the first one.** Joe sent pamelys.com as "a good base for what the Studio should be producing", without paying for it.
+**Status: built and ready (26 Dec). No remake has been made yet: Joe starts each one from the Studio.** Joe sent pamelys.com as "a good base for what the Studio should be producing", without paying for it.
 
 ## What Pamelys does
 
@@ -29,17 +29,20 @@
 5. **Free only.** Slow and steady in Flow, never working round its limits. If the day's credits run out, it waits until tomorrow.
 6. **These grow followers; they don't earn from views.** TikTok Creator Rewards needs videos over a minute, so remakes sit beside the 60 to 75 second videos and don't replace them. The minimum standard in `tea.md` still holds for the long ones.
 
-## The first one: "Biscuit has a rule"
+## When Joe asks for one
 
-Pillar: Skint glow-up. About 14 seconds. The shape is a pet and its owner in four quick shots. The story is ours: waiting a day before you buy, enforced by a cat.
+He uses **Remake a viral video** on the Studio's Today page: a link (and what to make ours about), or **Make it** on a storyboard that's waiting. Pressing it is his go-ahead to make that one video with the free Flow credits. It isn't a go-ahead to post, or to spend money.
 
-| Shot | Seconds | What moves | Words on screen |
-| --- | --- | --- | --- |
-| 1 | 0–3 | Cara on the sofa at night, face lit by her phone, thumb coming down slowly | POV: it's 1am and it's in your basket |
-| 2 | 3–6 | Close on Biscuit: his eyes open. He looks at the phone, then at her | (none) |
-| 3 | 6–10 | One ginger paw presses the phone face down on the cushion. Cara stares at him | "Ask me tomorrow." |
-| 4 | 10–14 | Morning light. Cara picks up the phone, frowns at it and puts it down. Biscuit looks smug | She did not want it tomorrow. |
+1. **A waiting storyboard** (`remake: "<id>"`): go to step 4.
+2. **A link: read its shape.** Open it in the browser and watch it. Note how many shots, how long each holds, the camera angle, when words appear and when the twist lands. Don't download it. If Joe gives a video file instead, `npm run shots -- <file>` times the cuts and makes one picture per shot. If the page won't open, mark the request `failed` and say so.
+3. **Write ours** as `cl/remakes/<id>.json`, built like `biscuit-rule.json`: the borrowed `shape` in one line, 3 or 4 shots with a first frame (`start`, `ref`), what moves (`motion`) and the words, plus the `post` block. New story, new words, a pillar that's behind. Any fact is checked and logged in `cl/facts/`.
+4. **Check it:** `npm run remake -- <id> --check` in `cl/video`. It checks the rules above and lists the clips still to make.
+5. **Make the clips in Flow** (the logged-in browser, Frames mode, Veo 3.1 Lite, one at a time): the first frame from the reference picture, then the motion. Look at each clip: same face, no extra fingers or paws, no stray text. Save it under the name in the recipe. Stop if the day's credits run out or Flow shows a warning; set the request to `queued` with a note such as "2 of 4 clips made, carrying on tomorrow".
+6. **Render:** `npm run remake -- <id>`. It adds the words, the music and level sound, and writes the captions. Watch it.
+7. **Ship it** with step 7 of `cl/batch.md`. It lands in the Studio's Videos tab, in the Remakes folder.
 
-- **Caption:** Biscuit's rule: wait a day before you buy it. What's in your basket right now? AI characters.
-- **Needs:** 4 first frames (free images in Flow), 4 clips (4 of the day's 5), then our captions and sounds.
-- **Judge it on:** follows and shares, against our long videos' figures.
+## The first one waiting: "Biscuit has a rule"
+
+Skint glow-up, 14 seconds, in `cl/remakes/biscuit-rule.json`. Cara is about to buy something at 1am; Biscuit puts a paw on the phone: "Ask me tomorrow." In the morning she doesn't want it.
+
+Judge remakes on follows and shares, against our long videos' figures.

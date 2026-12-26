@@ -1,0 +1,99 @@
+{
+ "id": "biscuit-rule",
+ "title": "Biscuit has a rule",
+ "status": "storyboard",
+ "is_ad": false,
+ "shape": "A pet and its owner in four quick shots; the twist is in the last one. Shape only: the characters, story, words and pictures are ours.",
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-jaunty-gumption.mp3",
+  "vol": 0.18
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "shots": [
+  {
+   "seconds": 3,
+   "clip": "assets/clips/biscuit-rule/1.mp4",
+   "ref": "assets/library/cara-phone-read-a.jpg",
+   "start": "Cara under a blanket on the sofa at night, face lit by her phone. Biscuit, the ginger cat, asleep beside her. Same stylised, warm, collage-textured 3D look and the same face as our reference picture. 9:16, no text in the picture.",
+   "motion": "Her thumb comes down slowly towards the phone screen. Biscuit stays asleep. Camera pushes in gently.",
+   "captions": [
+    {
+     "text": "POV: it's 1am and\nit's in your basket",
+     "from": 0,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "seconds": 3,
+   "clip": "assets/clips/biscuit-rule/2.mp4",
+   "ref": "assets/flow/biscuit-judging.jpg",
+   "start": "Close on Biscuit's face on the sofa in blue phone light, eyes shut. Same stylised, warm, collage-textured 3D look and the same face as our reference picture. 9:16, no text in the picture.",
+   "motion": "One eye opens, then both. He looks at the phone, then up at Cara. Nothing else moves.",
+   "captions": []
+  },
+  {
+   "seconds": 4,
+   "clip": "assets/clips/biscuit-rule/3.mp4",
+   "ref": "assets/library/cara-phone-read-b.jpg",
+   "start": "Cara holding her phone low, Biscuit sitting up beside it with a paw raised. Same stylised, warm, collage-textured 3D look and the same face as our reference picture. 9:16, no text in the picture.",
+   "motion": "Biscuit's paw presses the phone face down on the cushion and stays there. Cara turns and stares at him.",
+   "captions": [
+    {
+     "text": "\"Ask me *tomorrow*.\"",
+     "from": 1.4,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "seconds": 4,
+   "clip": "assets/clips/biscuit-rule/4.mp4",
+   "ref": "assets/library/cara-smirk-a.jpg",
+   "start": "Same sofa in morning light. Cara picks up her phone, Biscuit sits upright next to her. Same stylised, warm, collage-textured 3D look and the same face as our reference picture. 9:16, no text in the picture.",
+   "motion": "She looks at the phone, frowns, and puts it down. Biscuit lifts his chin, smug.",
+   "captions": [
+    {
+     "text": "She did *not* want\nit tomorrow.",
+     "from": 1.2,
+     "to": 4
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "Biscuit has a rule",
+  "hook": "It's 1am and it's in your basket",
+  "caption": "Biscuit's rule: wait a day before you buy it. If you still want it tomorrow, fine.",
+  "question": "What's in your basket right now?",
+  "hashtags": [
+   "moneytok",
+   "savingmoney",
+   "impulsebuying",
+   "catsoftiktok"
+  ],
+  "youtube_title": "The cat has a rule about buying things at 1am",
+  "pinterest_title": "The one-day rule, enforced by a cat",
+  "pinterest_desc": "Wait a day before you buy it.",
+  "x": "Biscuit's rule: wait a day before you buy it.",
+  "why": "Waiting a day is the simplest spending rule there is. The cat makes it a story, so nobody feels told off.",
+  "pillar": "Skint glow-up",
+  "series": "Remakes",
+  "checks": [
+   {
+    "text": "No facts to recheck: it's a rule of thumb, not a claim."
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "Want the free 10-minute money reset? It's in our bio 💌",
+   "email": "The one-day rule",
+   "affiliate": "None.",
+   "product": "The Money Reset ($12 template, link in bio)"
+  },
+  "poster_at": 1.2
+ }
+}
