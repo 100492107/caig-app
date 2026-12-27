@@ -1,106 +1,42 @@
-# Builds the profile picture, the social banners and the website share picture (12 Dec 2026):
-# forest green, mustard, blush and cream; Inter Black headlines, like caraandlila.com.
-# Run from cl/assets/brand:  ../../../.venv-caption/bin/python make.py
-from PIL import Image, ImageDraw, ImageFont
-import os
+"""Profile picture, banners, share picture and Instagram highlight covers in "the receipts" look (27 Dec 2026):
+wine red, receipt white, Lila's pink, Inter. Drawn as web pages and photographed with Chrome.
+Run from anywhere: python3 cl/assets/brand/make.py"""
+import os, subprocess, tempfile
+HERE = os.path.dirname(os.path.abspath(__file__)); CL = os.path.abspath(HERE + '/../..'); SITE = os.path.abspath(CL + '/../../caraandlila')
+CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+LIB = f'file://{CL}/assets/library'
+WINE, INK, PINK, PAPER = '#7a1226', '#2a0a11', '#f8c9d2', '#fffdf9'
+CSS = f'''<!doctype html><meta charset=utf-8><style>@font-face{{font-family:I;src:url(file://{SITE}/assets/fonts/inter-var.woff2);font-weight:100 900}}
+*{{box-sizing:border-box;margin:0}}body{{background:{WINE};color:#fff;font-family:I;position:relative;overflow:hidden}}
+h1{{font-weight:850;letter-spacing:-.05em;line-height:.94}}.a{{position:absolute}}.p{{background-size:cover;border-radius:6px}}
+.r{{background:{PAPER};color:{INK};padding:1em 1.1em 1.6em;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/.9em 100%}}
+.r b.t{{display:block;font-size:1.45em;font-weight:800;letter-spacing:-.04em;margin-bottom:.25em}}.r div{{display:flex;justify-content:space-between;gap:.8em;padding:.42em 0;border-bottom:.12em dashed #dccfc9}}.r span{{color:#6f5258}}.r b{{font-weight:800}}</style>'''
+REC = '<b class=t>Who made Monopoly?</b><div><span>Sets sold, 1936</span><b>1,751,000</b></div><div><span>Paid to Lizzie Magie</span><b>$500</b></div><div><span>Royalties</span><b>None</b></div>'
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-CL = os.path.abspath(os.path.join(HERE, '..', '..'))
-FONTS = os.path.join(CL, 'assets', 'fonts')
-SERIF = os.path.join(FONTS, 'DMSerifDisplay-Regular.ttf')
-SERIF_I = os.path.join(FONTS, 'DMSerifDisplay-Italic.ttf')
-BLACK = os.path.join(FONTS, 'Inter-Black.ttf')
-BOLD = os.path.join(FONTS, 'Inter-ExtraBold.ttf')
-# 'Their wardrobe' palette (12 Dec): forest green, Cara's mustard, Lila's blush, cream.
-INK, MUSTARD, BLUSH, CREAM, SAGE = (21, 48, 42), (242, 193, 78), (247, 219, 225), (251, 246, 238), (163, 181, 172)
+def shoot(out, w, h, body):
+    with tempfile.TemporaryDirectory() as t:
+        open(t + '/p.html', 'w').write(CSS + f'<style>body{{width:{w}px;height:{h}px}}</style>' + body)
+        subprocess.run([CHROME, '--headless', '--disable-gpu', f'--user-data-dir={t}/c', '--allow-file-access-from-files', '--hide-scrollbars',
+                        f'--window-size={w},{h}', f'--screenshot={t}/o.png', f'file://{t}/p.html'], stderr=subprocess.DEVNULL, check=True)
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', t + '/o.png', '-q:v', '2', out], check=True)
+    print(os.path.basename(out))
 
-DUO = Image.open(os.path.join(CL, 'assets/library/both-lean-in-b.jpg')).convert('RGB')  # 768x1376
+def banner(x, y, k, px, py, pw, ph):
+    """Headline at x,y (k = headline size), picture at px,py with the receipt over its lower left."""
+    return (f'<div class=a style="left:{x}px;top:{y}px;width:{k*8.6}px"><h1 style="font-size:{k}px">The stories famous brands don’t advertise.</h1>'
+            f'<p style="font-size:{k*.33}px;font-weight:650;margin-top:{k*.4}px;color:{PINK}">Lila has the scandal. Cara has the receipts.</p>'
+            f'<p style="font-size:{k*.23}px;margin-top:{k*.2}px;color:#f0bcc5">AI-generated characters. True stories.</p></div>'
+            f'<div class="a p" style="left:{px}px;top:{py}px;width:{pw}px;height:{ph}px;background-image:url({LIB}/both-receipt-a.jpg);background-position:50% 17%"></div>'
+            f'<div class="a r" style="left:{px-pw*.42}px;top:{py+ph*.5}px;width:{pw*.74}px;font-size:{pw*.041}px;transform:rotate(-2deg)">{REC}</div>')
 
-
-def f(path, size):
-    return ImageFont.truetype(path, size)
-
-
-def cover(src, w, h, fx=0.5, fy=0.5):
-    """Scale src to cover w x h, cropping around a focus point (0..1)."""
-    s = max(w / src.width, h / src.height)
-    r = src.resize((round(src.width * s), round(src.height * s)), Image.LANCZOS)
-    left = int(min(max(0, r.width * fx - w / 2), r.width - w))
-    top = int(min(max(0, r.height * fy - h / 2), r.height - h))
-    return r.crop((left, top, left + w, top + h))
-
-
-# ---------- profile picture: both faces, mustard ring (platforms crop it to a circle) ----------
-pp = cover(DUO.crop((0, 260, 768, 1028)), 1080, 1080)
-d = ImageDraw.Draw(pp)
-d.ellipse((14, 14, 1066, 1066), outline=MUSTARD, width=28)
-pp.save(os.path.join(HERE, 'profile-1080.jpg'), quality=92)
-m = Image.new('L', pp.size, 0); ImageDraw.Draw(m).ellipse((0, 0, 1080, 1080), fill=255)
-prev = Image.new('RGB', pp.size, (240, 240, 240)); prev.paste(pp, mask=m)
-prev.save(os.path.join(HERE, 'candidates/profile-circle-check.jpg'), quality=85)
-
-
-def headline(img, x, y, scale):
-    """Blush tag, the site's headline in Inter Black with 'explained' in mustard, then the labels. Returns bottom y."""
-    d = ImageDraw.Draw(img)
-    tag = f(BOLD, int(24 * scale))
-    label = 'MONEY, EXPLAINED LIKE GOSSIP'
-    tw = d.textlength(label, font=tag)
-    pad = int(14 * scale); th = int(24 * scale) + pad * 2
-    d.rounded_rectangle((x, y, x + tw + pad * 2.4, y + th), radius=th // 2, fill=BLUSH)
-    d.text((x + pad * 1.2, y + pad - 2), label, font=tag, fill=INK)
-    y += th + int(24 * scale)
-    big = f(BLACK, int(88 * scale))
-    d.text((x, y), "You\u2019re not bad", font=big, fill=CREAM)
-    y += int(96 * scale)
-    d.text((x, y), "with money.", font=big, fill=CREAM)
-    y += int(96 * scale)
-    d.text((x, y), 'Nobody ', font=big, fill=CREAM)
-    w1 = d.textlength('Nobody ', font=big)
-    d.text((x + w1, y), 'explained', font=big, fill=MUSTARD)
-    d.text((x + w1 + d.textlength('explained', font=big), y), ' it.', font=big, fill=CREAM)
-    y += int(122 * scale)
-    small = f(BOLD, int(30 * scale))
-    d.text((x, y), "We\u2019re Cara and Lila. No lecture, no shame.", font=small, fill=CREAM)
-    y += int(46 * scale)
-    tiny = f(BOLD, int(22 * scale))
-    d.text((x, y), '@CARAANDLILA  \u00b7  AI-GENERATED CHARACTERS  \u00b7  NOT FINANCIAL ADVICE', font=tiny, fill=SAGE)
-    return y + int(30 * scale)
-
-
-def framed(img, box, scale):
-    """The duo picture with rounded corners and a mustard offset block behind it."""
-    x0, y0, x1, y1 = box
-    sh = int(18 * scale); r = int(40 * scale)
-    d = ImageDraw.Draw(img)
-    d.rounded_rectangle((x0 + sh, y0 + sh, x1 + sh, y1 + sh), radius=r, fill=MUSTARD)
-    pic = cover(DUO, x1 - x0, y1 - y0, 0.5, 0.42)
-    m = Image.new('L', pic.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, pic.width - 1, pic.height - 1), radius=r, fill=255)
-    img.paste(pic, (x0, y0), m)
-
-
-def banner(w, h, text_xy, pic_box, scale):
-    img = Image.new('RGB', (w, h), INK)
-    framed(img, pic_box, scale)
-    headline(img, *text_xy, scale)
-    return img
-
-
-# X header 1500x500. X puts the profile picture over the bottom-left, so the text sits up and in.
-banner(1500, 500, (90, 46), (1040, 40, 1400, 440), 0.78).save(os.path.join(HERE, 'banner-x-1500x500.jpg'), quality=92)
-
-# Facebook cover 1640x624 (phones crop the sides, so keep it inside the middle).
-banner(1640, 624, (190, 96), (1080, 56, 1460, 548), 0.86).save(os.path.join(HERE, 'banner-facebook-1640x624.jpg'), quality=92)
-
-# YouTube 2560x1440: everything important inside the centre 1546x423 safe area (phones see only that).
-yt = Image.new('RGB', (2560, 1440), INK)
-sx, sy = (2560 - 1546) // 2, (1440 - 423) // 2
-framed(yt, (sx + 1170, sy + 20, sx + 1500, sy + 403), 0.8)
-headline(yt, sx + 40, sy + 22, 0.74)
-yt.save(os.path.join(HERE, 'banner-youtube-2560x1440.jpg'), quality=92)
-# Website share picture 1200x630 (what shows when the link is posted).
-og = Image.new('RGB', (1200, 630), INK)
-framed(og, (790, 60, 1130, 556), 0.8)
-headline(og, 64, 92, 0.7)
-og.save(os.path.join(CL, '..', '..', 'caraandlila', 'assets', 'site', 'og-money.jpg'), quality=90)
-print('done')
+if __name__ == '__main__':
+    pp = f'<div class=a style="inset:0;background:{WINE}"></div><div class=a style="inset:46px;border-radius:50%;background:url({LIB}/both-lean-in-b.jpg) 50% 57%/152%"></div>'
+    shoot(HERE + '/profile-1080.jpg', 1080, 1080, pp)
+    shoot(HERE + '/banner-x-1500x500.jpg', 1500, 500, banner(90, 62, 70, 1080, 40, 340, 420))
+    shoot(HERE + '/banner-facebook-1640x624.jpg', 1640, 624, banner(190, 118, 78, 1120, 60, 360, 500))
+    # YouTube: phones only show the middle 1546x423, so everything sits inside it.
+    shoot(HERE + '/banner-youtube-2560x1440.jpg', 2560, 1440, banner(547, 548, 68, 1700, 520, 330, 400))
+    shoot(SITE + '/assets/site/og-stories.jpg', 1200, 630, banner(64, 130, 72, 800, 64, 340, 500))
+    for n, t in enumerate(['Fakes', 'Feuds', 'Secrets', 'Wild money', 'Who made it'], 1):
+        shoot(f'{HERE}/highlight-{n}-{t.lower().replace(" ", "-")}.jpg', 1080, 1920,
+              f'<div class="a r" style="left:300px;top:760px;width:480px;font-size:40px;text-align:center;transform:rotate(-3deg)"><b class=t style="font-size:{104 if len(t)<8 else 76}px;margin:.5em 0">{t}</b></div>')

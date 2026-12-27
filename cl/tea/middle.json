@@ -572,12 +572,12 @@
     "left": {
      "label": "Real estate agent",
      "value": "$57,400",
-     "color": "#1f6b4f"
+     "color": "#7a1226"
     },
     "right": {
      "label": "Sales rep",
      "value": "$76,460",
-     "color": "#1f6b4f"
+     "color": "#7a1226"
     }
    },
    "line": "In the US, the middle agent earns about *fifty-seven thousand*. The middle rep, about *seventy-six*.",

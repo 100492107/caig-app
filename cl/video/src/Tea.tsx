@@ -102,7 +102,7 @@ export type TeaProps = {
 export const teaFrames = (p: TeaProps) =>
   Math.max(1, Math.round((p.beats.reduce((n, b) => n + b.sec, 0) + (p.end ? p.end.sec ?? 2.5 : 0)) * TEA_FPS));
 
-// Brand (12 Dec): 'their wardrobe', like caraandlila.com. Forest green, Cara's mustard, Lila's blush, cream; Inter throughout.
+// Brand (27 Dec): 'the receipts', like caraandlila.com. Wine red, receipt white, Lila's pink; Inter throughout. Headlines sit on a torn receipt.
 // Fonts live in cl/assets/fonts (the public dir is cl/), loaded once before any frame renders.
 const fontWait = typeof document !== 'undefined' ? delayRender('brand fonts') : null;
 if (fontWait !== null) {
@@ -112,12 +112,14 @@ if (fontWait !== null) {
     .finally(() => continueRender(fontWait));
 }
 const FONT = '"Inter", "Helvetica Neue", Helvetica, Arial, sans-serif';
-const INK = '#15302A'; // forest green
-const CREAM = '#FBF6EE';
-const YEL = '#F2C14E'; // Cara's mustard: the highlight colour for keywords, pills and counters
+const INK = '#2A0A11';
+const WINE = '#7A1226';
+const CREAM = '#FFFDF9'; // receipt paper
+const PINK = '#FFA9BA'; // the highlight colour for keywords, pills and counters (a shade stronger than the site's pink, to read over video)
+const torn = (z = 18) => `conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/${2 * z}px 100%`; // a receipt's torn bottom edge
 const RED = '#FF3B30';
 const GRN = '#30D158';
-const RING: Record<Who, string> = { cara: '#F2C14E', lila: '#F7DBE1' };
+const RING: Record<Who, string> = { cara: '#F2C14E', lila: '#F8C9D2' };
 const xy = (p: Pos = 'mid'): [number, number] =>
   Array.isArray(p) ? p : p === 'top' ? [540, 500] : p === 'upper' ? [540, 720] : p === 'lower' ? [540, 1180] : [540, 950];
 const DEFAULT_SND: Record<Fx['type'], Snd> = {
@@ -133,7 +135,7 @@ const usePop = (delay = 0, stiff = 240, damp = 11) => {
 
 // ---------- shots ----------
 
-const Blur: React.FC<{ src?: string; color?: string; light?: number }> = ({ src, color = '#15302a', light = 0.5 }) => {
+const Blur: React.FC<{ src?: string; color?: string; light?: number }> = ({ src, color = '#4a0b18', light = 0.5 }) => {
   const f = useCurrentFrame();
   return src ? (
     <Img src={staticFile(src)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: `blur(22px) brightness(${light}) saturate(1.2)`, transform: `scale(${1.15 + 0.02 * Math.sin(f / 40)})` }} />
@@ -150,7 +152,7 @@ const FaceShot: React.FC<{ s: Extract<TeaShot, { type: 'face' }>; voice?: string
   const breathe = 1 + 0.008 * Math.sin((f / fps) * Math.PI * 0.9);
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color={s.who === 'cara' ? '#14302a' : '#1d3a32'} />
+      <Blur src={s.bg} color={s.who === 'cara' ? '#4a0b18' : '#4a0b18'} />
       <AbsoluteFill style={{ alignItems: 'center' }}>
         <div style={{ marginTop: 430, width: 880, height: 880, borderRadius: 64, overflow: 'hidden', border: `14px solid ${RING[s.who]}`, boxShadow: '0 30px 80px rgba(0,0,0,0.55)', transformOrigin: '50% 90%', transform: `translateY(${(1 - pop) * 140}px) scale(${(0.84 + 0.16 * pop) * breathe}) rotate(${sway}deg)` }}>
           {voice ? <TalkingImg who={s.who} expr={s.expr} voice={voice} mouths={s.mouths !== false} /> : <Img src={staticFile(`assets/${s.who}/expressions/${s.expr}.jpg`)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />}
@@ -193,7 +195,7 @@ const Phone: React.FC<{ s: Extract<TeaShot, { type: 'phone' }> }> = ({ s }) => {
   const tapping = s.button && taps && f >= btnAt && f < btnAt + taps * 9;
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color="#15302a" />
+      <Blur src={s.bg} color="#4a0b18" />
       <AbsoluteFill style={{ alignItems: 'center' }}>
         <div style={{ marginTop: 400, width: 620, height: 960, borderRadius: 80, background: '#111', padding: 22, boxShadow: '0 40px 90px rgba(0,0,0,0.6)', transform: `translateY(${(1 - pop) * 300}px) rotate(${-2 + 2 * pop}deg)` }}>
           <div style={{ width: '100%', height: '100%', borderRadius: 60, background: '#f6f6f8', overflow: 'hidden', fontFamily: FONT, position: 'relative' }}>
@@ -214,7 +216,7 @@ const Phone: React.FC<{ s: Extract<TeaShot, { type: 'phone' }> }> = ({ s }) => {
               );
             })}
             {s.button ? (
-              <div style={{ position: 'absolute', left: 50, right: 50, bottom: 90, height: 140, borderRadius: 70, background: tapping ? '#c4291f' : RED, color: '#fff', fontWeight: 900, fontSize: 52, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${tapping && tapPhase < 3 ? 0.92 : 1})`, opacity: f >= btnAt - 6 ? 1 : 0 }}>{s.button}</div>
+              <div style={{ position: 'absolute', left: 50, right: 50, bottom: 90, height: 140, borderRadius: 70, background: tapping ? '#b3122f' : RED, color: '#fff', fontWeight: 900, fontSize: 52, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${tapping && tapPhase < 3 ? 0.92 : 1})`, opacity: f >= btnAt - 6 ? 1 : 0 }}>{s.button}</div>
             ) : null}
           </div>
         </div>
@@ -240,7 +242,7 @@ const Split: React.FC<{ s: Extract<TeaShot, { type: 'split' }> }> = ({ s }) => {
   );
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color="#14302a" />
+      <Blur src={s.bg} color="#4a0b18" />
       <div style={{ position: 'absolute', top: 460, left: 84, right: 84, height: 820, display: 'flex' }}>
         {panel(s.left, a, true)}
         {panel(s.right, b, false)}
@@ -270,9 +272,9 @@ const Card: React.FC<{ s: Extract<TeaShot, { type: 'card' }>; bg?: string }> = (
   const longest = s.big ? Math.max(1, ...s.big.split('\n').map((l) => l.length)) : 1;
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
-      <Blur src={bg} color={s.color ?? '#14302a'} light={0.72} />
+      <Blur src={bg} color={s.color ?? '#4a0b18'} light={0.72} />
       {bg ? <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 42%, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.15) 75%)` }} /> : null}
-      {s.big ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: Math.min(250, Math.round(1250 / longest)), letterSpacing: -4, color: YEL, WebkitTextStroke: '12px #000', paintOrder: 'stroke fill', textShadow: '0 18px 40px rgba(0,0,0,0.55)', textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.0, transform: `scale(${1.15 - 0.15 * k}) rotate(-2deg)`, opacity: Math.min(1, k * 1.5), marginTop: -160 }}>{shown}</div> : null}
+      {s.big ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: Math.min(250, Math.round(1250 / longest)), letterSpacing: -4, color: PINK, WebkitTextStroke: '12px #000', paintOrder: 'stroke fill', textShadow: '0 18px 40px rgba(0,0,0,0.55)', textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.0, transform: `scale(${1.15 - 0.15 * k}) rotate(-2deg)`, opacity: Math.min(1, k * 1.5), marginTop: -160 }}>{shown}</div> : null}
       {s.small ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 64, color: '#fff', marginTop: 34, textAlign: 'center', whiteSpace: 'pre-line', padding: '0 70px', lineHeight: 1.1, textShadow: '0 4px 14px rgba(0,0,0,0.6)', transform: `translateY(${(1 - k) * 40}px)`, opacity: k }}>{s.small}</div> : null}
       {c ? <Sequence durationInFrames={Math.round(0.55 * fps)}><Audio src={staticFile(SND.coins)} volume={0.3} /></Sequence> : null}
     </AbsoluteFill>
@@ -289,10 +291,10 @@ const Boxes: React.FC<{ s: Extract<TeaShot, { type: 'boxes' }> }> = ({ s }) => {
   );
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color="#122822" />
+      <Blur src={s.bg} color="#4a0b18" />
       {box(s.a, a, 470, 0)}
-      <div style={{ position: 'absolute', left: 528, top: 720, width: 24, height: 300 * line, background: YEL, borderRadius: 12 }} />
-      {line > 0.98 ? <div style={{ position: 'absolute', left: 500, top: 1000, width: 0, height: 0, borderLeft: '40px solid transparent', borderRight: '40px solid transparent', borderTop: `50px solid ${YEL}` }} /> : null}
+      <div style={{ position: 'absolute', left: 528, top: 720, width: 24, height: 300 * line, background: PINK, borderRadius: 12 }} />
+      {line > 0.98 ? <div style={{ position: 'absolute', left: 500, top: 1000, width: 0, height: 0, borderLeft: '40px solid transparent', borderRight: '40px solid transparent', borderTop: `50px solid ${PINK}` }} /> : null}
       {box(s.b, b, 1060, glow)}
       <Sequence from={16} durationInFrames={20}><Audio src={staticFile(SND.whoosh)} volume={0.6} /></Sequence>
       <Sequence from={34} durationInFrames={20}><Audio src={staticFile(SND.wrong)} volume={0.7} /></Sequence>
@@ -312,7 +314,7 @@ const FxView: React.FC<{ x: Fx; len: number }> = ({ x, len }) => {
     case 'pill': {
       const [cx, cy] = xy(x.pos ?? 'top');
       return (
-        <div style={{ position: 'absolute', left: cx, top: cy, transform: `translate(-50%,-50%) scale(${1.8 - 0.8 * k}) rotate(${x.tilt ?? -3}deg)`, opacity: Math.min(1, k * 1.6), background: x.color ?? YEL, color: x.ink ?? '#111', fontFamily: FONT, fontWeight: 900, fontSize: Math.min(76, Math.round(1500 / Math.max(1, x.text.length))), padding: '14px 44px', borderRadius: 999, whiteSpace: 'nowrap', border: '6px solid #000', boxShadow: '0 14px 0 #000' }}>{x.text}</div>
+        <div style={{ position: 'absolute', left: cx, top: cy, transform: `translate(-50%,-50%) scale(${1.8 - 0.8 * k}) rotate(${x.tilt ?? -3}deg)`, opacity: Math.min(1, k * 1.6), background: x.color ?? PINK, color: x.ink ?? '#111', fontFamily: FONT, fontWeight: 900, fontSize: Math.min(76, Math.round(1500 / Math.max(1, x.text.length))), padding: '14px 44px', borderRadius: 999, whiteSpace: 'nowrap', border: '6px solid #000', boxShadow: '0 14px 0 #000' }}>{x.text}</div>
       );
     }
     case 'badge':
@@ -353,7 +355,7 @@ const FxView: React.FC<{ x: Fx; len: number }> = ({ x, len }) => {
       const v = x.from + (x.to - x.from) * eased;
       return (
         <>
-          <div style={{ position: 'absolute', left: cx, top: cy, transform: `translate(-50%,-50%) scale(${0.7 + 0.3 * k + (t >= 1 ? 0.06 * Math.max(0, 1 - (f - dur) / 8) : 0)})`, fontFamily: FONT, fontWeight: 900, fontSize: 120, color: x.color ?? YEL, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', whiteSpace: 'nowrap' }}>
+          <div style={{ position: 'absolute', left: cx, top: cy, transform: `translate(-50%,-50%) scale(${0.7 + 0.3 * k + (t >= 1 ? 0.06 * Math.max(0, 1 - (f - dur) / 8) : 0)})`, fontFamily: FONT, fontWeight: 900, fontSize: 120, color: x.color ?? PINK, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', whiteSpace: 'nowrap' }}>
             {x.prefix ?? ''}{fmt(v, x.decimals ?? 0)}{x.suffix ?? ''}
           </div>
           <Sequence from={dur} durationInFrames={30}><Audio src={staticFile(SND.cash)} volume={0.8} /></Sequence>
@@ -389,8 +391,8 @@ const Headline: React.FC<{ head?: string; sub?: string }> = ({ head, sub }) => {
   const k = usePop(0, 240, 12);
   return (
     <div style={{ position: 'absolute', top: 200, left: 60, right: 60, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14, transform: `translateY(${(1 - k) * -60}px)`, opacity: k }}>
-      {head ? <div style={{ background: CREAM, color: INK, fontFamily: FONT, fontWeight: 900, fontSize: Math.min(104, Math.round(1500 / Math.max(1, ...head.split('\n').map((l) => l.length)))), letterSpacing: -2, lineHeight: 1.02, padding: '18px 40px 22px', borderRadius: 28, border: `5px solid ${INK}`, textAlign: 'center', boxShadow: `12px 12px 0 ${YEL}`, whiteSpace: 'pre-line' }}>{head}</div> : null}
-      {sub ? <div style={{ background: YEL, color: INK, fontFamily: FONT, fontWeight: 900, fontSize: 44, letterSpacing: 1, textTransform: 'uppercase', padding: '8px 28px', borderRadius: 999, border: `5px solid ${INK}`, textAlign: 'center' }}>{sub}</div> : null}
+      {head ? <div style={{ background: CREAM, color: INK, fontFamily: FONT, fontWeight: 900, fontSize: Math.min(104, Math.round(1500 / Math.max(1, ...head.split('\n').map((l) => l.length)))), letterSpacing: -2, lineHeight: 1.02, padding: '26px 44px 46px', WebkitMask: torn(), mask: torn(), textAlign: 'center', whiteSpace: 'pre-line', transform: 'rotate(-1.5deg)' }}>{head}</div> : null}
+      {sub ? <div style={{ background: WINE, color: '#fff', fontFamily: FONT, fontWeight: 900, fontSize: 44, padding: '10px 30px 12px', borderRadius: 6, textAlign: 'center' }}>{sub}</div> : null}
     </div>
   );
 };
@@ -421,7 +423,7 @@ const Words: React.FC<{ words: Word[]; who?: Who }> = ({ words, who }) => {
         const hot = w.w.includes('*');
         const live = t >= w.s - 0.04 && t < w.e + 0.02;
         return (
-          <span key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: 58, color: hot ? YEL : '#fff', WebkitTextStroke: '7px #000', paintOrder: 'stroke fill', textShadow: '0 6px 16px rgba(0,0,0,0.45)', display: 'inline-block', opacity: Math.min(1, k * 1.4), transform: `translateY(${(1 - k) * 6}px)` }}>
+          <span key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: 58, color: hot ? PINK : '#fff', WebkitTextStroke: '7px #000', paintOrder: 'stroke fill', textShadow: '0 6px 16px rgba(0,0,0,0.45)', display: 'inline-block', opacity: Math.min(1, k * 1.4), transform: `translateY(${(1 - k) * 6}px)` }}>
             {w.w.replace(/\*/g, '')}
           </span>
         );
@@ -563,11 +565,11 @@ const Chart: React.FC<{ s: Extract<TeaShot, { type: 'chart' }> }> = ({ s }) => {
   const last = Math.min(pts.length - 1, Math.floor(draw * (pts.length - 1)));
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color="#122822" />
+      <Blur src={s.bg} color="#4a0b18" />
       <Title t={s.title} top={330} />
       <div style={{ position: 'absolute', left: X - 20, top: Y - 20, width: W + 40, height: H + 40, borderRadius: 40, background: 'rgba(251,246,238,0.96)', boxShadow: '0 30px 70px rgba(0,0,0,0.5)' }} />
       <svg width={W} height={H} style={{ position: 'absolute', left: X, top: Y, overflow: 'visible' }}>
-        {[0.25, 0.5, 0.75].map((g) => <line key={g} x1={0} x2={W} y1={H * g} y2={H * g} stroke="#e6dccb" strokeWidth={3} />)}
+        {[0.25, 0.5, 0.75].map((g) => <line key={g} x1={0} x2={W} y1={H * g} y2={H * g} stroke="#ecdad4" strokeWidth={3} />)}
         <path d={d} fill="none" stroke={color} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={len} strokeDashoffset={len * (1 - draw)} />
         <circle cx={px(last)} cy={py(pts[last])} r={draw > 0 ? 20 : 0} fill={color} stroke="#fff" strokeWidth={6} />
         {(s.labels ?? []).map((l, i) => draw * (pts.length - 1) >= l.i - 0.01 ? (
@@ -591,14 +593,14 @@ const Grid: React.FC<{ s: Extract<TeaShot, { type: 'grid' }> }> = ({ s }) => {
   const icon = s.icon ?? 'person';
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color="#122822" />
+      <Blur src={s.bg} color="#4a0b18" />
       <Title t={s.title} top={330} />
       <div style={{ position: 'absolute', top: 560, left: (1080 - cols * cell) / 2, width: cols * cell, display: 'flex', flexWrap: 'wrap' }}>
         {Array.from({ length: s.n }, (_, i) => {
           const at = Math.round((i / s.n) * popEnd);
           const k = spring({ frame: f - at, fps, config: { damping: 12, stiffness: 300 } });
           const hot = i >= s.n - s.hot && f >= hotAt + Math.round(((i - (s.n - s.hot)) / Math.max(1, s.hot)) * 8);
-          const c = hot ? s.hotColor ?? RED : icon === 'coin' ? YEL : CREAM;
+          const c = hot ? s.hotColor ?? RED : icon === 'coin' ? PINK : CREAM;
           return (
             <div key={i} style={{ width: cell, height: cell, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${k * (hot ? 1.08 : 1)})` }}>
               {icon === 'person' ? (
@@ -627,20 +629,20 @@ const Receipt: React.FC<{ s: Extract<TeaShot, { type: 'receipt' }> }> = ({ s }) 
   const tk = spring({ frame: f - totAt, fps, config: { damping: 10, stiffness: 300 } });
   return (
     <AbsoluteFill>
-      <Blur src={s.bg} color="#122822" />
-      <div style={{ position: 'absolute', top: 380, left: 150, right: 150, background: '#fffdf8', borderRadius: 18, padding: '50px 54px 60px', fontFamily: FONT, color: INK, boxShadow: '0 40px 90px rgba(0,0,0,0.55)', transform: `translateY(${(1 - pop) * 400}px) rotate(${-2 + pop}deg)` }}>
+      <Blur src={s.bg} color="#4a0b18" />
+      <div style={{ position: 'absolute', top: 380, left: 150, right: 150, background: CREAM, WebkitMask: torn(22), mask: torn(22), padding: '50px 54px 84px', fontFamily: FONT, color: INK, boxShadow: '0 40px 90px rgba(0,0,0,0.55)', transform: `translateY(${(1 - pop) * 400}px) rotate(${-2 + pop}deg)` }}>
         {s.title ? <div style={{ fontWeight: 900, fontSize: 52, textAlign: 'center', marginBottom: 26, letterSpacing: -1 }}>{s.title}</div> : null}
-        <div style={{ borderTop: '5px dashed #c9bfae', marginBottom: 14 }} />
+        <div style={{ borderTop: '5px dashed #dccfc9', marginBottom: 14 }} />
         {s.rows.map((r, i) => (
-          <div key={i} style={{ display: 'flex', justifyContent: 'space-between', gap: 20, fontSize: 44, fontWeight: r.hot ? 900 : 600, color: r.hot ? '#c4291f' : INK, padding: '14px 0', opacity: f >= rowAt(i) ? 1 : 0 }}>
+          <div key={i} style={{ display: 'flex', justifyContent: 'space-between', gap: 20, fontSize: 44, fontWeight: r.hot ? 900 : 600, color: r.hot ? '#b3122f' : INK, padding: '14px 0', opacity: f >= rowAt(i) ? 1 : 0 }}>
             <span>{r.text}</span><span>{r.amount}</span>
           </div>
         ))}
         {s.total ? (
           <>
-            <div style={{ borderTop: '5px dashed #c9bfae', margin: '14px 0' }} />
+            <div style={{ borderTop: '5px dashed #dccfc9', margin: '14px 0' }} />
             <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 60, fontWeight: 900, opacity: f >= totAt ? 1 : 0, transform: `scale(${f >= totAt ? 1.25 - 0.25 * tk : 1})`, transformOrigin: '50% 50%' }}>
-              <span>{s.total.text}</span><span style={{ color: '#c4291f' }}>{s.total.amount}</span>
+              <span>{s.total.text}</span><span style={{ color: '#b3122f' }}>{s.total.amount}</span>
             </div>
           </>
         ) : null}
@@ -734,7 +736,7 @@ const shotKey = (s: TeaShot) => s.type + ('src' in s ? s.src : 'big' in s ? s.bi
 const Progress: React.FC<{ total: number }> = ({ total }) => {
   const f = useCurrentFrame();
   const w = Math.min(1, f / Math.max(1, total));
-  return f < total ? <div style={{ position: 'absolute', left: 0, top: 0, height: 12, width: `${w * 100}%`, background: YEL, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }} /> : null;
+  return f < total ? <div style={{ position: 'absolute', left: 0, top: 0, height: 12, width: `${w * 100}%`, background: PINK, boxShadow: '0 2px 8px rgba(0,0,0,0.5)' }} /> : null;
 };
 
 // The top row (18 Dec, from the 'boyfriend's legs' reference): a section label on the left and a running
@@ -744,8 +746,8 @@ const TagPill: React.FC<{ text: string; side: 'left' | 'right'; pop: boolean }> 
   const k = usePop(0, 260, 12);
   const s = pop ? 0.6 + 0.4 * k : 1;
   return (
-    <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 30, letterSpacing: 2, textTransform: 'uppercase', padding: '8px 20px', borderRadius: 12, border: `4px solid ${INK}`,
-      background: side === 'left' ? INK : CREAM, color: side === 'left' ? CREAM : INK, boxShadow: side === 'right' ? `6px 6px 0 ${YEL}` : undefined,
+    <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 30, padding: '10px 20px', borderRadius: 6,
+      background: side === 'left' ? WINE : CREAM, color: side === 'left' ? '#fff' : INK,
       transform: `scale(${s})`, transformOrigin: side === 'left' ? 'left center' : 'right center', opacity: pop ? k : 1 }}>{text}</div>
   );
 };
@@ -821,7 +823,7 @@ const EndCard: React.FC<{ e: NonNullable<TeaProps['end']> }> = ({ e }) => {
   const k = usePop(0, 220, 12);
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
-      <Blur src={e.bg} color="#0f2a23" />
+      <Blur src={e.bg} color="#4a0b18" />
       <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 104, letterSpacing: -3, color: CREAM, textShadow: '0 8px 24px rgba(0,0,0,0.6)', textAlign: 'center', whiteSpace: 'pre-line', padding: '0 70px', lineHeight: 1.02, transform: `scale(${0.7 + 0.3 * k})`, opacity: k }}>{e.title}</div>
       {e.sub ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 800, fontSize: 50, color: '#fff', marginTop: 34, textAlign: 'center', whiteSpace: 'pre-line', padding: '0 80px' }}>{e.sub}</div> : null}
       {e.poll?.length ? (
@@ -829,7 +831,7 @@ const EndCard: React.FC<{ e: NonNullable<TeaProps['end']> }> = ({ e }) => {
           {e.poll.slice(0, 4).map((o, i) => <PollRow key={i} text={o} delay={8 + i * 5} />)}
         </div>
       ) : null}
-      <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 46, color: INK, background: YEL, padding: '10px 30px', borderRadius: 999, marginTop: 50 }}>@caraandlila</div>
+      <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 46, color: '#fff', background: WINE, padding: '12px 30px', borderRadius: 6, marginTop: 50 }}>@caraandlila</div>
       <Sequence durationInFrames={20}><Audio src={staticFile(SND.ding)} volume={0.7} /></Sequence>
     </AbsoluteFill>
   );

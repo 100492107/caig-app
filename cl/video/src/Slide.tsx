@@ -33,13 +33,13 @@ export type SlideshowProps = {
   index?: number; // which slide to draw
 };
 
-// Brand (12 Dec): 'their wardrobe'. Inter is loaded once in Tea.tsx (same bundle).
+// Brand (27 Dec): 'the receipts'. Inter is loaded once in Tea.tsx (same bundle).
 const FONT = '"Inter", "Helvetica Neue", Helvetica, Arial, sans-serif';
-const INK = '#15302a', CREAM = '#fbf6ee', GREEN = '#1f6b4f', MUSTARD = '#F2C14E';
+const INK = '#2a0a11', CREAM = '#fffdf9', GREEN = '#7a1226', MUSTARD = '#FFA9BA';
 
 const WHO = {
-  cara: { name: 'CARA', bg: '#F2C14E', ink: '#15302a' },
-  lila: { name: 'LILA', bg: '#F7DBE1', ink: '#15302a' },
+  cara: { name: 'CARA', bg: '#F2C14E', ink: '#2a0a11' },
+  lila: { name: 'LILA', bg: '#F8C9D2', ink: '#2a0a11' },
 } as const;
 
 const Words: React.FC<{ t: SlideText }> = ({ t }) => {
