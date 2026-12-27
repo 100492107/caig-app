@@ -83,6 +83,16 @@ From the "my boyfriend doesn't wash his legs" video (@amytalksbeauty, drawn char
 - **Plain words, always (Joe, 12 Dec).** Everyone must understand every line, first time, with no money knowledge. Every bit of jargon is explained in everyday words the moment it comes up, or swapped for the everyday word. Examples: "shorting" → "betting the price will fall"; "expense ratio" → "the yearly fee, as a percentage"; "float" → "the shares anyone can trade"; "clearing house" → "the middleman that makes sure trades actually happen". Test: would a 14-year-old get it from the line alone? If not, rewrite it. The caption on screen uses the simple word, not the jargon.
 - **Making-money videos (Joe, 12 Dec):** no get-rich-quick, no income promises or "I made $X" claims, no typical-earnings figures we can't source. Show the real skill, the real effort, the real time it takes, and what people in that job actually earn from an official source (e.g. the US Bureau of Labor Statistics or the UK ONS). Courses or tools we link to are ads, labelled, and only ones that pass the product rules.
 
+## YouTube's money rules (checked 27 Dec on YouTube's own page)
+
+Source: [YouTube channel monetization policies](https://support.google.com/youtube/answer/1311392?hl=en). These decide whether YouTube pays us ad money. They don't stop us posting.
+
+- **AI characters and money.** YouTube won't pay channels that use AI characters to give advice on finances. Its examples include "AI-generated podcast hosts offering financial guidance". **We're close to that line,** so plan on £0 from YouTube ads until it approves us.
+- **What it does allow:** AI used to show a unique character and a story you invented, and a series where each video has its own story.
+- **So every script:** tells a story about something that happened, or shows how something works. It never says "you should". Cara and Lila are cartoon friends in a flat, never experts, never podcast hosts at a desk with microphones.
+- **Not from a template.** Videos that look interchangeable don't earn. Each one needs its own story, pictures and ending. Read as a stranger, our last three posts should feel different.
+- **AI label:** YouTube only asks for one on realistic scenes. We label everything anyway.
+
 ## The pillars (Joe, 13 Dec: even shares, random order; research in `money-goldmine.md` and `make-more.md`)
 
 People avoid money content because it makes them feel judged, not because it's boring. Gossip removes the shame.

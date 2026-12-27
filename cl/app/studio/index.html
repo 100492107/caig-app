@@ -75,6 +75,12 @@ main{max-width:1180px;margin:0 auto;padding:18px var(--r) 32px var(--l);display:
 .empty{padding:48px 20px;text-align:center;color:var(--soft)}
 .stop{background:var(--tomato);color:#fff;border-radius:14px;padding:12px 14px;margin-top:12px;font-weight:600}
 .dash{display:grid;gap:16px}
+.off{display:none!important}
+.parts{display:flex;gap:4px;padding:4px;border-radius:14px;background:var(--line)}
+.parts button{flex:1;min-height:44px;padding:4px 6px;border:0;border-radius:11px;background:none;color:var(--ink);font-size:15px;font-weight:700}
+.parts button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.leave{display:flex;align-items:center;gap:10px}.leave label{font-weight:700;font-size:15px}.leave input{flex:1;min-width:0;min-height:48px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px Inter,system-ui,sans-serif}.leave button{flex:none}
+.line.hit{background:var(--blush);border-radius:10px;padding-left:10px;padding-right:10px}
 .hero{background:var(--band);color:#fff;border:0;padding:20px;box-shadow:6px 6px 0 var(--mustard);display:grid;gap:4px}
 .hero small{color:var(--mustard);font-weight:700;font-size:14px}
 .hero h2{font-size:clamp(40px,11vw,60px)}.hero h2 b{color:var(--mustard);font-weight:900}
@@ -343,17 +349,17 @@ const STREAMS = [
   ['Affiliates, labelled as ads', 'week 1', 'Budgeting apps, cashback, money-saving tools. Check each programme’s terms.'],
   ['The email list', 'day 1', 'Not income itself, but every launch sells to it.'],
   ['TikTok Creator Rewards', 'at 10K followers and 100K views in 30 days', 'Videos over 1 minute only.'],
-  ['YouTube Shorts ads', 'at the Partner Programme thresholds', 'Requirements double for new applicants from 1 Feb 2027.'],
+  ['YouTube Shorts ads', 'at the Partner Programme thresholds', 'At risk: YouTube won’t pay channels where AI characters give money advice. Plan as if this is £0. Requirements also double for new applicants from 1 Feb 2027.'],
   ['Brand deals', 'at 5,000–10,000 engaged followers', 'Always labelled. Never an investment product without an approved promotion.'],
 ];
 const DAY = [['0:00–0:15', 'Yesterday’s numbers into Numbers. Reply to the top comments as Cara or Lila.'], ['0:15–0:40', 'Say “today” to Claude. Approve the scripts; check every fact against its source.'], ['0:40–1:10', 'Watch the renders here and ask for fixes.'], ['1:10–1:30', 'Post or schedule with AI labels on (and the ad label where needed). Pin the comment.'], ['1:30–2:00', 'Build the bank (5 ready at all times), or products and email.']];
-const RULES = ['A primary source for every claim, rechecked on posting day.', 'No financial advice: never what to buy or sell, never promised returns.', 'Investment, trading and crypto links only through the firm’s approved promotion, with Joe’s OK.', 'Every affiliate, brand deal or own-product plug labelled as an ad.', 'AI labelled in every caption and every platform’s setting.', 'No income promises, no “I made $X”, no fake urgency.', 'Joe posts; Claude drafts. Claude never posts, buys or signs up.', 'Never mock a viewer’s money situation.'];
+const RULES = ['Tell the story, never give guidance. Cara and Lila are cartoon friends, never experts or podcast hosts. YouTube won’t pay channels whose AI characters give money advice.', 'Every video has its own story, pictures and ending. YouTube won’t pay for videos that look made from one template.', 'A primary source for every claim, rechecked on posting day.', 'No financial advice: never what to buy or sell, never promised returns.', 'Investment, trading and crypto links only through the firm’s approved promotion, with Joe’s OK.', 'Every affiliate, brand deal or own-product plug labelled as an ad.', 'AI labelled in every caption and every platform’s setting.', 'No income promises, no “I made $X”, no fake urgency.', 'Joe posts; Claude drafts. Claude never posts, buys or signs up.', 'Never mock a viewer’s money situation.'];
 const KILL = ['Any video at 3× the median views gets 3 remakes with new topics within a week.', 'Under 70% still watching at 10 seconds: new hook before it’s remade.', 'After 15 videos, a pillar in the bottom two on watch-through and follows gets its share halved.', 'A product promoted for 2 weeks with no sales: change the price or offer once, then replace it.'];
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
 const REPO = '100492107/caraandlila-studio', WEB = 'https://100492107.github.io/caraandlila-studio/'; // the public copy of Studio, and where batch requests go when it's opened outside Claude
-const BUILT = '27 Dec, 00:51';
+const BUILT = '27 Dec, 12:01';
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const num = (n) => { n = Number(n) || 0; return n >= 10000 ? new Intl.NumberFormat('en-GB', { notation: 'compact', maximumFractionDigits: 1 }).format(n) : n.toLocaleString('en-GB'); };
 const gbp = (n) => { n = Number(n) || 0; return '£' + n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
@@ -531,7 +537,7 @@ function today() {
     <section class="card full"><div class="sec"><h3>Still to post</h3><span>in posting order · ${todo.length} left</span></div>
       ${todo.length ? `<ul class="todo">${postOrder().map((p) => ({ p, left: todo.filter((x) => x.p === p) })).filter((x) => x.left.length).map(({ p, left }) => `<li><button data-post-open="${esc(p.id)}"><span>${esc(p.title)}</span><em>${dueDay(p) ? 'For ' + esc(p.postDay) + ' · ' : ''}${esc(p.pillar || '')}${p.funnel ? ' · leads to ' + esc(NEXT[p.funnel.next] || p.funnel.next) : ''} · ${left.length} of ${PLAT.length} platforms left</em></button></li>`).join('')}</ul>` : '<p class="hint" style="margin:0">Everything’s posted.</p>'}</section>
   </div>`;
-  typed();
+  typed(); parts('today');
 }
 
 // Studio redraws when anything saves. Whatever is half-typed on the page stays put.
@@ -859,13 +865,15 @@ function videos() {
       <p class="quote">“${esc(p.hook)}”</p>
       ${p.status !== 'ready' ? '<p class="stop">Don’t post this one yet. It needs a re-render first: see the checks.</p>' : ''}
       ${p.problems?.length ? `<p class="stop">Caption problems: ${esc(p.problems.join('; '))}</p>` : ''}</div>
-    ${whyHtml()}${tenHtml()}${moneyHtml()}
-    <details class="card more" id="cover" ${coverOpen ? 'open' : ''}><summary>Make the cover</summary><div id="cv"></div></details>
     <div class="card" id="checks">${checksHtml()}</div>
     <div class="card" id="plats">${platsHtml()}</div>
+    ${moneyHtml()}${whyHtml()}${tenHtml()}
+    <details class="card more" id="cover" ${coverOpen ? 'open' : ''}><summary>Make the cover</summary><div id="cv"></div></details>
+    ${s.length ? `<div class="card" id="leave">${leaveHtml()}</div>` : ''}
     ${s.length ? `<details class="card more"><summary>Full script</summary><div class="ten" style="margin-top:10px">${s.map((r) => `<div class="line"><time>${secs(r.at)}</time><b>${esc(r.who)}</b><span>${esc(r.line)}</span></div>`).join('')}</div></details>` : ''}
     ${p.facts ? `<details class="card more"><summary>Sources and fact log</summary><div class="md">${md(p.facts)}</div></details>` : ''}
   </div></div>`;
+  parts('videos');
   if (coverOpen) coverStart();
 }
 
@@ -1014,10 +1022,68 @@ function playbook() {
     <section class="card full"><div class="sec"><h3>Rules we never break</h3><span></span></div>
       <ul class="list">${RULES.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>
   </div>`;
+  parts('playbook');
 }
 
 /* ---------- routing ---------- */
+// Long pages are cut into parts, each a tap away. A part lists the headings it holds; anything unlisted stays in the first.
+const PARTS = {
+  today: [['Post'], ['Make', 'Remake a viral video', 'Got an idea?', 'Make more videos', 'The mix', 'The bank'], ['Results', String(new Date(LAUNCH.getFullYear() + 1, 0).getFullYear()), 'Goals', 'Top videos', 'Platforms', '#tiles']],
+  videos: [['Post it'], ['The plan', 'Why this video', 'The first 10 seconds', 'Full script', 'Sources and fact log'], ['Fix it', 'Where did they leave?']],
+  playbook: [['Making'], ['Money', '£300,000', 'The money ladder', 'Where money comes from', 'Kill and scale'], ['Us', 'Our signature', 'Your 2 hours a day', 'Rules we never break']],
+};
+const part = { today: 0, videos: 0, playbook: 0 };
+function parts(v) {
+  const box = $(v === 'today' ? '.dash' : v === 'videos' ? '.steps' : '.pb'); if (!box) return;
+  const at = part[v], bar = document.createElement('div');
+  [...box.children].forEach((el) => {
+    const h = el.classList.contains('tiles') ? '#tiles' : (el.querySelector('h2,h3,summary')?.textContent || '').trim();
+    const i = Math.max(0, PARTS[v].findIndex((p) => p.slice(1).some((x) => h.startsWith(x))));
+    const always = (v === 'today' && el.classList.contains('hint')) ? 2 : i;
+    el.classList.toggle('off', always !== at && !el.classList.contains('head'));
+  });
+  bar.className = 'parts full'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Part of this page');
+  bar.innerHTML = PARTS[v].map((p, i) => `<button data-part="${i}" aria-pressed="${i === at}">${p[0]}</button>`).join('');
+  const head = box.querySelector(':scope > .head'); if (head) head.after(bar); else box.prepend(bar);
+}
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-part]'); if (!b) return; part[view] = +b.dataset.part; const box = b.closest('.parts').parentElement; b.closest('.parts').remove(); parts(view); box.querySelector('.parts [aria-pressed=true]').focus({ preventScroll: true }); });
+
+/* ---------- WHERE DID THEY LEAVE? The dip on the retention graph, matched to the line being said ---------- */
+let left = {};
+function leaveHtml() {
+  const s = cur.script || []; if (!s.length) return '';
+  const v = left[cur.id] ?? '';
+  return `<div class="sec"><h3>Where did they leave?</h3></div>
+    <p class="hint" style="margin:0 0 10px">Open the retention graph in TikTok Studio or YouTube Studio. Find the steepest drop and type its second.</p>
+    <form data-leave class="leave"><label for="lv">Second</label><input id="lv" name="at" inputmode="decimal" autocomplete="off" value="${esc(v)}" placeholder="e.g. 7"><button class="go" type="submit">Show me</button></form>${v === '' ? '' : leaveAt(Number(v))}`;
+}
+function leaveWhy(at) {
+  const s = cur.script, i = Math.max(0, s.findLastIndex((r) => r.at <= at)), end = Number(cur.seconds) || 0, long = (s[i + 1]?.at ?? end) - s[i].at;
+  const [name, fix] = at < 3 ? ['The hook lost them', 'Write a new first line and change the first picture. The claim has to be clear before the third second.']
+    : at < 10 ? ['They got the point too early', 'Bring the proof forward and leave a question open before 0:10.']
+    : end && at > end - 8 ? ['They heard it winding down', 'Some drop here is normal. Cut the goodbye and end on the last useful line.']
+    : long > 5 ? ['One line ran too long', 'Split this line in two and change the picture halfway.']
+    : ['Nothing new was coming', 'Cut the line before this one, or open a new question here.'];
+  return { i, name, fix };
+}
+function leaveAt(at) {
+  const s = cur.script, { i, name, fix } = leaveWhy(at);
+  return `<div class="ten" style="margin-top:14px">${[i - 1, i, i + 1].filter((k) => s[k]).map((k) => `<div class="line${k === i ? ' hit' : ''}"><time>${secs(s[k].at)}</time><b>${esc(s[k].who)}</b><span>${esc(s[k].line)}</span></div>`).join('')}</div>
+    <p style="margin:14px 0 4px"><b>${name}.</b> ${fix}</p><p class="hint">This is a best guess from when they left. Watch those three seconds before you change it.</p>
+    <button class="go" data-recut style="width:100%;margin-top:12px">Ask Claude for a new cut</button>`;
+}
+document.addEventListener('submit', (e) => {
+  const f = e.target.closest('[data-leave]'); if (!f) return; e.preventDefault(); const at = clean(f.at.value), end = Number(cur.seconds) || 999;
+  if (at == null || Number.isNaN(at) || at > end) { toast(`Type a second from 0 to ${end}`); return; } left[cur.id] = at; $('#leave').innerHTML = leaveHtml();
+});
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-recut]'); if (!b) return; if (!db || local) { toast('Open Studio in Claude to send it'); return; }
+  const at = left[cur.id], w = leaveWhy(at), id = 'b' + Date.now(), doc = { n: 1, topic: `New cut of “${cur.title}” (${cur.id}). People left at ${at}s, on the line “${cur.script[w.i].line}”. ${w.fix} Keep the facts the same.`.slice(0, 600), at: new Date().toISOString(), status: 'queued' };
+  b.disabled = true; db.doc('batches/' + id).set(doc).then(() => { batches[id] = doc; toast('Sent. Claude will make it'); }).catch(() => { b.disabled = false; toast('Couldn’t send. Try again'); });
+});
+
 function show(v, id) {
+  if (v !== view && v in part) part[v] = 0;
   view = v;
   document.querySelectorAll('.tabs a').forEach((a) => a.setAttribute('aria-current', a.dataset.tab === (v === 'post' ? 'today' : v) ? 'page' : 'false'));
   $('#stripWrap').hidden = v !== 'videos';
@@ -1058,7 +1124,7 @@ async function copy(text, label) {
   try { await navigator.clipboard.writeText(text); toast(`${label} copied`); return true; } catch { return false; }
 }
 document.addEventListener('click', async (e) => {
-  const g = e.target.closest('[data-go]'); if (g) { open = g.dataset.k; store.set('cl-tab', open); go('#v/' + g.dataset.go); setTimeout(() => $(`[data-plat="${open}"]`)?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 80); return; }
+  const g = e.target.closest('[data-go]'); if (g) { open = g.dataset.k; store.set('cl-tab', open); part.videos = 0; go('#v/' + g.dataset.go); setTimeout(() => $(`[data-plat="${open}"]`)?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 80); return; }
   const o = e.target.closest('[data-open]'); if (o) { go('#v/' + o.dataset.open); return; }
   const sl = e.target.closest('.slate'); if (sl) { go('#v/' + sl.dataset.id); return; }
   const fo = e.target.closest('[data-folder]'); if (fo) { folder = fo.dataset.folder; store.set('cl-folder', folder); pf = ''; store.set('cl-pf', ''); cur = shown()[0] ?? null; strip(); videos(); return; }

@@ -32,3 +32,18 @@ Watched and transcribed. Structure only, never their words. Their earnings claim
 | Content 101, find your signature | Three always, three never, what everyone says that you disagree with, your story | Studio, Playbook |
 | @fanmeetpodcast, founder fit | Your story, your strengths, a small test; act fast, wait for results | New Life, Next level |
 | @samdespo, 10 editing plugins | Transitions and matching colours, built into our own video maker. The plugins weren't installed | `tea.md` |
+
+## Seven more, and nine slides (27 Dec 2026)
+
+Same rules: structure only, claims unverified.
+
+| Saved | What we took | Where it went |
+| --- | --- | --- |
+| A podcast on starting in 2027 | An idea that fits your story; act fast, wait for results; don't stop testing before the first £100 | New Life Blueprint and Business |
+| @samdespo, editing plugins | Same ten as last time. Still not installed: downloads need Joe's OK | Nothing new |
+| Tai Lopez, small monthly payments | Many small payers beat one big one. Our note: prove ten first | New Life Blueprint |
+| @thedispensableceo, seven laws | Purpose in seven words, close the month in seven days, write jobs down | New Life Blueprint |
+| Psalm 37, ambition or contentment | Three questions before a goal or purchase | New Life, new goal form |
+| Wealthlevels, free ads for software firms | Show a finished sample. **Not taken:** emailing daily until they answer | New Life Blueprint |
+| Five Claude skills for creators | Read the retention graph, then fix the line where people left | Studio, Videos, Fix it |
+| Nine slides, Claude for YouTube | The YouTube rules slide, checked on YouTube's own page | `tea.md`, "YouTube's money rules" |
