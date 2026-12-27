@@ -14,18 +14,18 @@ What we sell to businesses is in `clients.md`. What Cara & Lila make is in `stor
 
 - **The goal:** £300,000 in cash by 30 June 2028, after tax.
 - **What it takes:** about **£513,000 profit** in 18 months. Videos alone won't do that in the time.
-- **The fast income:** making video adverts for businesses, for a monthly fee. **Gyms first,** because you've sold gym memberships and know how they win and lose customers.
+- **The fast income:** making video adverts for businesses, for a monthly fee. **Online brands and home improvement firms,** tested side by side in January. The top offer is giving a brand its own characters, like Cara and Lila.
 - **The slow income:** Cara & Lila, kept small and steady while clients come first.
 - **The honest odds:** this is a long shot. It means building a proper small agency, about **19 clients paying £3,000 a month** by early 2028, from none today. Most people who try won't do it.
 - **Why it's still worth aiming at:** half the pace is still about **£155,000 by June 2028** and the full amount around mid 2029. That's years sooner than videos alone.
 
-**The next move:** 10 conversations with gyms this week. Nothing in this plan matters more.
+**The next move:** 10 conversations with firms this week. Nothing in this plan matters more.
 
 ## 2. How the money comes in
 
 | | What | Pays | Starts |
 | --- | --- | --- | --- |
-| 1 | **Video adverts for businesses,** every month | £1,500 a month to start, £3,000 and up for groups with several sites *(guess)* | The first paid trial: aim for January |
+| 1 | **Video adverts for businesses,** every month | £1,500 a month, or £3,000 a month with the brand's own characters *(guess)* | The first paid trial: aim for January |
 | 2 | **Cara & Lila on YouTube:** adverts and sponsors on longer stories | About £9 per 1,000 views with sponsors on half the videos *(guess)* | Once YouTube accepts the channel |
 | 3 | **Extras:** TikTok Creator Rewards, book links, members | Small | From 10,000 followers, or once Amazon approves you |
 
@@ -33,13 +33,13 @@ What we sell to businesses is in `clients.md`. What Cara & Lila make is in `stor
 
 ## 3. Why clients can work
 
-1. **You can sell.** Memberships, following up leads and showing people round are the same skills. This plan runs on them.
-2. **We can already make the thing.** 14 finished videos and a studio that turns out more at low cost.
-3. **You know the customer.** You can talk to a gym manager about enquiries that go cold, no-shows and January joiners, because you've done that job.
-4. **January is when gyms want new members most.** It's the best month to start the conversation.
+1. **You can sell.** Following up leads and winning people over face to face is the hard part, and you've done it.
+2. **We have something different to sell.** Not another fake customer holding a product, but a brand's own recurring characters. Cara and Lila are the proof we can do it.
+3. **Both kinds of customer have a reason to pay.** Online brands need new adverts all the time. For a home improvement firm, one extra job can be worth thousands.
+4. **We can already make the thing.** 14 finished videos and a studio that turns out more at low cost.
 5. **It pays straight away.** No follower count, no waiting for YouTube.
 
-**What we don't know:** whether gyms will buy from us, at what price, and for how long. The first 30 days answer that.
+**What we don't know:** which of the two will buy, at what price, and for how long. The first 30 days answer that.
 
 ## 4. The 18-month route
 
@@ -73,7 +73,7 @@ If 1 client in 10 leaves each month *(guess)*, that means signing **about 38 cli
 
 | By | It's on track if | If not |
 | --- | --- | --- |
-| **31 January** | 60 conversations, 6 proper meetings, 1 paid trial | Change the offer or the type of business. Don't change the effort. |
+| **31 January** | 60 conversations, 6 proper meetings, 1 paid trial | Change the offer. If only one type of business is interested, drop the other. Don't change the effort. |
 | **31 March** | 2 clients paying monthly | Move June 2028 to a later date, and say so honestly |
 | **30 June** | £17,000 a month | Plan for the half pace: about mid 2029 |
 
@@ -130,14 +130,14 @@ The hours are the realistic way in: if people watch 5 minutes on average *(guess
 
 | When | Joe | Claude |
 | --- | --- | --- |
-| **Mon 28 Dec** | Finish the setup list, post the first short, list 20 local gyms | Make 3 sample gym adverts, clearly marked as samples |
-| **By Sun 3 Jan** | 10 conversations: walk in or ring | Tidy the script from what people really said |
-| **4–17 Jan** | 5 conversations every weekday; book meetings | A one-page offer for each interested gym |
+| **Mon 28 Dec** | Finish the setup list, post the first short, list 10 online brands and 10 home improvement firms | Make the 3 sample adverts, clearly marked as samples |
+| **By Sun 3 Jan** | 10 conversations, 5 of each kind | Tidy the script from what people really said |
+| **4–17 Jan** | 5 conversations every weekday; book meetings | A one-page offer for each interested firm |
 | **18–31 Jan** | Sell and deliver the first paid trial | Make the trial videos; Frank story finished |
 
 ### Joe's 2 hours
 
-- **75 minutes: talking to gyms.** First, every weekday.
+- **75 minutes: talking to firms.** First, every weekday.
 - **30 minutes:** approving client videos and follow-ups.
 - **15 minutes:** posting Cara & Lila and replying.
 
@@ -157,8 +157,8 @@ The hours are the realistic way in: if people watch 5 minutes on average *(guess
 ## 8. Rules we never break
 
 1. **Never promise a client results.** We promise the videos, the date and the quality.
-2. **No made-up members, reviews or before-and-afters** in any advert. AI people are labelled as AI and never claim to have used the gym.
-3. **Cara and Lila never appear in client adverts.** They stay ours.
+2. **No made-up members, reviews or before-and-afters** in any advert. AI characters are labelled as AI and never claim to be customers.
+3. **Cara and Lila are never hired out as another brand's faces.** They star in our samples, and later in labelled paid spots on their own channels.
 4. **Facts:** a proper source for every claim in a story, checked again on posting day.
 5. **Stories, never money advice.** Investment, trading and crypto links stay out.
 6. **Ads are labelled as ads. AI is labelled as AI.**
@@ -176,7 +176,8 @@ A house bought in cash, with no mortgage. After that you own two things: a busin
 | 10 Dec | Sole trader to start (`business.md`). Pinterest account: yes. |
 | 12 Dec | Plain words everywhere. Every video has one next step. |
 | 27 Dec | New niche: true stories. Money products, savings kits and courses parked. |
-| 27 Dec | **Joe: the full £300,000 in cash within 18 months.** So selling to businesses is back on, and it comes first. Gyms first is Claude's suggestion. |
+| 27 Dec | **Joe: the full £300,000 in cash within 18 months.** So selling to businesses is back on, and it comes first. |
+| 27 Dec | **Joe: not gyms. Online brands and home improvement firms.** AI characters present; they never pose as customers. |
 
 ## 11. Where the numbers come from (checked 27 December 2026)
 

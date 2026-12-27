@@ -16,8 +16,8 @@ The plan behind this is `ceo.md`. All of these are Joe's:
 
 ### Clients come first (`clients.md`)
 
-- ☐ **Joe:** list 20 local gyms, then have 10 conversations by Sunday 3 January
-- ☐ **Claude:** 3 sample gym adverts, clearly marked as samples
+- ☐ **Joe:** list 10 online brands and 10 home improvement firms, then have 10 conversations by Sunday 3 January
+- ☐ **Claude:** 3 sample adverts (the scripts are in `clients.md`), clearly marked as samples
 - ☐ **Joe:** first paid trial by 31 January
 
 **After that, Claude:** the longer Frank fraud story, by 31 January. Work out the voice cost first.
