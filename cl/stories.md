@@ -37,6 +37,8 @@ Fake heiresses. Brothers who stopped speaking and built two shoe empires. A star
 6. **The verdict.** What actually happened to them. If it's undecided, we say so.
 7. **The last line.** A joke between the two of them, then a question people want to answer.
 
+**This is a checklist, not a template.** YouTube can refuse to pay channels whose videos all follow a highly similar storyline. Change the order, who leads and how it ends from one story to the next.
+
 **It ends on the story, not on a lesson.** No "the bit for you", no checklist, no "you should". Cut any line that tells the viewer what to do with their money.
 
 **The one line test:** every story needs one detail someone would send to a friend. ("She named it *Frank*. As in *honest*." "To go to *Nebraska*?")
@@ -56,13 +58,7 @@ These matter more now, because every video is about someone.
 
 ## How it earns
 
-| When | What |
-| --- | --- |
-| Now | **The email list:** one true story a week. It's the thing we own. |
-| Once Amazon Associates is approved | **The book behind the story,** labelled as an ad (list in `affiliates.md`) |
-| 10,000 followers and 100,000 views in 30 days | TikTok Creator Rewards (over 1 minute, and made by us) |
-| About 5,000–10,000 engaged followers | Brand deals, always labelled |
-| When YouTube approves the channel | Ads on Shorts, then on longer 8–12 minute versions of the best stories. **Plan on £0 until it says yes.** |
+The full plan is in `ceo.md`. In short: **longer YouTube stories (10–15 minutes) are the main earner, shorts bring people in, and the email list keeps them.** Plan on £0 from YouTube until it accepts the channel. On TikTok, a video that's an ad can't also earn Creator Rewards.
 
 **Parked:** the Money Reset products, budgeting apps, cashback sites, savings kits and skills courses. They fit the old niche. Nothing has been deleted.
 

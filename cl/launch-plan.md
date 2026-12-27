@@ -2,7 +2,25 @@
 
 > **Niche switched on 27 Dec 2026.** Cara and Lila now tell the true stories behind famous brands, rich families and big frauds. **`cl/stories.md` wins over this file wherever they disagree.**
 
-## START HERE: what's left before the first post (updated Sat 12 Dec)
+## START HERE (27 Dec): what's left before the first post
+
+The plan behind this is `ceo.md`. All of these are Joe's:
+
+- ☐ Upload the new profile picture and banners, and Instagram's highlight covers (`cl/assets/brand/`)
+- ☐ Paste in the bios (`cl/launch/bios.md`), with the link to caraandlila.com
+- ☐ Switch on the AI-generated content setting on every platform
+- ☐ Archive old home-fixes posts
+- ☐ Sign up on the live site with your own email, confirm it, and check the Monopoly story arrives
+- ☐ Post the first short: "The fake heiress who fooled New York" (do its fact checks in the Studio first)
+- ☐ Apply for Amazon Associates
+
+**Then, Claude:** longer story 1, the Frank fraud, by Sunday 10 January, once Joe says yes to the blueprint. Work out the voice cost first.
+
+---
+
+**Everything below is the old checklist from 10–14 December.** It's kept for the record; don't work from it.
+
+## Old: what's left before the first post (updated Sat 12 Dec)
 
 Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If something on Claude's list slips, we launch anyway; if something on Joe's list slips, it's usually a blocker (labels, sign-in, facts).
 

@@ -29,6 +29,8 @@ A **content factory**: two recurring AI characters, Cara and Lila, presenting ch
 
 ## Goal 1: £300,000 for a house in cash
 
+**The current route, stages and tax-checked maths are in `cl/ceo.md` (27 Dec). The table and maths below are the old plan.**
+
 It is reached in stages. Each number is a target, not a forecast.
 
 | Stage | Target | What gets added |
