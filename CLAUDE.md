@@ -1,10 +1,10 @@
 # Cara + Lila: THE plan
 
-**Read this first. It is the only plan.** Everything else (B2B, Track A, Track B automation, research workers, Fanvue, the older blueprints and franchise docs) is **parked or dropped**. Don't start work from those documents unless Joe (the operator) says so.
+**Read this first. It is the only plan.** (27 Dec, Joe: £300,000 in cash by June 2028. So selling video adverts to businesses is back on and comes first: see `cl/ceo.md` and `cl/clients.md`.) Everything else (the old B2B plans, Track A, Track B automation, research workers, Fanvue, the older blueprints and franchise docs) is **parked or dropped**. Don't start work from those documents unless Joe (the operator) says so.
 
 ## START HERE (27 Dec): `cl/stories.md` is the niche
 
-**`cl/stories.md`** says what we make now: **the true stories behind famous brands, rich families and big frauds**, told by Cara and Lila as elite gossip. **`cl/tea.md`** is how a video is made (voice, pace, look, the minimum standard). **`cl/ceo.md`** has the vision, money and goals. **`cl/launch-plan.md`** is the checklist. Where any older file, or a section below, disagrees with `cl/stories.md`, `cl/stories.md` wins. The home products, Amazon and £20 fix sections below are **parked**; the rules for Claude Code at the bottom still apply.
+**`cl/stories.md`** says what we make now: **the true stories behind famous brands, rich families and big frauds**, told by Cara and Lila as elite gossip. **`cl/tea.md`** is how a video is made (voice, pace, look, the minimum standard). **`cl/ceo.md`** has the vision, money and goals. **`cl/clients.md`** is what we sell to businesses. **`cl/launch-plan.md`** is the checklist. Where any older file, or a section below, disagrees with `cl/stories.md`, `cl/stories.md` wins. The home products, Amazon and £20 fix sections below are **parked**; the rules for Claude Code at the bottom still apply.
 
 ## THE NICHE (Joe, 27 Dec): true stories with money in them. This overrides anything below that conflicts.
 
@@ -208,4 +208,4 @@ Save Joe time inside his 2 hours and make every video earn. Nothing else.
 - **Build only what is on this page.** Anything else, ask Joe first. No new web apps, dashboards, workers or databases.
 - **No secrets** (API keys, tokens, passwords) in files or commits.
 - **Plain English** in everything Joe reads.
-- **No Fanvue, no suggestive content, no B2B.**
+- **No Fanvue, no suggestive content. The only business-client work is the offer in `cl/clients.md`.**

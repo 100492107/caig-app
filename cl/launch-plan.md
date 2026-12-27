@@ -14,7 +14,13 @@ The plan behind this is `ceo.md`. All of these are Joe's:
 - ☐ Post the first short: "The fake heiress who fooled New York" (do its fact checks in the Studio first)
 - ☐ Apply for Amazon Associates
 
-**Then, Claude:** longer story 1, the Frank fraud, by Sunday 10 January, once Joe says yes to the blueprint. Work out the voice cost first.
+### Clients come first (`clients.md`)
+
+- ☐ **Joe:** list 20 local gyms, then have 10 conversations by Sunday 3 January
+- ☐ **Claude:** 3 sample gym adverts, clearly marked as samples
+- ☐ **Joe:** first paid trial by 31 January
+
+**After that, Claude:** the longer Frank fraud story, by 31 January. Work out the voice cost first.
 
 ---
 
