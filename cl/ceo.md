@@ -130,7 +130,7 @@ The hours are the realistic way in: if people watch 5 minutes on average *(guess
 
 | When | Joe | Claude |
 | --- | --- | --- |
-| **Mon 28 Dec** | Finish the setup list, post the first short, list 10 online brands and 10 home improvement firms | Make the 3 sample adverts, clearly marked as samples |
+| **Mon 28 Dec** | Finish the setup list, post the first short, list 10 online brands and 10 home improvement firms | Make the 4 sample adverts, clearly marked as samples |
 | **By Sun 3 Jan** | 10 conversations, 5 of each kind | Tidy the script from what people really said |
 | **4–17 Jan** | 5 conversations every weekday; book meetings | A one-page offer for each interested firm |
 | **18–31 Jan** | Sell and deliver the first paid trial | Make the trial videos; Frank story finished |
@@ -157,7 +157,7 @@ The hours are the realistic way in: if people watch 5 minutes on average *(guess
 ## 8. Rules we never break
 
 1. **Never promise a client results.** We promise the videos, the date and the quality.
-2. **No made-up members, reviews or before-and-afters** in any advert. AI characters are labelled as AI and never claim to be customers.
+2. **No made-up members, reviews or before-and-afters** in any advert. AI presenters can show a product off like a brand ambassador. They're labelled as AI and never claim to have bought or used it.
 3. **Cara and Lila are never hired out as another brand's faces.** They star in our samples, and later in labelled paid spots on their own channels.
 4. **Facts:** a proper source for every claim in a story, checked again on posting day.
 5. **Stories, never money advice.** Investment, trading and crypto links stay out.

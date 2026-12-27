@@ -10,7 +10,7 @@ Anyone can sell a fake customer holding a product. Very few people can build a b
 
 | | What they get | Price to test |
 | --- | --- | --- |
-| **Trial** | 4 short adverts in 7 days: one idea, four different openings. Uses their product pictures and a voice, no new characters. | £500, paid up front |
+| **Trial** | 4 short adverts in 7 days: one idea, four different openings. An AI presenter or a voice shows off their product, using their own pictures or clips. | £500, paid up front |
 | **Monthly** | 12 adverts a month, plus a monthly call about what worked | £1,500 a month |
 | **Your own characters** | A pair made for the brand, then 20 adverts a month starring them | £2,000 once, then £3,000 a month |
 
@@ -23,12 +23,25 @@ Anyone can sell a fake customer holding a product. Very few people can build a b
 
 ## The UGC question (Joe, 27 Dec)
 
-UGC means adverts that look like an ordinary person's own video. Three ways to do it:
+UGC means adverts that look like an ordinary person's own video.
+
+**Joe's line: a brand ambassador shows the product off. A customer says they bought it and it worked.** Our AI people are ambassadors, never customers.
+
+| An ambassador can say | Only a real customer can say |
+| --- | --- |
+| "This is the brush. Look what it lifts out." | "I've used this for a month." |
+| "It comes in three sizes, and it's £18." | "It worked on my dog." |
+| "Here's how it clips together." | "I'm obsessed, I'll never go back." |
+
+**The product has to be shown truthfully too.** Real product pictures or clips from the brand, and nothing on screen it can't really do.
+
+The ways to do it:
 
 | Way | Do we do it? |
 | --- | --- |
 | **An AI person pretending to be a customer** ("I've used this for a month and wow") | **Never.** Fake reviews are banned in the UK, with fines of up to 10% of a firm's turnover. Reviews in adverts must come from real customers. |
-| **AI characters as presenters** who joke about the problem and show what the product does | **Yes. This is our main style.** It's plainly a sketch, and it's labelled as AI. |
+| **An AI brand ambassador** talking to camera, holding up the product, showing how it works | **Yes.** Quick to make and easy to sell. Labelled as AI, and only says what the brand can prove. |
+| **AI characters in a sketch** who joke about the problem and show what the product does | **Yes. This is what sets us apart.** Labelled as AI. |
 | **Real customers' own clips,** edited by us with their permission | **Yes.** The brand collects the clips and the permission; we cut them into adverts. |
 
 **What Cara and Lila do:**
@@ -88,9 +101,9 @@ You can see any firm's live adverts free in Meta's Ad Library. **Skip** anything
 
 **The rules:** you can email limited companies without asking first. Sole traders and most ordinary partnerships must agree first, and many small trades are sole traders, so ring those. Check numbers against the do-not-call lists (TPS and CTPS).
 
-## The three samples
+## The four samples
 
-Marked "Sample advert, made-up brand" from start to finish. They star Cara and Lila, so no new pictures are needed. About 20 seconds each.
+Marked "Sample advert, made-up brand" from start to finish. They star Cara and Lila, so the faces are ready. About 20 seconds each.
 
 **1. The driveway** (home improvement)
 
@@ -120,6 +133,17 @@ Marked "Sample advert, made-up brand" from start to finish. They star Cara and L
 - "Why is your coat furry?"
 - "This woman does not own a dog."
 - "One bus. One Labrador. One black coat."
+
+**4. The ambassador** (online brand, the same dog brush). Lila to camera, showing it off:
+
+> **Lila:** This is a brush, and I need you to look at what comes out of it.
+> *(Product: one stroke, then the hair.)*
+> **Lila:** That was one stroke. One.
+> *(Product: the button that lets the hair go.)*
+> **Lila:** Press that, hair drops off, back you go.
+> **Lila:** The dog gets a brush. The sofa gets its colour back.
+
+Like the others, the brush is made up. For a real client, every line has to be true of their product.
 
 ## Keep score
 
