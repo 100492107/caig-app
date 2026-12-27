@@ -15,3 +15,20 @@ Nine videos Joe saved. I transcribed all of them locally and studied their frame
 | 9 | A YouTube Shorts growth explainer (9.4 min) | Screen recording of YouTube Studio | Why Shorts stall at 0, 500 or 25K views, and his yardsticks | `tea.md` "The money post" (as his figures, to test) |
 
 **A pattern across 3, 4 and 7:** the title stays on screen for the whole video. We could test a fixed title (a `head` on every beat) against our hook-then-captions cut.
+
+
+## Nine more (27 Dec 2026)
+
+Watched and transcribed. Structure only, never their words. Their earnings claims are theirs, unverified.
+
+| Video | What we took | Where it went |
+| --- | --- | --- |
+| @nataliedragt, at a Hormozi workshop | Businesses at the same size hit the same problem; the wall is normal. She gave no figures, so the amounts in our stages are our own plan's | New Life, Next level |
+| @tijana.spasicc, Life Planner | Vision board, month by month, bucket list, money left to spend | New Life, My year and Earn |
+| @itsm.miixhelle, STATMAXX | A word for the year, a choice of colours | New Life, My year and Settings |
+| @samantha.catanzaro, Bloom | Board turned into goals, balance, a weekly letter from next year's you | New Life, My year |
+| @sarguchi, AI video editor | Pick a frame, add the words, see it on your profile | Studio, Make the cover |
+| @andrilance, sell a skill | An interview that turns what you know into an offer. Not taken: income claims | New Life, Next level |
+| Content 101, find your signature | Three always, three never, what everyone says that you disagree with, your story | Studio, Playbook |
+| @fanmeetpodcast, founder fit | Your story, your strengths, a small test; act fast, wait for results | New Life, Next level |
+| @samdespo, 10 editing plugins | Transitions and matching colours, built into our own video maker. The plugins weren't installed | `tea.md` |

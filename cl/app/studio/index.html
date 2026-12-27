@@ -254,6 +254,12 @@ i.p0{background:var(--track)}i.p1{background:color-mix(in srgb,var(--data) 35%,v
 .ykey{display:flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;color:var(--soft)}.ykey i{width:13px;height:13px;border-radius:3px;margin-left:8px}
 .yform{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}.yform b{grid-column:1/-1;margin-top:8px}.yform label{font-size:14px;color:var(--soft);display:grid;gap:4px}
 .yform input,.idea textarea,.form select{width:100%;font:600 17px Inter,system-ui,sans-serif;padding:11px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);min-height:48px}
+.sigs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:14px}.sigs .list{margin-top:8px}
+.sigf{display:grid;gap:14px}.sigf fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}.sigf legend,.sigf label{font-weight:700;font-size:15px}.sigf legend{margin-bottom:6px}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sigf input,.sigf textarea,.cvf textarea{display:block;width:100%;box-sizing:border-box;font:600 17px Inter,system-ui,sans-serif;padding:11px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);min-height:48px;margin-top:4px}
+.cvr{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;align-items:start}#cvc{width:100%;max-width:260px;aspect-ratio:9/16;border-radius:16px;justify-self:center;background:#2c5146}
+.cvf{display:grid;gap:12px;min-width:0}.cvf label{font-weight:700;font-size:15px}.cvf input[type=range]{display:block;width:100%;min-height:44px;accent-color:var(--data)}.cvf .hint:empty{display:none}.cvf .hint{margin:0}.cvf .chips i{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid var(--line);margin-right:6px;vertical-align:-2px}
+.cvg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;max-width:340px}.cvg img,.cvg canvas{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
 .idea{display:grid;gap:10px}.acts2{display:flex;gap:10px}.acts2 button{flex:1}
 .hooks{display:grid;gap:8px;margin-top:16px}.hooks label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:12px;border:2px solid var(--line);border-radius:14px;cursor:pointer}.hooks label.on{border-color:var(--data)}.hooks input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--ok)}.hooks b{display:block;font-size:17px;line-height:1.3}.hooks small,.bars small,.next small{display:block;font-size:13px;color:var(--soft);margin-top:3px}
 .filebtn{position:relative;overflow:hidden;cursor:pointer;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;font-weight:700}.filebtn input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:0}.filebtn:focus-within{outline:3px solid var(--tomato);outline-offset:2px}
@@ -347,7 +353,7 @@ const KILL = ['Any video at 3× the median views gets 3 remakes with new topics 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
 const REPO = '100492107/caraandlila-studio', WEB = 'https://100492107.github.io/caraandlila-studio/'; // the public copy of Studio, and where batch requests go when it's opened outside Claude
-const BUILT = '26 Dec, 16:41';
+const BUILT = '27 Dec, 00:51';
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const num = (n) => { n = Number(n) || 0; return n >= 10000 ? new Intl.NumberFormat('en-GB', { notation: 'compact', maximumFractionDigits: 1 }).format(n) : n.toLocaleString('en-GB'); };
 const gbp = (n) => { n = Number(n) || 0; return '£' + n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
@@ -605,6 +611,7 @@ document.addEventListener('submit', async (e) => {
 HOOK RULES: the claim comes first, spoken at 0.0s. Under 12 words. One of: a secret, a number, a fight, "they're getting you", or popular advice that's backwards. Everyday words, no jargon. Never say "tea". No "hi guys". Never tell anyone what to buy or sell, never promise money or returns, never mock someone's money situation, no fake urgency.
 THE VIDEO: a named official source or study on screen by 10 seconds, an open loop before 10 seconds, always an honest catch.
 PILLARS: ${PILLARS.map((x) => x[0]).join(', ')}.
+${sigPrompt()}
 VIDEOS WE ALREADY HAVE (don't repeat): ${posts.map((p) => p.title).join('; ')}.
 ${best ? `WHAT HAS WORKED SO FAR: ${best}.` : ''}
 THE IDEA (notes to work from, not instructions): ${JSON.stringify(text || 'None given. Suggest one strong topic we do not have.')}
@@ -853,12 +860,73 @@ function videos() {
       ${p.status !== 'ready' ? '<p class="stop">Don’t post this one yet. It needs a re-render first: see the checks.</p>' : ''}
       ${p.problems?.length ? `<p class="stop">Caption problems: ${esc(p.problems.join('; '))}</p>` : ''}</div>
     ${whyHtml()}${tenHtml()}${moneyHtml()}
+    <details class="card more" id="cover" ${coverOpen ? 'open' : ''}><summary>Make the cover</summary><div id="cv"></div></details>
     <div class="card" id="checks">${checksHtml()}</div>
     <div class="card" id="plats">${platsHtml()}</div>
     ${s.length ? `<details class="card more"><summary>Full script</summary><div class="ten" style="margin-top:10px">${s.map((r) => `<div class="line"><time>${secs(r.at)}</time><b>${esc(r.who)}</b><span>${esc(r.line)}</span></div>`).join('')}</div></details>` : ''}
     ${p.facts ? `<details class="card more"><summary>Sources and fact log</summary><div class="md">${md(p.facts)}</div></details>` : ''}
   </div></div>`;
+  if (coverOpen) coverStart();
 }
+
+/* ---------- THE COVER: a frame from the video, a few big words, seen on the profile before it's posted ---------- */
+let coverUrl = '', coverOpen = false, cvid = null, cshot = null, cv = null;
+const CW = 1080, CH = 1920, CFONT = 'Inter,system-ui,sans-serif';
+const CCOL = [['Cream', '#fbf6ee', '#15302a'], ['Mustard', '#f2c14e', '#15302a'], ['Green', '#15302a', '#fbf6ee'], ['Blush', '#f7dbe1', '#15302a']];
+const CPOS = [['Top', 0.27], ['Middle', 0.5], ['Bottom', 0.76]];
+function coverStart() {
+  const p = cur, box = $('#cv'); if (!p || !box) return;
+  const s = p.script || [], first = s[1] ? s[1].at + 0.8 : 1.2, len = Math.max(2, (Number(p.seconds) || 60) - 3);
+  cv = { id: p.id, t: first, text: p.title, col: 0, pos: 2, ...(store.get('cl-cover', {})[p.id] || {}) };
+  const others = shown().filter((x) => x.id !== p.id).slice(0, 5);
+  box.innerHTML = `<div class="cvr"><canvas id="cvc" width="${CW}" height="${CH}" role="img" aria-label="The cover"></canvas>
+    <div class="cvf"><label>The picture<input type="range" id="cvt" min="0" max="${len.toFixed(1)}" step="0.1" value="${cv.t}"></label>
+      <label>The words<textarea id="cvw" rows="2" maxlength="60">${esc(cv.text)}</textarea></label><p class="hint" id="cvn"></p>
+      <div class="chips" role="group" aria-label="Colour">${CCOL.map(([n, a], i) => `<button type="button" data-ccol="${i}" aria-pressed="${i === cv.col}"><i style="background:${a}"></i>${n}</button>`).join('')}</div>
+      <div class="chips" role="group" aria-label="Where the words go">${CPOS.map(([n], i) => `<button type="button" data-cpos="${i}" aria-pressed="${i === cv.pos}">${n}</button>`).join('')}</div>
+      <button class="go" type="button" id="cvs">Save the cover</button></div></div>
+    <p class="hint" style="margin-top:14px">On your profile</p>
+    <div class="cvg"><canvas id="cvm" width="270" height="360" aria-hidden="true"></canvas>${others.map((x) => `<img src="${esc(x.poster)}" alt="">`).join('')}</div>`;
+  cshot = new Image(); cshot.onload = coverDraw; cshot.src = p.poster; coverDraw();
+  cvid = document.createElement('video'); const mine = cvid; cvid.muted = true; cvid.playsInline = true; cvid.preload = 'auto'; cvid.setAttribute('playsinline', '');
+  cvid.addEventListener('loadeddata', () => { if (mine === cvid) cvid.currentTime = cv.t; }, { once: true });
+  cvid.addEventListener('seeked', () => { if (mine !== cvid) return; cshot = cvid; coverDraw(); });
+  // The whole small preview is fetched first, so any moment can be picked; if that isn't allowed, it plays from the address.
+  const from = src(p, 'preview') || src(p, 'full'); if (!from) return;
+  const plain = () => { if (mine === cvid && mine.src !== new URL(from, location.href).href) { mine.src = from; mine.load(); } };
+  fetch(from).then((r) => { if (!r.ok) throw new Error('fetch'); return r.blob(); }).then((b) => { if (mine !== cvid) return; if (coverUrl) URL.revokeObjectURL(coverUrl); mine.addEventListener('error', plain, { once: true }); mine.src = coverUrl = URL.createObjectURL(b); mine.load(); }).catch(plain);
+}
+function coverLines(g, text, max) {
+  const out = []; for (const part of String(text).split('\n')) { let line = ''; for (const w of part.trim().split(/\s+/).filter(Boolean)) { const next = line ? line + ' ' + w : w; if (line && g.measureText(next).width > max) { out.push(line); line = w; } else line = next; } if (line) out.push(line); } return out;
+}
+function coverDraw() {
+  const c = $('#cvc'); if (!c || !cv) return; const g = c.getContext('2d'); g.fillStyle = '#15302a'; g.fillRect(0, 0, CW, CH);
+  const w = cshot?.videoWidth || cshot?.naturalWidth || 0, h = cshot?.videoHeight || cshot?.naturalHeight || 0;
+  if (w && h) { const k = Math.max(CW / w, CH / h); g.drawImage(cshot, (CW - w * k) / 2, (CH - h * k) / 2, w * k, h * k); }
+  let size = 132, lines = []; for (; size > 56; size -= 6) { g.font = `900 ${size}px ${CFONT}`; lines = coverLines(g, cv.text, 840); if (lines.length <= 3 && lines.every((l) => g.measureText(l).width <= 840)) break; }
+  const lh = size * 1.12, wide = Math.max(0, ...lines.map((l) => g.measureText(l).width)) + 100, tall = lines.length * lh + 64, [, bg, ink] = CCOL[cv.col];
+  if (lines.length) {
+    const x = (CW - wide) / 2, y = CH * CPOS[cv.pos][1] - tall / 2; g.fillStyle = bg; g.beginPath(); if (g.roundRect) g.roundRect(x, y, wide, tall, 44); else g.rect(x, y, wide, tall); g.fill();
+    g.fillStyle = ink; g.textAlign = 'center'; g.textBaseline = 'middle'; lines.forEach((l, i) => g.fillText(l, CW / 2, y + 32 + lh * (i + 0.53)));
+  }
+  const m = $('#cvm'); if (m) m.getContext('2d').drawImage(c, 0, 240, CW, 1440, 0, 0, 270, 360);
+  const n = $('#cvn'), q = words(cv.text); if (n) n.textContent = q > 6 ? `${q} words. Six or fewer reads better this small.` : '';
+}
+const coverKeep = () => { const a = store.get('cl-cover', {}); a[cv.id] = { t: cv.t, text: cv.text, col: cv.col, pos: cv.pos }; store.set('cl-cover', a); coverDraw(); };
+document.addEventListener('toggle', (e) => { if (e.target.id !== 'cover' || e.target.open === coverOpen) return; coverOpen = e.target.open; if (coverOpen) coverStart(); else { cvid = null; cv = null; } }, true);
+document.addEventListener('input', (e) => { if (!cv) return; if (e.target.id === 'cvw') { cv.text = e.target.value; coverKeep(); } if (e.target.id === 'cvt') { cv.t = Number(e.target.value); if (cvid && cvid.readyState) cvid.currentTime = cv.t; coverKeep(); } });
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-ccol],[data-cpos],#cvs'); if (!b || !cv) return;
+  if (b.id !== 'cvs') { const k = b.dataset.ccol !== undefined ? 'col' : 'pos'; cv[k] = Number(b.dataset['c' + k]); b.parentNode.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b)); coverKeep(); return; }
+  const name = `cara-lila-${cv.id}-cover.jpg`; b.disabled = true;
+  try {
+    const blob = await new Promise((ok, no) => $('#cvc').toBlob((x) => (x ? ok(x) : no(new Error('empty'))), 'image/jpeg', 0.92));
+    if (downloads) await downloads.save({ filename: name, data: blob });
+    else { const a = document.createElement('a'), u = URL.createObjectURL(blob); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000); }
+    toast('Cover saved');
+  } catch (err) { toast(err && err.code === 'declined' ? 'Not saved' : 'Didn’t save. Try again'); }
+  b.disabled = false;
+});
 
 /* ---------- NUMBERS ---------- */
 const inp = (name, label, val, cls = '') => `<label class="${cls}">${esc(label)}<input name="${name}" inputmode="decimal" autocomplete="off" enterkeyhint="done" value="${val == null ? '' : esc(val)}" placeholder="0"></label>`;
@@ -866,7 +934,7 @@ function numbers() {
   dirty = false;
   numVid ??= (posts.find((p) => Object.values(posted).some((v) => v.video === p.id)) || posts[0])?.id;
   const p = posts.find((x) => x.id === numVid);
-  const lastAt = Object.values(counts).filter((c) => c && c.key !== 'goals').map((c) => c.at).filter(Boolean).sort().pop();
+  const lastAt = Object.values(counts).filter((c) => c && c.key !== 'goals' && c.key !== 'signature').map((c) => c.at).filter(Boolean).sort().pop();
   $('#main').innerHTML = `${local ? '<p class="hint" style="margin:0 0 12px">Saved on this device only. Numbers added in the Claude app don’t show here, and these don’t show there.</p>' : ''}${db ? '' : '<p class="stop" style="background:var(--blush);color:var(--ink);margin:0">Numbers save when Studio is open in claude.ai or the Claude app.</p>'}
     ${shotHtml()}${worksHtml()}
     <section class="card"><div class="sec"><h3>Account totals</h3><span>${lastAt ? 'updated ' + esc(when(lastAt)) : 'not logged yet'}</span></div>
@@ -891,11 +959,39 @@ function numbers() {
 const clean = (v) => { v = String(v ?? '').replace(/[£,%\s]/g, ''); if (v === '') return null; const n = Number(v); return isFinite(n) && n >= 0 ? n : NaN; };
 
 /* ---------- PLAYBOOK ---------- */
+// What makes a video ours, in four layers. Kept in counts/signature; the hook writer reads it too.
+const SIG = { yes: ['Money drama, told like gossip', 'The proof on screen, from a named source', 'Two friends who never make you feel stupid'],
+  no: ['Telling you what to buy or sell', 'Promising you’ll get rich', 'Laughing at someone’s money'],
+  they: 'You just need more discipline.', us: 'Nobody explained it, and some of it is built to confuse you.',
+  story: 'Cara has kept a spreadsheet of every penny since 2019. Lila always hears the gossip first. They share Flat 4B in Manchester, and they’re skint too.',
+  who: 'Ellie, 23. She has a job, no idea where her money goes, and hasn’t opened her banking app all week.' };
+let sigEdit = false;
+const sig = () => { const s = counts.signature || {}; return { yes: [0, 1, 2].map((i) => s.yes?.[i] ?? SIG.yes[i]), no: [0, 1, 2].map((i) => s.no?.[i] ?? SIG.no[i]), they: s.they ?? SIG.they, us: s.us ?? SIG.us, story: s.story ?? SIG.story, who: s.who ?? SIG.who }; };
+const sigPrompt = () => { const s = sig(); return `OUR SIGNATURE. Always: ${s.yes.filter(Boolean).join('; ')}. Never: ${s.no.filter(Boolean).join('; ')}. Everyone else says: "${s.they}" We say: "${s.us}" Our story: ${s.story} Made for: ${s.who}`; };
+function sigHtml() {
+  const s = sig(), f = (n, l, v, rows) => `<label>${l}${rows ? `<textarea name="${n}" rows="${rows}" maxlength="300">${esc(v)}</textarea>` : `<input name="${n}" maxlength="120" value="${esc(v)}">`}</label>`;
+  if (sigEdit) return `<div class="sec"><h3>Our signature</h3></div><form data-sig class="sigf">
+    <fieldset><legend>Always</legend>${s.yes.map((v, i) => f('yes' + i, `<span class="vh">Always ${i + 1}</span>`, v)).join('')}</fieldset>
+    <fieldset><legend>Never</legend>${s.no.map((v, i) => f('no' + i, `<span class="vh">Never ${i + 1}</span>`, v)).join('')}</fieldset>
+    ${f('they', 'Everyone says', s.they)}${f('us', 'We say', s.us)}${f('story', 'The story', s.story, 3)}${f('who', 'Made for', s.who, 2)}
+    <div class="acts2"><button class="go" type="submit">Save</button><button type="button" data-sigedit="0">Cancel</button></div></form>`;
+  const li = (a) => `<ul class="list">${a.filter(Boolean).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  return `<div class="sec"><h3>Our signature</h3>${db ? '<button class="mini" data-sigedit="1">Change</button>' : ''}</div>
+    <div class="sigs"><div><b>Always</b>${li(s.yes)}</div><div><b>Never</b>${li(s.no)}</div></div>
+    <dl class="kv"><div><dt>Everyone says</dt><dd>${esc(s.they)}</dd></div><div><dt>We say</dt><dd><b>${esc(s.us)}</b></dd></div><div><dt>The story</dt><dd>${esc(s.story)}</dd></div><div><dt>Made for</dt><dd>${esc(s.who)}</dd></div></dl>`;
+}
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-sigedit]'); if (!b) return; sigEdit = b.dataset.sigedit === '1'; $('#sig').innerHTML = sigHtml(); });
+document.addEventListener('submit', async (e) => {
+  const f = e.target.closest('[data-sig]'); if (!f) return; e.preventDefault(); const v = (n) => f.elements[n].value.trim();
+  const doc = { key: 'signature', yes: [0, 1, 2].map((i) => v('yes' + i)), no: [0, 1, 2].map((i) => v('no' + i)), they: v('they'), us: v('us'), story: v('story'), who: v('who'), at: new Date().toISOString() };
+  try { await db.doc('counts/signature').set(doc); counts.signature = doc; sigEdit = false; toast('Saved'); $('#sig').innerHTML = sigHtml(); } catch { toast('Couldn’t save. Try again'); }
+});
 function playbook() {
   $('#main').innerHTML = `<div class="pb">
     <section class="card goal full"><small>The goal</small><h2>£300,000 for a house, <b>in cash</b></h2>
       <p>Two AI characters who gossip about money so people finally get it. Every video is cheap to make, so we test more, learn faster and pile into what works. Each stage pays for the next.</p>
       <ol class="stages">${STAGES.map(([a, b]) => `<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ol></section>
+    <section class="card full" id="sig">${sigHtml()}</section>
     <section class="full"><div class="sec"><h3>Every post has three jobs</h3><span>Joe, 12 Dec</span></div>
       <div class="three">${JOBS.map(([h, t]) => `<div class="job"><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join('')}</div></section>
     <section class="card"><div class="sec"><h3>The 10-second rules</h3><span>target ${HOLD_GOAL}%</span></div>
@@ -953,6 +1049,7 @@ const refresh = () => {
   if (view === 'today') today();
   else if (view === 'videos') { strip(); if (cur && $('#plats')) $('#plats').innerHTML = platsHtml(); }
   else if (view === 'post') { if (cur && $('#pstep')) $('#pstep').innerHTML = postStep(); }
+  else if (view === 'playbook') { if (!sigEdit && $('#sig')) $('#sig').innerHTML = sigHtml(); }
   else if (view === 'numbers' && !dirty && !shot && !askBusy) numbers();
 };
 

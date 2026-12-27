@@ -60,6 +60,8 @@ export type TeaShot =
   | { type: 'grid'; n: number; hot: number; cols?: number; icon?: 'person' | 'dot' | 'coin'; hotColor?: string; title?: string; bg?: string }
   | { type: 'receipt'; title?: string; rows: { text: string; amount: string; hot?: boolean }[]; total?: { text: string; amount: string }; bg?: string };
 
+// How a picture arrives, when a plain cut isn't enough (27 Dec). Gentle, 0.4s, off unless a beat or cut asks for one.
+export type Into = 'fade' | 'slide' | 'wipe' | 'circle';
 export type Word = { w: string; s: number; e: number };
 export type TeaBeat = {
   shot: TeaShot;
@@ -74,13 +76,14 @@ export type TeaBeat = {
   chapter?: string; // section label, top left ("THE BET", "THE RECEIPT"); stays until a later beat changes it ("" clears it)
   score?: string; // running tag, top right ("DAY 3", "CARA WINS"); stays until changed ("" clears it); pops with a ding when it changes
   sub?: string; // smaller line under the headline
+  into?: Into; // how this beat's picture arrives over the last one
   move?: 'push' | 'pull' | 'left' | 'right' | 'none';
   quiet?: boolean; // music cuts out on this beat
   fx?: Fx[];
   sfx?: { src: string; at?: number; vol?: number }[];
   // Cuts inside a line (13 Dec): the picture changes on the word being said. `on` = the first word
   // (after the previous cut) that starts with this text; `at` = seconds into the beat if there is no `on`.
-  cuts?: { on?: string; at?: number; shot: TeaShot; fx?: Fx[]; sound?: Snd | 'none' }[];
+  cuts?: { on?: string; at?: number; shot: TeaShot; into?: Into; fx?: Fx[]; sound?: Snd | 'none' }[];
 };
 export type TeaProps = {
   id: string;
@@ -90,6 +93,7 @@ export type TeaProps = {
   end?: { title: string; sub?: string; bg?: string; sec?: number; poll?: string[] }; // poll: 2-4 answer rows under the question (the real poll goes on in TikTok)
   credits?: string;
   inset?: boolean; // false: no talking-face circle over pictures (the voice alone carries it)
+  look?: 'warm' | 'cool' | 'film'; // one colour treatment over every picture, so they match (off by default)
   gap?: number; // seconds after each voiced line (render script)
   tempo?: number; // voice speed-up applied when tightening (voice-prep.mjs)
   voices?: string; // voice folder under cl/voices, if not the id
@@ -468,7 +472,7 @@ const Reframe: React.FC<{ focus?: [number, number]; every?: number | false; mark
 
 // ---------- cuts inside a line ----------
 
-type Seg = { from: number; to: number; shot: TeaShot; fx?: Fx[]; sound?: Snd | 'none' };
+type Seg = { from: number; to: number; shot: TeaShot; into?: Into; fx?: Fx[]; sound?: Snd | 'none' };
 const clean = (w: string) => w.replace(/[^a-z0-9%$£€]/gi, '').toLowerCase();
 const cutSegments = (b: TeaBeat, dur: number, fps: number): Seg[] => {
   const cuts = b.cuts ?? [];
@@ -493,17 +497,26 @@ const cutSegments = (b: TeaBeat, dur: number, fps: number): Seg[] => {
     const from = Math.min(dur - 1, starts[k]);
     if (from - last.from >= HOLD && dur - from >= TAIL) {
       last.to = from;
-      segs.push({ from, to: dur, shot: c.shot, fx: c.fx, sound: c.sound });
+      segs.push({ from, to: dur, shot: c.shot, into: c.into, fx: c.fx, sound: c.sound });
     } else if (segs.length > 1 && info(c.shot) && !info(last.shot)) {
-      last.shot = c.shot; last.fx = c.fx; last.sound = c.sound;
+      last.shot = c.shot; last.into = c.into; last.fx = c.fx; last.sound = c.sound;
     }
   });
   return segs;
 };
 
 // Every cut lands with a snap: a quick zoom settle and a tiny jolt.
-const CutIn: React.FC<{ first: boolean; children: React.ReactNode }> = ({ first, children }) => {
+const INTO = 12; // frames
+const intoStyle = (into: Into | undefined, f: number): React.CSSProperties => {
+  if (!into || f >= INTO) return {};
+  const k = interpolate(f, [0, INTO], [0, 1], { easing: Easing.inOut(Easing.cubic), extrapolateRight: 'clamp' });
+  return into === 'fade' ? { opacity: k } : into === 'slide' ? { transform: `translateX(${(1 - k) * 100}%)` }
+    : into === 'wipe' ? { clipPath: `inset(0 ${(1 - k) * 100}% 0 0)` } : { clipPath: `circle(${k * 76}% at 50% 45%)` };
+};
+const LOOKS = { warm: 'saturate(1.08) sepia(0.12) contrast(1.03)', cool: 'saturate(0.84) contrast(1.05) brightness(1.02)', film: 'saturate(0.88) contrast(1.08) sepia(0.08)' };
+const CutIn: React.FC<{ first: boolean; into?: Into; children: React.ReactNode }> = ({ first, into, children }) => {
   const f = useCurrentFrame();
+  if (into) return <AbsoluteFill style={{ overflow: 'hidden', ...intoStyle(into, f) }}>{children}</AbsoluteFill>;
   if (first) return <>{children}</>;
   const k = interpolate(f, [0, 6], [1, 0], { extrapolateRight: 'clamp' });
   return <AbsoluteFill style={{ transform: `scale(${1 + 0.03 * k})` }}>{children}</AbsoluteFill>;
@@ -640,7 +653,7 @@ const Receipt: React.FC<{ s: Extract<TeaShot, { type: 'receipt' }> }> = ({ s }) 
 
 // ---------- a beat ----------
 
-const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: boolean; lastStill?: string }> = ({ b, dur, inset, enter, lastStill }) => {
+const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: boolean; lastStill?: string; tail?: number; look?: TeaProps['look'] }> = ({ b, dur, inset, enter, lastStill, tail = 0, look }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = b.shot;
@@ -669,7 +682,7 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: bool
   }, 0);
   const sx = shake ? Math.sin(f * 2.7) * shake : 0, sy = shake ? Math.cos(f * 3.3) * shake * 0.7 : 0;
   // A beat that changes picture comes in with a quick zoom-blur.
-  const whip = enter ? interpolate(f, [0, 7], [1, 0], { extrapolateRight: 'clamp' }) : 0;
+  const whip = enter && !b.into ? interpolate(f, [0, 7], [1, 0], { extrapolateRight: 'clamp' }) : 0;
   const sepiaAt = fx.find((x) => x.type === 'sepia');
   const sepia = sepiaAt ? interpolate(f, [Math.round((sepiaAt.at ?? 0) * fps), Math.round((sepiaAt.at ?? 0) * fps) + 8], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) : 0;
   const mv = b.move ?? (s.type === 'still' || s.type === 'clip' ? 'push' : 'none');
@@ -678,11 +691,11 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: bool
   const talkingFace = s.type === 'face' && b.voice && b.who === s.who;
   const pictureNow = (segs.find((g) => f >= g.from && f < g.to) ?? segs[0]).shot;
   return (
-    <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
+    <AbsoluteFill style={{ background: '#000', overflow: 'hidden', ...intoStyle(b.into, f) }}>
       <AbsoluteFill style={{ transform: `scale(${base + punch + hotPunch + 0.04 * whip}) translate(${tx + sx}px, ${sy}px)`, filter: [sepia ? `sepia(${sepia}) contrast(${1 + 0.1 * sepia})` : '', whip ? `blur(${(whip * 5).toFixed(1)}px)` : ''].join(' ').trim() || undefined }}>
         {segs.map((g, k) => (
-          <Sequence key={k} from={g.from} durationInFrames={Math.max(1, g.to - g.from)}>
-            <CutIn first={k === 0}><ShotView s={g.shot} dur={g.to - g.from} b={b} lastStill={lastStill} /></CutIn>
+          <Sequence key={k} from={g.from} durationInFrames={Math.max(1, g.to - g.from) + (k === segs.length - 1 ? tail : segs[k + 1].into ? INTO : 0)}>
+            <CutIn first={k === 0} into={k ? g.into : undefined}>{look && (g.shot.type === 'still' || g.shot.type === 'clip') ? <AbsoluteFill style={{ filter: LOOKS[look] }}><ShotView s={g.shot} dur={g.to - g.from} b={b} lastStill={lastStill} /></AbsoluteFill> : <ShotView s={g.shot} dur={g.to - g.from} b={b} lastStill={lastStill} />}</CutIn>
           </Sequence>
         ))}
       </AbsoluteFill>
@@ -704,7 +717,7 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: bool
       })}
       {inset && b.voice && b.who && !talkingFace ? <Inset who={b.who} voice={b.voice} /> : null}
       {b.head || b.sub ? <Headline head={b.head} sub={b.sub} /> : null}
-      {b.words?.length ? <Words words={b.words} who={b.who} /> : null}
+      {b.words?.length && f < dur ? <Words words={b.words} who={b.who} /> : null}
       {b.voice ? <Audio src={staticFile(b.voice)} /> : null}
       {enter ? <Sequence durationInFrames={12}><Audio src={staticFile(SND.whoosh)} volume={0.16} /></Sequence> : null}
       {(b.sfx ?? []).map((x, i) => (
@@ -765,7 +778,7 @@ const TopRow: React.FC<{ beats: TeaBeat[]; spans: { from: number; to: number }[]
   );
 };
 
-export const Tea: React.FC<TeaProps> = ({ beats, music, is_ad, end, inset = true }) => {
+export const Tea: React.FC<TeaProps> = ({ beats, music, is_ad, end, inset = true, look }) => {
   const { durationInFrames } = useVideoConfig();
   let at = 0;
   const spans = beats.map((b) => { const from = Math.round(at * TEA_FPS); at += b.sec; return { from, to: Math.round(at * TEA_FPS) }; });
@@ -774,11 +787,11 @@ export const Tea: React.FC<TeaProps> = ({ beats, music, is_ad, end, inset = true
   const lastStills = beats.map((b) => { const r = b.shot.type === 'still' ? b.shot.src : ls; if (b.shot.type === 'still') ls = b.shot.src; const first = beats.find((x) => x.shot.type === "still")?.shot; return r ?? (first && first.type === "still" ? first.src : undefined); });
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      {beats.map((b, i) => (
-        <Sequence key={i} from={spans[i].from} durationInFrames={Math.max(1, spans[i].to - spans[i].from)}>
-          <BeatView b={b} dur={spans[i].to - spans[i].from} inset={inset} lastStill={lastStills[i]} enter={i > 0 && shotKey(b.shot) !== shotKey(beats[i - 1].shot)} />
+      {beats.map((b, i) => { const tail = beats[i + 1]?.into ? INTO : 0; return (
+        <Sequence key={i} from={spans[i].from} durationInFrames={Math.max(1, spans[i].to - spans[i].from) + tail}>
+          <BeatView b={b} tail={tail} look={look} dur={spans[i].to - spans[i].from} inset={inset} lastStill={lastStills[i]} enter={i > 0 && shotKey(b.shot) !== shotKey(beats[i - 1].shot)} />
         </Sequence>
-      ))}
+      ); })}
       <Progress total={endFrom} />
       {end ? (
         <Sequence from={endFrom}>
