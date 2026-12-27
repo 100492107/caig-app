@@ -6,13 +6,13 @@ Video: `cl/out/shrinkflation.mp4`. Fact log: `cl/facts/shrinkflation.md` (rechec
 _AI-generated content: ON_
 
 ```
-Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017, 70% of the shrinking in food and drink. 85g to 80g at the same price is about 6% more. How to catch it: the unit price on the shelf label.
+Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017. In 2016 Toblerone made two of its UK bars lighter by making the gaps between the triangles bigger. It blamed the cost of ingredients.
 
 Which snack do you swear got smaller?
 
 AI-generated characters. Not financial advice.
 
-#money #shrinkflation #savemoney #moneytok #ukmoney
+#shrinkflation #toblerone #storytime #brandstories #chocolate
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 ```
@@ -21,7 +21,7 @@ Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licens
 _Reel, share to feed. AI info label: ON_
 
 ```
-Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017, 70% of the shrinking in food and drink. 85g to 80g at the same price is about 6% more. How to catch it: the unit price on the shelf label.
+Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017. In 2016 Toblerone made two of its UK bars lighter by making the gaps between the triangles bigger. It blamed the cost of ingredients.
 
 Which snack do you swear got smaller?
 
@@ -29,14 +29,14 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #shrinkflation #savemoney #moneytok #ukmoney
+#shrinkflation #toblerone #storytime #brandstories #chocolate
 ```
 
 ## Facebook
 _Reel. AI label: ON_
 
 ```
-Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017, 70% of the shrinking in food and drink. 85g to 80g at the same price is about 6% more. How to catch it: the unit price on the shelf label.
+Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017. In 2016 Toblerone made two of its UK bars lighter by making the gaps between the triangles bigger. It blamed the cost of ingredients.
 
 Which snack do you swear got smaller?
 
@@ -48,10 +48,10 @@ Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licens
 ## YouTube Shorts
 _Short. Altered or synthetic content: YES. Made for kids: NO. Category: Education_
 
-**Title:** Shrinkflation: how to catch products getting smaller
+**Title:** They made the gaps bigger: how your chocolate bar shrank
 
 ```
-Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017, 70% of the shrinking in food and drink. 85g to 80g at the same price is about 6% more. How to catch it: the unit price on the shelf label.
+Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017. In 2016 Toblerone made two of its UK bars lighter by making the gaps between the triangles bigger. It blamed the cost of ingredients.
 
 Which snack do you swear got smaller?
 
@@ -59,16 +59,16 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #shrinkflation #savemoney
+#shrinkflation #toblerone #storytime
 ```
 
 ## Pinterest
 _Idea or video pin; link to caraandlila.com_
 
-**Title:** Shrinkflation: how to spot it with the unit price
+**Title:** The year Toblerone sold bigger gaps
 
 ```
-The ONS found 206 products shrank and 79 grew in two years, mostly food and drink. A smaller pack at the same price is a price rise. Compare the price per kg on the shelf label. AI-generated characters. Not financial advice.
+206 products shrank and 79 grew in two years, mostly food and drink. The true story of shrinkflation, and the chocolate bar that got caught. AI-generated characters. Not financial advice.
 ```
 
 ## X

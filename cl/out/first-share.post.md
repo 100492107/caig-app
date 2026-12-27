@@ -6,7 +6,7 @@ Video: `cl/out/first-share.mp4`. Fact log: `cl/facts/first-share.md` (recheck on
 _AI-generated content: ON_
 
 ```
-In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.
+In 1602 the Dutch East India Company let anyone buy a piece of it, including a maid called Neeltgen Cornelis. The story of the first shares ever sold to the public, and the part where they can end up worth nothing.
 
 Did you know you might already own shares?
 
@@ -21,7 +21,7 @@ Music: "Sneaky Snitch" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: "Ass
 _Reel, share to feed. AI info label: ON_
 
 ```
-In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.
+In 1602 the Dutch East India Company let anyone buy a piece of it, including a maid called Neeltgen Cornelis. The story of the first shares ever sold to the public, and the part where they can end up worth nothing.
 
 Did you know you might already own shares?
 
@@ -36,7 +36,7 @@ Music: "Sneaky Snitch" Kevin MacLeod (incompetech.com), CC BY 4.0. Rimshot: "Ass
 _Reel. AI label: ON_
 
 ```
-In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.
+In 1602 the Dutch East India Company let anyone buy a piece of it, including a maid called Neeltgen Cornelis. The story of the first shares ever sold to the public, and the part where they can end up worth nothing.
 
 Did you know you might already own shares?
 
@@ -51,7 +51,7 @@ _Short. Altered or synthetic content: YES. Made for kids: NO. Category: Educatio
 **Title:** The first shares ever sold (and why you might already own some)
 
 ```
-In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.
+In 1602 the Dutch East India Company let anyone buy a piece of it, including a maid called Neeltgen Cornelis. The story of the first shares ever sold to the public, and the part where they can end up worth nothing.
 
 Did you know you might already own shares?
 

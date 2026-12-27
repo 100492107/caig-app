@@ -6,13 +6,13 @@ Video: `cl/out/gamestop.mp4`. Fact log: `cl/facts/gamestop.md` (recheck on posti
 _AI-generated content: ON_
 
 ```
-Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. What shorting and a short squeeze actually are, and why the price fell more than 86% in a week. Not financial advice.
+Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. Then it fell more than 86% in a week.
 
 Would you have held GameStop?
 
 AI-generated characters. Not financial advice.
 
-#money #investing #gamestop #stockmarket #moneytok
+#gamestop #wallstreet #truestory #storytime #reddit
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 ```
@@ -21,7 +21,7 @@ Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licens
 _Reel, share to feed. AI info label: ON_
 
 ```
-Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. What shorting and a short squeeze actually are, and why the price fell more than 86% in a week. Not financial advice.
+Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. Then it fell more than 86% in a week.
 
 Would you have held GameStop?
 
@@ -29,14 +29,14 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #investing #gamestop #stockmarket #moneytok
+#gamestop #wallstreet #truestory #storytime #reddit
 ```
 
 ## Facebook
 _Reel. AI label: ON_
 
 ```
-Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. What shorting and a short squeeze actually are, and why the price fell more than 86% in a week. Not financial advice.
+Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. Then it fell more than 86% in a week.
 
 Would you have held GameStop?
 
@@ -51,7 +51,7 @@ _Short. Altered or synthetic content: YES. Made for kids: NO. Category: Educatio
 **Title:** GameStop's 2,700% rise: the twist in the SEC report
 
 ```
-Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. What shorting and a short squeeze actually are, and why the price fell more than 86% in a week. Not financial advice.
+Everyone tells GameStop as Reddit vs Wall Street. The SEC looked at the data: short sellers buying back was a small fraction of the buying, and positive sentiment kept the price up. Then it fell more than 86% in a week.
 
 Would you have held GameStop?
 
@@ -59,7 +59,7 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #investing #gamestop
+#gamestop #wallstreet #truestory
 ```
 
 ## Pinterest

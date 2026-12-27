@@ -77,7 +77,7 @@
      "type": "pill",
      "text": "BERLIN · 1936",
      "at": 0.1,
-     "pos": "top"
+     "pos": "lower"
     }
    ],
    "cuts": [
@@ -192,7 +192,7 @@
      "type": "pill",
      "text": "THE SPLIT · 1947",
      "at": 0.1,
-     "pos": "upper"
+     "pos": "lower"
     }
    ]
   },

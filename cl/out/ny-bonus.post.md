@@ -6,13 +6,13 @@ Video: `cl/out/ny-bonus.mp4`. Fact log: `cl/facts/ny-bonus.md` (recheck on posti
 _AI-generated content: ON_
 
 ```
-The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay, so pay moves with results. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall. The question for any job: does my pay go up when I bring in more? Not advice, no income promises.
+The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall.
 
 What's your pay tied to?
 
 AI-generated characters. Not financial advice.
 
-#money #wallstreet #salary #careers #makemoney
+#wallstreet #newyork #bonus #storytime #money
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 ```
@@ -21,7 +21,7 @@ Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licens
 _Reel, share to feed. AI info label: ON_
 
 ```
-The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay, so pay moves with results. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall. The question for any job: does my pay go up when I bring in more? Not advice, no income promises.
+The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall.
 
 What's your pay tied to?
 
@@ -29,14 +29,14 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #wallstreet #salary #careers #makemoney
+#wallstreet #newyork #bonus #storytime #money
 ```
 
 ## Facebook
 _Reel. AI label: ON_
 
 ```
-The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay, so pay moves with results. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall. The question for any job: does my pay go up when I bring in more? Not advice, no income promises.
+The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall.
 
 What's your pay tied to?
 
@@ -51,7 +51,7 @@ _Short. Altered or synthetic content: YES. Made for kids: NO. Category: Educatio
 **Title:** The average Wall Street BONUS was $246,900
 
 ```
-The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay, so pay moves with results. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall. The question for any job: does my pay go up when I bring in more? Not advice, no income promises.
+The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall.
 
 What's your pay tied to?
 
@@ -59,7 +59,7 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #wallstreet #salary
+#wallstreet #newyork #bonus
 ```
 
 ## Pinterest

@@ -392,23 +392,12 @@
   {
    "who": "lila",
    "shot": {
-    "type": "phone",
-    "app": "Your 2-minute check",
-    "rows": [
-     {
-      "text": "Log in to your pension",
-      "ok": true
-     },
-     {
-      "text": "Find “how it’s invested”",
-      "ok": true
-     },
-     {
-      "text": "Look for “shares” or “equities”",
-      "ok": true
-     }
-    ],
-    "bg": "assets/library/lila-phone-horror-a.jpg"
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ]
    },
    "line": "So my *nan* might own a tiny piece of a *supermarket*?",
    "sec": 1,
@@ -450,7 +439,7 @@
  ],
  "end": {
   "title": "Did you\nknow?",
-  "sub": "Tell us below.\nNot financial advice.",
+  "sub": "Tell us below.",
   "sec": 2.5,
   "bg": "assets/library/both-lean-in-b.jpg"
  },

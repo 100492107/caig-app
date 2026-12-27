@@ -6,13 +6,13 @@ Video: `cl/out/middle.mp4`. Fact log: `cl/facts/middle.md` (recheck on posting d
 _AI-generated content: ON_
 
 ```
-From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle, and real estate agents and sales reps do it as a job. The catch (US government figures): agents earn mostly from commission and some go weeks or months without a sale.
+From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle.
 
 Would you rather own the thing, or be the middle?
 
 AI-generated characters. Not financial advice.
 
-#money #business #uber #careertok #moneytok
+#uber #airbnb #spotify #business #storytime
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 ```
@@ -21,7 +21,7 @@ Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licens
 _Reel, share to feed. AI info label: ON_
 
 ```
-From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle, and real estate agents and sales reps do it as a job. The catch (US government figures): agents earn mostly from commission and some go weeks or months without a sale.
+From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle.
 
 Would you rather own the thing, or be the middle?
 
@@ -29,14 +29,14 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #business #uber #careertok #moneytok
+#uber #airbnb #spotify #business #storytime
 ```
 
 ## Facebook
 _Reel. AI label: ON_
 
 ```
-From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle, and real estate agents and sales reps do it as a job. The catch (US government figures): agents earn mostly from commission and some go weeks or months without a sale.
+From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle.
 
 Would you rather own the thing, or be the middle?
 
@@ -51,7 +51,7 @@ _Short. Altered or synthetic content: YES. Made for kids: NO. Category: Educatio
 **Title:** How Uber, Airbnb and Spotify really make money (their own reports)
 
 ```
-From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle, and real estate agents and sales reps do it as a job. The catch (US government figures): agents earn mostly from commission and some go weeks or months without a sale.
+From the companies' own 2025 annual reports: Uber connects riders with independent drivers and calls itself an 'agent', making its money from fees. Airbnb is a marketplace making its money from service fees. Spotify licenses music from rights holders and pays royalties. The money is in the middle.
 
 Would you rather own the thing, or be the middle?
 
@@ -59,7 +59,7 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #business #uber
+#uber #airbnb #spotify
 ```
 
 ## Pinterest

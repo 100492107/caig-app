@@ -6,13 +6,13 @@ Video: `cl/out/tulips.mp4`. Fact log: `cl/facts/tulips.md` (recheck on posting d
 _AI-generated content: ON_
 
 ```
-Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from, and the bit for you.
+Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from.
 
 What money 'fact' did you grow up believing?
 
 AI-generated characters. Not financial advice.
 
-#money #history #tulipmania #moneytok #personalfinance
+#tulipmania #history #truestory #storytime #historytok
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 ```
@@ -21,7 +21,7 @@ Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licens
 _Reel, share to feed. AI info label: ON_
 
 ```
-Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from, and the bit for you.
+Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from.
 
 What money 'fact' did you grow up believing?
 
@@ -29,14 +29,14 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #history #tulipmania #moneytok #personalfinance
+#tulipmania #history #truestory #storytime #historytok
 ```
 
 ## Facebook
 _Reel. AI label: ON_
 
 ```
-Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from, and the bit for you.
+Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from.
 
 What money 'fact' did you grow up believing?
 
@@ -51,7 +51,7 @@ _Short. Altered or synthetic content: YES. Made for kids: NO. Category: Educatio
 **Title:** Tulip mania mostly didn't happen (what historians found)
 
 ```
-Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from, and the bit for you.
+Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from.
 
 What money 'fact' did you grow up believing?
 
@@ -59,7 +59,7 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #history #tulipmania
+#tulipmania #history #truestory
 ```
 
 ## Pinterest

@@ -79,7 +79,7 @@
      "type": "pill",
      "text": "US PATENT 748,626 · 1904",
      "at": 0.1,
-     "pos": "upper"
+     "pos": "lower"
     }
    ]
   },
@@ -199,7 +199,7 @@
      "type": "pill",
      "text": "1932",
      "at": 0.1,
-     "pos": "upper"
+     "pos": "lower"
     }
    ]
   },

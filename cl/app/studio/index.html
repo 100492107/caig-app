@@ -357,7 +357,7 @@ const KILL = ['Any video at 3× the median views gets 3 remakes with new topics 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (s) => document.querySelector(s);
 const REPO = '100492107/caraandlila-studio', WEB = 'https://100492107.github.io/caraandlila-studio/'; // the public copy of Studio, and where batch requests go when it's opened outside Claude
-const BUILT = '27 Dec, 12:01';
+const BUILT = '27 Dec, 13:32';
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const num = (n) => { n = Number(n) || 0; return n >= 10000 ? new Intl.NumberFormat('en-GB', { notation: 'compact', maximumFractionDigits: 1 }).format(n) : n.toLocaleString('en-GB'); };
 const gbp = (n) => { n = Number(n) || 0; return '£' + n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
@@ -447,6 +447,8 @@ function dueDay(p) {
   const m = String(p.postDay || '').match(/^(\d{1,2}) ([A-Za-z]{3})/); if (!m) return ''; const mo = MON.indexOf(m[2].toLowerCase()); if (mo < 0) return '';
   const now = new Date(); let y = now.getFullYear(); if (mo - now.getMonth() > 6) y--; if (now.getMonth() - mo > 6) y++; return dayKey(new Date(y, mo, Number(m[1])));
 }
+// The new niche opens with the stories written for it.
+const LEAD = ['frank-list', 'fyre-twice', 'fake-heiress', 'adidas-puma', 'monopoly-lizzie'];
 function postOrder() {
   const day = dayKey(new Date()), ready = posts.filter((p) => p.status === 'ready' && count(p) < PLAT.length);
   const due = (p) => dueDay(p), fresh = ready.filter((p) => count(p) === 0), byDay = (a, b) => (due(a) < due(b) ? -1 : 1);
@@ -456,10 +458,10 @@ function postOrder() {
   const lastPost = Object.values(posted).sort((a, b) => (a.at < b.at ? 1 : -1))[0];
   let last = out.length ? pkey(out.at(-1).pillar) : lastPost ? pkey(posts.find((p) => p.id === lastPost.video)?.pillar) : '';
   // Each step: of the pillars that aren't the last one posted, take the one with the most videos waiting (ties go to the day's random order), so a big pillar is spread out, not bunched at the end.
-  while (rest.length) {
-    const left = {}; for (const p of rest) left[pkey(p.pillar)] = (left[pkey(p.pillar)] || 0) + 1;
-    let i = -1; rest.forEach((p, j) => { const k = pkey(p.pillar); if (k !== last && (i < 0 || left[k] > left[pkey(rest[i].pillar)])) i = j; });
-    if (i < 0) i = 0; const [p] = rest.splice(i, 1); out.push(p); last = pkey(p.pillar);
+  for (const group of [rest.filter((p) => LEAD.includes(p.id)), rest.filter((p) => !LEAD.includes(p.id))]) while (group.length) {
+    const left = {}; for (const p of group) left[pkey(p.pillar)] = (left[pkey(p.pillar)] || 0) + 1;
+    let i = -1; group.forEach((p, j) => { const k = pkey(p.pillar); if (k !== last && (i < 0 || left[k] > left[pkey(group[i].pillar)])) i = j; });
+    if (i < 0) i = 0; const [p] = group.splice(i, 1); out.push(p); last = pkey(p.pillar);
   }
   return out.concat(later);
 }
@@ -482,7 +484,7 @@ function mixHtml(f) {
     <ul class="mix">${PILLARS.map(([name, pct]) => { const n = pool.filter((p) => pkey(p.pillar) === pkey(name)).length, have = n / total * 100;
       return `<li><div class="top"><b>${esc(name)}</b><span>${n} · ${Math.round(have)}% (plan ${pct}%)</span></div>
         <div class="track" role="img" aria-label="${esc(name)}: ${Math.round(have)}%, plan ${pct}%"><i style="width:${have}%"></i><s style="left:${pct}%"></s></div></li>`; }).join('')}</ul>
-    <p class="hint">The red mark is the plan: about 1 in 6 each. New batches pick the pillar furthest behind, at random, and the posting order never repeats a pillar twice running.</p>`;
+    <p class="hint">The red mark is the plan: about 1 in 5 each. New batches pick the pillar furthest behind, at random, and the posting order never repeats a pillar twice running.</p>`;
 }
 function today() {
   const f = figures(), now = new Date(), d = days(now, LAUNCH), todo = nextUp();

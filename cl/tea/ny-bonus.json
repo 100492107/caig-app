@@ -65,9 +65,9 @@
    "fx": [
     {
      "type": "pill",
-     "text": "NY STATE COMPTROLLER · MARCH 2026",
+     "text": "NY STATE · MARCH 2026",
      "at": 0.1,
-     "pos": "upper"
+     "pos": "lower"
     }
    ]
   },

@@ -6,13 +6,13 @@ Video: `cl/out/ny-gym-trap.mp4`. Fact log: `cl/facts/ny-gym-trap.md` (recheck on
 _AI-generated content: ON_
 
 ```
-Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going. The fix for anything you join this January: find out how to cancel before you pay.
+Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going.
 
 Be honest: how did cancelling go?
 
 AI-generated characters. Not financial advice.
 
-#money #gym #newyear #moneytips #consumerrights
+#gym #lafitness #truestory #storytime #consumer
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 ```
@@ -21,7 +21,7 @@ Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licens
 _Reel, share to feed. AI info label: ON_
 
 ```
-Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going. The fix for anything you join this January: find out how to cancel before you pay.
+Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going.
 
 Be honest: how did cancelling go?
 
@@ -29,14 +29,14 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #gym #newyear #moneytips #consumerrights
+#gym #lafitness #truestory #storytime #consumer
 ```
 
 ## Facebook
 _Reel. AI label: ON_
 
 ```
-Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going. The fix for anything you join this January: find out how to cancel before you pay.
+Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going.
 
 Be honest: how did cancelling go?
 
@@ -51,7 +51,7 @@ _Short. Altered or synthetic content: YES. Made for kids: NO. Category: Educatio
 **Title:** The FTC says cancelling this gym took ONE specific employee
 
 ```
-Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going. The fix for anything you join this January: find out how to cancel before you pay.
+Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going.
 
 Be honest: how did cancelling go?
 
@@ -59,7 +59,7 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #gym #newyear
+#gym #lafitness #truestory
 ```
 
 ## Pinterest

@@ -6,13 +6,13 @@ Video: `cl/out/ny-lottery.mp4`. Fact log: `cl/facts/ny-lottery.md` (recheck on p
 _AI-generated content: ON_
 
 ```
-"70% of lottery winners go bankrupt" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners. A plan beats a jackpot. Not financial advice.
+"70% of lottery winners go bankrupt" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners.
 
 Jackpot tomorrow. What do you do first?
 
 AI-generated characters. Not financial advice.
 
-#money #lottery #moneytok #myths #personalfinance
+#lottery #jackpot #truestory #storytime #mythbusting
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 ```
@@ -21,7 +21,7 @@ Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licens
 _Reel, share to feed. AI info label: ON_
 
 ```
-"70% of lottery winners go bankrupt" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners. A plan beats a jackpot. Not financial advice.
+"70% of lottery winners go bankrupt" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners.
 
 Jackpot tomorrow. What do you do first?
 
@@ -29,14 +29,14 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #lottery #moneytok #myths #personalfinance
+#lottery #jackpot #truestory #storytime #mythbusting
 ```
 
 ## Facebook
 _Reel. AI label: ON_
 
 ```
-"70% of lottery winners go bankrupt" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners. A plan beats a jackpot. Not financial advice.
+"70% of lottery winners go bankrupt" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners.
 
 Jackpot tomorrow. What do you do first?
 
@@ -51,7 +51,7 @@ _Short. Altered or synthetic content: YES. Made for kids: NO. Category: Educatio
 **Title:** "70% of lottery winners go broke" is fake. The real study is worse.
 
 ```
-"70% of lottery winners go bankrupt" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners. A plan beats a jackpot. Not financial advice.
+"70% of lottery winners go bankrupt" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners.
 
 Jackpot tomorrow. What do you do first?
 
@@ -59,7 +59,7 @@ AI-generated characters. Not financial advice.
 
 Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).
 
-#money #lottery #moneytok
+#lottery #jackpot #truestory
 ```
 
 ## Pinterest
