@@ -76,7 +76,7 @@ You can see any firm's live adverts free in Meta's Ad Library. **Skip** anything
 
 Ringing and emailing come first, because they work this week. This runs alongside, from **Joe's own accounts, not Cara and Lila's**, so the stories stay stories.
 
-**One short a day → the page with the samples → the form.** Every short ends by sending people to caraandlila.com/brands. (Built 27 Dec, waiting for Joe's yes to go live.)
+**One short a day → the page with the samples → the form.** Every short ends by sending people to caraandlila.com/brands. (Live since 27 Dec.)
 
 | Day | Subject | Example |
 | --- | --- | --- |
