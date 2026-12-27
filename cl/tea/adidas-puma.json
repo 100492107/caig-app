@@ -1,0 +1,411 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-investigations.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-shock-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "head": "Two brothers. One fight.\nAdidas and Puma.",
+   "chapter": "THE FEUD",
+   "line": "Adidas and Puma exist because two *brothers* couldn't stand each *other*.",
+   "say": "[gossipy] Adidas and Puma exist because two brothers couldn't stand each other.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Same *parents*. Same *town*. Same *factory*. Until it *wasn't*.",
+   "say": "[dry] Same parents. Same town. Same factory. Until it wasn't.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Adi and Rudi *Dassler*. They start out making shoes in their mum's *laundry room*.",
+   "say": "[gossipy] Adi and Rudi Dassler. They start out making shoes in their mum's laundry room.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And they're *good*. Berlin, nineteen thirty-six. Jesse Owens wins *four* Olympic golds. In *their* shoes.",
+   "say": "[flat] And they're good. Berlin, nineteen thirty-six. Jesse Owens wins four Olympic golds. In their shoes.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "BERLIN · 1936",
+     "at": 0.1,
+     "pos": "top"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "four",
+     "shot": {
+      "type": "card",
+      "big": "4 GOLDS",
+      "small": "in Dassler shoes · Puma’s own history"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So they're *doing well*. And both families live in the *same house*.",
+   "say": "[gossipy] So they're doing well. And both families live in the same house.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "With two wives who didn't get *on*.",
+   "say": "[deadpan] With two wives who didn't get on.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Oh, that is *never* ending well.",
+   "say": "[delighted] Oh, that is never ending well.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-city-night-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE RUMOUR",
+   "line": "The story goes, it blew up in a *bomb shelter*. Adi climbs in and says the *dirty so-and-sos* are back. He means the *planes*.",
+   "say": "[flat] The story goes, it blew up in a bomb shelter. Adi climbs in and says the dirty so-and-sos are back. He means the planes.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And Rudi thinks he means *him*.",
+   "say": "[scandalised] And Rudi thinks he means him.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE RECEIPT",
+   "line": "That's the *legend*. Puma's own history just says *tensions*. And that in nineteen forty-seven, they *split*.",
+   "say": "[dry] That's the legend. Puma's own history just says tensions. And that in nineteen forty-seven, they split.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "THE SPLIT · 1947",
+     "at": 0.1,
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Rudi starts *Puma*. And Adi uses his own name. *Adi*. *Das*.",
+   "say": "[flat] Rudi starts Puma. And Adi uses his own name. Adi. Das.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "Das",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "Rudi",
+       "value": "PUMA",
+       "color": "#c4291f"
+      },
+      "right": {
+       "label": "Adi Dassler",
+       "value": "ADI-DAS",
+       "color": "#1f4a8a"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shopping-bags-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Adi… Das*. I've been wearing a man's *name* this whole time.",
+   "say": "[shocked] Adi… Das. I've been wearing a man's name this whole time.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Two factories. *Opposite* sides of the river. And the whole *town* picks a side.",
+   "say": "[dry] Two factories. Opposite sides of the river. And the whole town picks a side.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "People looked at your *shoes* before they'd speak to you. They called it the town of *bent necks*.",
+   "say": "[gossipy] People looked at your shoes before they'd speak to you. They called it the town of bent necks.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE TWIST",
+   "line": "And while they were busy watching each *other*… along came *Nike*.",
+   "say": "[deadpan] And while they were busy watching each other… along came Nike.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*No*.",
+   "say": "[shocked] No.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-facepalm-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "They're buried in the *same* cemetery. At opposite *ends*.",
+   "say": "[flat] They're buried in the same cemetery. At opposite ends.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's the *pettiest* thing I've ever heard. I *love* it.",
+   "say": "[delighted] That's the pettiest thing I've ever heard. I love it.",
+   "sec": 1,
+   "fx": []
+  }
+ ],
+ "end": {
+  "title": "Pick a side.",
+  "sub": "Vote below.",
+  "sec": 3,
+  "bg": "assets/library/both-laugh-a.jpg",
+  "poll": [
+   "Adidas",
+   "Puma",
+   "Nike, sorry",
+   "Whatever’s on sale"
+  ]
+ },
+ "post": {
+  "title": "The family fight that made Adidas and Puma",
+  "hook": "Adidas and Puma exist because two brothers couldn't stand each other.",
+  "caption": "Adi and Rudi Dassler made shoes together in one small German town. Then they fell out so badly they built Puma and Adidas on opposite sides of the river 👟 The bomb-shelter row is a legend nobody can prove; the split is in Puma's own history. And yes, both brothers joined the Nazi party in 1933, which makes Jesse Owens winning in their shoes even stranger.",
+  "question": "Adidas or Puma?",
+  "hashtags": [
+   "adidas",
+   "puma",
+   "familydrama",
+   "truestory",
+   "storytime"
+  ],
+  "youtube_title": "The family fight that made Adidas AND Puma",
+  "pinterest_title": "Two brothers, one fight: how Adidas and Puma began",
+  "pinterest_desc": "One town, one family, two giant shoe brands, and two graves at opposite ends of the cemetery. AI characters.",
+  "x": "Adidas and Puma exist because two brothers couldn’t stand each other. They’re even buried at opposite ends of the same cemetery 👇",
+  "checks": [
+   {
+    "text": "Check Puma’s own history: the family shoe factory, Jesse Owens in 1936, the split in 1947, Puma registered in 1948.",
+    "url": "https://www.puma-catchup.com/corporate/pumas-founding-story/"
+   },
+   {
+    "text": "Check Adidas’s own history: the mother’s laundry room, 1924, and Adi registering Adidas in 1949.",
+    "url": "https://company.adidas.com/en/about/history"
+   },
+   {
+    "text": "Check Fortune for the house, the wives, the bomb-shelter story, “bent necks”, Nike and the cemetery.",
+    "url": "https://fortune.com/2013/03/22/the-hatred-and-bitterness-behind-two-of-the-worlds-most-popular-brands/"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "why": "Everyone owns a pair, almost nobody knows it was a family falling-out. And everyone will pick a side.",
+  "formula": {
+   "hook": "A fight",
+   "receipt": "Puma’s and Adidas’s own histories",
+   "loop": "Same factory. Until it wasn’t",
+   "catch": "The bomb-shelter row is a legend; the video says so"
+  },
+  "funnel": {
+   "next": "affiliate",
+   "pinned": "Pick a side. We’ve already fallen out about it. One true story like this a week, by email. The link is in our bio 💌",
+   "email": "The brothers who couldn’t share a river",
+   "affiliate": "Sneaker Wars, Barbara Smit (book, once Amazon is approved; labelled as an ad)",
+   "product": "None"
+  },
+  "pillar": "Family feuds",
+  "status": "ready",
+  "poster_at": 1.2,
+  "format": "Story"
+ }
+}

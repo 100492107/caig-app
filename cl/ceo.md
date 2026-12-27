@@ -4,26 +4,23 @@
 
 The detailed research is in `money-goldmine.md`. The video format and rules are in `tea.md`. The launch checklist is in `launch-plan.md`. Older plans (THE DEPOSIT serial, £20 home fixes, Amazon home products) are **parked**. Their tools, characters and pipeline carry over.
 
+**Niche switched on 27 Dec 2026.** Cara and Lila now tell the true stories behind famous brands, rich families and big frauds. **`stories.md` wins over this file wherever they disagree.**
+
 Everything marked *(assumption)* is a planning guess, not a fact. It gets replaced with real numbers as soon as we have them.
 
 ---
 
 ## 1. The idea in one line
 
-> **Two broke best friends who gossip about money, so you finally learn it without feeling judged.**
+> **Two broke best friends who tell you the true story behind famous brands, rich families and big frauds.**
 
-Cara (22) and Lila (21) are animated AI characters. They tell the money stories and the money basics that everyone needs but nobody watches, the way friends tell the tea: fast, funny, a little scandalised, and always on your side.
+Cara (22) and Lila (21) are animated AI characters. They tell true stories the way friends gossip: fast, funny, a little scandalised, with every fact checked.
 
 ## 2. Why this exists (the motive)
 
-Most young people are skint, stressed and secretly ashamed about money:
-- **Most never learned it.** Two in three adults worldwide fail a basic money quiz.
-- **They're stretched.** Almost half of Gen Z and millennials live paycheck to paycheck, and more than half are putting off big life decisions because of money.
-- **They feel guilty about it.** Four in ten young Americans feel guilty about money every week.
+People love a scandal, and the best ones are about money: who lied, who got cut out, who stopped speaking to whom. They're usually told in long documentaries by serious people. We tell them in a minute, like it happened to someone we know, and we get them right.
 
-They complain about money constantly, yet they scroll straight past money content. That isn't because it's boring. **Money content makes them feel judged.** A man in a suit saying "stop buying coffee" is a reminder that they're failing, so they look away, and looking away makes it worse. Researchers call this "money avoidance".
-
-**We fix the feeling first.** Gossip is the one way people happily take in information they would otherwise avoid. It starts with someone else's money (a scandal, a company's trick), so it feels safe. Then, quietly, it becomes about yours.
+**Why not money advice any more (27 Dec):** YouTube won't pay channels whose AI characters give it, and it was never what people liked about Cara and Lila. They liked the gossip.
 
 ## 3. Where it came from (the inspiration)
 
@@ -36,7 +33,7 @@ They complain about money constantly, yet they scroll straight past money conten
 
 ## 4. The vision
 
-**In 3 years:** Cara & Lila is the first place a 16–30-year-old anywhere in the world goes when money feels scary. People will say: "I learned money from two cartoon girls gossiping."
+**In 3 years:** when a big company, a rich family or a fraudster hits the news, people wait to hear Cara and Lila tell it.
 
 **What we stand for:**
 - **No shame, ever.** We laugh *with* the viewer, never *at* them. Cara and Lila are skint too.
@@ -47,16 +44,12 @@ They complain about money constantly, yet they scroll straight past money conten
 
 ## 5. Who we're for (the customer)
 
-**Main viewer: "Ellie", 23** (any country, English speaking):
-- Has a job or is a student, and has no idea where her money goes.
-- Hasn't opened her banking app in a week, "out of respect for herself".
-- Watches hours of TikTok but has never finished a money video.
+**Main viewer: "Ellie", 23** (any country, English speaking). She loves a documentary about a fraudster, sends the best bits to the group chat, and has never finished a video by a man in a suit.
 
-| What she feels | What she wants | What she'll pay for |
-| --- | --- | --- |
-| Behind, embarrassed, anxious | To feel in control without becoming a "finance person" | A simple, cute, done-for-you system: a template, a plan, a 30-day reset |
-
-**Second viewer:** anyone who loves a scandal (the money-drama videos). They come for the story, stay for the friendship, and some become Ellies.
+| What she wants | What she'll do next |
+| --- | --- |
+| A story she can retell in one line | Send it, follow, take a side in the comments |
+| More of the ones she liked | Join the email list, read the book behind the story |
 
 ## 6. The product (the show)
 
@@ -74,16 +67,7 @@ They complain about money constantly, yet they scroll straight past money conten
 
 The faces are the Disney-style Cara and Lila with real mouth movement.
 
-**The pillars (the mix; Joe, 12 Dec):**
-
-| Pillar | Examples | Job | Share |
-| --- | --- | --- | --- |
-| **Make more** | Sales skills, jobs that pay without a degree, asking for a raise, real side income vs scams, money mindset (`make-more.md`) | Follows, email sign-ups and sales | 17% |
-| They're getting you | Free trials, £9.99 pricing, subscriptions, BNPL, shrinkflation | Shares | 17% |
-| Nobody told us | Compound interest, emergency fund, how a budget works, credit scores | Saves | 17% |
-| Money drama | FTX, GameStop, Enron, Theranos | Reach | 17% |
-| Skint glow-up | Cara and Lila's no-buy week, their money audit, a £20 week | Bond and follows | 16% |
-| The feeling | Money shame, bank-app avoidance, comparing yourself to others | Comments | 16% |
+**The pillars:** five kinds of story, about 1 in 5 each: Fakes and frauds, Family feuds, Company secrets, Wild money, Who really made it. What's in each, the shape and the rules about real people are in `stories.md`.
 
 **Also:** slideshows (carousels), which cost almost nothing, to test hooks and topics cheaply.
 
@@ -114,17 +98,17 @@ The faces are the Disney-style Cara and Lila with real mouth movement.
 
 | # | Stream | When it starts | Notes |
 | --- | --- | --- | --- |
-| 1 | **Our own digital products** | Week 2–3 | The main engine. About 90% margin. Sells from day one, with no follower threshold. |
-| 2 | **Affiliates**, labelled as ads | Week 1 | Budgeting apps (YNAB pays $6–$10 per free trial, from its own page), cashback sites, money-saving tools. Check each programme's terms before use. |
+| 1 | **The book behind the story**, labelled as an ad | Once Amazon Associates is approved | Nearly every story has one. Small commission per sale. |
+| 2 | **Our own digital products** | Parked | The Money Reset fitted the old niche. A product for story fans comes once we know which stories win. |
 | 3 | **The email list** | Day 1 | It isn't income itself, but every product launch sells to it. We own it. |
 | 4 | **TikTok Creator Rewards** | After 10K followers and 100K views in 30 days | Reported at about £0.40–£1.00 per 1,000 views, and finance tends to be at the high end *(estimate)*. Only videos over 1 minute count. |
 | 5 | **YouTube Shorts ads** | After the Partner Programme thresholds | YouTube's requirements double for new applicants from **1 Feb 2027**, so cross-post every video now. |
-| 6 | **Brand deals** | About 5,000–10,000 engaged followers | Budgeting apps, banks' youth accounts, cashback sites. Always labelled as an ad, and never an investment product without an approved promotion. |
+| 6 | **Brand deals** | About 5,000–10,000 engaged followers | Publishers, streaming and audiobook apps, games. Always labelled as an ad, and never an investment product without an approved promotion. |
 | 7 | **Membership** | Later (12+ months) | For example "The Flat 4B Club": a monthly money check-in, new templates and a community. This is Caleb Hammer's biggest earner. |
 
-**Key point:** ad revenue needs thresholds we don't meet yet. **Money from month one must come from our own products and affiliates.** That's why the product is built before launch, not after.
+**Key point:** ad revenue needs thresholds we don't meet yet. **So the early months are small money:** book links and the email list, while the stories find their audience. The income table below was worked out for the old niche and gets redone after the first 20 videos.
 
-### The product ladder
+### The product ladder (parked 27 Dec: these fitted the old niche)
 
 | Step | Product | Price *(assumption, test it)* | Job |
 | --- | --- | --- | --- |
@@ -178,7 +162,7 @@ At £10,000 a month, saving about £8,000, the house is about **3 years** from s
 | **Sun 13 Dec** | Foundations done (see `launch-plan.md`), 5 videos in the bank |
 | **Mon 14 Dec** | **Launch.** 1 video and 1 slideshow a day |
 | **Thu 24 Dec** | 10 videos live. Email sign-up live. The $12 template on sale. |
-| **Fri 1 Jan** | **The "New Year money reset" push.** January is the biggest month of the year for budgeting and money content. The 30-Day Reset launches on 1 Jan. |
+| ~~Fri 1 Jan~~ | The New Year money reset push is dropped (niche switched 27 Dec). |
 | **Sun 31 Jan** | 40+ videos, one clear winning pillar, 1,000 emails *(target)* |
 | **Before 1 Feb** | Apply for anything YouTube we qualify for, before the rules double |
 | **31 Mar** | £500 a month |
@@ -233,9 +217,9 @@ This is a business that runs on **2 focused hours a day** and grows while it run
 
 **The finish line is a house bought in cash, £300,000, with no mortgage.** After that it's a media brand that can keep earning, be grown into new languages, or be sold.
 
-**It's one part of a bigger aim (Joe, 13 Dec).** Joe's New Life Game (the private `new-life-game` repo) is his own system for becoming a more complete man: spiritually, physically, mentally, in sales and communication, and more. **Cara & Lila is the money and financial side of that.** It earns, it builds owned assets, and its Make more pillar (sales, asking for more, mindset done honestly) trains the same skills New Life does. The two stay separate apps: New Life never holds Cara & Lila's business data, and Cara & Lila never holds Joe's personal life data.
+**It's one part of a bigger aim (Joe, 13 Dec).** Joe's New Life Game (the private `new-life-game` repo) is his own system for becoming a more complete man: spiritually, physically, mentally, in sales and communication, and more. **Cara & Lila is the money and financial side of that.** It earns, it builds owned assets,. The two stay separate apps: New Life never holds Cara & Lila's business data, and Cara & Lila never holds Joe's personal life data.
 
-And the work means something. Millions of young people feel stupid about money. If two cartoon girls gossiping make even a few thousand of them open their banking app, build a small emergency fund, or dodge a free-trial trap, that's real.
+And the work means something: true stories, told properly, with the people who got cut out put back in.
 
 ## 13. Decisions (Joe, 10 Dec)
 
@@ -253,20 +237,11 @@ And the work means something. Millions of young people feel stupid about money. 
 9. **Every post holds, earns and leads somewhere (12 Dec).** The target is 90% of viewers still watching at 10 seconds; every video is over 60 seconds; every video has one next step (newsletter, affiliate or product). The rules are in `tea.md` ("The money post"), and the Studio shows each video's money path.
 10. **Even and random (Joe, 13 Dec):** each of the six pillars gets about one video in six (17%). Which pillar comes next is picked at random from the ones furthest behind, never the same pillar twice in a row, both when making a batch and in the order they're posted.
 
+11. **New niche (Joe, 27 Dec):** true stories behind famous brands, rich families and big frauds. Replaces decisions 7, 8 and 10. The 13 videos that didn't fit were removed. See `stories.md`.
+
 ## 14. The growth and selling playbook (Joe, 13 Dec)
 
 Taken from the articles and kit Joe shared on 13 Dec, filtered through our rules. Where this conflicts with sections 1–13, those win.
-
-### Sell the belief first, the product last
-People buy once they believe one idea. So every video plants or strengthens a belief, a few name the method, and the product comes last.
-
-| Layer | Ours | Where it shows up |
-| --- | --- | --- |
-| **Belief** (the idea) | "You're not bad with money. Nobody ever showed you the system, and companies are built to take it." | Every video, especially *They're getting you* and *Nobody told us* |
-| **Mechanism** (the how, named) | **Months of freedom**: your cash ÷ what you really spend a month. Every money move either adds months or takes them away. | Explained in its own videos, then referred back to ("that's two months of freedom, gone") |
-| **Vehicle** (the product) | **The Money Reset**, which works out your months of freedom and how to add more | The link, the email list, the end of some videos |
-
-Most viewers are *unaware* or only *problem-aware*. That's where the money is: teach first, sell to the people who already believe.
 
 ### Find winners on purpose (the outlier rule)
 - **An outlier is a video with 10× its creator's own median views,** from accounts under about 20,000 followers. Big accounts get views on anything, so they teach us nothing.
@@ -293,7 +268,7 @@ Instagram's head (Adam Mosseri) names watch time, likes per reach and **sends pe
 Every two weeks, copy 50–100 comments from top money videos, plus 1-star and 5-star reviews of popular money books. Pull out their repeated pains, the things they want but rarely say, and phrases to reuse in hooks. Viewers trust people who sound like them.
 
 ### Sell the moment something hits
-Most faceless pages get one or two big hits, then far fewer views. The ones that make money sell the moment they blow up. So **The Money Reset and the email sign-up must be live before launch day**, and a video at 3× our median gets its follow-ups the same week (section 10).
+Most faceless pages get one or two big hits, then far fewer views. The ones that make money sell the moment they blow up. So the email sign-up must be live, and a video at 3× our median gets its follow-ups the same week (section 10).
 
 ### Be patient on Instagram
 TikTok can take off on post one; Instagram builds over weeks. Judge an account on 4 weeks of daily posting, never 3 days. Low views alone are never a reason to stop.

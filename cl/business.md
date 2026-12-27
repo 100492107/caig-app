@@ -1,5 +1,7 @@
 # Cara & Lila: running it as a business
 
+> **Niche switched on 27 Dec 2026.** Cara and Lila now tell the true stories behind famous brands, rich families and big frauds. **`cl/stories.md` wins over this file wherever they disagree.**
+
 This turns the plan in CLAUDE.md into the operating rules for money, law and growth. The **Money** tab in the Studio app tracks the same things live (`monetisation.json`, `income.csv`). It isn't tax or legal advice: check gov.uk or an accountant before you rely on it.
 
 ## 1. How the money comes in

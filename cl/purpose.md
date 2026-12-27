@@ -1,5 +1,7 @@
 # Cara & Lila: the purpose and the persuasion playbook
 
+> **Niche switched on 27 Dec 2026.** Cara and Lila now tell the true stories behind famous brands, rich families and big frauds. **`cl/stories.md` wins over this file wherever they disagree.** **Stories don't end on "the bit for you" or a small step any more.** The trust, honesty and ethics parts still apply.
+
 **Written 11 Dec 2026, from Joe's brief:** "There needs to be a purpose for people to follow. To like. To buy." Cara and Lila fill the shameful gap that financial illiteracy leaves.
 
 This is the "why" behind `ceo.md`. **Every page, script, caption, comment reply, email and affiliate link has to pass the checks at the bottom.** Good visuals with no purpose are wasted.

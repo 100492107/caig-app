@@ -343,9 +343,8 @@
     ],
     "cuts": false
    },
-   "chapter": "THE BIT FOR YOU",
-   "line": "January's when *everyone* signs up for something. So before you join *anything*…",
-   "say": "[urgent] January's when everyone signs up for something. So before you join anything…",
+   "line": "And January's when *everyone* joins a gym.",
+   "say": "[urgent] And January's when everyone joins a gym.",
    "sec": 1,
    "fx": []
   },
@@ -360,21 +359,10 @@
     ],
     "cuts": false
    },
-   "line": "Find out how to *cancel* before you *pay*. Screenshot it. *Then* decide.",
-   "say": "[firm] Find out how to cancel before you pay. Screenshot it. Then decide.",
+   "line": "So if the FTC's *right*, someone's going to be stood there. Holding a *printed form*. Looking for *one* specific employee.",
+   "say": "[firm] So if the FTC's right, someone's going to be stood there. Holding a printed form. Looking for one specific employee.",
    "sec": 1,
-   "fx": [
-    {
-     "type": "check",
-     "title": "Before you join",
-     "items": [
-      "How do I cancel?",
-      "Screenshot the answer",
-      "Then decide"
-     ],
-     "every": 0.6
-    }
-   ]
+   "fx": []
   },
   {
    "who": "lila",
@@ -387,8 +375,8 @@
     ],
     "cuts": false
    },
-   "line": "And if it's \"in person, *Tuesdays*, ask for *Gary*\"?",
-   "say": "[cheeky] And if it's \"in person, Tuesdays, ask for Gary\"?",
+   "line": "Let me guess. *Tuesdays* only. Ask for *Gary*.",
+   "say": "[cheeky] Let me guess. Tuesdays only. Ask for Gary.",
    "sec": 1,
    "fx": []
   },
@@ -403,8 +391,8 @@
     ],
     "cuts": false
    },
-   "line": "Walk *away*.",
-   "say": "[deadpan] Walk away.",
+   "line": "There's *always* a Gary.",
+   "say": "[deadpan] There's always a Gary.",
    "sec": 1,
    "fx": [
     {
@@ -431,14 +419,14 @@
  "post": {
   "title": "The FTC is suing LA Fitness over cancelling (here's what it says)",
   "hook": "Joining the gym takes two minutes. Cancelling it? That's a whole quest.",
-  "caption": "Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going. The fix for anything you join this January: find out how to cancel before you pay.",
+  "caption": "Joining: 2 minutes. Leaving: one specific employee, in person, during work hours 💀 That's what the FTC says in its lawsuit against the company behind LA Fitness (filed Aug 2025). The company says the claims have no merit and that it offers online cancellation; the case is still going.",
   "question": "Be honest: how did cancelling go?",
   "hashtags": [
-   "money",
    "gym",
-   "newyear",
-   "moneytips",
-   "consumerrights"
+   "lafitness",
+   "truestory",
+   "storytime",
+   "consumer"
   ],
   "youtube_title": "The FTC says cancelling this gym took ONE specific employee",
   "pinterest_title": "Before you join a gym in January, check this",
@@ -466,17 +454,14 @@
   },
   "funnel": {
    "next": "newsletter",
-   "pinned": "Rule for January: find out how to cancel BEFORE you pay. For more like this, the free 10-minute money reset is in our bio 💌",
+   "pinned": "The company says it offers online cancelling. The FTC says otherwise. Tell us yours. One true story like this a week, by email. The link is in our bio 💌",
    "email": "The gym that only one person could cancel",
    "affiliate": "None.",
-   "product": "The Money Reset ($12 template, link in bio)"
+   "product": "None"
   },
   "status": "ready",
   "poster_at": 1.2,
-  "pillar": "They're getting you",
-  "format": "Money tea",
-  "series": "New Year Money Reset",
-  "episode": 1,
-  "post_day": "26 Dec"
+  "pillar": "Company secrets",
+  "format": "Story"
  }
 }

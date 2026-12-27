@@ -357,22 +357,10 @@
     ],
     "cuts": false
    },
-   "chapter": "THE BIT FOR YOU",
-   "line": "The bit for you. A *confident story* isn't *proof*. Ask to see the *numbers*. Every time.",
-   "say": "[firm] The bit for you. A confident story isn't proof. Ask to see the numbers. Every time.",
+   "line": "Seven hundred *million* dollars. On a *confident story*. And a machine that mostly *wasn't used*.",
+   "say": "[firm] Seven hundred million dollars. On a confident story. And a machine that mostly wasn't used.",
    "sec": 1,
-   "fx": [
-    {
-     "type": "check",
-     "title": "Before you believe it",
-     "items": [
-      "What are the real numbers?",
-      "Who checked them?",
-      "Can I see it work?"
-     ],
-     "every": 0.6
-    }
-   ]
+   "fx": []
   },
   {
    "who": "lila",
@@ -385,8 +373,8 @@
     ],
     "cuts": false
    },
-   "line": "Even with your cousin's *business idea*?",
-   "say": "[cheeky] Even with your cousin's business idea?",
+   "line": "So… my cousin's *business idea*?",
+   "say": "[cheeky] So… my cousin's business idea?",
    "sec": 1,
    "fx": []
   },
@@ -401,8 +389,8 @@
     ],
     "cuts": false
    },
-   "line": "*Especially* your cousin's.",
-   "say": "[deadpan] Especially your cousin's.",
+   "line": "*Exactly* like your cousin's.",
+   "say": "[deadpan] Exactly like your cousin's.",
    "sec": 1,
    "fx": [
     {
@@ -429,18 +417,18 @@
  "post": {
   "title": "She promised $100 million and made $100 thousand (Theranos)",
   "hook": "She told investors she'd make a hundred million dollars. She made about a hundred thousand.",
-  "caption": "Theranos told investors it would make over $100 million in 2014. The SEC says it made a little over $100,000 💀 Investors put in $700M+, the machine ran a small number of tests, and on 3 Jan 2022 a jury found Elizabeth Holmes guilty of defrauding investors (11 years 3 months). The lesson: a confident story isn't proof. Ask for the numbers.",
+  "caption": "Theranos told investors it would make over $100 million in 2014. The SEC says it made a little over $100,000 💀 Investors put in $700M+, the machine ran a small number of tests, and on 3 Jan 2022 a jury found Elizabeth Holmes guilty of defrauding investors (11 years 3 months).",
   "question": "Would you have invested?",
   "hashtags": [
-   "money",
    "theranos",
    "scandal",
-   "moneytok",
-   "investing"
+   "truestory",
+   "storytime",
+   "elizabethholmes"
   ],
   "youtube_title": "She promised $100 million. She made $100 thousand.",
   "pinterest_title": "Theranos: the $100 million promise in 60 seconds",
-  "pinterest_desc": "Promised investors $100M+ in revenue for 2014; made a little over $100,000 (SEC). Convicted of investor fraud in January 2022. The lesson: ask for the numbers. AI characters.",
+  "pinterest_desc": "Promised investors $100M+ in revenue for 2014; made a little over $100,000 (SEC). Convicted of investor fraud in January 2022. AI characters.",
   "x": "Theranos promised investors $100M in 2014 revenue. The SEC says it made a little over $100,000. Then came January 2022 👇",
   "checks": [
    {
@@ -455,7 +443,7 @@
     "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
    }
   ],
-  "why": "The most gossiped-about fraud of the decade, and its verdict landed in the first week of a new year. Pure drama with a lesson anyone can use: ask for the numbers.",
+  "why": "The most gossiped-about fraud of the decade, and its verdict landed in the first week of a new year.",
   "formula": {
    "hook": "A number",
    "receipt": "SEC release and the DOJ case page",
@@ -463,18 +451,15 @@
    "catch": "She was acquitted of the patient counts; the video only says investors"
   },
   "funnel": {
-   "next": "newsletter",
-   "pinned": "The rule we live by now: a confident story isn't proof. For more like this, the free 10-minute money reset is in our bio 💌",
+   "next": "affiliate",
+   "pinned": "The machine did a small number of tests. The story did the rest. One true story like this a week, by email. The link is in our bio 💌",
    "email": "The $100 million promise",
-   "affiliate": "None.",
-   "product": "The Money Reset ($12 template, link in bio)"
+   "affiliate": "Bad Blood, John Carreyrou (book, once Amazon is approved; labelled as an ad)",
+   "product": "None"
   },
   "status": "ready",
   "poster_at": 1.2,
-  "pillar": "Money drama",
-  "format": "Money tea",
-  "series": "New Year Money Reset",
-  "episode": 2,
-  "post_day": "27 Dec"
+  "pillar": "Fakes and frauds",
+  "format": "Story"
  }
 }

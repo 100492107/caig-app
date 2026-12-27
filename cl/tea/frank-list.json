@@ -1,0 +1,413 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-investigations.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-shock-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "head": "Sold 4 million customers.\nHad 300,000.",
+   "chapter": "THE SCANDAL",
+   "line": "She sold JPMorgan over *four million* customers. She had about *three hundred thousand*.",
+   "say": "[gossipy] She sold JPMorgan over four million customers. She had about three hundred thousand.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "three",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "She said",
+       "value": "4.25M",
+       "color": "#1f8a4c"
+      },
+      "right": {
+       "label": "Really",
+       "value": "~300K",
+       "color": "#c4291f"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's not *rounding up*. That's inventing a *small country*.",
+   "say": "[dry] That's not rounding up. That's inventing a small country.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Charlie *Javice*. Her start-up was called *Frank*. It helped students fill in the form for college money.",
+   "say": "[gossipy] Charlie Javice. Her start-up was called Frank. It helped students fill in the form for college money.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "$175M",
+    "small": "the price · US Justice Dept"
+   },
+   "line": "JPMorgan wants to buy it for a *hundred and seventy-five million* dollars. So the bank asks to *check* the customers.",
+   "say": "[flat] JPMorgan wants to buy it for a hundred and seventy-five million dollars. So the bank asks to check the customers.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "check",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-phone-read-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Which is *awkward*. When most of them don't *exist*.",
+   "say": "[delighted] Which is awkward. When most of them don't exist.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-laptop-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE RECEIPT",
+   "line": "So she asks her own head of *engineering* to make a *fake* list. They're worried it's *illegal*.",
+   "say": "[dry] So she asks her own head of engineering to make a fake list. They're worried it's illegal.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And what does she *say*?",
+   "say": "[urgent] And what does she say?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-courtroom-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Roughly, the prosecutors say: we don't want to end up in *orange jumpsuits*.",
+   "say": "[deadpan] Roughly, the prosecutors say: we don't want to end up in orange jumpsuits.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "US JUSTICE DEPT · SEPT 2025",
+     "at": 0.1,
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Babe*. That's a *clue*.",
+   "say": "[shocked] Babe. That's a clue.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The engineer says *no*. So she hires someone *else* to do it. *Four point two five million* made-up rows.",
+   "say": "[flat] The engineer says no. So she hires someone else to do it. Four point two five million made-up rows.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "Four",
+     "shot": {
+      "type": "card",
+      "big": "4.25M",
+      "small": "made-up rows"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And she'd named it *Frank*. As in *honest*.",
+   "say": "[cheeky] And she'd named it Frank. As in honest.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-scandalised-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE TWIST",
+   "line": "Now she needs *real* names, fast. So she *buys* four and a half million students' details. For a *hundred and five thousand* dollars.",
+   "say": "[dry] Now she needs real names, fast. So she buys four and a half million students' details. For a hundred and five thousand dollars.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "hundred",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "JPMorgan paid",
+       "value": "$175M",
+       "color": "#1f8a4c"
+      },
+      "right": {
+       "label": "She paid",
+       "value": "$105K",
+       "color": "#c4291f"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the bank paid *millions*… for a *shopping list*.",
+   "say": "[shocked] So the bank paid millions… for a shopping list.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-courtroom-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE VERDICT",
+   "line": "A jury found her *guilty* of fraud. *Eighty-five months* in prison. She's *appealing*.",
+   "say": "[flat] A jury found her guilty of fraud. Eighty-five months in prison. She's appealing.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "29 SEPTEMBER 2025",
+     "at": 0.1,
+     "pos": "top"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "Eighty",
+     "shot": {
+      "type": "card",
+      "big": "7 YRS\n1 MO",
+      "small": "US Justice Dept"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Seven years*. In what *colour*, do we think?",
+   "say": "[cheeky] Seven years. In what colour, do we think?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "I'm not saying it. *She* already did.",
+   "say": "[deadpan] I'm not saying it. She already did.",
+   "sec": 1,
+   "fx": []
+  }
+ ],
+ "end": {
+  "title": "Who's worse here?",
+  "sub": "Vote below.",
+  "sec": 3,
+  "bg": "assets/library/both-lean-in-a.jpg",
+  "poll": [
+   "Her, obviously",
+   "The bank that didn’t check",
+   "Whoever sold the names",
+   "Calling it “Frank”"
+  ]
+ },
+ "post": {
+  "title": "She sold JPMorgan 4 million customers. She had 300,000.",
+  "hook": "She sold JPMorgan over four million customers. She had about three hundred thousand.",
+  "caption": "Charlie Javice told JPMorgan her start-up, Frank, had 4.25 million users. Prosecutors say it had about 300,000 💀 The bank paid $175 million. A jury convicted her in March 2025, and she was sentenced to 85 months in September 2025. She is appealing.",
+  "question": "Who's worse here?",
+  "hashtags": [
+   "charliejavice",
+   "jpmorgan",
+   "scandal",
+   "truestory",
+   "storytime"
+  ],
+  "youtube_title": "She sold a bank 4 million customers. She had 300,000.",
+  "pinterest_title": "The $175 million customer list that was made up",
+  "pinterest_desc": "Frank told JPMorgan it had 4.25 million users; US prosecutors say about 300,000. The story of the fake list. AI characters.",
+  "x": "She told JPMorgan her start-up had 4.25 million users. Prosecutors say about 300,000. The bank paid $175 million 👇",
+  "checks": [
+   {
+    "text": "Check the appeal: is there a ruling, a new trial or a pardon since 27 December 2026? If so, change the “She’s appealing” line before posting.",
+    "url": "https://www.courtlistener.com/docket/71907284/united-states-of-america-v-javice/"
+   },
+   {
+    "text": "Check the Justice Department release: 4.25 million against about 300,000 users; $175 million; the orange jumpsuits line; $105,000 for 4.5 million names; 85 months.",
+    "url": "https://www.justice.gov/usao-sdny/pr/startup-ceo-charlie-javice-sentenced-85-months-prison-175-million-fraud"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "why": "A liar, a huge bank, and a line about orange jumpsuits that no writer would dare make up.",
+  "formula": {
+   "hook": "A number",
+   "receipt": "US Justice Department release",
+   "loop": "What does she say to the engineer?",
+   "catch": "She is appealing; the video says so"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "“Orange jumpsuits.” The prosecutors wrote that down. One true story like this a week, by email. The link is in our bio 💌",
+   "email": "The $175 million list",
+   "affiliate": "None.",
+   "product": "None"
+  },
+  "pillar": "Fakes and frauds",
+  "status": "ready",
+  "poster_at": 1.2,
+  "format": "Story"
+ }
+}

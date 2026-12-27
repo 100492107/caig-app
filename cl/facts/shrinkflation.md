@@ -10,7 +10,6 @@ Checked 13 Dec 2026. **Recheck on posting day.** UK figures: the video says "the
 | Bread, chocolate, cereal, loo roll | Same: larger numbers of changes in "bread and cereals … sugar, jam, syrups, chocolate and confectionery" and personal care "which includes items such as toilet rolls" |
 | 85g to 80g at the same price is about 6% more | ONS, Jan 2012 to Jun 2017 article (24 Jul 2017): the 85g to 80g chocolate bar example, "you would in effect be paying 6% more". https://www.ons.gov.uk/economy/inflationandpriceindices/articles/theimpactofshrinkflationoncpihuk/january2012tojune2017 |
 | It counts as inflation | 2019 article: "If products 'shrink' in size while the price stays the same, the price has inflated" |
-| In the UK, bigger shops have to show the unit price by law | Price Marking Order 2004, art. 5: traders must show the unit price; exceptions include pre-packed constant-quantity goods in a small shop (≤280 m²). https://www.legislation.gov.uk/uksi/2004/102 |
 | "You'd notice a price going up. Would you notice five grams?" | A question, not a research claim; the +10p is illustrative |
 
 **Careful:** the 85g/80g bar is the ONS's worked example, not a named product. The 2-for-5 dot grid illustrates "2.6 times" (rounded).
@@ -23,4 +22,14 @@ Checked 13 Dec 2026. **Recheck on posting day.** UK figures: the video says "the
 | 206 in under two years | September 2015 to June 2017 is 21 months (ONS 2019 article) |
 | The 85g/80g bar is the statistics office's own worked example | ONS Jul 2017 article |
 | "Not a chocolate bar, a secret price rise" | Lila's line, matching ONS: "the price has inflated" |
-| Anywhere: divide the price by the weight, smallest number wins | Arithmetic (unit price), works in any country |
+
+## Added 27 Dec (the story ending, replacing the shelf-label advice)
+
+| Claim | Source |
+| --- | --- |
+| 2016, Toblerone, UK: same length bar, bigger gaps between the triangles | Fortune, 8 Nov 2016: "The length of the bar will stay the same, but there will be a bigger space between each chunky chocolate triangle." https://fortune.com/2016/11/08/mondelez-cuts-the-size-of-toblerone-u-k-panics/ |
+| 170g down to 150g | Same, and AP on Fox News, 8 Nov 2016: https://www.foxnews.com/world/mind-the-chocolate-gap-britons-grumble-as-toblerone-shrinks |
+| It blamed the cost of ingredients | The company's Facebook post, quoted by Fortune: "higher costs for numerous ingredients". (It also told AP the aim was to meet discount shops' prices.) |
+| "The new ingredient was air" | Lila's joke |
+
+**Don't say** the old shape came back later: we couldn't confirm it.

@@ -1,5 +1,7 @@
 # Comment replies for the first posts (12 Dec)
 
+> **Niche switched on 27 Dec 2026.** Cara and Lila now tell the true stories behind famous brands, rich families and big frauds. **`cl/stories.md` wins over this file wherever they disagree.**
+
 Joe posts these. Reply as **Cara** (dry, the number) or **Lila** (warm, the gossip), and sign with "– C" or "– L". Pin the best comment-starter on each video.
 
 ## Rules

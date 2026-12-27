@@ -1,0 +1,407 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-investigations.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shopping-bags-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "head": "Said she had €60 million.\nHad nothing.",
+   "chapter": "THE SCANDAL",
+   "line": "She told New York she had *sixty million euros*. Prosecutors said she didn't have a *cent*.",
+   "say": "[gossipy] She told New York she had sixty million euros. Prosecutors said she didn't have a cent.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "Prosecutors",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "She said",
+       "value": "€60M",
+       "color": "#1f8a4c"
+      },
+      "right": {
+       "label": "Prosecutors said",
+       "value": "“not a cent”",
+       "color": "#c4291f"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "She had *great sunglasses*, though.",
+   "say": "[dry] She had great sunglasses, though.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Anna *Delvey*. German *heiress*. Except she was Anna *Sorokin*. And there was no *fortune*.",
+   "say": "[gossipy] Anna Delvey. German heiress. Except she was Anna Sorokin. And there was no fortune.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Her dad used to drive a *truck*. She told people he was a *diplomat*. Or an *oil baron*.",
+   "say": "[flat] Her dad used to drive a truck. She told people he was a diplomat. Or an oil baron.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Pick *one*, Anna.",
+   "say": "[delighted] Pick one, Anna.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-cash-machine-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "She tipped in *hundred-dollar bills*. So when she *forgot* to pay for a cab, people laughed it off.",
+   "say": "[dry] She tipped in hundred-dollar bills. So when she forgot to pay for a cab, people laughed it off.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Because rich people are *always* forgetting their card.",
+   "say": "[cheeky] Because rich people are always forgetting their card.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-bank-vault-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE RECEIPT",
+   "line": "Then she goes for a *twenty-two million dollar* loan. For a private *arts club*. With *fake* bank papers.",
+   "say": "[flat] Then she goes for a twenty-two million dollar loan. For a private arts club. With fake bank papers.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "twenty",
+     "shot": {
+      "type": "card",
+      "big": "$22M",
+      "small": "the loan she wanted"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Tell me they said *no*.",
+   "say": "[urgent] Tell me they said no.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "They did. But one bank *did* lend her a *hundred thousand*. Over *half* went on herself, prosecutors said. In about a *month*.",
+   "say": "[dry] They did. But one bank did lend her a hundred thousand. Over half went on herself, prosecutors said. In about a month.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "In a *month*? On *what*?",
+   "say": "[shocked] In a month? On what?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-scandalised-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE TWIST",
+   "line": "Then she charters a *plane*. *Thirty-five thousand* dollars. To a shareholders' meeting. In *Nebraska*. Never paid.",
+   "say": "[deadpan] Then she charters a plane. Thirty-five thousand dollars. To a shareholders' meeting. In Nebraska. Never paid.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "Nebraska",
+     "shot": {
+      "type": "card",
+      "big": "$35,400",
+      "small": "unpaid plane bill"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "She faked being *rich*… to go to *Nebraska*?",
+   "say": "[delighted] She faked being rich… to go to Nebraska?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-courtroom-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE VERDICT",
+   "line": "Twenty nineteen. *Guilty* of stealing from banks and hotels. *Four to twelve* years. They cleared her on *two* of the charges.",
+   "say": "[flat] Twenty nineteen. Guilty of stealing from banks and hotels. Four to twelve years. They cleared her on two of the charges.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "9 MAY 2019",
+     "at": 0.1,
+     "pos": "top"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "Four",
+     "shot": {
+      "type": "card",
+      "big": "4–12 YRS",
+      "small": "New York, 2019"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Her lawyer said she had to *fake it* until she could *make it*.",
+   "say": "[dry] Her lawyer said she had to fake it until she could make it.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "I fake it *every day*. Nobody's lent me a *hundred grand*.",
+   "say": "[cheeky] I fake it every day. Nobody's lent me a hundred grand.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Good*.",
+   "say": "[deadpan] Good.",
+   "sec": 1,
+   "fx": []
+  }
+ ],
+ "end": {
+  "title": "When would you\nhave noticed?",
+  "sub": "Vote below.",
+  "sec": 3,
+  "bg": "assets/library/both-lean-in-b.jpg",
+  "poll": [
+   "The $100 tips",
+   "The “forgotten” card",
+   "The plane to Nebraska",
+   "Never. I’d be her friend"
+  ]
+ },
+ "post": {
+  "title": "The fake heiress who fooled New York",
+  "hook": "She told New York she had sixty million euros. Prosecutors said she didn't have a cent.",
+  "caption": "Anna Sorokin told New York she was Anna Delvey, a German heiress with about €60 million. Prosecutors said she had “not a cent to her name” 💀 In 2019 a jury convicted her of stealing from banks and hotels and she was sentenced to 4 to 12 years. The jury cleared her on two charges, including one about a friend's $62,000 Morocco trip.",
+  "question": "When would you have noticed?",
+  "hashtags": [
+   "annadelvey",
+   "fakeheiress",
+   "scandal",
+   "truestory",
+   "storytime"
+  ],
+  "youtube_title": "The fake heiress who fooled New York",
+  "pinterest_title": "The fake heiress: €60 million that never existed",
+  "pinterest_desc": "She tipped in $100 bills and never paid for the plane. The true story of Anna Delvey. AI characters.",
+  "x": "She told New York she had €60 million. Prosecutors said “not a cent to her name” 👇",
+  "checks": [
+   {
+    "text": "Check the Associated Press report on her sentencing: about €60 million claimed; the $100,000 loan; the $35,400 plane; guilty on eight counts, cleared on two; 4 to 12 years.",
+    "url": "https://www.voanews.com/a/fake-german-heiress-sentenced-to-4-12-years-behind-bars-/4911072.html"
+   },
+   {
+    "text": "Check the Associated Press report on the trial: the $100 tips, the truck, the “diplomat” and “oil baron”, $55,000 in a month, the lawyer’s line.",
+    "url": "https://wjla.com/news/crime/fake-heiress-life-of-luxury-left-others-footing-big-bills-03-27-2019-212349243"
+   },
+   {
+    "text": "She is still in the news. Check for anything new before posting."
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "why": "The most famous fake rich girl there is, and the detail people miss is where she flew the plane.",
+  "formula": {
+   "hook": "A number",
+   "receipt": "Associated Press court reports",
+   "loop": "Tell me they said no",
+   "catch": "The jury cleared her on two charges; the video says so"
+  },
+  "funnel": {
+   "next": "affiliate",
+   "pinned": "Nebraska. Of all the places. One true story like this a week, by email. The link is in our bio 💌",
+   "email": "The heiress with no money",
+   "affiliate": "My Friend Anna, Rachel DeLoache Williams (book, once Amazon is approved; labelled as an ad)",
+   "product": "None"
+  },
+  "pillar": "Fakes and frauds",
+  "status": "ready",
+  "poster_at": 1.2,
+  "format": "Story"
+ }
+}

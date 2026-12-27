@@ -2,26 +2,24 @@
 
 **Read this first. It is the only plan.** Everything else (B2B, Track A, Track B automation, research workers, Fanvue, the older blueprints and franchise docs) is **parked or dropped**. Don't start work from those documents unless Joe (the operator) says so.
 
-## START HERE (10 Dec): `cl/ceo.md` is the business plan
+## START HERE (27 Dec): `cl/stories.md` is the niche
 
-**`cl/ceo.md`** has the idea, vision, customer, money and goals. **`cl/launch-plan.md`** is the checklist before and after launch (Mon 14 Dec). **`cl/money-goldmine.md`** is the research, and **`cl/tea.md`** is the video format. Where this file conflicts with them, they win. The sections below the pivot (home products, Amazon, the £20 fix) are **parked**; the rules for Claude Code at the bottom still apply.
+**`cl/stories.md`** says what we make now: **the true stories behind famous brands, rich families and big frauds**, told by Cara and Lila as elite gossip. **`cl/tea.md`** is how a video is made (voice, pace, look, the minimum standard). **`cl/ceo.md`** has the vision, money and goals. **`cl/launch-plan.md`** is the checklist. Where any older file, or a section below, disagrees with `cl/stories.md`, `cl/stories.md` wins. The home products, Amazon and £20 fix sections below are **parked**; the rules for Claude Code at the bottom still apply.
 
-## THE PIVOT (Joe, 10 Dec): money tea. This overrides anything below that conflicts.
+## THE NICHE (Joe, 27 Dec): true stories with money in them. This overrides anything below that conflicts.
 
-Joe showed THE DEPOSIT to 20 people he knows. They said "I don't care about that." What did land: **Cara and Lila look and sound like elite gossipers.** So they tell the tea, but about something useful.
+Joe: "switch niches immediately and delete all previous videos which aren't about it."
 
-- **Niche: money tea, worldwide.** Money stuff everyone *should* know but finds too boring or too serious to learn: how investing, stocks and markets actually work, the drama behind money stories (collapses, scandals, billionaires, bubbles), how companies price and trick you, inflation, interest, fees, subscriptions. **Topics must work for a viewer anywhere** (Joe, 10 Dec); country-specific rules (UK council tax and the like) only when a video says which country. The format and rules are in `cl/tea.md`.
-- **Saving, using and making money (Joe, 12 Dec):** also in scope: saving money, using money well, how to make more, high-income skills. **Plain words:** every bit of jargon is explained or swapped for an everyday word, so anyone understands it first time (`cl/tea.md`).
-- **Even and random mix (Joe, 13 Dec; replaces Make more at 55%):** the six pillars (Make more, They're getting you, Nobody told us, Money drama, Skint glow-up, The feeling) get about one video in six each. The next pillar is picked at random from the ones furthest behind, never the same twice in a row, when making and when posting. Make more's playbook is `cl/make-more.md`.
-- **Every post holds, earns and leads somewhere (Joe, 12 Dec):** the target is 90% still watching at 10 seconds, every video over 60 seconds, and one next step per video (newsletter, labelled affiliate or our product). Rules: `cl/tea.md`, "The money post". The Studio (`cl/app/studio`) shows each video's money path.
-- **The minimum standard (Joe, 14 Dec):** every video meets the table in `cl/tea.md`, "THE MINIMUM STANDARD" (fast normal voice, no gaps, claim-first hook, pictures holding 2.5–4s, small phrase captions). `npm run tea` checks it; never ship below it.
-- **No catchphrases about "tea"** (Joe, 10 Dec). Never "I have tea" or "Comment TEA". The tone, the pace and the hook make it gossip.
-- **Their ages:** Lila is 21, Cara is 22. They're not advisers; they're two girls who know the story and tell it well.
-- **Length:** 60–75 seconds (TikTok Creator Rewards only pays on videos over 1 minute). Every video stands alone. THE DEPOSIT serial is **parked**.
-- **Look:** the reference-video style. A few pictures per video, edited every second: keyword captions, date and amount pills, recolouring specific things, ticks and crosses, a number badge, checklists, and a sound on every change. The talking faces use the aligned mouth shapes.
-- **Money:** TikTok Creator Rewards and YouTube ad revenue; the email list; labelled affiliate links; later, our own digital product.
-- **Investing is in scope (Joe, 10 Dec).** Fair, clear, not misleading, the FCA's standard: explain how things work, tell the real stories, show the risks as plainly as the upside. Never tell a viewer what to buy or sell, never promise returns, no personal advice. A paid or affiliate link to an investment, trading or crypto product goes only through the firm's own approved promotion, labelled as an ad, with its risk warning; check with Joe first. Every fact is checked on a primary source on the day and logged.
-- **Still true:** Joe posts, Claude Code drafts; nothing is invented; AI labels in every caption and platform setting.
+- **Five pillars, even shares, random order:** Fakes and frauds, Family feuds, Company secrets, Wild money, Who really made it. Never the same one twice in a row, when making or posting.
+- **Stories, never advice.** No "the bit for you", no checklists, no "you should", no budgeting, saving, pay or job tips. YouTube won't pay channels whose AI characters give advice about money.
+- **Real people:** only what a court, a regulator, a company's own record or a serious news report shows. Guilty only after a verdict or plea. Say what's undecided or appealed. Never a made-up picture of a real person. Recheck on posting day.
+- **The tone (Joe, 10 and 20 Dec):** elite gossipers. Lila opens on the most scandalous fact, Cara has the receipts, they react to each other. **No catchphrases about "tea".** Topics work for a viewer anywhere.
+- **Plain words (Joe, 12 Dec):** every bit of jargon is explained or swapped for an everyday word.
+- **Every post holds, earns and leads somewhere (Joe, 12 Dec):** 90% still watching at 10 seconds is the target, every video is over 60 seconds, and there's one next step: the email list (one true story a week), or the book behind the story, labelled as an ad.
+- **The minimum standard (Joe, 14 Dec):** the table in `cl/tea.md`. `npm run tea` checks it; never ship below it.
+- **Their ages:** Lila is 21, Cara is 22. They're two friends who know the story, never experts.
+- **Money stories involving investing:** fair and clear, never what to buy or sell, never promised returns. Links to investment, trading or crypto products stay out.
+- **Still true:** Joe posts, Claude Code drafts; nothing is invented; every fact is checked on the day and logged; AI labels in every caption and platform setting.
 
 ## What we're building
 

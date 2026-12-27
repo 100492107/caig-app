@@ -1,5 +1,7 @@
 # The goldmine: the people who hate money content but need it most (research, 10 Dec 2026)
 
+> **Niche switched on 27 Dec 2026.** Cara and Lila now tell the true stories behind famous brands, rich families and big frauds. **`cl/stories.md` wins over this file wherever they disagree.** This research is **parked**.
+
 ## The pain is huge, and it's everywhere
 
 - **Most adults never learned this.** About 1 in 3 adults worldwide is financially literate (S&P Global FinLit survey of 150,000 people in 140+ countries; old data from 2014, but nothing newer covers the world).

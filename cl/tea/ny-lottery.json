@@ -278,7 +278,6 @@
     ],
     "cuts": false
    },
-   "chapter": "THE BIT FOR YOU",
    "line": "So it's not *how much* you get. It's what happens *after*.",
    "say": "[thoughtful] So it's not how much you get. It's what happens after.",
    "sec": 1,
@@ -295,8 +294,8 @@
     ],
     "cuts": false
    },
-   "line": "Which is why a *plan* beats a *jackpot*. Ten minutes. *Free*. It's in our bio.",
-   "say": "[dry] Which is why a plan beats a jackpot. Ten minutes. Free. It's in our bio.",
+   "line": "The jackpot bought them *time*. It didn't buy a different *ending*.",
+   "say": "[dry] The jackpot bought them time. It didn't buy a different ending.",
    "sec": 1,
    "fx": []
   },
@@ -355,14 +354,14 @@
  "post": {
   "title": "\"70% of lottery winners go broke\" is fake. The real study is worse.",
   "hook": "Seventy percent of lottery winners go bankrupt. Everyone knows that.",
-  "caption": "\"70% of lottery winners go bankrupt\" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners. A plan beats a jackpot. Not financial advice.",
+  "caption": "\"70% of lottery winners go bankrupt\" 👀 The charity it's credited to (NEFE) said in 2018 the stat isn't theirs and isn't backed by research. The twist: a study of Florida lottery winners found $50K–$150K wins only postponed bankruptcy; within five years big winners were about as likely to file as tiny winners.",
   "question": "Jackpot tomorrow. What do you do first?",
   "hashtags": [
-   "money",
    "lottery",
-   "moneytok",
-   "myths",
-   "personalfinance"
+   "jackpot",
+   "truestory",
+   "storytime",
+   "mythbusting"
   ],
   "youtube_title": "\"70% of lottery winners go broke\" is fake. The real study is worse.",
   "pinterest_title": "The lottery bankruptcy myth (and the real study)",
@@ -390,17 +389,14 @@
   },
   "funnel": {
    "next": "newsletter",
-   "pinned": "A plan beats a jackpot. For more like this, the free 10-minute money reset is in our bio 💌",
+   "pinned": "Everyone repeats that number. Nobody checked it. One true story like this a week, by email. The link is in our bio 💌",
    "email": "The lottery stat nobody checked",
-   "affiliate": "None. Never link gambling or lottery products.",
-   "product": "The Money Reset ($12 template, link in bio)"
+   "affiliate": "None.",
+   "product": "None"
   },
   "status": "ready",
   "poster_at": 1.2,
-  "pillar": "Money drama",
-  "format": "Money tea",
-  "series": "New Year Money Reset",
-  "episode": 5,
-  "post_day": "30 Dec"
+  "pillar": "Wild money",
+  "format": "Story"
  }
 }

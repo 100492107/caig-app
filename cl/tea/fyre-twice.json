@@ -1,0 +1,437 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-investigations.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-shock-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "head": "Lost investors $24M.\nGot caught. Did it again.",
+   "chapter": "THE SCANDAL",
+   "line": "He conned *investors* out of twenty-four *million* dollars. Then he got *caught*. And did it *again*.",
+   "say": "[gossipy] He conned investors out of twenty-four million dollars. Then he got caught. And did it again.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-eyeroll-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "While he was out waiting for *court*. You've got to admire the *diary management*.",
+   "say": "[dry] While he was out waiting for court. You've got to admire the diary management.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Billy *McFarland*. *Fyre* Festival. A luxury weekend in the *Bahamas*.",
+   "say": "[gossipy] Billy McFarland. Fyre Festival. A luxury weekend in the Bahamas.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The festival was the *famous* bit. The money was in his *app*. It let you book *celebrities*.",
+   "say": "[flat] The festival was the famous bit. The money was in his app. It let you book celebrities.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And was anyone *booking* them?",
+   "say": "[urgent] And was anyone booking them?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-phone-read-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE RECEIPT",
+   "line": "He showed investors over *two thousand five hundred* bookings. In *one month*. The real number was *sixty*. In the whole *year*.",
+   "say": "[dry] He showed investors over two thousand five hundred bookings. In one month. The real number was sixty. In the whole year.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "real",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "He said, 1 month",
+       "value": "2,500+",
+       "color": "#1f8a4c"
+      },
+      "right": {
+       "label": "Really, 1 year",
+       "value": "60",
+       "color": "#c4291f"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Sixty*. That's not a business. That's a *birthday party*.",
+   "say": "[delighted] Sixty. That's not a business. That's a birthday party.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "He said those bookings made *millions*. In about a year, they made *fifty-seven thousand* dollars.",
+   "say": "[flat] He said those bookings made millions. In about a year, they made fifty-seven thousand dollars.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "fifty",
+     "shot": {
+      "type": "card",
+      "big": "$57,443",
+      "small": "US Justice Dept"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And the *festival*?",
+   "say": "[shocked] And the festival?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-facepalm-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Cancelled*. He'd told investors there was *insurance* for that. There *wasn't*.",
+   "say": "[deadpan] Cancelled. He'd told investors there was insurance for that. There wasn't.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE TWIST",
+   "line": "So he gets *arrested*. And *surely* now he stops.",
+   "say": "[urgent] So he gets arrested. And surely now he stops.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "SUMMER 2017",
+     "at": 0.1,
+     "pos": "lower"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-slow-turn-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "He starts selling *tickets*. The *Met Gala*. *Coachella*. A team dinner with *LeBron James*. None of them *existed*.",
+   "say": "[flat] He starts selling tickets. The Met Gala. Coachella. A team dinner with LeBron James. None of them existed.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "None",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/scene-city-night-a.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     },
+     "fx": [
+      {
+       "type": "stamp",
+       "text": "NOT REAL",
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Who on earth would *buy* one?",
+   "say": "[shocked] Who on earth would buy one?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "People who'd bought tickets to *Fyre*.",
+   "say": "[deadpan] People who'd bought tickets to Fyre.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Shut up*. The *same people*? *Twice*?",
+   "say": "[scandalised] Shut up. The same people? Twice?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-courtroom-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE VERDICT",
+   "line": "October twenty eighteen. *Six years* in prison. The prosecutor said empty promises don't lead to *champagne*.",
+   "say": "[flat] October twenty eighteen. Six years in prison. The prosecutor said empty promises don't lead to champagne.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "11 OCTOBER 2018",
+     "at": 0.1,
+     "pos": "top"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "Six",
+     "shot": {
+      "type": "card",
+      "big": "6 YEARS",
+      "small": "federal prison · US Justice Dept"
+     }
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "I'd have bought the *LeBron* one.",
+   "say": "[cheeky] I'd have bought the LeBron one.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "I *know* you would.",
+   "say": "[deadpan] I know you would.",
+   "sec": 1,
+   "fx": []
+  }
+ ],
+ "end": {
+  "title": "Fyre, 2017.\nWould you have gone?",
+  "sub": "Vote below.",
+  "sec": 3,
+  "bg": "assets/library/both-laugh-b.jpg",
+  "poll": [
+   "Already packed",
+   "Only if it was free",
+   "Never. Look at it",
+   "I’d have gone twice"
+  ]
+ },
+ "post": {
+  "title": "Fyre Festival: he got caught, then did it again",
+  "hook": "He conned investors out of twenty-four million dollars. Then he got caught. And did it again.",
+  "caption": "Fyre Festival's founder cost at least 80 investors more than $24 million. Then, while he was out waiting for court, he sold tickets to the Met Gala, Coachella and a dinner with LeBron James that didn't exist, some of them to people who'd bought Fyre tickets 💀 Billy McFarland pleaded guilty and got 6 years in October 2018.",
+  "question": "Would you have gone?",
+  "hashtags": [
+   "fyrefestival",
+   "billymcfarland",
+   "scandal",
+   "truestory",
+   "storytime"
+  ],
+  "youtube_title": "He got caught over Fyre Festival. Then he did it again.",
+  "pinterest_title": "What Fyre Festival’s founder did after he got caught",
+  "pinterest_desc": "2,500 bookings claimed, 60 real, then fake tickets sold to the same people. From the US Justice Department. AI characters.",
+  "x": "He lost Fyre investors $24 million, got arrested, then sold fake Met Gala tickets to people who’d bought Fyre tickets 👇",
+  "checks": [
+   {
+    "text": "Check the Justice Department release: 80 investors and over $24 million; 2,500 bookings against 60; $57,443; no cancellation insurance; fake tickets while on pretrial release; 6 years.",
+    "url": "https://www.justice.gov/usao-sdny/pr/william-mcfarland-sentenced-6-years-prison-manhattan-federal-court-engaging-multiple"
+   },
+   {
+    "text": "He has served his sentence. Check for anything new about him before posting."
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "why": "Everyone knows the cheese sandwich. Hardly anyone knows he went back to the same customers.",
+  "formula": {
+   "hook": "A fight with common sense",
+   "receipt": "US Justice Department release",
+   "loop": "Surely now he stops",
+   "catch": "He pleaded guilty, so there is nothing disputed in here"
+  },
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "The same people. Twice. One true story like this a week, by email. The link is in our bio 💌",
+   "email": "The man who sold Fyre twice",
+   "affiliate": "None.",
+   "product": "None"
+  },
+  "pillar": "Fakes and frauds",
+  "status": "ready",
+  "poster_at": 1.2,
+  "format": "Story"
+ }
+}

@@ -17,9 +17,10 @@ A request with `kind: "remake"` (or an issue whose body has a `Remake:` line) is
 2. **Claim it.** Set the doc to `making` (or add the `making` label to the issue) before starting, so two runs never make the same batch.
 3. **Pick the topics.**
    - With a topic: make N different videos about it.
-   - Without one: the six pillars get even shares (about 1 in 6 each, `cl/tea.md`). For each video, count the pillars in `cl/app/studio/posts.json` plus the videos already picked for this batch, take the pillars that are furthest behind, and pick one of them **at random** (for example `shuf -n1`). Never the same pillar twice in a row. Then pick a topic in that pillar (`cl/make-more.md` for Make more, `cl/tea.md` and `cl/money-goldmine.md` for the rest).
+   - Without one: the five pillars in `cl/stories.md` get even shares (about 1 in 5 each). For each video, count the pillars in `cl/app/studio/posts.json` plus the videos already picked for this batch, take the pillars that are furthest behind, and pick one of them **at random** (for example `shuf -n1`). Never the same pillar twice in a row.
+   - It must be a true story that fits `cl/stories.md`. If Joe's topic is advice or a money basic, find the true story behind it and say so in the note.
    - Skip anything already in `cl/tea/`.
-4. **Write each video** as `cl/tea/<id>.json`, built like the existing ones. It needs a `post` block with pillar, why, formula and funnel, and the rules in `cl/tea.md` apply: the claim in the first frame, proof by 0:10, 60–75 seconds, one next step, plain words, no "tea" catchphrases.
+4. **Write each video** as `cl/tea/<id>.json`, built like the existing ones. It needs a `post` block with pillar, why, formula and funnel, and the rules in `cl/stories.md` and `cl/tea.md` apply (a story, never advice; only what courts, regulators, company records or serious news show about real people): the claim in the first frame, proof by 0:10, 60–75 seconds, one next step, plain words, no "tea" catchphrases.
 5. **Check every fact** on a primary source today, and log it in `cl/facts/<id>.md` with links. If a fact can't be checked, change the script or drop the topic. Never invent anything.
    - Investing videos follow the fair, clear and not misleading standard: no buy or sell advice, no promised returns.
    - Pay figures come only from BLS or ONS.

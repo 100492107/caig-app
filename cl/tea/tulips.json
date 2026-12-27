@@ -718,38 +718,11 @@
     ],
     "cuts": false
    },
-   "line": "So the bit for you: a money story you've heard a *hundred times* can still be *wrong*.",
+   "line": "So if she's right, the most famous money crash in history… was mostly *gossip*.",
    "sec": 1,
-   "say": "[warm] So the bit for you: a money story you've heard a hundred times can still be wrong.",
+   "say": "[dry] So if she's right, the most famous money crash in history… was mostly gossip.",
    "fx": [],
-   "cuts": [
-    {
-     "on": "hundred",
-     "shot": {
-      "type": "card",
-      "big": "100×"
-     }
-    },
-    {
-     "on": "wrong",
-     "shot": {
-      "type": "still",
-      "src": "assets/library/cara-slow-turn-b.jpg",
-      "focus": [
-       0.5,
-       0.3
-      ],
-      "cuts": false
-     },
-     "fx": [
-      {
-       "type": "mark",
-       "ok": false,
-       "at": 0.2
-      }
-     ]
-    }
-   ]
+   "cuts": []
   },
   {
    "who": "lila",
@@ -762,34 +735,11 @@
     ],
     "cuts": false
    },
-   "line": "Check *who's* telling it… and what they want you to *feel*.",
+   "line": "Four hundred years of gossip. About *flowers*. Honestly? I *respect* it.",
    "sec": 1,
-   "say": "[serious] Check who's telling it… and what they want you to feel.",
+   "say": "[delighted] Four hundred years of gossip. About flowers. Honestly? I respect it.",
    "fx": [],
-   "cuts": [
-    {
-     "on": "who",
-     "shot": {
-      "type": "card",
-      "big": "WHO?"
-     }
-    },
-    {
-     "on": "feel",
-     "shot": {
-      "type": "card",
-      "big": "WHY?"
-     },
-     "fx": [
-      {
-       "type": "pill",
-       "text": "FEAR SELLS",
-       "at": 0.2,
-       "pos": "lower"
-      }
-     ]
-    }
-   ]
+   "cuts": []
   },
   {
    "who": "lila",
@@ -818,14 +768,14 @@
  "post": {
   "title": "Tulip mania: the famous crash that mostly didn't happen",
   "hook": "A sailor ate a tulip bulb and got thrown in prison.",
-  "caption": "Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from, and the bit for you.",
+  "caption": "Tulip mania is called the first financial bubble: bulbs worth mansions, a crash in February 1637, everyone ruined. Historian Anne Goldgar went through the archives and couldn't find anybody who went bankrupt. Where the legend really came from.",
   "question": "What money 'fact' did you grow up believing?",
   "hashtags": [
-   "money",
-   "history",
    "tulipmania",
-   "moneytok",
-   "personalfinance"
+   "history",
+   "truestory",
+   "storytime",
+   "historytok"
   ],
   "youtube_title": "Tulip mania mostly didn't happen (what historians found)",
   "pinterest_title": "Tulip mania: the bubble story that's mostly a myth",
@@ -842,7 +792,7 @@
   ],
   "status": "ready",
   "poster_at": 1.2,
-  "pillar": "Money drama",
+  "pillar": "Wild money",
   "why": "A money myth busted from a historian's archive work. Pure follow-bait: surprising and shareable.",
   "formula": {
    "hook": "A secret",
@@ -851,11 +801,12 @@
    "catch": "Bubbles are real, just not this version"
   },
   "funnel": {
-   "next": "newsletter",
-   "pinned": "Turns out most of the tulip story was made up later. More money myths, checked properly: Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
+   "next": "affiliate",
+   "pinned": "Turns out most of the tulip story was made up later. One true story like this a week, by email. The link is in our bio 💌",
    "email": "The tulip crash that (mostly) didn't happen",
-   "affiliate": "None",
-   "product": "None: this one is for follows"
-  }
+   "affiliate": "Tulipmania, Anne Goldgar (book, once Amazon is approved; labelled as an ad)",
+   "product": "None"
+  },
+  "format": "Story"
  }
 }

@@ -1,0 +1,105 @@
+{
+ "id": "two-homes",
+ "title": "Biscuit has two homes",
+ "status": "storyboard",
+ "is_ad": false,
+ "shape": "A pet and its owner in four quick shots; the twist is in the last one. Shape only: the characters, story, words and pictures are ours.",
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-jaunty-gumption.mp3",
+  "vol": 0.18
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "shots": [
+  {
+   "seconds": 3,
+   "clip": "assets/clips/two-homes/1.mp4",
+   "ref": "assets/flow/biscuit-judging.jpg",
+   "start": "Biscuit, the ginger cat, sitting by an empty bowl in the kitchen of Flat 4B, looking up with huge sad eyes. Same stylised, warm, collage-textured 3D look and the same face as our reference picture. 9:16, no text in the picture.",
+   "motion": "He looks at the bowl, then up at us, and slowly blinks. Camera pushes in gently.",
+   "captions": [
+    {
+     "text": "He told us he was\n*starving*.",
+     "from": 0,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "seconds": 4,
+   "clip": "assets/clips/two-homes/2.mp4",
+   "ref": "assets/library/cara-explain-a.jpg",
+   "start": "Cara kneeling in the kitchen, putting a full bowl of cat food down in front of Biscuit. Same stylised, warm, collage-textured 3D look and the same face as our reference picture. 9:16, no text in the picture.",
+   "motion": "She sets the bowl down and strokes his head once. He starts to eat at once.",
+   "captions": [
+    {
+     "text": "So we fed him.\nEvery night.",
+     "from": 0.3,
+     "to": 3.6
+    }
+   ]
+  },
+  {
+   "seconds": 3,
+   "clip": "assets/clips/two-homes/3.mp4",
+   "ref": "assets/library/lila-lean-in-a.jpg",
+   "start": "Night. Lila leaning at the window of the flat, looking across at the lit window next door. Same stylised, warm, collage-textured 3D look and the same face as our reference picture. 9:16, no text in the picture.",
+   "motion": "She leans closer to the glass and her mouth falls open.",
+   "captions": [
+    {
+     "text": "Then Lila looked\nnext door.",
+     "from": 0.2,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "seconds": 4,
+   "clip": "assets/clips/two-homes/4.mp4",
+   "ref": "assets/flow/biscuit-judging.jpg",
+   "start": "Seen through a lit window at night: Biscuit on a velvet cushion beside a very full silver bowl, in a cosy living room. Same stylised, warm, collage-textured 3D look and the same face as our reference picture. 9:16, no text in the picture.",
+   "motion": "He is eating calmly. He stops, turns his head and looks straight at us. He does not look sorry.",
+   "captions": [
+    {
+     "text": "Two homes. Two dinners.\n*Zero* shame.",
+     "from": 1.2,
+     "to": 4
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "Biscuit has two homes",
+  "hook": "He told us he was starving",
+  "caption": "The longest-running fraud on our street. Biscuit isn't even our cat.",
+  "question": "What has your cat lied to you about?",
+  "hashtags": [
+   "catsoftiktok",
+   "catstory",
+   "storytime",
+   "scammer"
+  ],
+  "youtube_title": "Our cat was living a double life",
+  "pinterest_title": "The cat with two homes",
+  "pinterest_desc": "A very small fraud, in four shots.",
+  "x": "The longest-running fraud on our street. He isn't even our cat.",
+  "why": "Our whole niche in 14 seconds: a liar, a victim and getting caught. The cat makes it easy to share.",
+  "pillar": "Fakes and frauds",
+  "series": "Remakes",
+  "checks": [
+   {
+    "text": "No facts to recheck: it's a made-up story about our cartoon cat."
+   },
+   {
+    "text": "Switch on the platform's AI-content setting."
+   }
+  ],
+  "funnel": {
+   "next": "newsletter",
+   "pinned": "The humans do it with banks. One true story a week, by email. The link is in our bio 💌",
+   "email": "The cat with two homes",
+   "affiliate": "None.",
+   "product": "None"
+  },
+  "poster_at": 1.2
+ }
+}

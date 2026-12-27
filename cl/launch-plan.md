@@ -1,5 +1,7 @@
 # Launch plan: the foundations before video 1
 
+> **Niche switched on 27 Dec 2026.** Cara and Lila now tell the true stories behind famous brands, rich families and big frauds. **`cl/stories.md` wins over this file wherever they disagree.**
+
 ## START HERE: what's left before the first post (updated Sat 12 Dec)
 
 Launch is **Mon 14 Dec**. Everything below has to be ✓ by Sunday night. If something on Claude's list slips, we launch anyway; if something on Joe's list slips, it's usually a blocker (labels, sign-in, facts).
@@ -96,17 +98,13 @@ Waiting until *everything* is built would mean launching into January with no da
 
 | # | Video | Pillar |
 | --- | --- | --- |
-| 1 | "They got 119% back and still lost" (FTX), already written | Drama |
-| 2 | "Free trial. Says who." | They're getting you |
-| 3 | "Why your bank app gives you anxiety" | The feeling |
-| 4 | "The £5-a-day lie" (the latte myth, with real maths) | Nobody told us |
-| 5 | "Cara's no-buy week, day by day" | Skint glow-up |
+| 1 | "She sold JPMorgan 4 million customers. She had 300,000." (`frank-list`) | Fakes and frauds |
+| 2 | "The family fight that made Adidas and Puma" (`adidas-puma`) | Family feuds |
+| 3 | "She invented Monopoly first. She got $500." (`monopoly-lizzie`) | Who really made it |
+| 4 | "Your chocolate bar got smaller" (`shrinkflation`) | Company secrets |
+| 5 | "Fyre Festival: he got caught, then did it again" (`fyre-twice`) | Fakes and frauds |
 
 For each video, Claude does the script, the fact log and the render, and writes a caption pack for TikTok, Instagram, Shorts and Pinterest. Joe approves, checks the facts, and watches each video once.
-
-**Plus 5 slideshows** to test hooks cheaply. For example:
-- "5 money things nobody taught you"
-- "Subscriptions ranked by how much they betray you"
 
 ### D. Capture every interested viewer
 

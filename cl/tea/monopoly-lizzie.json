@@ -1,0 +1,425 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-investigations.mp3",
+  "vol": 0.24
+ },
+ "credits": "Music: Kevin MacLeod (incompetech.com), CC BY 4.0. Sound effects from the licensed library in assets/sounds (see CREDITS.md).",
+ "inset": false,
+ "gap": 0.05,
+ "beats": [
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-shock-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "head": "He got millions.\nShe got $500.",
+   "chapter": "THE SCANDAL",
+   "line": "The man *famous* for inventing Monopoly became a *millionaire*. The woman who got there *first* got *five hundred dollars*.",
+   "say": "[scandalised] The man famous for inventing Monopoly became a millionaire. The woman who got there first got five hundred dollars.",
+   "sec": 1,
+   "fx": [],
+   "cuts": [
+    {
+     "on": "five",
+     "shot": {
+      "type": "split",
+      "left": {
+       "label": "Him",
+       "value": "MILLIONS",
+       "color": "#1f8a4c"
+      },
+      "right": {
+       "label": "Her",
+       "value": "$500",
+       "color": "#c4291f"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smirk-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And her game was *about* greedy landlords. You couldn't *write* it.",
+   "say": "[dry] And her game was about greedy landlords. You couldn't write it.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-lean-in-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Lizzie *Magie*. Nineteen oh-*four*. She patents a board game called the *Landlord's* Game.",
+   "say": "[gossipy] Lizzie Magie. Nineteen oh-four. She patents a board game called the Landlord's Game.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "US PATENT 748,626 · 1904",
+     "at": 0.1,
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "You go round and *round*. You buy *property*. There are *four* railroads. And a corner that says go to *jail*.",
+   "say": "[flat] You go round and round. You buy property. There are four railroads. And a corner that says go to jail.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-gasp-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "That's… *Monopoly*.",
+   "say": "[shocked] That's… Monopoly.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-smug-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "*Thirty years* before Monopoly.",
+   "say": "[deadpan] Thirty years before Monopoly.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-notebook-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And she made it to show that landlords were the *problem*?",
+   "say": "[gossipy] And she made it to show that landlords were the problem?",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-explain-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE RECEIPT",
+   "line": "*Two* sets of rules. One where *everyone* does well. One where you *crush* your friends. Guess which one people *liked*.",
+   "say": "[dry] Two sets of rules. One where everyone does well. One where you crush your friends. Guess which one people liked.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-point-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "The *crushing*. Obviously.",
+   "say": "[delighted] The crushing. Obviously.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/both-lean-in-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So people make *copies* at home. And in nineteen thirty-two, a man called Charles *Darrow* plays one at a friend's.",
+   "say": "[flat] So people make copies at home. And in nineteen thirty-two, a man called Charles Darrow plays one at a friend's.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "1932",
+     "at": 0.1,
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-whisper-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And he *loves* it.",
+   "say": "[gossipy] And he loves it.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-scandalised-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "chapter": "THE TWIST",
+   "line": "He's lost his *job*. So he sells it. As *his* idea. And Parker Brothers *buys* it.",
+   "say": "[dry] He's lost his job. So he sells it. As his idea. And Parker Brothers buys it.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-phone-horror-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "And then they find out about *her*.",
+   "say": "[urgent] And then they find out about her.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/scene-doormat-bills-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "So the *boss* goes to see her himself. He buys her patent for *five hundred dollars*. And *no* share of the sales.",
+   "say": "[flat] So the boss goes to see her himself. He buys her patent for five hundred dollars. And no share of the sales.",
+   "sec": 1,
+   "fx": [
+    {
+     "type": "pill",
+     "text": "NOVEMBER 1935",
+     "at": 0.1,
+     "pos": "top"
+    }
+   ],
+   "cuts": [
+    {
+     "on": "five",
+     "shot": {
+      "type": "card",
+      "big": "$500",
+      "small": "and no royalties · British Library"
+     }
+    }
+   ]
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "card",
+    "big": "1.75M",
+    "small": "sets sold in 1936 · British Library"
+   },
+   "line": "The next year, it sells over *one point seven million*.",
+   "say": "[deadpan] The next year, it sells over one point seven million.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-sit-down-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "She lost at *Monopoly*. Before it even *existed*.",
+   "say": "[shocked] She lost at Monopoly. Before it even existed.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-facepalm-b.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "It only came out in the *seventies*. When the owners went after a professor for a game called *Anti*-Monopoly.",
+   "say": "[flat] It only came out in the seventies. When the owners went after a professor for a game called Anti-Monopoly.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "lila",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Dev would've *loved* her game.",
+   "say": "[cheeky] Dev would've loved her game.",
+   "sec": 1,
+   "fx": []
+  },
+  {
+   "who": "cara",
+   "shot": {
+    "type": "still",
+    "src": "assets/library/cara-tea-sip-a.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cuts": false
+   },
+   "line": "Not the *nice* version.",
+   "say": "[deadpan] Not the nice version.",
+   "sec": 1,
+   "fx": []
+  }
+ ],
+ "end": {
+  "title": "Who ruins\ngame night?",
+  "sub": "Vote below.",
+  "sec": 3,
+  "bg": "assets/library/both-laugh-b.jpg",
+  "poll": [
+   "Me. I’m the problem",
+   "My mum",
+   "Whoever’s the banker",
+   "We’re not allowed to play"
+  ]
+ },
+ "post": {
+  "title": "She invented Monopoly first. She got $500.",
+  "hook": "The man famous for inventing Monopoly became a millionaire. The woman who got there first got five hundred dollars.",
+  "caption": "Lizzie Magie patented The Landlord's Game in 1904: property to buy, four railroads, a Go to Jail corner. Three decades later Charles Darrow sold a home-made version to Parker Brothers as his own idea. She got $500 and no royalties 🎩 Source: the British Library's patents curator.",
+  "question": "Who ruins game night?",
+  "hashtags": [
+   "monopoly",
+   "boardgames",
+   "history",
+   "truestory",
+   "storytime"
+  ],
+  "youtube_title": "She invented Monopoly first. She got $500.",
+  "pinterest_title": "The woman who got $500 for Monopoly",
+  "pinterest_desc": "Lizzie Magie patented The Landlord’s Game in 1904, three decades before Monopoly. The true story. AI characters.",
+  "x": "The man famous for inventing Monopoly became a millionaire. The woman who patented it first got $500 👇",
+  "checks": [
+   {
+    "text": "Check the British Library’s account: the 1904 patent, two sets of rules, Darrow in 1932, $500 and no royalties, 1,751,000 sold in 1936, the Anti-Monopoly case.",
+    "url": "https://www.bl.uk/stories/blogs/posts/lizzie-magie-and-the-history-of-monopoly"
+   },
+   {
+    "text": "Check the National Women’s History Museum’s account agrees.",
+    "url": "https://www.womenshistory.org/stories/articles/monopolys-lost-female-inventor"
+   },
+   {
+    "text": "Switch on the platform's AI-content setting, and post the TikTok poll with the same four answers."
+   }
+  ],
+  "why": "Everyone has a Monopoly argument, and it turns out the game started with one.",
+  "formula": {
+   "hook": "A number and an injustice",
+   "receipt": "The British Library’s patents curator",
+   "loop": "And then they find out about her",
+   "catch": "Darrow and others did add to the look of the game; her patent came first"
+  },
+  "funnel": {
+   "next": "affiliate",
+   "pinned": "Justice for Lizzie Magie. One true story like this a week, by email. The link is in our bio 💌",
+   "email": "The $500 board game",
+   "affiliate": "The Monopolists, Mary Pilon (book, once Amazon is approved; labelled as an ad)",
+   "product": "None"
+  },
+  "pillar": "Who really made it",
+  "status": "ready",
+  "poster_at": 1.2,
+  "format": "Story"
+ }
+}

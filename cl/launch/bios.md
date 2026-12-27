@@ -1,4 +1,48 @@
-# Bios for every platform (draft, 10 Dec)
+# Bios for every platform
+
+**Use these (27 Dec, for the new niche).** Joe posts them.
+
+**TikTok (77 characters)**
+```
+True stories: frauds, feuds and famous brands 👀 AI characters, checked facts.
+```
+
+**Instagram**
+```
+The true story behind the brands you love, told like gossip 👀
+Frauds · family feuds · who really made it
+AI-generated characters · Every fact checked
+👇 One true story a week, by email
+```
+
+**X**
+```
+The true stories behind famous brands, rich families and big frauds. Told like gossip, every fact checked. AI-generated characters.
+```
+
+**Facebook**
+```
+True stories about famous brands, rich families and big frauds. AI characters.
+```
+
+**Pinterest**
+```
+Cara (22) and Lila (21) tell the true stories behind famous brands, rich families and big frauds, like gossip. Every fact is checked. AI-generated characters.
+```
+
+**YouTube**
+```
+Cara (22) and Lila (21) tell the true stories behind famous brands, rich families and big frauds, the way your best friend tells you gossip.
+
+Fake heiresses. Brothers who stopped speaking and built two empires. The woman who got $500 for Monopoly. A new short most days.
+
+Cara and Lila are AI-generated characters. Every fact is checked against court records, regulators or serious reporting. Nothing here is financial advice.
+```
+
+---
+
+# Older bios (don't use: these are for the old niche)
+
 
 Joe posts these. Each one says the characters are AI and that it's not financial advice. The link goes to caraandlila.com once the sign-up page is live.
 

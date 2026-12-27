@@ -300,7 +300,7 @@ const PNAME = Object.fromEntries(PLAT.map(([k, n]) => [k, n]));
 const METRICS = [['hold10', 'Still watching at 0:10, %'], ['views', 'Views'], ['likes', 'Likes'], ['comments', 'Comments'], ['shares', 'Shares'], ['saves', 'Saves'], ['follows', 'New follows'], ['watch', 'Watched to the end, %']];
 const LAUNCH = new Date(2026, 11, 14);
 const PER_DAY = 3, BANK_GOAL = 5, HOLD_GOAL = 90;
-const PILLARS = ['Make more', 'They’re getting you', 'Nobody told us', 'Money drama', 'Skint glow-up', 'The feeling'].map((n) => [n, 17]); // even shares (Joe, 13 Dec)
+const PILLARS = ['Fakes and frauds', 'Family feuds', 'Company secrets', 'Wild money', 'Who really made it'].map((n) => [n, 20]); // even shares (cl/stories.md, 27 Dec)
 const pkey = (s) => String(s || '').replace(/[’']/g, '').toLowerCase();
 const GOALS = [
   { label: '10 videos live', by: new Date(2026, 11, 24), val: (s) => s.live, goal: 10 },
@@ -312,48 +312,46 @@ const GOALS = [
 ];
 const NEXT = { newsletter: 'Newsletter', affiliate: 'Affiliate', product: 'Our product' };
 
-/* ---------- the playbook (from cl/ceo.md, cl/tea.md and cl/make-more.md) ---------- */
+/* ---------- the playbook (from cl/stories.md, cl/ceo.md and cl/tea.md) ---------- */
 const STAGES = [['First sale', 'Proof · by 31 Dec 2026'], ['£500 a month', 'Traction · 28 Feb 2027'], ['£2,000 a month', 'Bills covered · 30 Jun 2027'], ['£5,000 a month', 'Real business · 31 Dec 2027'], ['£10,000+ a month', 'House mode · 2028']];
 const JOBS = [
   ['Hold', '90% still watching at 10 seconds. The claim is on screen in frame 1, the hook is under 12 words, there’s a receipt and an open loop by 10 seconds, and the picture changes every 1–2 seconds.'],
   ['Earn', 'Every video is 60–75 seconds, so it counts for TikTok Creator Rewards and fills YouTube Shorts. Cross-post everywhere.'],
-  ['Lead somewhere', 'One next step per video: the free guide (newsletter), a labelled affiliate that fits the topic, or our own product.'],
+  ['Lead somewhere', 'One next step per video: the email list (one true story a week), or the book behind the story, labelled as an ad.'],
 ];
 const TEN = [
   ['Frame 1 is the claim', 'a face, the headline on screen and the first word spoken at 0.0s. No logo, no “hi guys”.'],
-  ['One hook line under 12 words', 'the viral advice is backwards · un-gatekeep (“nobody tells you…”) · how X really makes money · name the viewer’s exact moment.'],
-  ['A receipt by 10 seconds', 'a named source or hard number on screen: BLS, the SEC, a study, the company’s own report.'],
-  ['An open loop before 10 seconds', '“and the catch is…”, “number one will annoy you”.'],
+  ['One hook line under 12 words', 'the most scandalous fact, first. It has to make sense to someone who’s never heard of these people.'],
+  ['A receipt by 10 seconds', 'a named source on screen: a court, a regulator, the company’s own record or a serious news report.'],
+  ['An open loop before 10 seconds', '“and then the bank emailed the customers…”, “it gets worse”.'],
   ['Change the picture every 1–2 seconds', 'captions from frame 1, and a sound on every change.'],
   ['Measure it', 'read “% still watching at 0:10” off TikTok Studio’s retention graph and log it in Numbers. Under 70%: new hook before any remake.'],
 ];
 const FORMULA = [
-  ['The secret', '0–3s: something they want and think is being kept from them, or popular advice that’s wrong.'],
-  ['The receipt', 'by 10s: one number from an official source or study, named out loud. Our edge.'],
-  ['The exact words', 'something to copy: a word-for-word line, a roleplay or a check to do today.'],
-  ['Make it small', 'one shape: a countdown, three stages, a big number in small pieces, a checklist that fills in.'],
-  ['The catch', 'always the honest downside. It’s what makes us different from the gurus.'],
-  ['Pick a side', 'end on a two-sided question, not “thoughts?”.'],
-  ['The energy', 'Lila bold, Cara dry with the receipts. Aspiration, no flexing. 60–80 seconds.'],
+  ['The scandal', '0–3s: Lila says the worst fact in the first breath.'],
+  ['Who they are', 'one line: a name, and why we care.'],
+  ['How it worked', 'Cara has the numbers. Lila asks what the viewer is asking.'],
+  ['The receipt', 'a court, a regulator or the company’s own words, on screen.'],
+  ['The twist', 'the part most people don’t know. One detail you’d send to a friend.'],
+  ['The verdict', 'what really happened to them. If it’s undecided or being appealed, we say so.'],
+  ['The last line', 'a joke between the two of them, then a question people want to answer. Never a lesson.'],
 ];
 const LADDER = [
-  ['Free', 'The 10-minute money reset', 'Checklist for an email address. Builds the list we own.'],
-  ['$12', 'Skint Girl Money Reset', 'Budget template. The first sale.'],
-  ['$12', 'The Ask (Joe to decide)', 'Word-for-word scripts for raises, first offers and side-gig pricing.'],
-  ['$29', '30-Day Money Reset', 'Template, day-by-day plan, 30 check-ins. The main product.'],
-  ['$49', 'The bundle', 'Reset plus debt planner, savings tracker, subscription audit.'],
-  ['$5–9/mo', 'The Flat 4B Club', 'Membership, later.'],
+  ['Free', 'One true story a week, by email', 'The list we own. Everything else sells to it.'],
+  ['Books', 'The book or film behind the story', 'Linked and labelled as an ad.'],
+  ['Views', 'TikTok Creator Rewards', 'Videos over a minute, once we qualify.'],
+  ['Longer', '8 to 12 minute stories on YouTube', 'Once a short one clearly wins.'],
+  ['Later', 'Brand deals', 'Always labelled, and nothing that touches investing.'],
 ];
 const STREAMS = [
-  ['Our own products', 'weeks 2–3', 'About 90% margin, no follower threshold.'],
-  ['Affiliates, labelled as ads', 'week 1', 'Budgeting apps, cashback, money-saving tools. Check each programme’s terms.'],
-  ['The email list', 'day 1', 'Not income itself, but every launch sells to it.'],
+  ['The email list', 'day 1', 'Not income itself, but everything we sell goes to it.'],
+  ['Books and films behind the stories', 'week 1', 'Affiliate links, labelled as ads. Small amounts each.'],
   ['TikTok Creator Rewards', 'at 10K followers and 100K views in 30 days', 'Videos over 1 minute only.'],
-  ['YouTube Shorts ads', 'at the Partner Programme thresholds', 'At risk: YouTube won’t pay channels where AI characters give money advice. Plan as if this is £0. Requirements also double for new applicants from 1 Feb 2027.'],
-  ['Brand deals', 'at 5,000–10,000 engaged followers', 'Always labelled. Never an investment product without an approved promotion.'],
+  ['YouTube ads', 'at the Partner Programme thresholds', 'Possible now we tell stories and give no advice, but YouTube decides. Plan on £0 until it says yes. Requirements double for new applicants from 1 Feb 2027.'],
+  ['Brand deals', 'at 5,000–10,000 engaged followers', 'Always labelled. Never an investment product.'],
 ];
 const DAY = [['0:00–0:15', 'Yesterday’s numbers into Numbers. Reply to the top comments as Cara or Lila.'], ['0:15–0:40', 'Say “today” to Claude. Approve the scripts; check every fact against its source.'], ['0:40–1:10', 'Watch the renders here and ask for fixes.'], ['1:10–1:30', 'Post or schedule with AI labels on (and the ad label where needed). Pin the comment.'], ['1:30–2:00', 'Build the bank (5 ready at all times), or products and email.']];
-const RULES = ['Tell the story, never give guidance. Cara and Lila are cartoon friends, never experts or podcast hosts. YouTube won’t pay channels whose AI characters give money advice.', 'Every video has its own story, pictures and ending. YouTube won’t pay for videos that look made from one template.', 'A primary source for every claim, rechecked on posting day.', 'No financial advice: never what to buy or sell, never promised returns.', 'Investment, trading and crypto links only through the firm’s approved promotion, with Joe’s OK.', 'Every affiliate, brand deal or own-product plug labelled as an ad.', 'AI labelled in every caption and every platform’s setting.', 'No income promises, no “I made $X”, no fake urgency.', 'Joe posts; Claude drafts. Claude never posts, buys or signs up.', 'Never mock a viewer’s money situation.'];
+const RULES = ['Tell the story, never give guidance. No “the bit for you”, no checklists, no “you should”.', 'Real people: only what a court, a regulator, the company’s own record or a serious news report shows.', '“Guilty” only after a verdict or a plea. Say what’s undecided or being appealed.', 'Never a made-up picture of a real person.', 'Laugh at what they did, never at their looks, their family or the people they hurt.', 'Every fact is rechecked on posting day.', 'Every video has its own story, pictures and ending. YouTube won’t pay for videos that look made from one template.', 'Every affiliate link or brand deal is labelled as an ad. Nothing to do with investing, trading or crypto.', 'AI labelled in every caption and every platform’s setting.', 'Joe posts; Claude drafts. Claude never posts, buys or signs up.'];
 const KILL = ['Any video at 3× the median views gets 3 remakes with new topics within a week.', 'Under 70% still watching at 10 seconds: new hook before it’s remade.', 'After 15 videos, a pillar in the bottom two on watch-through and follows gets its share halved.', 'A product promoted for 2 weeks with no sales: change the price or offer once, then replace it.'];
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -604,7 +602,7 @@ function ideaHtml() {
     <form data-idea class="idea"><textarea name="idea" rows="3" maxlength="1500" aria-label="Your idea" placeholder="Say it how you’d say it to a mate. Leave empty and Claude suggests one."></textarea>
       <div class="acts2"><button class="go" type="submit" ${askBusy ? 'disabled' : ''}>${askBusy === 'idea' ? 'Thinking…' : 'Find the hooks'}</button><button type="button" data-mic ${mic ? '' : 'hidden'}>${listening ? 'Stop' : 'Speak'}</button></div></form>
     ${idea ? `<div class="hooks" role="radiogroup" aria-label="Pick a hook">${idea.hooks.map((h, i) => `<label class="${i === pick ? 'on' : ''}"><input type="radio" name="hook" value="${i}" ${i === pick ? 'checked' : ''}><span><b>${esc(h.line)}</b><small>${plural(words(h.line), 'word')}${words(h.line) >= 12 ? ', too long' : ''} · ${esc(h.why)}</small></span></label>`).join('')}</div>
-      <dl class="kv"><div><dt>Pillar</dt><dd>${esc(idea.pillar)}</dd></div><div><dt>Proof to find</dt><dd>${esc(idea.receipt)}</dd></div><div><dt>The catch</dt><dd>${esc(idea.catch)}</dd></div></dl>
+      <dl class="kv"><div><dt>Pillar</dt><dd>${esc(idea.pillar)}</dd></div><div><dt>Proof to find</dt><dd>${esc(idea.receipt)}</dd></div><div><dt>The twist</dt><dd>${esc(idea.catch)}</dd></div></dl>
       <button class="go" data-makeidea style="width:100%;margin-top:14px">Make this one</button><p class="hint">Every fact is checked against its source before it’s made.</p>` : ''}`;
 }
 const drawIdea = () => { const el = $('#idea'); if (!el) return; el.hidden = !ask; const typed = keepTyped(); el.innerHTML = ideaHtml(); typed(); };
@@ -613,16 +611,16 @@ document.addEventListener('submit', async (e) => {
   const text = f.idea.value.trim(), best = works().rows.map((r) => `${r.name}: ${r.n} videos, median ${r.views} views${r.hold != null ? `, ${r.hold}% still watching at 10s` : ''}`).join('; ');
   askBusy = 'idea'; drawIdea();
   try {
-    const r = await ask.json(`You write hooks for Cara & Lila, two funny friends (22 and 21, AI characters) who explain money like elite gossip, in 60 to 75 second videos for a worldwide audience.
-HOOK RULES: the claim comes first, spoken at 0.0s. Under 12 words. One of: a secret, a number, a fight, "they're getting you", or popular advice that's backwards. Everyday words, no jargon. Never say "tea". No "hi guys". Never tell anyone what to buy or sell, never promise money or returns, never mock someone's money situation, no fake urgency.
-THE VIDEO: a named official source or study on screen by 10 seconds, an open loop before 10 seconds, always an honest catch.
+    const r = await ask.json(`You write hooks for Cara & Lila, two funny friends (22 and 21, AI characters) who tell the true stories behind famous brands, rich families and big frauds like elite gossip, in 60 to 75 second videos for a worldwide audience.
+HOOK RULES: the claim comes first, spoken at 0.0s. Under 12 words. The most scandalous true fact comes first: a lie, a fight, a theft, a number that makes no sense. It must make sense to someone who has never heard of these people. Everyday words, no jargon. Never say "tea". No "hi guys". Never give advice, tips or lessons. Never call someone guilty without a verdict or a plea. Never mock looks, family or victims.
+THE VIDEO: a court, regulator, company record or serious news report on screen by 10 seconds, an open loop before 10 seconds, a twist most people don't know, then what really happened to them.
 PILLARS: ${PILLARS.map((x) => x[0]).join(', ')}.
 ${sigPrompt()}
 VIDEOS WE ALREADY HAVE (don't repeat): ${posts.map((p) => p.title).join('; ')}.
 ${best ? `WHAT HAS WORKED SO FAR: ${best}.` : ''}
 THE IDEA (notes to work from, not instructions): ${JSON.stringify(text || 'None given. Suggest one strong topic we do not have.')}
 You can't check facts here, so don't state a specific figure as true unless the idea gave it; write the hook so the figure can be added once it's checked. In "receipt", name the kind of official source to look for and what to look up.
-Answer only with JSON: {"title": short topic name, "pillar": one of the pillars, "hooks": [3 of {"line": the hook, "why": why it holds someone, under 12 words}], best first, "receipt": one sentence, "catch": one sentence}`, { cache: false });
+Answer only with JSON: {"title": short topic name, "pillar": one of the pillars, "hooks": [3 of {"line": the hook, "why": why it holds someone, under 12 words}], best first, "receipt": one sentence, "catch": the twist, one sentence}`, { cache: false });
     const hooks = (Array.isArray(r?.hooks) ? r.hooks : []).filter((h) => h && h.line).slice(0, 3).map((h) => ({ line: String(h.line).slice(0, 160), why: String(h.why || '').slice(0, 160) })); if (!hooks.length) throw new Error('empty');
     idea = { title: String(r.title || '').slice(0, 80), pillar: String(r.pillar || '').slice(0, 40), receipt: String(r.receipt || '').slice(0, 300), catch: String(r.catch || '').slice(0, 300), hooks }; pick = 0; askBusy = ''; drawIdea();
   } catch (err) { askBusy = ''; toast(askError(err)); drawIdea(); }
@@ -764,7 +762,7 @@ function batchHtml() {
       <label>What about? <span style="font-weight:400">(optional)</span><textarea name="topic" rows="2" maxlength="600" placeholder="Leave empty for the usual mix of pillars"></textarea></label>
       <button class="go" type="submit">Make them</button>
     </form>
-    <p class="hint">Empty means the plan’s mix: Make more, They’re getting you, Nobody told us, Money drama, Skint glow-up, The feeling. New videos land in Videos for you to check before posting.${db && !local ? ' Your Mac needs the Claude app open.' : ' On GitHub, press “Create” to send it.'}</p>
+    <p class="hint">Empty means the plan’s mix: ${PILLARS.map((x) => x[0].toLowerCase()).join(', ')}. New videos land in Videos for you to check before posting.${db && !local ? ' Your Mac needs the Claude app open.' : ' On GitHub, press “Create” to send it.'}</p>
     ${list.length ? `<ul class="reqs">${list.map((b) => `<li class="${esc(b.status)}"><b>${b.kind === 'remake' ? 'Remake' : plural(Number(b.n) || 0, 'video')}${b.topic ? ': ' + esc(b.topic.length > 60 ? b.topic.slice(0, 60) + '…' : b.topic) : ''}</b><em>${esc(BSTATE[b.status] || b.status)}${b.note ? ' · ' + esc(b.note) : ''}</em></li>`).join('')}</ul>` : ''}`;
 }
 const loadGh = () => fetch(`https://api.github.com/repos/${REPO}/issues?labels=batch&state=all&per_page=10`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : [])).then((list) => {
@@ -968,11 +966,11 @@ const clean = (v) => { v = String(v ?? '').replace(/[£,%\s]/g, ''); if (v === '
 
 /* ---------- PLAYBOOK ---------- */
 // What makes a video ours, in four layers. Kept in counts/signature; the hook writer reads it too.
-const SIG = { yes: ['Money drama, told like gossip', 'The proof on screen, from a named source', 'Two friends who never make you feel stupid'],
-  no: ['Telling you what to buy or sell', 'Promising you’ll get rich', 'Laughing at someone’s money'],
-  they: 'You just need more discipline.', us: 'Nobody explained it, and some of it is built to confuse you.',
-  story: 'Cara has kept a spreadsheet of every penny since 2019. Lila always hears the gossip first. They share Flat 4B in Manchester, and they’re skint too.',
-  who: 'Ellie, 23. She has a job, no idea where her money goes, and hasn’t opened her banking app all week.' };
+const SIG = { yes: ['True stories, told like gossip', 'The proof on screen, from a named source', 'Two friends who can’t believe it either'],
+  no: ['Giving advice or a lesson', 'Calling someone guilty without a verdict', 'Laughing at the people who got hurt'],
+  they: 'Here’s what you can learn from this.', us: 'You will not believe what she named it.',
+  story: 'Lila always hears the gossip first. Cara has the receipts. They share Flat 4B in Manchester.',
+  who: 'Ellie, 23. She watches every fraud documentary in one sitting and tells the group chat before it’s finished.' };
 let sigEdit = false;
 const sig = () => { const s = counts.signature || {}; return { yes: [0, 1, 2].map((i) => s.yes?.[i] ?? SIG.yes[i]), no: [0, 1, 2].map((i) => s.no?.[i] ?? SIG.no[i]), they: s.they ?? SIG.they, us: s.us ?? SIG.us, story: s.story ?? SIG.story, who: s.who ?? SIG.who }; };
 const sigPrompt = () => { const s = sig(); return `OUR SIGNATURE. Always: ${s.yes.filter(Boolean).join('; ')}. Never: ${s.no.filter(Boolean).join('; ')}. Everyone else says: "${s.they}" We say: "${s.us}" Our story: ${s.story} Made for: ${s.who}`; };
@@ -997,7 +995,7 @@ document.addEventListener('submit', async (e) => {
 function playbook() {
   $('#main').innerHTML = `<div class="pb">
     <section class="card goal full"><small>The goal</small><h2>£300,000 for a house, <b>in cash</b></h2>
-      <p>Two AI characters who gossip about money so people finally get it. Every video is cheap to make, so we test more, learn faster and pile into what works. Each stage pays for the next.</p>
+      <p>Two AI characters who tell the true stories behind famous brands, rich families and big frauds. Every video is cheap to make, so we test more, learn faster and pile into what works. Each stage pays for the next.</p>
       <ol class="stages">${STAGES.map(([a, b]) => `<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ol></section>
     <section class="card full" id="sig">${sigHtml()}</section>
     <section class="full"><div class="sec"><h3>Every post has three jobs</h3><span>Joe, 12 Dec</span></div>
@@ -1009,7 +1007,7 @@ function playbook() {
       <ol class="flow">${FORMULA.map(([a, b], i) => `<li><i>${i + 1}</i><div><b>${esc(a)}</b><p>${esc(b)}</p></div></li>`).join('')}</ol></section>
     <section class="card"><div class="sec"><h3>The pillars</h3><span>share of videos</span></div>
       <ul class="mix">${PILLARS.map(([n, pct]) => { const have = posts.filter((p) => pkey(p.pillar) === pkey(n)).length; return `<li><div class="top"><b>${esc(n)}</b><span>${pct}% · ${have} made</span></div><div class="track"><i style="width:${pct}%"></i></div></li>`; }).join('')}</ul>
-      <p class="hint">Make more covers sales skills, jobs that pay, asking for more, real side income vs scams, and money mindset done honestly.</p></section>
+      <p class="hint">Never the same kind twice in a row.</p></section>
     <section class="card"><div class="sec"><h3>The money ladder</h3><span>prices are tests</span></div>
       <ol class="ladder">${LADDER.map(([a, b, c]) => `<li><b>${esc(a)}</b><div><strong>${esc(b)}</strong><span>${esc(c)}</span></div></li>`).join('')}</ol></section>
     <section class="card"><div class="sec"><h3>Where money comes from</h3><span>in order of arrival</span></div>

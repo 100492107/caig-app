@@ -202,7 +202,6 @@
     ],
     "cuts": false
    },
-   "chapter": "THE BIT FOR YOU",
    "line": "So they're not *special*. Their pay is *tied to results*.",
    "say": "[thoughtful] So they're not special. Their pay is tied to results.",
    "sec": 1,
@@ -219,21 +218,10 @@
     ],
     "cuts": false
    },
-   "line": "Exactly. So ask *one* question about any job. Does my pay go *up* when I bring in *more*?",
-   "say": "[firm] Exactly. So ask one question about any job. Does my pay go up when I bring in more?",
+   "line": "Exactly. When the *firms* have a huge year, so do *they*. That's the whole *deal*.",
+   "say": "[firm] Exactly. When the firms have a huge year, so do they. That's the whole deal.",
    "sec": 1,
-   "fx": [
-    {
-     "type": "check",
-     "title": "Pay tied to results",
-     "items": [
-      "Sales and commission",
-      "Bonuses with a target",
-      "Your own clients"
-     ],
-     "every": 0.6
-    }
-   ]
+   "fx": []
   },
   {
    "who": "cara",
@@ -300,8 +288,8 @@
     ],
     "cuts": false
    },
-   "line": "Both ways. Know which kind *you've* got.",
-   "say": "[dry] Both ways. Know which kind you've got.",
+   "line": "Both ways. It's just that nobody *brags* about the bad year.",
+   "say": "[dry] Both ways. It's just that nobody brags about the bad year.",
    "sec": 1,
    "fx": []
   },
@@ -360,14 +348,14 @@
  "post": {
   "title": "The average Wall Street bonus was $246,900. Here's why.",
   "hook": "The average bonus on Wall Street last year was $246,900. The bonus. Not the salary.",
-  "caption": "The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay, so pay moves with results. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall. The question for any job: does my pay go up when I bring in more? Not advice, no income promises.",
+  "caption": "The average Wall Street bonus for 2025: $246,900 (New York State Comptroller, NYC securities industry) 💸 Why: profits jumped 30%+, and bonuses were about 42% of pay. The catch: it's an average pulled up by huge payouts, and bonuses fall when markets fall.",
   "question": "What's your pay tied to?",
   "hashtags": [
-   "money",
    "wallstreet",
-   "salary",
-   "careers",
-   "makemoney"
+   "newyork",
+   "bonus",
+   "storytime",
+   "money"
   ],
   "youtube_title": "The average Wall Street BONUS was $246,900",
   "pinterest_title": "Why Wall Street bonuses are so big (and the question to ask)",
@@ -391,17 +379,14 @@
   },
   "funnel": {
    "next": "newsletter",
-   "pinned": "Ask it of your job this week: does my pay go up when I bring in more? For more like this, the free 10-minute money reset is in our bio 💌",
+   "pinned": "The average is pulled up by a few enormous ones. Still. One true story like this a week, by email. The link is in our bio 💌",
    "email": "The $246,900 bonus",
    "affiliate": "None.",
-   "product": "The Money Reset ($12 template, link in bio)"
+   "product": "None"
   },
   "status": "ready",
   "poster_at": 1.2,
-  "pillar": "Make more",
-  "format": "Money tea",
-  "series": "New Year Money Reset",
-  "episode": 6,
-  "post_day": "31 Dec"
+  "pillar": "Wild money",
+  "format": "Story"
  }
 }

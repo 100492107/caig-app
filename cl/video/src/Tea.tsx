@@ -241,7 +241,7 @@ const Split: React.FC<{ s: Extract<TeaShot, { type: 'split' }> }> = ({ s }) => {
   return (
     <AbsoluteFill>
       <Blur src={s.bg} color="#14302a" />
-      <div style={{ position: 'absolute', top: 460, left: 30, right: 30, height: 820, display: 'flex' }}>
+      <div style={{ position: 'absolute', top: 460, left: 84, right: 84, height: 820, display: 'flex' }}>
         {panel(s.left, a, true)}
         {panel(s.right, b, false)}
       </div>

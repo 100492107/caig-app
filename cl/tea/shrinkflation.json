@@ -657,23 +657,23 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-shopping-bags-a.jpg",
+    "src": "assets/library/lila-lean-in-a.jpg",
     "focus": [
      0.5,
      0.3
     ],
     "cuts": false
    },
-   "line": "Ok, so how do I *catch* it?",
+   "line": "Ok, so has anyone *famous* been caught doing it?",
    "sec": 1,
-   "say": "[curious] Ok, so how do I catch it?",
+   "say": "[curious] Ok, so has anyone famous been caught doing it?",
    "fx": [],
    "cuts": [
     {
-     "on": "catch",
+     "on": "famous",
      "shot": {
       "type": "still",
-      "src": "assets/library/lila-shopping-bags-b.jpg",
+      "src": "assets/library/lila-lean-in-b.jpg",
       "focus": [
        0.5,
        0.3
@@ -686,52 +686,33 @@
   {
    "who": "cara",
    "shot": {
-    "type": "still",
-    "src": "assets/library/scene-supermarket-aisle-b.jpg",
-    "focus": [
-     0.5,
-     0.6
-    ],
-    "cuts": false
+    "type": "card",
+    "big": "2016",
+    "small": "Toblerone, UK"
    },
-   "line": "The small number on the shelf label. The *price per kilo*. Or per hundred grams.",
+   "line": "Twenty sixteen. *Toblerone*. Same length bar, bigger *gaps* between the triangles.",
    "sec": 1,
-   "say": "[warm] The small number on the shelf label. The price per kilo. Or per hundred grams.",
+   "say": "[clearly] Twenty sixteen. Toblerone. Same length bar, bigger gaps between the triangles.",
    "fx": [],
    "cuts": [
     {
-     "on": "shelf",
+     "on": "Same",
      "shot": {
       "type": "still",
-      "src": "assets/library/scene-supermarket-aisle-a.jpg",
+      "src": "assets/library/cara-explain-b.jpg",
       "focus": [
        0.5,
-       0.65
+       0.3
       ],
       "cuts": false
-     },
-     "fx": [
-      {
-       "type": "pill",
-       "text": "THE SMALL PRINT",
-       "at": 0.05,
-       "pos": "upper"
-      }
-     ]
-    },
-    {
-     "on": "price",
-     "shot": {
-      "type": "card",
-      "big": "PRICE\nPER KG",
-      "small": "the unit price"
      }
     },
     {
-     "on": "hundred",
+     "on": "gaps",
      "shot": {
       "type": "card",
-      "big": "PER 100g"
+      "big": "△  △  △",
+      "small": "bigger gaps"
      }
     }
    ]
@@ -740,96 +721,81 @@
    "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-point-b.jpg",
+    "src": "assets/library/lila-gasp-b.jpg",
     "focus": [
      0.5,
      0.3
     ],
     "cuts": false
    },
-   "line": "In the UK, bigger shops *have* to show it. It's the law.",
+   "line": "They sold people the *gaps*?!",
    "sec": 1,
-   "say": "[excited] In the UK, bigger shops have to show it. It's the law.",
-   "fx": [],
-   "cuts": [
+   "say": "[shocked] They sold people the gaps?!",
+   "fx": [
     {
-     "on": "have",
-     "shot": {
-      "type": "card",
-      "big": "THE LAW",
-      "small": "Price Marking Order 2004"
-     }
-    },
-    {
-     "on": "law",
-     "shot": {
-      "type": "still",
-      "src": "assets/library/scene-courtroom-a.jpg",
-      "focus": [
-       0.5,
-       0.3
-      ],
-      "cuts": false
-     },
-     "fx": [
-      {
-       "type": "mark",
-       "ok": true,
-       "at": 0.2
-      }
-     ]
+     "type": "punch",
+     "at": 0.2
     }
    ]
   },
   {
    "who": "cara",
    "shot": {
-    "type": "card",
-    "big": "PRICE ÷ WEIGHT",
-    "small": "works in any country"
+    "type": "split",
+    "left": {
+     "label": "Before",
+     "value": "170g"
+    },
+    "right": {
+     "label": "After",
+     "value": "150g",
+     "color": "#c4291f"
+    }
    },
-   "line": "Anywhere in the world: divide the price by the weight. *Smallest* number wins.",
+   "line": "A hundred and seventy grams, down to *a hundred and fifty*. It blamed the cost of ingredients.",
    "sec": 1,
+   "say": "[flat] A hundred and seventy grams, down to a hundred and fifty. It blamed the cost of ingredients.",
    "fx": [],
-   "say": "[clearly] Anywhere in the world: divide the price by the weight. Smallest number wins."
+   "cuts": [
+    {
+     "on": "blamed",
+     "shot": {
+      "type": "still",
+      "src": "assets/library/cara-smirk-b.jpg",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "cuts": false
+     }
+    }
+   ]
   },
   {
-   "who": "cara",
+   "who": "lila",
    "shot": {
     "type": "still",
-    "src": "assets/library/cara-slow-turn-a.jpg",
+    "src": "assets/library/lila-shocked-laugh-a.jpg",
     "focus": [
      0.5,
      0.3
     ],
     "cuts": false
    },
-   "line": "So the bit for you: compare the *unit price*, not the pack.",
+   "line": "So the new ingredient was *air*.",
    "sec": 1,
-   "say": "[upbeat] So the bit for you: compare the unit price, not the pack.",
-   "fx": [],
-   "cuts": [
+   "say": "[delighted] So the new ingredient was air.",
+   "fx": [
     {
-     "on": "unit",
-     "shot": {
-      "type": "phone",
-      "app": "Shopping check",
-      "rows": [
-       {
-        "text": "Find the price per kg",
-        "ok": true
-       },
-       {
-        "text": "Compare two packs",
-        "ok": true
-       },
-       {
-        "text": "Ignore the box size",
-        "ok": true
-       }
-      ],
-      "bg": "assets/library/scene-supermarket-aisle-a.jpg"
-     }
+     "type": "punch",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "src": "rimshot",
+     "at": 1.5,
+     "vol": 0.6
     }
    ]
   },
@@ -860,18 +826,18 @@
  "post": {
   "title": "Your chocolate bar got smaller. The price didn't",
   "hook": "Your chocolate bar is getting smaller. The price isn't.",
-  "caption": "Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017, 70% of the shrinking in food and drink. 85g to 80g at the same price is about 6% more. How to catch it: the unit price on the shelf label.",
+  "caption": "Shrinkflation is real: the UK's statistics office (ONS) found 206 tracked products shrank and 79 got bigger between 2015 and 2017. In 2016 Toblerone made two of its UK bars lighter by making the gaps between the triangles bigger. It blamed the cost of ingredients.",
   "question": "Which snack do you swear got smaller?",
   "hashtags": [
-   "money",
    "shrinkflation",
-   "savemoney",
-   "moneytok",
-   "ukmoney"
+   "toblerone",
+   "storytime",
+   "brandstories",
+   "chocolate"
   ],
-  "youtube_title": "Shrinkflation: how to catch products getting smaller",
-  "pinterest_title": "Shrinkflation: how to spot it with the unit price",
-  "pinterest_desc": "The ONS found 206 products shrank and 79 grew in two years, mostly food and drink. A smaller pack at the same price is a price rise. Compare the price per kg on the shelf label.",
+  "youtube_title": "They made the gaps bigger: how your chocolate bar shrank",
+  "pinterest_title": "The year Toblerone sold bigger gaps",
+  "pinterest_desc": "206 products shrank and 79 grew in two years, mostly food and drink. The true story of shrinkflation, and the chocolate bar that got caught.",
   "x": "Your chocolate bar is getting smaller and the price isn't. The UK's statistics office counted it 👇",
   "checks": [
    {
@@ -883,8 +849,8 @@
     "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/theimpactofshrinkflationoncpihuk/january2012tojune2017"
    },
    {
-    "text": "Check the Price Marking Order 2004 still requires unit prices (small shops under 280 m² have exceptions).",
-    "url": "https://www.legislation.gov.uk/uksi/2004/102"
+    "text": "Check the Toblerone report: 170g to 150g in the UK, same length, bigger gaps, and the company's reason (November 2016).",
+    "url": "https://fortune.com/2016/11/08/mondelez-cuts-the-size-of-toblerone-u-k-panics/"
    },
    {
     "text": "Switch on the platform's AI-content setting."
@@ -892,20 +858,21 @@
   ],
   "status": "ready",
   "poster_at": 2.2,
-  "pillar": "They're getting you",
-  "why": "An everyday rip-off people feel at the shop. High comments ('my snack shrank!') and it leads naturally into saving money.",
+  "pillar": "Company secrets",
+  "why": "Everyone has a snack they swear got smaller, so the comments fill up. The Toblerone gaps are the detail people send to a friend.",
   "formula": {
    "hook": "They're getting you",
    "receipt": "UK statistics office (ONS): 206 products shrank",
-   "loop": "How to catch it on the shelf",
+   "loop": "Which famous bar got caught",
    "catch": "Some products got bigger too (79)"
   },
   "funnel": {
    "next": "newsletter",
-   "pinned": "The unit price on the shelf label is the tell. For more checks like this, Free 10-minute money reset (ten one-minute checks) plus one money trick a week: link in bio 💌",
-   "email": "The shelf label trick",
-   "affiliate": "Possible: a cashback site or a price-comparison app (labelled as an ad, once a programme is approved).",
-   "product": "The Money Reset, once it's on sale"
-  }
+   "pinned": "206 products got smaller. Someone at the statistics office counted every one. One true story like this a week, by email. The link is in our bio 💌",
+   "email": "The gaps in the Toblerone",
+   "affiliate": "None.",
+   "product": "None"
+  },
+  "format": "Story"
  }
 }

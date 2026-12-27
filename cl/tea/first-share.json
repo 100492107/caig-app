@@ -410,25 +410,26 @@
     ],
     "bg": "assets/library/lila-phone-horror-a.jpg"
    },
-   "line": "So today: look up what your pension is invested in. Just *look*.",
+   "line": "So my *nan* might own a tiny piece of a *supermarket*?",
    "sec": 1,
    "fx": [],
-   "say": "[clearly] So today: look up what your pension is invested in. Just look."
+   "say": "[clearly] So my nan might own a tiny piece of a supermarket?"
   },
   {
-   "who": "lila",
+   "who": "cara",
    "shot": {
     "type": "still",
-    "src": "assets/library/lila-notebook-b.jpg",
+    "src": "assets/library/cara-smirk-b.jpg",
     "focus": [
      0.5,
      0.3
-    ]
+    ],
+    "cuts": false
    },
-   "line": "Ten minutes. Less time than a *face mask*.",
+   "line": "Quite *possibly*. And she's never once *mentioned* it.",
    "sec": 1,
    "fx": [],
-   "say": "[playful] Ten minutes. Less time than a face mask."
+   "say": "[dry] Quite possibly. And she's never once mentioned it."
   },
   {
    "who": "lila",
@@ -456,7 +457,7 @@
  "post": {
   "title": "A maid bought a share in 1602 and started the stock market",
   "hook": "In 1602, a maid in Amsterdam bought a piece of a company… and started something huge.",
-  "caption": "In 1602 the Dutch East India Company let anyone buy shares, including a maid called Neeltgen Cornelis. What a share actually is, the risk nobody skips, and why you might already own some without knowing.",
+  "caption": "In 1602 the Dutch East India Company let anyone buy a piece of it, including a maid called Neeltgen Cornelis. The story of the first shares ever sold to the public, and the part where they can end up worth nothing.",
   "question": "Did you know you might already own shares?",
   "hashtags": [
    "money",
@@ -483,7 +484,7 @@
    }
   ],
   "status": "ready",
-  "pillar": "Nobody told us",
+  "pillar": "Company secrets",
   "why": "Explains what a share actually is through a true 1602 story with a named maid, so a scary word becomes a person. The twist (your pension may already own shares) makes it personal and saveable.",
   "formula": {
    "hook": "A secret from 1602",
@@ -493,10 +494,11 @@
   },
   "funnel": {
    "next": "newsletter",
-   "pinned": "Most people never look at what their pension is invested in. Our free 10-minute money reset has that as one of its one-minute checks. Plus one money trick a week: link in bio 💌",
+   "pinned": "A maid, in 1602, owned a piece of the biggest story in town. One true story like this a week, by email. The link is in our bio 💌",
    "email": "You might already own shares",
-   "affiliate": "None. Investment products need the firm's approved promotion and Joe's OK first.",
-   "product": "The Money Reset, once it's on sale"
-  }
+   "affiliate": "None.",
+   "product": "None"
+  },
+  "format": "Story"
  }
 }
