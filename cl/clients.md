@@ -76,7 +76,9 @@ You can see any firm's live adverts free in Meta's Ad Library. **Skip** anything
 
 Ringing and emailing come first, because they work this week. This runs alongside, from **Joe's own accounts, not Cara and Lila's**, so the stories stay stories.
 
-**One short a day → the page with the samples → the form.** Every short ends by sending people to caraandlila.com/brands. (Live since 27 Dec.)
+**Parked (Joe, 27 Dec).** The page with the samples and the form is hidden, and kept on the `archive/brands-page` branch of the website folder on Joe's Mac. Start this when Joe brings the page back. Until then, send a sample as a file, or as an unlisted YouTube link.
+
+**One short a day → the page with the samples → the form.** Every short ends by sending people to that page.
 
 | Day | Subject | Example |
 | --- | --- | --- |
