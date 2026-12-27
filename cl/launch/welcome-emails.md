@@ -2,12 +2,12 @@
 
 Each one is a whole true story. Edit the words in `cl/launch/emails/build.py`, run `python3 build.py`, then paste each `email-N.html` into Sender's HTML block. Facts: `cl/facts/monopoly-lizzie.md`, `adidas-puma.md` and `fyre-twice.md`.
 
-**In Sender since 27 Dec:** all of it matches the true stories and the wine red and receipt look. Only the automation is still a draft: Joe decides when to switch it on.
+**In Sender since 27 Dec:** all of it matches the true stories and the wine red and receipt look. The automation was switched on that evening, on Joe's yes. The list itself still has its old name, "Money reset list"; only we see that.
 
 **Where they live now: Sender (free plan), not Kit.** Kit's free plan locks sequences (checked 10 Dec). Built in Sender on 10 Dec:
-- Group **"True stories list"**.
+- Group **"Money reset list"**.
 - Form **"True stories sign-up (website)"** (embedded, ID azpV2Z, live): adds people to that group, invisible reCAPTCHA on, consent box links to caraandlila.com/privacy.html.
-- Automation **"Welcome: true stories (3 emails)"** (still a **draft**, not active): joins group → email 1 → wait 2 days → email 2 → wait 3 days → email 3. The HTML for each is in `cl/launch/emails/`.
+- Automation **"Welcome: true stories (3 emails)"** (**active** since 27 Dec): joins group → email 1 → wait 2 days → email 2 → wait 3 days → email 3. The HTML for each is in `cl/launch/emails/`.
 
 **Done 10 Dec (after Sender verified the account):** double opt-in on; thank-you message now says to confirm by email; caraandlila.com added in Sender (verification email sent to sales@caraandlila.com); all 3 emails send from sales@caraandlila.com. Squarespace DNS: SPF edited to `v=spf1 include:_spf.google.com include:sendersrv.com ~all`, CNAME `sender._domainkey` → `dkim.sendersrv.com`, TXT `_dmarc` = `v=DMARC1; p=none;` (all checked live).
 
