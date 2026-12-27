@@ -19,6 +19,15 @@ Anyone can sell a fake customer holding a product. Very few people can build a b
 - **They pay for their own advertising.** We make the videos.
 - **Before the first monthly client:** a simple written agreement on price, what's included, notice, and who owns the videos and characters. Get it checked.
 
+**If £500 up front is the only thing stopping them** (added 27 Dec): offer **£250 now and £250 once all four are delivered.** Same work, easier yes.
+
+**Working for a share of sales** ("pay nothing up front, give us 20%") is a popular beginner's offer. Use it **once at most**, to get the first proof, and only if:
+- they already sell steadily online, and pay for their own adverts
+- sales are counted by a discount code or link that both of you can see
+- it's written down: the percentage, 30 days, and when you're paid
+
+Never for home improvement firms: jobs take months and you can't see the sale. Unpaid work doesn't build £300,000.
+
 **Why characters:** a study by the ad-testing firm System1 found that campaigns with recurring characters were 30% more likely to report big profit gains. That shows a link, not proof, and System1 sells this kind of research. Say it that way.
 
 ## The UGC question (Joe, 27 Dec)
@@ -63,6 +72,20 @@ Test both in January, half and half. On 31 January, put everything behind the on
 
 You can see any firm's live adverts free in Meta's Ad Library. **Skip** anything with health claims, supplements, loans, solar savings promises, gambling, crypto or trading.
 
+## How they find us (added 27 Dec)
+
+Ringing and emailing come first, because they work this week. This runs alongside, from **Joe's own accounts, not Cara and Lila's**, so the stories stay stories.
+
+**One short a day → the page with the samples → the form.** Every short ends by sending people to caraandlila.com/brands. (Built 27 Dec, waiting for Joe's yes to go live.)
+
+| Day | Subject | Example |
+| --- | --- | --- |
+| Mon, Thu | **A pain** they have | "Your advert's fine. It's the first two seconds nobody survives." |
+| Tue, Fri | **A prize** they want | One of the samples, with what the joke is doing |
+| Wed, Sat | **News** that touches it | An advert everyone's talking about this week, and why it worked |
+
+Sunday off. If 30 posts bring no form filled in, change the openings before the offer.
+
 ## What to say
 
 **Home improvement (ring or walk in):**
@@ -103,7 +126,7 @@ You can see any firm's live adverts free in Meta's Ad Library. **Skip** anything
 
 ## The four samples
 
-Marked "Sample advert, made-up brand" from start to finish. They star Cara and Lila, so the faces are ready. About 20 seconds each.
+No label on the videos (Joe, 27 Dec). **Say it in the message instead:** "these are samples, the brands are made up". They star Cara and Lila, so the faces are ready. About 20 seconds each.
 
 **1. The driveway** (home improvement)
 

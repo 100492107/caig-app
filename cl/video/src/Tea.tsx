@@ -49,7 +49,7 @@ export type Fx = { at?: number; sound?: Snd; vol?: number } & (
 );
 
 export type TeaShot =
-  | { type: 'still'; src: string; focus?: [number, number]; cuts?: number | false } // cuts: seconds between reframes (wide → medium → close-up), false = one framing
+  | { type: 'still'; src: string; focus?: [number, number]; cuts?: number | false; closed?: string } // closed: the same picture with the mouth shut, so whoever is in it talks with the voice. cuts: seconds between reframes (wide → medium → close-up), false = one framing
   | { type: 'clip'; src: string; from?: number; focus?: [number, number]; vol?: number }
   | { type: 'face'; who: Who; expr: string; bg?: string; mouths?: boolean }
   | { type: 'phone'; app?: string; query?: string; rows?: { text: string; ok?: boolean }[]; button?: string; taps?: number; bg?: string }
@@ -75,10 +75,12 @@ export type TeaBeat = {
   head?: string; // headline at the top
   chapter?: string; // section label, top left ("THE BET", "THE RECEIPT"); stays until a later beat changes it ("" clears it)
   score?: string; // running tag, top right ("DAY 3", "CARA WINS"); stays until changed ("" clears it); pops with a ding when it changes
+  headTop?: number; // how far down the headline sits (default 200), for when it would cover a face
   sub?: string; // smaller line under the headline
   into?: Into; // how this beat's picture arrives over the last one
   move?: 'push' | 'pull' | 'left' | 'right' | 'none';
   quiet?: boolean; // music cuts out on this beat
+  air?: 'hair' | 'dust'; // loose hair or dust drifting through the picture, so a still feels alive
   fx?: Fx[];
   sfx?: { src: string; at?: number; vol?: number }[];
   // Cuts inside a line (13 Dec): the picture changes on the word being said. `on` = the first word
@@ -90,7 +92,7 @@ export type TeaProps = {
   is_ad: boolean;
   music?: { src: string; vol?: number; from?: number };
   beats: TeaBeat[];
-  end?: { title: string; sub?: string; bg?: string; sec?: number; poll?: string[] }; // poll: 2-4 answer rows under the question (the real poll goes on in TikTok)
+  end?: { title: string; sub?: string; bg?: string; sec?: number; poll?: string[]; handle?: string | false; clear?: boolean }; // clear: the picture stays sharp, words at the top (product end cards). // handle: the name under it (default @caraandlila, false = none, for client adverts). poll: 2-4 answer rows under the question (the real poll goes on in TikTok)
   credits?: string;
   inset?: boolean; // false: no talking-face circle over pictures (the voice alone carries it)
   look?: 'warm' | 'cool' | 'film'; // one colour treatment over every picture, so they match (off by default)
@@ -166,6 +168,13 @@ const TalkingImg: React.FC<{ who: Who; expr: string; voice: string; mouths: bool
   const { level, done } = useVoice(voice);
   const e = mouths ? mouthFor(expr, level, done) : expr;
   return <Img src={staticFile(`assets/${who}/expressions/${e}.jpg`)} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1 + level * 0.015}) rotate(${level * 1.5}deg)` }} />;
+};
+
+// Two matching pictures, mouth open and shut. Both stay mounted so a swap never flickers.
+const TalkingStill: React.FC<{ open: string; closed: string; voice: string }> = ({ open, closed, voice }) => {
+  const { level, done } = useVoice(voice);
+  const full: React.CSSProperties = { position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' };
+  return <><Img src={staticFile(closed)} style={full} /><Img src={staticFile(open)} style={{ ...full, opacity: done ? 0 : level > 0.52 ? 1 : level > 0.3 ? 0.5 : 0 }} /></>;
 };
 
 // The speaker stays on screen in a small circle when the line is said over a picture.
@@ -529,7 +538,7 @@ const ShotView: React.FC<{ s: TeaShot; dur: number; b: TeaBeat; lastStill?: stri
   const talkingFace = s.type === 'face' && b.voice && b.who === s.who;
   return s.type === 'still' ? (
     <Reframe focus={s.focus} every={s.cuts ?? (b.cuts?.length ? false : undefined)} marks={s.cuts === false || b.cuts?.length ? undefined : phraseMarks(b.words, fps, dur)} dur={dur}>
-      <Img src={staticFile(s.src)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+      {s.closed && b.voice ? <TalkingStill open={s.src} closed={s.closed} voice={b.voice} /> : <Img src={staticFile(s.src)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />}
     </Reframe>
   ) : s.type === 'clip' ? (
     <OffthreadVideo src={staticFile(s.src)} startFrom={Math.round((s.from ?? 0) * fps)} volume={s.vol ?? 0} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
@@ -653,6 +662,24 @@ const Receipt: React.FC<{ s: Extract<TeaShot, { type: 'receipt' }> }> = ({ s }) 
   );
 };
 
+// Loose hair or dust drifting on warm air. Same numbers every render, so nothing jumps.
+const Air: React.FC<{ kind: 'hair' | 'dust' }> = ({ kind }) => {
+  const f = useCurrentFrame();
+  const rnd = (i: number, k: number) => { const v = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return v - Math.floor(v); };
+  return (
+    <svg viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }}>
+      {Array.from({ length: kind === 'hair' ? 26 : 34 }, (_, i) => {
+        const near = rnd(i, 1), speed = 0.6 + near * 1.7;
+        const y = (rnd(i, 2) * 2100 + f * speed) % 2100 - 90;
+        const x = rnd(i, 3) * 1080 + Math.sin(f / (26 + rnd(i, 4) * 30) + i) * (24 + near * 46);
+        if (kind === 'dust') return <circle key={i} cx={x} cy={2010 - y} r={1.5 + near * 3} fill="#fff3d6" opacity={0.18 + 0.3 * near} />;
+        const L = 22 + near * 46, bend = (rnd(i, 5) - 0.5) * L;
+        return <path key={i} d={`M0 0 Q ${L / 2} ${bend} ${L} 0`} transform={`translate(${x} ${y}) rotate(${rnd(i, 6) * 360 + f * (rnd(i, 7) - 0.5) * 2.4})`} stroke="#f0d6a2" strokeWidth={1.4 + near * 1.8} fill="none" strokeLinecap="round" opacity={0.35 + 0.5 * near} />;
+      })}
+    </svg>
+  );
+};
+
 // ---------- a beat ----------
 
 const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: boolean; lastStill?: string; tail?: number; look?: TeaProps['look'] }> = ({ b, dur, inset, enter, lastStill, tail = 0, look }) => {
@@ -702,6 +729,7 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: bool
         ))}
       </AbsoluteFill>
       {pictureNow.type === 'still' || pictureNow.type === 'clip' ? <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.55) 100%)' }} /> : null}
+      {b.air ? <Air kind={b.air} /> : null}
       <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.38) 100%)', pointerEvents: 'none' }} />
       {segs.slice(1).map((g, k) => g.sound === 'none' ? null : (
         <Sequence key={`c${k}`} from={g.from} durationInFrames={14}><Audio src={staticFile(SND[g.sound ?? 'whoosh'])} volume={g.sound ? 0.7 : 0.4} /></Sequence>
@@ -718,7 +746,7 @@ const BeatView: React.FC<{ b: TeaBeat; dur: number; inset: boolean; enter?: bool
         );
       })}
       {inset && b.voice && b.who && !talkingFace ? <Inset who={b.who} voice={b.voice} /> : null}
-      {b.head || b.sub ? <Headline head={b.head} sub={b.sub} /> : null}
+      {b.head || b.sub ? <div style={{ position: 'absolute', inset: 0, transform: `translateY(${(b.headTop ?? 200) - 200}px)` }}><Headline head={b.head} sub={b.sub} /></div> : null}
       {b.words?.length && f < dur ? <Words words={b.words} who={b.who} /> : null}
       {b.voice ? <Audio src={staticFile(b.voice)} /> : null}
       {enter ? <Sequence durationInFrames={12}><Audio src={staticFile(SND.whoosh)} volume={0.16} /></Sequence> : null}
@@ -822,8 +850,8 @@ export const Tea: React.FC<TeaProps> = ({ beats, music, is_ad, end, inset = true
 const EndCard: React.FC<{ e: NonNullable<TeaProps['end']> }> = ({ e }) => {
   const k = usePop(0, 220, 12);
   return (
-    <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
-      <Blur src={e.bg} color="#4a0b18" />
+    <AbsoluteFill style={{ alignItems: 'center', justifyContent: e.clear ? 'flex-start' : 'center', paddingTop: e.clear ? 240 : 0 }}>
+      {e.clear && e.bg ? <><Img src={staticFile(e.bg)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.08 - 0.04 * k})` }} /><AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(42,10,17,0.82) 0%, rgba(42,10,17,0.6) 32%, rgba(42,10,17,0) 58%)' }} /></> : <Blur src={e.bg} color="#4a0b18" />}
       <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 104, letterSpacing: -3, color: CREAM, textShadow: '0 8px 24px rgba(0,0,0,0.6)', textAlign: 'center', whiteSpace: 'pre-line', padding: '0 70px', lineHeight: 1.02, transform: `scale(${0.7 + 0.3 * k})`, opacity: k }}>{e.title}</div>
       {e.sub ? <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 800, fontSize: 50, color: '#fff', marginTop: 34, textAlign: 'center', whiteSpace: 'pre-line', padding: '0 80px' }}>{e.sub}</div> : null}
       {e.poll?.length ? (
@@ -831,7 +859,7 @@ const EndCard: React.FC<{ e: NonNullable<TeaProps['end']> }> = ({ e }) => {
           {e.poll.slice(0, 4).map((o, i) => <PollRow key={i} text={o} delay={8 + i * 5} />)}
         </div>
       ) : null}
-      <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 46, color: '#fff', background: WINE, padding: '12px 30px', borderRadius: 6, marginTop: 50 }}>@caraandlila</div>
+      {e.handle === false ? null : <div style={{ position: 'relative', fontFamily: FONT, fontWeight: 900, fontSize: 46, color: '#fff', background: WINE, padding: '12px 30px', borderRadius: 6, marginTop: 50 }}>{e.handle ?? '@caraandlila'}</div>}
       <Sequence durationInFrames={20}><Audio src={staticFile(SND.ding)} volume={0.7} /></Sequence>
     </AbsoluteFill>
   );

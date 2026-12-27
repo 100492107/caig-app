@@ -1,0 +1,120 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-quirky-dog.mp3",
+  "vol": 0.2
+ },
+ "inset": false,
+ "beats": [
+  {
+   "who": "lila",
+   "line": "This woman does not own a *dog*.",
+   "say": "[gossipy] This woman does not own a dog.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/cara-coat.jpg",
+    "cuts": false
+   },
+   "move": "pull",
+   "head": "That's not\nher dog hair",
+   "headTop": 1040
+  },
+  {
+   "who": "lila",
+   "line": "Why is your coat *furry?*",
+   "say": "[suspicious] Why is your coat furry?",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/cara-coat-b.jpg",
+    "cuts": false
+   },
+   "move": "push"
+  },
+  {
+   "who": "cara",
+   "line": "*Labrador.*",
+   "say": "[flat] Labrador.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/cara-coat-b.jpg",
+    "cuts": false
+   },
+   "move": "pull",
+   "min": 1.5
+  },
+  {
+   "who": "lila",
+   "line": "You don't *have* a Labrador.",
+   "say": "[confused] You don't have a Labrador.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/cara-coat.jpg",
+    "cuts": false
+   },
+   "move": "push"
+  },
+  {
+   "who": "cara",
+   "line": "I sat *next* to one. On a *bus*.",
+   "say": "[deadpan] I sat next to one. On a bus.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/bus.jpg",
+    "cuts": false
+   },
+   "move": "push",
+   "air": "hair"
+  },
+  {
+   "who": "lila",
+   "line": "So it takes the hair off the *dog*, before the dog puts it on *you*.",
+   "say": "[delighted] So it takes the hair off the dog, before the dog puts it on you.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/brush-stroke-b.jpg",
+    "cuts": false
+   },
+   "move": "push",
+   "cuts": [
+    {
+     "on": "before",
+     "shot": {
+      "type": "still",
+      "src": "assets/ads/brush-drop.jpg",
+      "cuts": false
+     }
+    }
+   ],
+   "air": "hair"
+  },
+  {
+   "who": "cara",
+   "line": "It's not for the *dog*, Lila. It's for the *bus*.",
+   "say": "[dry] It's not for the dog, Lila. It's for the bus.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/bus-b.jpg",
+    "cuts": false
+   },
+   "move": "pull",
+   "air": "hair"
+  }
+ ],
+ "gap": 0.1,
+ "end": {
+  "title": "Stops the hair\nat the dog.",
+  "sub": "The dog brush. For everyone else.",
+  "bg": "assets/ads/brush.jpg",
+  "sec": 2.6,
+  "handle": false,
+  "clear": true
+ },
+ "voices": "ad-brush"
+}

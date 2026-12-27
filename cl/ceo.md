@@ -130,7 +130,7 @@ The hours are the realistic way in: if people watch 5 minutes on average *(guess
 
 | When | Joe | Claude |
 | --- | --- | --- |
-| **Mon 28 Dec** | Finish the setup list, post the first short, list 10 online brands and 10 home improvement firms | Make the 4 sample adverts, clearly marked as samples |
+| **Mon 28 Dec** | Finish the setup list, post the first short, list 10 online brands and 10 home improvement firms | Make the 4 samples (done 27 Dec) |
 | **By Sun 3 Jan** | 10 conversations, 5 of each kind | Tidy the script from what people really said |
 | **4–17 Jan** | 5 conversations every weekday; book meetings | A one-page offer for each interested firm |
 | **18–31 Jan** | Sell and deliver the first paid trial | Make the trial videos; Frank story finished |

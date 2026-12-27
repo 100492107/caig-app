@@ -1,0 +1,71 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-quirky-dog.mp3",
+  "vol": 0.2
+ },
+ "inset": false,
+ "beats": [
+  {
+   "who": "lila",
+   "line": "This is a *brush*, and I need you to look at what comes *out* of it.",
+   "say": "[excited] This is a brush, and I need you to look at what comes out of it.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/lila-brush.jpg",
+    "cuts": false,
+    "closed": "assets/ads/lila-brush-closed.jpg"
+   },
+   "move": "push",
+   "head": "Look what comes\nout of this"
+  },
+  {
+   "who": "lila",
+   "line": "That was *one stroke*. One.",
+   "say": "[amazed] That was one stroke. One.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/brush-stroke.jpg",
+    "cuts": false
+   },
+   "move": "push",
+   "air": "hair"
+  },
+  {
+   "who": "lila",
+   "line": "Press *that*, hair drops off, back you go.",
+   "say": "[cheerful] Press that, hair drops off, back you go.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/brush-drop.jpg",
+    "cuts": false
+   },
+   "move": "push",
+   "air": "hair"
+  },
+  {
+   "who": "lila",
+   "line": "The dog gets a *brush*. The sofa gets its *colour* back.",
+   "say": "[delighted] The dog gets a brush. The sofa gets its colour back.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/sofa-dog.jpg",
+    "cuts": false
+   },
+   "move": "push"
+  }
+ ],
+ "gap": 0.15,
+ "end": {
+  "title": "One stroke.\nOne button.",
+  "sub": "The dog brush.",
+  "bg": "assets/ads/brush.jpg",
+  "sec": 2.6,
+  "handle": false,
+  "clear": true
+ }
+}

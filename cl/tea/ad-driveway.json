@@ -1,0 +1,155 @@
+{
+ "is_ad": false,
+ "music": {
+  "src": "assets/sounds/audio/music/bgm-quirky-dog.mp3",
+  "vol": 0.2
+ },
+ "inset": false,
+ "beats": [
+  {
+   "who": "lila",
+   "line": "Number *twelve* have had their driveway done.",
+   "say": "[gossipy] Number twelve have had their driveway done.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/window.jpg",
+    "cuts": false
+   },
+   "move": "push",
+   "head": "She's walked past it\nfour times"
+  },
+  {
+   "who": "cara",
+   "line": "I know. I've walked past *four times*.",
+   "say": "[flat] I know. I've walked past four times.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/cara-binbag.jpg",
+    "cuts": false
+   },
+   "move": "push"
+  },
+  {
+   "who": "lila",
+   "line": "*Four?*",
+   "say": "[surprised] Four?",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/cara-binbag.jpg",
+    "cuts": false
+   },
+   "move": "pull"
+  },
+  {
+   "who": "cara",
+   "line": "I took the *long way* to the bin.",
+   "say": "[deadpan] I took the long way to the bin.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/cara-binbag.jpg",
+    "cuts": false
+   },
+   "move": "push"
+  },
+  {
+   "who": "lila",
+   "line": "And *ours?*",
+   "say": "[curious] And ours?",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/lila-door.jpg",
+    "cuts": false
+   },
+   "move": "push",
+   "min": 1.6
+  },
+  {
+   "who": "cara",
+   "line": "Ours has a *fern*.",
+   "say": "[dry] Ours has a fern.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/fern-b.jpg",
+    "cuts": false
+   },
+   "move": "push",
+   "min": 2.2,
+   "air": "dust"
+  },
+  {
+   "who": "lila",
+   "line": "We didn't *plant* a fern.",
+   "say": "[confused] We didn't plant a fern.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/lila-door.jpg",
+    "cuts": false
+   },
+   "move": "pull"
+  },
+  {
+   "who": "cara",
+   "line": "No.",
+   "say": "[deadpan] No.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/cara-fern.jpg",
+    "cuts": false
+   },
+   "move": "push",
+   "min": 1.9,
+   "air": "dust"
+  },
+  {
+   "who": "lila",
+   "line": "Get a quote *before* you name the fern.",
+   "say": "[firm] Get a quote before you name the fern.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/driveway-new-b.jpg",
+    "cuts": false
+   },
+   "move": "push",
+   "head": "New driveways.\nFree quote."
+  },
+  {
+   "who": "cara",
+   "line": "It's *Keith*.",
+   "say": "[deadpan] It's Keith.",
+   "sec": 1,
+   "shot": {
+    "type": "still",
+    "src": "assets/ads/cara-fern.jpg",
+    "cuts": false
+   },
+   "move": "push",
+   "min": 2.2,
+   "fx": [
+    {
+     "type": "stamp",
+     "text": "KEITH",
+     "at": 0.9
+    }
+   ],
+   "air": "dust"
+  }
+ ],
+ "gap": 0.1,
+ "end": {
+  "title": "New driveways.\nFree quote.",
+  "sub": "Before it's got a name.",
+  "bg": "assets/ads/driveway-new.jpg",
+  "sec": 2.6,
+  "handle": false,
+  "clear": true
+ }
+}
