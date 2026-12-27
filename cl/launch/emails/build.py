@@ -23,50 +23,55 @@ def note(name, text):
 
 BODY = {
 1: f"""
-<p>Hiya, it's Lila (and Cara, reading over my shoulder).</p>
-<p>Here's your checklist. Ten one-minute jobs. No spreadsheets. You open your banking app, you tick them off, and by the time the tea's ready you know more about your money than most people do all year.</p>
-{button("https://www.caraandlila.com/free/10-minute-money-reset.pdf", "Get the 10-minute money reset (PDF)")}
-{note("Cara", "Start with number 3, &ldquo;find the sneaky ones&rdquo;. It's never the big stuff. It's the £4.99s.")}
-<p>She is annoyingly right about this.</p>
-<p>One favour: <b>hit reply and tell us the one money thing you've never understood.</b> Pensions? Interest? Why everything costs more? We read every reply, and the best ones become videos.</p>
+<p>Hiya, it's Lila. You're in. First story, as promised.</p>
+<p>The man famous for inventing Monopoly was called Charles Darrow. He <b>became a millionaire</b> from it.</p>
+<p>He didn't get there first.</p>
+<p>In 1904, a woman called <b>Lizzie Magie</b> patented a board game. You bought property. It had four railroads. It told you to go to jail. This was about thirty years before his.</p>
+<p>And she'd made it to show how unfair landlords were. It had two sets of rules: one where everybody did well, and one where you crushed your friends. Guess which one people liked.</p>
+<p>So people started making their own copies at home. In 1932, Darrow played one at a friend's house. Then he sold the game as his own.</p>
+{note("Cara", "In November 1935, the boss of Parker Brothers went to see her himself and bought her patent. <b>$500. No royalties.</b> The next year, Monopoly sold more than 1.7 million sets.")}
+<p>It took until the 1970s for her part to come out properly. A professor was selling a game called Anti-Monopoly, ended up in a legal fight over the name, and went digging.</p>
+<p>So next time someone flips the board, you've got a story for them.</p>
+<p><b>Quick one:</b> hit reply and tell us a brand you've always wondered about. We read every reply, and the best ones become stories.</p>
 <p>Lila x</p>
 """,
 2: f"""
-<p>Okay. Gossip time. It's Lila.</p>
-<p>November, Paraguay. A phone bank called Ueno, used by <b>about 6 in 10 adults in the whole country</b>, just… stops. App down. Payments offline. Overnight.</p>
-<p>Then the central bank checks the books, and its safety cushion is <b>less than half the legal minimum.</b> About <b>$146 million</b> in risky loans had gone to companies linked to its own owners.</p>
-<p>And the twist? The country's president had owned shares in the bank's group. Three days later he'd been impeached and removed.</p>
-{note("Cara", "Charged, <i>not</i> convicted. Say it properly.")}
-<p>So did everyone lose everything? <b>No.</b> Paraguay guarantees savings up to a limit, and well over a million people have been paid back. Bigger savers are still waiting.</p>
-<p>Here's the bit for you. <b>Wherever you live, your savings are usually protected up to a limit, per person, per bank:</b></p>
-<table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse;margin:0 0 16px">
-<tr><td style="padding:8px 0;border-bottom:1px solid {LINE}">UK (FSCS)</td><td style="padding:8px 0;border-bottom:1px solid {LINE};text-align:right;font-weight:800">£120,000</td></tr>
-<tr><td style="padding:8px 0;border-bottom:1px solid {LINE}">US (FDIC)</td><td style="padding:8px 0;border-bottom:1px solid {LINE};text-align:right;font-weight:800">$250,000</td></tr>
-<tr><td style="padding:8px 0;border-bottom:1px solid {LINE}">EU</td><td style="padding:8px 0;border-bottom:1px solid {LINE};text-align:right;font-weight:800">€100,000</td></tr>
-</table>
-<p>And some money apps <i>look</i> like banks but aren't, so their protection works differently. That's step 6 on your checklist, if you skipped it. 👀</p>
-<p>We tell a story like this most days: {SOC}</p>
+<p>Lila again. Today's is a family one, and it's petty.</p>
+<p>Two brothers, Adi and Rudi Dassler, start making shoes in their mum's laundry room in a small German town. And they're good. In 1936, Jesse Owens wins <b>four Olympic golds</b> in their spikes.</p>
+<p>Then it goes wrong. Both families live in the same house, and the wives don't get on. There's a story that one night in a bomb shelter, Adi said something rude about the planes overhead, and Rudi was sure he meant <i>him</i>.</p>
+{note("Cara", "Nobody can prove the bomb shelter bit. Puma's own history just says &ldquo;tensions&rdquo;. They did split up in 1947, though. That part's on record.")}
+<p>So Rudi starts Puma. And Adi takes his nickname, <b>Adi</b>, and the start of his surname, <b>Das</b>. Yep.</p>
+<p>They set up on <b>opposite sides of the river</b>. The whole town picked a side. It got called the town of bent necks, because people looked at your shoes before they'd talk to you.</p>
+<p>And while they were busy hating each other? Nike turned up.</p>
+<p>The brothers are buried in the same cemetery. At opposite ends.</p>
+{note("Cara", "One thing we won't leave out: both brothers joined the Nazi party in 1933. It makes Jesse Owens winning in their shoes even stranger.")}
+<p>We tell stories like this in about a minute, too: {SOC}</p>
+<p>Adidas or Puma? Hit reply. We've already fallen out about it.</p>
 <p>Lila x</p>
 """,
 3: f"""
-<p>It's Cara. Lila's been talking for two emails, so it's my turn.</p>
-<p>Did you do step 4 and cancel one subscription? If you did: nice. If you didn't: it's still there, still taking money every month, still not caring about you.</p>
-<p>Here's the thing nobody says out loud. Companies <i>love</i> small monthly payments, because nobody notices a £4.99. Three of them is about £15 a month. That's about £180 a year on things you forgot you had.</p>
-<p><b>The fix takes two minutes:</b></p>
-<ol style="padding-left:22px;margin:0 0 16px"><li style="margin-bottom:6px">Open your banking app and search for anything that repeats.</li><li style="margin-bottom:6px">For each one, ask: &ldquo;Would I sign up to this again today?&rdquo;</li><li>If the answer's no, cancel it before you close the app.</li></ol>
+<p>It's Cara. Lila's had two goes, so it's my turn. Mine's got court papers.</p>
+<p>You've heard of Fyre Festival. Luxury party in the Bahamas, 2017, went very badly. The man behind it was Billy McFarland, and investors lost <b>more than $24 million</b>.</p>
+<p>His company also had an app for booking celebrities. He told investors it had made over 2,500 bookings <b>in one month</b>. The real number was about 60. <b>In a year.</b></p>
+<p>So he gets arrested, and he's let out while he waits for court. You'd keep your head down, wouldn't you?</p>
+<p>He started selling tickets. The Met Gala. Coachella. Dinner with LeBron James. <b>None of the tickets existed.</b> And some of the people he sold them to were the same people who'd bought tickets to Fyre.</p>
+{note("Lila", "THE SAME PEOPLE.")}
+<p>He pleaded guilty. In October 2018 he got six years in prison.</p>
 <div style="background:{INK};color:{PAPER};border-radius:18px;padding:20px 22px;margin:22px 0">
-<p style="margin:0 0 6px;color:{MUSTARD};font-weight:800;font-size:18px">What's next</p>
-<p style="margin:0">Lila and I are building a simple monthly money reset you can do in one sitting: a template that does the maths for you. <b>Reply &ldquo;me&rdquo;</b> and you'll get first look, before anyone else.</p>
+<p style="margin:0 0 6px;color:{MUSTARD};font-weight:800;font-size:18px">From now on: one a week</p>
+<p style="margin:0">One true story about a famous brand, a rich family or a big fraud. We check it, we tell you where it comes from, and it's short.</p>
 </div>
-<p>From now on it's one email a week: one money trick worth knowing. A way to pay less, keep more, or stop getting caught out. Short, practical, no lecture. If that's not your thing, the unsubscribe link is at the bottom, and no hard feelings.</p>
+<p>If it's not your thing, the unsubscribe link is at the bottom. No hard feelings.</p>
 <p>Cara</p>
 """,
 }
 
+def src(url, name): return f'<a href="{url}" style="color:{MUTED}">{name}</a>'
+AI = "We're AI-generated characters. The stories are true. Checked 27 December 2026. "
 FOOT = {
-1: "We're two AI-generated characters who gossip about money so you finally get it. This is general information, not financial advice.",
-2: "AI-generated characters. General information, not financial advice. Sources: Fortune, ABC News, ABC Color, the FSCS, the FDIC and the European Banking Authority. Protection limits checked 14 Dec 2026.",
-3: "AI-generated characters. General information, not financial advice.",
+1: AI + "Sources: " + src("https://www.bl.uk/stories/blogs/posts/lizzie-magie-and-the-history-of-monopoly", "British Library") + " and " + src("https://www.womenshistory.org/stories/articles/monopolys-lost-female-inventor", "National Women's History Museum") + ".",
+2: AI + "Sources: " + src("https://www.puma-catchup.com/corporate/pumas-founding-story/", "Puma") + ", " + src("https://company.adidas.com/en/about/history", "Adidas") + " and " + src("https://fortune.com/2013/03/22/the-hatred-and-bitterness-behind-two-of-the-worlds-most-popular-brands/", "Fortune") + ".",
+3: AI + "Source: " + src("https://www.justice.gov/usao-sdny/pr/william-mcfarland-sentenced-6-years-prison-manhattan-federal-court-engaging-multiple", "US Justice Department") + ".",
 }
 
 for n, body in BODY.items():
