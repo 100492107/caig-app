@@ -35,6 +35,25 @@ Never dress a guess up as a fact. That honesty is the whole pitch, and it's what
 
 **Never say** "we've helped dozens of firms", or quote a result we haven't had. Until there are clients, the proof is the check itself.
 
+## The website: one page that sells (rebuilt 28 Dec)
+
+**Cornerstone AI Group is the parent company:** the name for contracts, invoices and the bank. It isn't what we sell, so the site doesn't explain it. **The site sells one thing: video adverts.** Cara & Lila gets one line at the bottom. New Life isn't mentioned.
+
+| Order on the page | Its job |
+| --- | --- |
+| The problem, as the headline | "That's me" |
+| Four openings to watch and pick from | They see what they'd be buying, and why four beats one |
+| Four everyday problems | "Joe gets it" |
+| The sum: how many sales or jobs cover £500 | It feels small next to what one customer is worth |
+| The first four, £500, money back if late | One offer, no menu of prices |
+| What happens next, then the worries | Nothing left to stop them |
+| **One button all the way down: a free advert idea** | Their link first, then their name and email |
+
+- **Send online brands to** the main address. **Send home improvement firms to** `/home-improvement`. Same offer, their own problem and sample.
+- The full check (£450) and the page or follow-up fixes (£750) are offered on the call, not on the site.
+- **When someone fills in the form:** give Claude their link, check the idea, send it, and offer two times for a 15-minute call.
+- **After three paying clients:** change £500 to £750 on the page, and add their real results if they agree.
+
 ## The pitch
 
 > **"Most adverts lose people in the first two seconds. I make you one idea with four different openings, so you find out which one stops them. Seven working days, or your money back."**
