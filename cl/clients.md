@@ -35,24 +35,24 @@ Never dress a guess up as a fact. That honesty is the whole pitch, and it's what
 
 **Never say** "we've helped dozens of firms", or quote a result we haven't had. Until there are clients, the proof is the check itself.
 
-## The website: one page that sells (rebuilt 28 Dec)
+## The website: one page that sells (second go, 28 Dec)
 
-**Cornerstone AI Group is the parent company:** the name for contracts, invoices and the bank. It isn't what we sell, so the site doesn't explain it. **The site sells one thing: video adverts.** Cara & Lila gets one line at the bottom. New Life isn't mentioned.
+**Cornerstone AI Group is the parent company:** the name for contracts, invoices and the bank. The site doesn't explain it. It sells one thing: getting seen first, through our video adverts. Joe's model for it is The Real World's funnel. **No videos on the site** (Joe: not up to standard).
 
-| Order on the page | Its job |
+| The psychology | On our page |
 | --- | --- |
-| The problem, as the headline | "That's me" |
-| Four openings to watch and pick from | They see what they'd be buying, and why four beats one |
-| Four everyday problems | "Joe gets it" |
-| The sum: how many sales or jobs cover £500 | It feels small next to what one customer is worth |
-| The first four, £500, money back if late | One offer, no menu of prices |
-| What happens next, then the worries | Nothing left to stop them |
-| **One button all the way down: a free advert idea** | Their link first, then their name and email |
+| Say the thing that stings, then the promise | "Worse businesses are beating you." The light then moves from their shop to yours. |
+| An enemy | Their way, my way |
+| Staying put costs more than acting | Two ways this goes: do nothing, or take a place |
+| Places are limited and the price rises | Three places at £500, then £750. **Only because it's true.** |
+| A challenge | "I'll turn you down if" |
+| One button, always the same | "Take a place", then five tap-through questions |
 
-- **Send online brands to** the main address. **Send home improvement firms to** `/home-improvement`. Same offer, their own problem and sample.
+- **Left out on purpose:** fake "just bought" pop-ups, fake sold-out signs, income promises and invented reviews. They're banned here, and one complaint could end this.
+- **When a place is sold, tell Claude the same day,** so the page shows how many are left. After three, the price becomes £750.
+- **When someone answers the questions:** give Claude their link and answers, check the idea, send it, and offer two times for a 15-minute call.
 - The full check (£450) and the page or follow-up fixes (£750) are offered on the call, not on the site.
-- **When someone fills in the form:** give Claude their link, check the idea, send it, and offer two times for a 15-minute call.
-- **After three paying clients:** change £500 to £750 on the page, and add their real results if they agree.
+- **Before selling hard:** buyers will ask to see an advert. We need one sample Joe is proud to send.
 
 ## The pitch
 
