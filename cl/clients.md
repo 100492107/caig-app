@@ -230,7 +230,7 @@ Like the others, the brush is made up. For a real client, every line has to be t
 
 ## The realistic presenter
 
-**Made 28 December, for £0.** `cl/out/presenter-brush.mp4`, 16 seconds. A realistic AI woman in a normal kitchen shows the made-up dog brush. She never says she owns or uses it. **She can go in the offer once Joe has watched it with the sound on and is happy.** Say she's AI, and the brush is made up, every time it's sent or posted.
+**Made 28 December, for £0.** `cl/out/presenter-brush.mp4`, 16 seconds. A realistic AI woman in a normal kitchen shows the made-up dog brush. She never says she owns or uses it. **Joe said yes on 28 December, so she's on cornerstoneaigroup.com and can be offered to clients.** Say she's AI, and the brush is made up, every time it's sent or posted.
 
 | Seconds | Picture | She says |
 | --- | --- | --- |
