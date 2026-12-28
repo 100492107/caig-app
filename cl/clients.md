@@ -228,26 +228,26 @@ No label on the videos (Joe, 27 Dec). **Say it in the message instead:** "these 
 
 Like the others, the brush is made up. For a real client, every line has to be true of their product.
 
-## The realistic presenter: plan and cost
+## The realistic presenter
 
-Not made yet. Nothing gets made until Joe says yes. **Don't sell a realistic presenter until there's one to show.**
-
-**What it is:** one 24-second video of a realistic AI woman in a normal kitchen, showing the made-up dog brush. She presents it. She never says she owns it, and the caption says she's AI.
+**Made 28 December, for £0.** `cl/out/presenter-brush.mp4`, 16 seconds. A realistic AI woman in a normal kitchen shows the made-up dog brush. She never says she owns or uses it. **She can go in the offer once Joe has watched it with the sound on and is happy.** Say she's AI, and the brush is made up, every time it's sent or posted.
 
 | Seconds | Picture | She says |
 | --- | --- | --- |
-| 0 to 8 | Close to camera, dark coat covered in pale hair, brush coming up into shot | "This is a brush. Watch what one stroke takes off this coat." |
-| 8 to 16 | Hands only: one stroke, hair lifting off, then the button that drops it | "Press that, and the hair drops off. Then you go again." |
-| 16 to 24 | Back to her, holding it still | "The dog gets a brush. The sofa gets its colour back." |
+| 0 to 6 | Black coat covered in dog hair, then the brush right up to the camera | "This is what one Labrador does to a black coat. And this is the brush." |
+| 6 to 10 | Close-up: thumb on the button, the hair drops off | "That's one stroke. Press the button, and it all drops off." |
+| 10 to 16 | Clean coat, a look down at the dog, a small smile | "The dog gets a brush. The coat stays black." |
 
-| Way to make it | Cost | Catch |
-| --- | --- | --- |
-| **Google Flow (pick this)** | **£0** if the free allowance is as it was on 10 December: 50 credits a day, 10 a clip, so 5 clips | Lower picture quality; hands can go wrong |
-| **vidIQ, from 8 January** | 144 credits for three 8-second clips on its cheapest maker. 150 arrive that day; there's 1 now. | No spare for a second try |
+**What it took:** Google Flow's whole free allowance for one day (five clips at 10 credits each; three were used). So plan on **one presenter video a day** at £0, with the edit on top.
 
-- **Allow two days of free clips:** three clips we need, up to seven spare tries. Voice is included. Editing and captions cost nothing.
-- **Pass or bin:** her face matches in both shots, hands and brush look right, the words fit her mouth, and a stranger wouldn't laugh at it. If it fails after ten clips, stop and keep selling the drawn characters.
+**What we learned:**
+
+- **Hands and products are where it goes wrong.** One clip turned the brush into a different brush and added a second dog. Giving Flow a first *and* a last picture fixed it.
+- **Her voice changes a little from clip to clip.** The edit evens it out.
+- **Pass or bin:** her face matches in every shot, hands and product look right, the words fit her mouth, and a stranger wouldn't laugh at it.
 - **For a client:** same price as the drawn ones. Their real product clips go in the middle, so the AI never invents what a product does.
+
+To make another: put the clips and timings in `cl/presenters/<id>.json`, then `npm run presenter -- <id>` in `cl/video`.
 
 ## Keep score
 

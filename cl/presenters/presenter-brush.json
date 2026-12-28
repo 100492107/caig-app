@@ -1,0 +1,15 @@
+{
+ "title": "The dog brush, shown by an AI presenter (sample, made-up brand)",
+ "note": "keep = [from, to, speed] in seconds of the Flow clip. pitch evens her voice out between clips (1 = as made). Words are as spoken; *word* is highlighted.",
+ "shots": [
+  { "clip": "assets/presenter/1-open.mp4", "pitch": 1.04, "head": "One Labrador.\nOne black coat.", "keep": [[0, 3.42, 1]],
+    "words": [["This",0.02,0.3],["is",0.55,0.8],["what",0.82,1.02],["*one*",1.02,1.3],["*Labrador*",1.3,1.8],["does",1.8,2.16],["to",2.16,2.42],["a",2.42,2.56],["black",2.56,2.78],["coat.",2.78,3.4]] },
+  { "clip": "assets/presenter/1-open.mp4", "pitch": 1.04, "keep": [[3.42, 4.42, 2.2], [4.42, 6.3, 1]],
+    "words": [["And",4.43,4.75],["*this*",4.8,5.22],["is",5.22,5.4],["the",5.4,5.58],["brush.",5.58,6.1]] },
+  { "clip": "assets/presenter/2-brush-b.mp4", "gain": 1.35, "pitch": 0.93, "keep": [[0, 3.17, 1], [5.0, 5.21, 1], [7.45, 7.95, 0.5]], "voice": [0, 3.62],
+    "words": [["That's",0.02,0.3],["*one*",0.3,0.52],["*stroke.*",0.52,1.0],["Press",1.38,1.58],["the",1.58,1.72],["*button,*",1.72,2.06],["and",2.1,2.48],["it",2.48,2.6],["all",2.6,2.84],["*drops*",2.84,3.15],["off.",3.16,3.17]] },
+  { "clip": "assets/presenter/3-end.mp4", "pitch": 0.93, "keep": [[0.5, 1.95, 1], [1.95, 2.7, 2], [2.7, 4.15, 1]],
+    "words": [["The",0.62,0.75],["dog",0.75,0.88],["gets",0.88,1.1],["a",1.1,1.26],["*brush.*",1.26,1.86],["The",2.77,2.86],["coat",2.86,3.1],["stays",3.1,3.4],["*black.*",3.4,4.0]] },
+  { "clip": "assets/presenter/3-end.mp4", "pitch": 0.93, "head": "One stroke.\nOne button.", "keep": [[4.15, 5.3, 1.3], [5.3, 6.9, 1]], "words": [] }
+ ]
+}

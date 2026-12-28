@@ -10,6 +10,7 @@
     "episode": "node scripts/episode.mjs",
     "shots": "node scripts/shots.mjs",
     "remake": "node scripts/remake.mjs",
+    "presenter": "node scripts/presenter.mjs",
     "cut": "node scripts/cut.mjs",
     "tea": "node scripts/tea.mjs",
     "post": "node scripts/post.mjs",

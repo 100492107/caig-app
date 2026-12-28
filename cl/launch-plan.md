@@ -21,7 +21,8 @@ The plan behind this is `ceo.md`. All of these are Joe's:
 - ☑ **Claude:** 4 samples, 5 videos with the two extra openings (scripts in `clients.md`, videos in `cl/out/`). When sending one, say it's a sample and the brand is made up
 - ☑ **Claude:** new cornerstoneaigroup.com is live (28 Dec)
 - ☐ **Joe:** send yourself one test through the form and check it reaches hello@cornerstoneaigroup.com
-- ☐ **Joe:** say yes or no to the realistic presenter sample (£0, plan in `clients.md`)
+- ☑ Realistic presenter sample made (28 Dec, £0): `cl/out/presenter-brush.mp4`
+- ☐ **Joe:** watch it with the sound on, then say if it goes in the offer and on the Cornerstone site
 - ☐ **Joe:** first paid trial by 31 January
 
 **After that, Claude:** the longer Frank fraud story, by 31 January. Work out the voice cost first.
