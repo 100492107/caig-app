@@ -35,6 +35,37 @@ Never dress a guess up as a fact. That honesty is the whole pitch, and it's what
 
 **Never say** "we've helped dozens of firms", or quote a result we haven't had. Until there are clients, the proof is the check itself.
 
+## Why would anyone buy this? The evidence (28 Dec)
+
+**Verdict: "we turn your photos into videos" is not worth selling.** Meta already gives advertisers tools that do it. What may be worth paying for is fresh ideas, picked with judgement and finished for them. **Nobody has paid yet, so this is a bet to test, not a fact.**
+
+It's a service, not software (a SaaS). Joe finds the idea and delivers it. Software would put us up against Meta.
+
+| Their doubt | Honest answer |
+| --- | --- |
+| "I'll use AI myself." | Some will, and should. In LOCALiQ's UK report, 60% use AI in marketing, but only 36% for video. 48% are short of time, and 48% short of people. We're for the ones who could but don't get round to it. |
+| "AI is getting better." | Yes, so making the video gets cheaper for everyone. Choosing what to say doesn't. Never sell the making. |
+| "Isn't a real artist better?" | For one special piece, yes, and we say so. We're for several fresh ideas, quickly, again and again. |
+| "People hate AI adverts." | Some do: in a US survey by Animoto, 36% said an AI video lowers their view of the brand. In a study of real adverts, AI ones did as well as human ones, and best when people didn't think they looked like AI. Quality decides it. |
+| "£500 is a lot." | It is for a tiny firm: budget is the top problem (57%). So talk to businesses already paying for adverts. |
+| "Will it work?" | Nobody can promise that. They get four openings to find out which one stops people. |
+
+**Who first: online shops already paying for adverts.** They have a budget, and the Meta Ad Library shows anyone what they're running and since when.
+
+**Home improvement waits.** In a poll of 2,000 homeowners for NICEIC, only 23% ask to see past work; recommendations and reviews matter more. And using AI to improve a photo of a finished job can mislead customers, which breaks UK advertising rules. The kitchen sample adds lights and a floor the fitter never fitted. Don't use it to sell. Only real footage of real jobs.
+
+**The offer to test:** "Your advert's been running for months. Here's a new idea for it. Want it made?" One idea made for them, with its opening picture, free. Then one idea, four openings, seven working days, £500.
+
+**The test, before any more website work:**
+1. Make one sample video Joe is proud of.
+2. Pick 20 online shops whose adverts have run unchanged for months.
+3. Send each one an idea made for them.
+4. Write down every reply, above all why they say no.
+
+**Three pay:** the offer is real, and their words write the website. **One or two pay:** change what they objected to, then try 20 more. **Nobody pays:** change the offer, not the page.
+
+Sources: [LOCALiQ UK, Nov 2026](https://localiq.co.uk/blog/uk-digital-marketing-statistics) (hundreds of firms; some figures are marketing staff only). [Animoto, Jan 2026](https://www.adweek.com/adweek-wire/83-of-consumers-can-spot-ai-videos-36-say-it-hurts-brand-trust-new-animoto-report/) (US, sells video tools). [NICEIC poll, Dec 2026](https://britbrief.co.uk/business/consumers/eight-in-10-brits-skip-key-tradesperson-checks.html). [AI in Disguise, Marketing Science](https://pubsonline.informs.org/doi/10.1287/mksc.2025.0547) (still pictures, not video; read as a summary, not in full). [Meta's photo-to-video tools](https://martech.org/metas-announces-genai-video-tools-for-advertisers/) (read as a summary). [ASA on AI](https://www.asa.org.uk/advice-online/use-of-generative-artificial-intelligence-ai.html) (read as a summary).
+
 ## What we really sell (Joe, 28 Dec)
 
 > **People who are good at what they do, finally getting noticed, without it eating their evenings.**
@@ -43,7 +74,9 @@ Videos are only how. **Why Cara and Lila:** people remember characters and forge
 
 **Who it's for:** online shops, home improvement firms, people who make content, and other small businesses.
 
-## The website: say it plainly, then show it (fifth go, 28 Dec)
+## The website: say it plainly, then show it (fifth go, 28 Dec; on hold, not live)
+
+**On hold until the test above is done.** It sells "photos into videos", which the evidence says is the wrong thing.
 
 Joe: "What's the point of it? What does it do? You presumed I do. Assumptions ruin deals." **The test: a stranger can answer these five from the page alone.**
 
