@@ -56,7 +56,7 @@ It's a service, not software (a SaaS). Joe finds the idea and delivers it. Softw
 
 **The offer to test:** "Your advert's been running for months. Here's a new idea for it. Want it made?" One idea made for them, with its opening picture, free. Then one idea, four openings, seven working days, £500.
 
-**The test, before any more website work:**
+**The test:**
 1. Make one sample video Joe is proud of.
 2. Pick 20 online shops whose adverts have run unchanged for months.
 3. Send each one an idea made for them.
@@ -74,33 +74,28 @@ Videos are only how. **Why Cara and Lila:** people remember characters and forge
 
 **Who it's for:** online shops, home improvement firms, people who make content, and other small businesses.
 
-## The website: say it plainly, then show it (fifth go, 28 Dec; on hold, not live)
+## The website: one product, four openings (sixth go, 28 Dec; preview, not live)
 
-**On hold until the test above is done.** It sells "photos into videos", which the evidence says is the wrong thing.
+Joe asked for the page before the 20-shop test. It now sells the offer the evidence supports: **fresh ideas for online shops already paying for adverts.**
 
-Joe: "What's the point of it? What does it do? You presumed I do. Assumptions ruin deals." **The test: a stranger can answer these five from the page alone.**
+1. **"Your advert's gone stale. We'll make the next one."** Then one ordinary boot in four different openings: a muddy wedding, a guilty dog, a fridge, an empty platform. That's the proof: they can see the ideas.
+2. **Why:** people scroll past what they've already seen, and the shop is still paying to show it.
+3. **How it works:** send your shop link; get one idea with its opening picture, free; want it made? Four videos, seven working days, £500, or your money back.
+4. **Fair questions,** answered straight: do it myself with AI, a real filmmaker, does it look like AI, will it sell more, who's behind it.
+5. **Cara and Lila** last: a character of their own, later on.
+6. **The form,** with the reason for each thing it asks.
 
-| They ask | The page says |
-| --- | --- |
-| What do you do? | We turn your phone photos into video adverts |
-| Is it for me? | Small businesses that are great at what they do, but get scrolled past online |
-| Why should I care? | People see your photo before they find out how good you are |
-| How does it work, and what does it cost? | Send your page. One photo improved free. Like it? Four videos, £500, seven working days, or your money back |
-| Why do you want my details? | Your page, so we can pick a photo. Your email, so we can send it back |
+**What Joe owes each person who asks:** one idea for one of their products, with its opening picture. Send Claude the shop link and it makes both; the picture is free in Flow. The product must look like their real product.
 
-Cara and Lila come last, with their reason: we can also make a character for your business, because people remember characters. The meerkat number is comparethemarket's, not ours, and the page says so.
-
-**Why the free photo comes first:** nobody trusts a stranger with £500. The photo lets them judge the work on their own business, and gives Joe a reason to talk to them.
-
-**What Joe owes each person who asks:** one photo from their page, made to look its best and emailed back. Send Claude the photo; making it in Flow is free. Check it still shows their real product or their real work, and nothing they don't sell.
+**Next to add:** one finished video, as soon as there's one Joe is proud of.
 
 **The look:** Cornerstone's own brand, from `assets-site/BRAND_GUIDE.md` in the cornerstone folder. Near-black, gold, Space Grotesk for headings, Plus Jakarta Sans for the rest, the square with the gold corner.
 
-**Keep it this way:** pictures do the talking. The before and after pictures are samples we made with AI and say so; swap in a real client's as soon as one agrees. When a place is sold, tell Claude that day.
+**Keep it this way:** pictures do the talking. The four openings are samples made with AI and say so; swap in a real client's as soon as one agrees. When a place is sold, tell Claude that day.
 
 ## The adverts and posts that lead there
 
-From the videos Joe sent: **short post, then something longer, then a form.** Rotate three kinds: **a pain, a prize, some news.** They all link to cornerstoneaigroup.com. A before and after is the easiest post to make.
+From the videos Joe sent: **short post, then something longer, then a form.** Rotate three kinds: **a pain, a prize, some news.** They all link to cornerstoneaigroup.com. The easiest post to make is one product with four openings, asking "which one stopped you?"
 
 | Kind | What the post says first |
 | --- | --- |
@@ -134,7 +129,7 @@ Why they went up: £500 for four was £125 a video. In the UK, a platform for cu
 
 | Step | What they get | Price to test |
 | --- | --- | --- |
-| **1. The free picture** | One photo from their page, made to look its best. Never a free video. | £0 |
+| **1. The free idea** | One idea for one of their products, with its opening picture. Never a free video. | £0 |
 | **2. The first four** | One idea, four openings | **£500 for the first three clients,** then £750, then £950 |
 | **3. Monthly** | Two ideas a month, four openings each (8 videos), and a call on what worked | £1,500 a month |
 | **4. Your own characters** | A pair made for the brand, then four ideas a month (16 videos) | £2,000 once, then £3,000 a month |
