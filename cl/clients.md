@@ -43,15 +43,21 @@ Videos are only how. **Why Cara and Lila:** people remember characters and forge
 
 **Who it's for:** online shops, home improvement firms, people who make content, and other small businesses.
 
-## The website: show, don't tell (fourth go, 28 Dec)
+## The website: say it plainly, then show it (fifth go, 28 Dec)
 
-Joe: "Short, sweet and snappy. People need proof. Not lots of writing."
+Joe: "What's the point of it? What does it do? You presumed I do. Assumptions ruin deals." **The test: a stranger can answer these five from the page alone.**
 
-1. **"You're better than you look online."** The same boot, badly snapped and then done properly. They drag between the two.
-2. **The same with a kitchen,** for home improvement firms.
-3. **Cara and Lila, and one real number:** comparethemarket spent 80% less on every visitor once it had a meerkat. Their campaign, not ours, and the page says so with a link.
-4. **The offer in one line:** four videos, seven working days, £500. Late means money back. First three only, then £750.
-5. **"Show me mine, free":** what they want more of, their page, name and email.
+| They ask | The page says |
+| --- | --- |
+| What do you do? | We turn your phone photos into video adverts |
+| Is it for me? | Small businesses that are great at what they do, but get scrolled past online |
+| Why should I care? | People see your photo before they find out how good you are |
+| How does it work, and what does it cost? | Send your page. One photo improved free. Like it? Four videos, £500, seven working days, or your money back |
+| Why do you want my details? | Your page, so we can pick a photo. Your email, so we can send it back |
+
+Cara and Lila come last, with their reason: we can also make a character for your business, because people remember characters. The meerkat number is comparethemarket's, not ours, and the page says so.
+
+**Why the free photo comes first:** nobody trusts a stranger with £500. The photo lets them judge the work on their own business, and gives Joe a reason to talk to them.
 
 **What Joe owes each person who asks:** one photo from their page, made to look its best and emailed back. Send Claude the photo; making it in Flow is free. Check it still shows their real product or their real work, and nothing they don't sell.
 
