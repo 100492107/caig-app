@@ -2,6 +2,39 @@
 
 The why and the numbers are in `ceo.md`. **Rebuilt 28 Dec:** stronger pitch, higher prices, more ways to be paid, and other people selling for us. Joe does all the talking and sending. *(guess)* means unproved.
 
+## Who we are: Cornerstone AI Group
+
+**We find the one thing to fix first.** A normal agency sells whatever it makes. We look first, say what's wrong, show how we know, and only then offer to fix it. Sometimes the answer is "you don't need us".
+
+| Part | What it does | How it earns |
+| --- | --- | --- |
+| **Cornerstone AI Group** | Finds and fixes the place a business loses customers | Clients. This is the money. |
+| **Cara & Lila** | Our own show, and where we test what makes people stop and stay | Links, books, paid spots later |
+| **New Life** | Joe's own app. Shows we can build something from nothing. | Nothing yet. Don't sell it. |
+
+**The method: three places customers get lost.** Check from the bottom up, because more adverts won't help a firm that never rings back.
+
+| Where | What Joe looks at | What fixes it | Price to test |
+| --- | --- | --- | --- |
+| **They don't stop** | First two seconds of each live advert, and how alike they are | The first four, then monthly | From £500 |
+| **They don't believe you** | Does the page prove what the advert promised? | The main page rewritten around proof | £750 |
+| **They ask, and it goes quiet** | How long a reply takes, what happens to old quotes and full baskets | A follow-up routine with every message written. Their people send it. | £750 |
+
+**What makes it different: every point is marked.**
+- **Seen:** we looked, and here's where.
+- **You told me:** it came from them.
+- **My guess:** plus the cheapest way to find out.
+
+Never dress a guess up as a fact. That honesty is the whole pitch, and it's what the fakes can't copy.
+
+**The two checks:**
+- **One-page check, free.** From the outside only: 3 or 4 marked points, one thing to fix first, why it suits *their* customers, and one thing to leave alone. Joe tells Claude the business, Claude drafts it, Joe checks every point. This replaces "the free idea" once someone replies.
+- **Full check, £450.** An hour with their real numbers, then the fixes in order. It comes off the first project if they book within 60 days. *(Freelancers sell advert audits from about $300 to $350, so £450 has to include the hour and the follow-up side.)*
+
+**On the call:** "I've looked at your adverts, your page and what happens after someone asks. The one I'd fix first is this. Here's what I saw. This bit's a guess, and here's how we'd test it."
+
+**Never say** "we've helped dozens of firms", or quote a result we haven't had. Until there are clients, the proof is the check itself.
+
 ## The pitch
 
 > **"Most adverts lose people in the first two seconds. I make you one idea with four different openings, so you find out which one stops them. Seven working days, or your money back."**
@@ -80,7 +113,7 @@ The product must be shown truthfully: their real pictures or clips, and nothing 
 **The steps, and the one job of each:**
 
 1. **First message** → get a reply. One true detail, one idea, one question.
-2. **Reply** → send the sample that fits, and offer two times for a 15-minute call.
+2. **Reply** → send the one-page check and the sample that fits, and offer two times for a 15-minute call.
 3. **Call** → find out what a new customer is worth to them, then offer the first four.
 4. **Pay link the same day** → they pay before we start.
 5. **Deliver in seven working days** → book the results call as you hand them over.
@@ -118,7 +151,7 @@ See any firm's live adverts free in Meta's Ad Library. **Skip** loans, solar sav
 
 The current list of names and messages is private and lives outside this project.
 
-**Parked (Joe, 27 Dec):** the web page for brands, and a daily short from Joe's own accounts leading to it. Send samples as a file or an unlisted YouTube link until Joe brings it back.
+**The website is now cornerstoneaigroup.com** (28 Dec; new version built, waiting for Joe's yes). **Parked (Joe, 27 Dec):** the brands page on caraandlila.com, and a daily short from Joe's own accounts leading to it. Send samples as a file or an unlisted YouTube link until Joe brings it back.
 
 ## What to say
 
@@ -144,6 +177,7 @@ The current list of names and messages is private and lives outside this project
 | "Is it AI?" | "Yes, partly, and I'll always tell you which bits." |
 | "I could do that with an app." | "You could. So could your competitors. They can't have your characters." |
 | "Send me some information." | Send the one-page offer, and book the day you'll ring: "Is Thursday at 11 all right?" |
+| "There are loads of you AI people." | "There are. So don't take my word for it. Look at the page I sent and check the points marked Seen." |
 | "Not now." | "When should I come back?" Put the date in. |
 
 **The rules:** you can email limited companies without asking first, if you say who you are and how to stop. Sole traders and most ordinary partnerships must agree first, so ring those. Check numbers against the do-not-call lists (TPS and CTPS).
@@ -194,7 +228,26 @@ No label on the videos (Joe, 27 Dec). **Say it in the message instead:** "these 
 
 Like the others, the brush is made up. For a real client, every line has to be true of their product.
 
-**Still missing:** a sample with a realistic AI presenter. All five videos use drawn characters, so don't sell that until there's one to show.
+## The realistic presenter: plan and cost
+
+Not made yet. Nothing gets made until Joe says yes. **Don't sell a realistic presenter until there's one to show.**
+
+**What it is:** one 24-second video of a realistic AI woman in a normal kitchen, showing the made-up dog brush. She presents it. She never says she owns it, and the caption says she's AI.
+
+| Seconds | Picture | She says |
+| --- | --- | --- |
+| 0 to 8 | Close to camera, dark coat covered in pale hair, brush coming up into shot | "This is a brush. Watch what one stroke takes off this coat." |
+| 8 to 16 | Hands only: one stroke, hair lifting off, then the button that drops it | "Press that, and the hair drops off. Then you go again." |
+| 16 to 24 | Back to her, holding it still | "The dog gets a brush. The sofa gets its colour back." |
+
+| Way to make it | Cost | Catch |
+| --- | --- | --- |
+| **Google Flow (pick this)** | **£0** if the free allowance is as it was on 10 December: 50 credits a day, 10 a clip, so 5 clips | Lower picture quality; hands can go wrong |
+| **vidIQ, from 8 January** | 144 credits for three 8-second clips on its cheapest maker. 150 arrive that day; there's 1 now. | No spare for a second try |
+
+- **Allow two days of free clips:** three clips we need, up to seven spare tries. Voice is included. Editing and captions cost nothing.
+- **Pass or bin:** her face matches in both shots, hands and brush look right, the words fit her mouth, and a stranger wouldn't laugh at it. If it fails after ten clips, stop and keep selling the drawn characters.
+- **For a client:** same price as the drawn ones. Their real product clips go in the middle, so the AI never invents what a product does.
 
 ## Keep score
 

@@ -23,6 +23,8 @@ What we sell to businesses is in `clients.md`. What Cara & Lila make is in `stor
 
 **Emailing brands won't be enough on its own** (28 Dec): at published averages it brings roughly 8 to 16 of the 38 clients this needs. So agencies sell our videos too, and every client is asked for an introduction. The funnel and prices are in `clients.md`.
 
+**The firm is Cornerstone AI Group** (28 Dec). It finds the one place a business loses customers, shows how it knows, then fixes that. Adverts are one fix of three. Cara & Lila is the firm's own show, and New Life is Joe's own app. The method is in `clients.md`.
+
 ## 2. How the money comes in
 
 | | What | Pays | Starts |
@@ -165,7 +167,7 @@ The hours are the realistic way in: if people watch 5 minutes on average *(guess
 5. **Stories, never money advice.** Investment, trading and crypto links stay out.
 6. **Ads are labelled as ads. AI is labelled as AI.**
 7. **Real people are treated fairly:** guilty only after a verdict or plea, never a made-up picture.
-8. **Sell before building.** No new tool, website or logo until a client has paid.
+8. **Sell before building.** After the Cornerstone site (Joe asked for it, 28 Dec), no new tool, website or logo until a client has paid.
 
 ## 9. What it's for
 
@@ -180,6 +182,7 @@ A house bought in cash, with no mortgage. After that you own two things: a busin
 | 27 Dec | New niche: true stories. Money products, savings kits and courses parked. |
 | 27 Dec | **Joe: the full £300,000 in cash within 18 months.** So selling to businesses is back on, and it comes first. |
 | 28 Dec | **Joe: sales is the most important thing.** Pitch, prices, extras and funnel rebuilt in `clients.md`. |
+| 28 Dec | **Joe: Cornerstone AI Group is the firm over everything.** It sells advice first: a free one-page check, a full check for £450, then the fix. |
 | 27 Dec | **Joe: not gyms. Online brands and home improvement firms.** AI characters present; they never pose as customers. |
 
 ## 11. Where the numbers come from (checked 27 December 2026)

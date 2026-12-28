@@ -4,7 +4,7 @@
 
 ## START HERE (27 Dec): `cl/stories.md` is the niche
 
-**`cl/stories.md`** says what we make now: **the true stories behind famous brands, rich families and big frauds**, told by Cara and Lila as elite gossip. **`cl/tea.md`** is how a video is made (voice, pace, look, the minimum standard). **`cl/ceo.md`** has the vision, money and goals. **`cl/clients.md`** is what we sell to businesses. **`cl/launch-plan.md`** is the checklist. Where any older file, or a section below, disagrees with `cl/stories.md`, `cl/stories.md` wins. The home products, Amazon and £20 fix sections below are **parked**; the rules for Claude Code at the bottom still apply.
+**`cl/stories.md`** says what we make now: **the true stories behind famous brands, rich families and big frauds**, told by Cara and Lila as elite gossip. **`cl/tea.md`** is how a video is made (voice, pace, look, the minimum standard). **`cl/ceo.md`** has the vision, money and goals. **`cl/clients.md`** is what we sell to businesses. **`cl/launch-plan.md`** is the checklist. The business side trades as **Cornerstone AI Group** (cornerstoneaigroup.com, code in `/Users/joseph/Business/cornerstone`): one firm, with Cara & Lila as its show and New Life as Joe's own app. The method is at the top of `cl/clients.md`. Where any older file, or a section below, disagrees with `cl/stories.md`, `cl/stories.md` wins. The home products, Amazon and £20 fix sections below are **parked**; the rules for Claude Code at the bottom still apply.
 
 ## THE NICHE (Joe, 27 Dec): true stories with money in them. This overrides anything below that conflicts.
 
