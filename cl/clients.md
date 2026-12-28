@@ -43,33 +43,36 @@ Videos are only how. **Why Cara and Lila:** people remember characters and forge
 
 **Who it's for:** online shops, home improvement firms, people who make content, and other small businesses.
 
-## The website: it asks, listens, then answers (third go, 28 Dec)
+## The website: show, don't tell (fourth go, 28 Dec)
 
-Joe sells most when he doesn't sell: he asks, finds out, then fits the answer to the person. The page does the same.
+Joe: "Short, sweet and snappy. People need proof. Not lots of writing."
 
-1. **Their sentence, not our headline.** "I run a small business. I'm good at it, but hardly anyone knows about me. What I really want is to choose the work I take on." They tap the yellow parts until it's true. Everything below changes to match.
-2. **A straight answer** to their problem, a question to think about, and something to try this week for nothing.
-3. **An ordinary Tuesday** once it's fixed. The dream, but a normal day. We say plainly that nobody can promise it.
-4. **Cara and Lila:** why people come back.
-5. **Three story ideas** for their kind of business. Only then the offer: four videos, £500, seven working days or money back. Three places, then £750.
-6. **"Get my idea":** a link, what they've already tried, name and email. Their sentence comes with it, so Joe starts the call already knowing the problem.
+1. **"You're better than you look online."** The same boot, badly snapped and then done properly. They drag between the two.
+2. **The same with a kitchen,** for home improvement firms.
+3. **Cara and Lila, and one real number:** comparethemarket spent 80% less on every visitor once it had a meerkat. Their campaign, not ours, and the page says so with a link.
+4. **The offer in one line:** four videos, seven working days, £500. Late means money back. First three only, then £750.
+5. **"Show me mine, free":** what they want more of, their page, name and email.
 
-**Keep it this way:** count the "you"s. If a line is about us, cut it or turn it round. No sample videos on the page until one meets Joe's standard. When a place is sold, tell Claude that day.
+**What Joe owes each person who asks:** one photo from their page, made to look its best and emailed back. Send Claude the photo; making it in Flow is free. Check it still shows their real product or their real work, and nothing they don't sell.
+
+**The look:** Cornerstone's own brand, from `assets-site/BRAND_GUIDE.md` in the cornerstone folder. Near-black, gold, Space Grotesk for headings, Plus Jakarta Sans for the rest, the square with the gold corner.
+
+**Keep it this way:** pictures do the talking. The before and after pictures are samples we made with AI and say so; swap in a real client's as soon as one agrees. When a place is sold, tell Claude that day.
 
 ## The adverts and posts that lead there
 
-From the videos Joe sent: **short post, then something longer, then a form.** Rotate three kinds: **a pain, a prize, some news.** Each pain opens the page already filled in with that same problem, by adding this to the end of cornerstoneaigroup.com:
+From the videos Joe sent: **short post, then something longer, then a form.** Rotate three kinds: **a pain, a prize, some news.** They all link to cornerstoneaigroup.com. A before and after is the easiest post to make.
 
-| Kind | What the post says first | Link ending |
-| --- | --- | --- |
-| Pain | "The quiet month started when you were busy." | `/?i=home&but=quiet&want=steady` |
-| Pain | "You hate being on camera. So don't go on camera." | `/?i=make&but=camera&want=evenings` |
-| Pain | "They weren't picked because they're better." | `/?i=home&but=worse&want=name` |
-| Pain | "Your advert isn't broken. They've seen it." | `/?i=shop&but=tired&want=steady` |
-| Pain | "Ten at night, trying to think of something to post." | `/?i=small&but=time&want=evenings` |
-| Pain | "When did a stranger last find you on their own?" | `/?i=small&but=unknown&want=choose` |
-| Prize | An ordinary Tuesday, told as a tiny story | the same endings |
-| News | Something a famous brand did this week, and what a small business can take from it | `/` |
+| Kind | What the post says first |
+| --- | --- |
+| Pain | "The quiet month started when you were busy." |
+| Pain | "You hate being on camera. So don't go on camera." |
+| Pain | "They weren't picked because they're better." |
+| Pain | "Your advert isn't broken. They've seen it." |
+| Pain | "Ten at night, trying to think of something to post." |
+| Pain | "When did a stranger last find you on their own?" |
+| Prize | An ordinary Tuesday, told as a tiny story |
+| News | Something a famous brand did this week, and what a small business can take from it |
 
 **On a call, ask in this order:** What's getting in the way? What have you tried? What would a good ordinary week look like? What happens if nothing changes? Then say what you'd do first, and stop talking.
 
@@ -92,7 +95,7 @@ Why they went up: £500 for four was £125 a video. In the UK, a platform for cu
 
 | Step | What they get | Price to test |
 | --- | --- | --- |
-| **1. The free idea** | One written idea for their product, two or three lines. Never a free video. | £0 |
+| **1. The free picture** | One photo from their page, made to look its best. Never a free video. | £0 |
 | **2. The first four** | One idea, four openings | **£500 for the first three clients,** then £750, then £950 |
 | **3. Monthly** | Two ideas a month, four openings each (8 videos), and a call on what worked | £1,500 a month |
 | **4. Your own characters** | A pair made for the brand, then four ideas a month (16 videos) | £2,000 once, then £3,000 a month |
