@@ -16,7 +16,8 @@ The plan behind this is `ceo.md`. All of these are Joe's:
 
 ### Clients come first (`clients.md`)
 
-- ☐ **Joe:** list 10 online brands and 10 home improvement firms, then have 10 conversations by Sunday 3 January
+- ☑ **Claude:** first 20 to contact, with a message for each (28 Dec; private, kept outside this project)
+- ☐ **Joe:** send the first 10, add local home improvement firms, and have 10 conversations by Sunday 3 January
 - ☑ **Claude:** 4 samples, 5 videos with the two extra openings (scripts in `clients.md`, videos in `cl/out/`). When sending one, say it's a sample and the brand is made up
 - ☐ **Joe:** first paid trial by 31 January
 

@@ -21,6 +21,8 @@ What we sell to businesses is in `clients.md`. What Cara & Lila make is in `stor
 
 **The next move:** 10 conversations with firms this week. Nothing in this plan matters more.
 
+**Emailing brands won't be enough on its own** (28 Dec): at published averages it brings roughly 8 to 16 of the 38 clients this needs. So agencies sell our videos too, and every client is asked for an introduction. The funnel and prices are in `clients.md`.
+
 ## 2. How the money comes in
 
 | | What | Pays | Starts |
@@ -132,7 +134,7 @@ The hours are the realistic way in: if people watch 5 minutes on average *(guess
 | --- | --- | --- |
 | **Mon 28 Dec** | Finish the setup list, post the first short, list 10 online brands and 10 home improvement firms | Make the 4 samples (done 27 Dec) |
 | **By Sun 3 Jan** | 10 conversations, 5 of each kind | Tidy the script from what people really said |
-| **4–17 Jan** | 5 conversations every weekday; book meetings | A one-page offer for each interested firm |
+| **4–17 Jan** | 10 personal messages and 5 conversations every weekday; book meetings | A one-page offer for each interested firm |
 | **18–31 Jan** | Sell and deliver the first paid trial | Make the trial videos; Frank story finished |
 
 ### Joe's 2 hours
@@ -177,6 +179,7 @@ A house bought in cash, with no mortgage. After that you own two things: a busin
 | 12 Dec | Plain words everywhere. Every video has one next step. |
 | 27 Dec | New niche: true stories. Money products, savings kits and courses parked. |
 | 27 Dec | **Joe: the full £300,000 in cash within 18 months.** So selling to businesses is back on, and it comes first. |
+| 28 Dec | **Joe: sales is the most important thing.** Pitch, prices, extras and funnel rebuilt in `clients.md`. |
 | 27 Dec | **Joe: not gyms. Online brands and home improvement firms.** AI characters present; they never pose as customers. |
 
 ## 11. Where the numbers come from (checked 27 December 2026)

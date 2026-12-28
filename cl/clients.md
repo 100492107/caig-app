@@ -1,130 +1,154 @@
 # Clients: what we sell and how
 
-The why and the numbers are in `ceo.md`. This is a first draft to test on real people. Joe does all the talking and sending.
+The why and the numbers are in `ceo.md`. **Rebuilt 28 Dec:** stronger pitch, higher prices, more ways to be paid, and other people selling for us. Joe does all the talking and sending. *(guess)* means unproved.
 
-## The offer
+## The pitch
 
-> **We give your brand its own Cara and Lila: characters people remember, in new video adverts every month.**
+> **"Most adverts lose people in the first two seconds. I make you one idea with four different openings, so you find out which one stops them. Seven working days, or your money back."**
 
-Anyone can sell a fake customer holding a product. Very few people can build a brand its own funny, recurring characters and keep them going every month. We've already done it once, for ourselves.
+What we sell is **finding out what stops people**, not "some videos". Anyone can sell videos.
 
-| | What they get | Price to test |
+Three reasons to pick us:
+1. **Four openings, not one guess.** They learn something even if three of them flop.
+2. **Characters nobody else can use.** Any rival can hire the same customer-style presenter. Nobody else can have their pair.
+3. **It's quick, and the risk is ours.** Late means refunded.
+
+**The money-back promise is about the date, never sales.** The seven working days start once they've sent the product pictures and confirmed the facts in writing.
+
+## The prices
+
+Why they went up: £500 for four was £125 a video. In the UK, a platform for customer-style clips publishes £350 for one and £325 each for ten. We were charging about a third of that.
+
+| Step | What they get | Price to test |
 | --- | --- | --- |
-| **Trial** | 4 short adverts in 7 days: one idea, four different openings. An AI presenter or a voice shows off their product, using their own pictures or clips. | £500, paid up front |
-| **Monthly** | 12 adverts a month, plus a monthly call about what worked | £1,500 a month |
-| **Your own characters** | A pair made for the brand, then 20 adverts a month starring them | £2,000 once, then £3,000 a month |
+| **1. The free idea** | One written idea for their product, two or three lines. Never a free video. | £0 |
+| **2. The first four** | One idea, four openings | **£500 for the first three clients,** then £750, then £950 |
+| **3. Monthly** | Two ideas a month, four openings each (8 videos), and a call on what worked | £1,500 a month |
+| **4. Your own characters** | A pair made for the brand, then four ideas a month (16 videos) | £2,000 once, then £3,000 a month |
 
-- **We promise:** the number of videos, the date, and one round of changes.
-- **We don't promise:** sales, enquiries or views.
-- **They pay for their own advertising.** We make the videos.
-- **Before the first monthly client:** a simple written agreement on price, what's included, notice, and who owns the videos and characters. Get it checked.
+- **The first three pay £500 for a reason, and we say it:** in return they let us show the work, share the results, and introduce us to one other business.
+- **Go monthly within 14 days and the £500 comes off the first month.** That's the push from step 2 to step 3.
+- **If £500 up front is the only problem:** £250 now, £250 on delivery.
+- **Always offer step 4 first, then step 3.** Someone who says no to £3,000 finds £1,500 easier.
+- **We promise** the number of videos, the date and one round of changes. **We don't promise** sales, enquiries or views. They pay for their own advertising.
 
-**If £500 up front is the only thing stopping them** (added 27 Dec): offer **£250 now and £250 once all four are delivered.** Same work, easier yes.
+## Every penny: what else each client can buy
 
-**Working for a share of sales** ("pay nothing up front, give us 20%") is a popular beginner's offer. Use it **once at most**, to get the first proof, and only if:
-- they already sell steadily online, and pay for their own adverts
-- sales are counted by a discount code or link that both of you can see
-- it's written down: the percentage, 30 days, and when you're paid
+| When | Offer | Price to test |
+| --- | --- | --- |
+| Any month | One more idea, four openings | £600 |
+| Any month | Needed in 48 hours | 25% on top |
+| Any video | Five still picture adverts from the same scene | £150 |
+| Before Christmas, Black Friday, Mother's Day, summer | A season pack: two ideas, eight videos. Sell it 8 weeks early. | £1,200 |
+| Month 3 | Pay for a year up front, get 12 months for the price of 11 | £33,000 or £16,500 |
+| After 6 months | Own the characters outright. Until then they can use them only while they're a client. | £5,000 |
+| Real customers' clips | They collect the clips and written permission; we cut four adverts | £600 |
 
-Never for home improvement firms: jobs take months and you can't see the sale. Unpaid work doesn't build £300,000.
+**What one client can be worth in a year:** monthly only is £18,000. Their own characters plus four season packs is **£42,800**. Same person, same phone call.
 
-**Why characters:** a study by the ad-testing firm System1 found that campaigns with recurring characters were 30% more likely to report big profit gains. That shows a link, not proof, and System1 sells this kind of research. Say it that way.
+**A share of sales** is a bonus on top of the fee, never instead of it. Ask at month 3 if an advert is clearly winning: 5% of sales through a code you can both see. No fee, share only: **once at most**, to get the first proof, for a brand already selling steadily. Never for home improvement firms.
 
-## The UGC question (Joe, 27 Dec)
+## Realistic AI people: what we can and can't sell
 
-UGC means adverts that look like an ordinary person's own video.
+**We can sell a realistic AI presenter.** We can't sell a fake reviewer, however good it looks.
 
-**Joe's line: a brand ambassador shows the product off. A customer says they bought it and it worked.** Our AI people are ambassadors, never customers.
-
-| An ambassador can say | Only a real customer can say |
+| Yes | No |
 | --- | --- |
 | "This is the brush. Look what it lifts out." | "I've used this for a month." |
 | "It comes in three sizes, and it's £18." | "It worked on my dog." |
-| "Here's how it clips together." | "I'm obsessed, I'll never go back." |
+| A real customer's own clip, edited by us | An AI person playing that customer |
 
-**The product has to be shown truthfully too.** Real product pictures or clips from the brand, and nothing on screen it can't really do.
+**Why it's a firm no:**
+- The advertising regulator says advertisers should not use AI-generated consumer reviews, and reviews must come from a person's genuine experience.
+- **Selling the service is banned too,** not only using it. That would be Joe, not just the client. Fines can reach 10% of a firm's yearly sales.
+- If a presenter looks like a real person, say it's AI. A label doesn't rescue an advert that misleads.
 
-The ways to do it:
+**It's also a selling point:** "Some people will make you fake customers. That could land you with a fine. I'll make you something you can leave running."
 
-| Way | Do we do it? |
-| --- | --- |
-| **An AI person pretending to be a customer** ("I've used this for a month and wow") | **Never.** Fake reviews are banned in the UK, with fines of up to 10% of a firm's turnover. Reviews in adverts must come from real customers. |
-| **An AI brand ambassador** talking to camera, holding up the product, showing how it works | **Yes.** Quick to make and easy to sell. Labelled as AI, and only says what the brand can prove. |
-| **AI characters in a sketch** who joke about the problem and show what the product does | **Yes. This is what sets us apart.** Labelled as AI. |
-| **Real customers' own clips,** edited by us with their permission | **Yes.** The brand collects the clips and the permission; we cut them into adverts. |
+The product must be shown truthfully: their real pictures or clips, and nothing on screen it can't do. **Cara and Lila are never hired out as another brand's faces.** They star in samples, and later in labelled paid spots on their own channels.
 
-**What Cara and Lila do:**
-- **Now: they're the showreel.** The sample adverts star them, so a brand can see what its own pair could be like.
-- **Later: paid spots on their own channels,** labelled as ads, once people follow them.
-- **Never: hired out as another brand's faces.** If they sell dog brushes on Monday and driveways on Tuesday, nobody believes them, and they're the thing Joe owns at the end.
+## The funnel
+
+**Emailing alone won't get there.** 50 good first messages a week for 18 months is about 3,900. Published averages for agencies suggest about 1 meeting per 100 emails; well-chosen ones might do twice that. If 1 meeting in 3 buys the first four, and half of those go monthly *(guess)*, that's **8 to 16 clients. We need about 38.** So three routes run at once:
+
+| Route | How it works | Why it matters |
+| --- | --- | --- |
+| **1. Straight to brands** | 10 personal messages every weekday, each with one true thing about their adverts | Fastest first money and first proof |
+| **2. Through agencies** | Firms that run adverts for lots of brands sell our videos under their own name | One yes can bring several clients |
+| **3. Through clients and contacts** | Every happy client is asked for one introduction. Anyone who sends a paying client gets a cut. | Warm leads say yes more often |
+
+**The steps, and the one job of each:**
+
+1. **First message** → get a reply. One true detail, one idea, one question.
+2. **Reply** → send the sample that fits, and offer two times for a 15-minute call.
+3. **Call** → find out what a new customer is worth to them, then offer the first four.
+4. **Pay link the same day** → they pay before we start.
+5. **Deliver in seven working days** → book the results call as you hand them over.
+6. **Results call, about 14 days later** → which opening won? Offer steps 4 and 3 on this call.
+7. **Month 1** → ask for one introduction. **Month 3** → a year up front, or a share on top.
+
+**Follow up on days 2, 5, 10 and 21,** then once a month. Bring something new each time: another opening, a rival's advert, a sample. Stop the moment they ask.
+
+### Agencies and introducers
+
+- **Agency price:** £150 a video, at least 8 a month (£1,200), paid up front. They charge what they like and look after the client.
+- **Introducer's cut:** 10% of what that client pays for their first 6 months, paid after the client has paid us. Published agency referral rates we found were 10% too. The client must be told.
+- **Good introducers:** web designers, email marketing freelancers, product photographers, Shopify developers.
+
+### Our own affiliate money
+
+Worth having, but it won't carry the plan:
+- **Book links** under Cara & Lila's stories (`affiliates.md`).
+- **TikTok Shop** once the account qualifies. Say what a product does, never that they've used it.
+- **Tools we recommend to clients.** Shopify pays partners 20% of a new shop's monthly fee, but only for new shops, and most of our clients already have one. Always tell the client you're paid for it.
+- **Paid spots on Cara & Lila's own channels:** a fee plus commission, once people follow them.
 
 ## Who to talk to
 
-Test both in January, half and half. On 31 January, put everything behind the one that's paying.
+Test both in January. On 31 January, put everything behind the one that's paying.
 
 | | Online brands | Home improvement firms |
 | --- | --- | --- |
 | **Who** | UK shops selling their own product: pets, food and drink, homeware, gifts, beauty | Driveways, kitchens, windows, bathrooms, garden rooms |
 | **Why they'd pay** | They need new adverts all the time, because people tire of old ones | One extra job can be worth thousands to them |
-| **How to reach them** | Email the founder or marketing person, then a video call | Ring or walk in. Best for Joe's way of talking. |
-| **Best fit** | "Your own characters" | Trial, then Monthly |
-| **Look for** | Lots of live adverts that all look alike | Good work, dull or no video |
+| **How to reach them** | Email the founder or marketing person, then a call | Ring or walk in. Best for Joe's way of talking. |
+| **Best sign** | 20 to 150 live adverts that sound alike | Good work, dull or no video |
 
-You can see any firm's live adverts free in Meta's Ad Library. **Skip** anything with health claims, supplements, loans, solar savings promises, gambling, crypto or trading.
+See any firm's live adverts free in Meta's Ad Library. **Skip** loans, solar savings promises, gambling, crypto, trading, supplements and anything sold mainly on health claims.
 
-## How they find us (added 27 Dec)
+The current list of names and messages is private and lives outside this project.
 
-Ringing and emailing come first, because they work this week. This runs alongside, from **Joe's own accounts, not Cara and Lila's**, so the stories stay stories.
-
-**Parked (Joe, 27 Dec).** The page with the samples and the form is hidden, and kept on the `archive/brands-page` branch of the website folder on Joe's Mac. Start this when Joe brings the page back. Until then, send a sample as a file, or as an unlisted YouTube link.
-
-**One short a day → the page with the samples → the form.** Every short ends by sending people to that page.
-
-| Day | Subject | Example |
-| --- | --- | --- |
-| Mon, Thu | **A pain** they have | "Your advert's fine. It's the first two seconds nobody survives." |
-| Tue, Fri | **A prize** they want | One of the samples, with what the joke is doing |
-| Wed, Sat | **News** that touches it | An advert everyone's talking about this week, and why it worked |
-
-Sunday off. If 30 posts bring no form filled in, change the openings before the offer.
+**Parked (Joe, 27 Dec):** the web page for brands, and a daily short from Joe's own accounts leading to it. Send samples as a file or an unlisted YouTube link until Joe brings it back.
 
 ## What to say
 
-**Home improvement (ring or walk in):**
-"Hi, I'm Joe. I make short video adverts for firms like yours. Quick one: who looks after your advertising?"
+**On the call, in this order:**
+1. "What made you reply?"
+2. "Which advert's working best now, and how long has it been running?"
+3. "What's a new customer worth to you?"
+4. "Who makes the new ones, and how many went out last month?"
+5. "What happens if you're still running the same ones in March?"
+6. Then the pitch, the price, and **stop talking**.
 
-1. "Where do most of your jobs come from now?"
-2. "What's a typical job worth to you?"
-3. "Have you tried video? What happened?"
-4. "If you could fill next month with one type of job, which would it be?"
+**The close:** "The first four are £500. You get them within seven working days, or you get your money back. If one wins and you carry on, the £500 comes off your first month. Shall I send the link?"
 
-**Online brands (email, limited companies only):**
+**Home improvement (ring or walk in):** "Hi, I'm Joe. I make short video adverts for firms like yours. Quick one: who looks after your advertising?" Then: "Where do most of your jobs come from?", "What's a typical job worth?", "If you could fill next month with one type of job, which would it be?"
 
-> Subject: your adverts
->
-> Hi [name],
->
-> I looked at the adverts you're running for [product]. [One true, specific thing you noticed.]
->
-> I make short adverts with characters people remember. Here's one I made as an example: [link]
->
-> Want me to sketch an idea for [product]? No charge for the idea.
->
-> Joe
-> [business name and address]. Reply "no thanks" and I won't email again.
+| They say | You say |
+| --- | --- |
+| "Too expensive." | "What would one new customer a week be worth?" Then wait. |
+| "We do it ourselves." | "Good. How many new ideas went out last month?" |
+| "We've got an agency." | "Great, I supply agencies too. Who should I talk to there?" |
+| "Will it work?" | "I can't promise sales, and I'd be wary of anyone who does. I can promise four proper tries and the date." |
+| "Can you do fake customers?" | "No. It's banned, and we could both be in trouble. I can do a presenter, or cut your real customers' clips." |
+| "Is it AI?" | "Yes, partly, and I'll always tell you which bits." |
+| "I could do that with an app." | "You could. So could your competitors. They can't have your characters." |
+| "Send me some information." | Send the one-page offer, and book the day you'll ring: "Is Thursday at 11 all right?" |
+| "Not now." | "When should I come back?" Put the date in. |
 
-**The offer, for both:**
-"I'll make you four in seven days for £500. Same idea, four different openings, so you find out what stops people. If they're no good for you, that's the end of it."
+**The rules:** you can email limited companies without asking first, if you say who you are and how to stop. Sole traders and most ordinary partnerships must agree first, so ring those. Check numbers against the do-not-call lists (TPS and CTPS).
 
-**If they say:**
-- *"We do it ourselves."* "Fair enough. How many new ones went out last month?"
-- *"Too expensive."* "What would it need to bring in to be worth it?"
-- *"Can you make fake customers?"* "No, that's banned. I can make something people actually enjoy, though."
-- *"Is it AI?"* "Yes, partly, and I'll always tell you which bits."
-
-**Always leave with a day and a time.** Follow up the same day, 3 days later, a week later, then monthly. Stop the moment they ask.
-
-**The rules:** you can email limited companies without asking first. Sole traders and most ordinary partnerships must agree first, and many small trades are sole traders, so ring those. Check numbers against the do-not-call lists (TPS and CTPS).
+**Before the first monthly client:** a simple written agreement on price, what's included, notice, and who owns the videos and characters. Get it checked.
 
 ## The four samples
 
@@ -170,13 +194,27 @@ No label on the videos (Joe, 27 Dec). **Say it in the message instead:** "these 
 
 Like the others, the brush is made up. For a real client, every line has to be true of their product.
 
+**Still missing:** a sample with a realistic AI presenter. All five videos use drawn characters, so don't sell that until there's one to show.
+
 ## Keep score
 
-Every Sunday: conversations → meetings → trials → monthly clients, **counted separately for each type of business.** If 60 conversations bring no trial, the offer changes. Keep names and contact details out of this project; use a private list.
+Every Sunday, separately for brands, home improvement and agencies: **messages → replies → calls → first four → monthly → introductions.** Fix the first step that's failing:
 
-## Sources (checked 27 December 2026)
+| What you see | Change |
+| --- | --- |
+| Fewer than 5 replies in 100 messages | The first line and who gets it |
+| Replies but no calls | The sample, and offer two times |
+| Calls but nobody pays | The questions and the price |
+| First four but no monthly | The results call |
 
-- Fake reviews: [the Competition and Markets Authority's guidance](https://www.gov.uk/government/publications/fake-reviews-cma208) and [a law firm's summary](https://cms.law/en/gbr/legal-updates/no-more-faux-five-stars-the-dmcc-act-bans-fake-reviews)
-- AI presenters in UK adverts: [a checklist for small firms](https://www.smetoday.co.uk/marketing/using-ai-presenters-in-your-ads-a-uk-sme-checklist/). It isn't the regulator's own page, so check asa.org.uk before the first paid job.
-- Recurring characters: [System1's research](https://lbbonline.com/news/research-by-system1-shows-memorable-characters-in-ads-boost-chances-of-profit-by-30)
+Keep names and contact details out of this project.
+
+## Sources (checked 28 December 2026)
+
+- AI reviews: [the ASA on AI in adverts](https://www.asa.org.uk/advice-online/use-of-generative-artificial-intelligence-ai.html)
+- Selling fake reviews is banned as well (section 7): [the Competition and Markets Authority's guidance](https://www.gov.uk/government/publications/fake-reviews-cma208), and [a law firm on the fines](https://cms.law/en/gbr/legal-updates/no-more-faux-five-stars-the-dmcc-act-bans-fake-reviews)
+- UK video prices: [Whito's price check](https://whito.co.uk/research/ugc-platform-prices-uk/) (Twirl's published prices)
+- Email averages: [SmartReach](https://smartreach.io/reports/state-of-cold-email/the-state-of-cold-email-2026.pdf), which sells email tools. [Another study](https://visionary-marketing.co.uk/blog/b2b-cold-email-statistics-2026) found far lower: about 1 meeting in 300.
+- Referral rates: [Reboot](https://www.rebootonline.com/agency-partnerships/) and [Creamy Animation](https://creamyanimation.com/partner-program/)
+- Shopify partners: [Shopify](https://help.shopify.com/en/partners/how-to-earn)
 - Emailing and ringing firms: [the ICO](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/)
