@@ -35,24 +35,43 @@ Never dress a guess up as a fact. That honesty is the whole pitch, and it's what
 
 **Never say** "we've helped dozens of firms", or quote a result we haven't had. Until there are clients, the proof is the check itself.
 
-## The website: one page that sells (second go, 28 Dec)
+## What we really sell (Joe, 28 Dec)
 
-**Cornerstone AI Group is the parent company:** the name for contracts, invoices and the bank. The site doesn't explain it. It sells one thing: getting seen first, through our video adverts. Joe's model for it is The Real World's funnel. **No videos on the site** (Joe: not up to standard).
+> **People who are good at what they do, finally getting noticed, without it eating their evenings.**
 
-| The psychology | On our page |
-| --- | --- |
-| Say the thing that stings, then the promise | "Worse businesses are beating you." The light then moves from their shop to yours. |
-| An enemy | Their way, my way |
-| Staying put costs more than acting | Two ways this goes: do nothing, or take a place |
-| Places are limited and the price rises | Three places at £500, then £750. **Only because it's true.** |
-| A challenge | "I'll turn you down if" |
-| One button, always the same | "Take a place", then five tap-through questions |
+Videos are only how. **Why Cara and Lila:** people remember characters and forget adverts, and characters turn up every week without anyone standing in front of a camera. They show a business what "something of your own that people come back for" looks like.
 
-- **Left out on purpose:** fake "just bought" pop-ups, fake sold-out signs, income promises and invented reviews. They're banned here, and one complaint could end this.
-- **When a place is sold, tell Claude the same day,** so the page shows how many are left. After three, the price becomes £750.
-- **When someone answers the questions:** give Claude their link and answers, check the idea, send it, and offer two times for a 15-minute call.
-- The full check (£450) and the page or follow-up fixes (£750) are offered on the call, not on the site.
-- **Before selling hard:** buyers will ask to see an advert. We need one sample Joe is proud to send.
+**Who it's for:** online shops, home improvement firms, people who make content, and other small businesses.
+
+## The website: it asks, listens, then answers (third go, 28 Dec)
+
+Joe sells most when he doesn't sell: he asks, finds out, then fits the answer to the person. The page does the same.
+
+1. **Their sentence, not our headline.** "I run a small business. I'm good at it, but hardly anyone knows about me. What I really want is to choose the work I take on." They tap the yellow parts until it's true. Everything below changes to match.
+2. **A straight answer** to their problem, a question to think about, and something to try this week for nothing.
+3. **An ordinary Tuesday** once it's fixed. The dream, but a normal day. We say plainly that nobody can promise it.
+4. **Cara and Lila:** why people come back.
+5. **Three story ideas** for their kind of business. Only then the offer: four videos, £500, seven working days or money back. Three places, then £750.
+6. **"Get my idea":** a link, what they've already tried, name and email. Their sentence comes with it, so Joe starts the call already knowing the problem.
+
+**Keep it this way:** count the "you"s. If a line is about us, cut it or turn it round. No sample videos on the page until one meets Joe's standard. When a place is sold, tell Claude that day.
+
+## The adverts and posts that lead there
+
+From the videos Joe sent: **short post, then something longer, then a form.** Rotate three kinds: **a pain, a prize, some news.** Each pain opens the page already filled in with that same problem, by adding this to the end of cornerstoneaigroup.com:
+
+| Kind | What the post says first | Link ending |
+| --- | --- | --- |
+| Pain | "The quiet month started when you were busy." | `/?i=home&but=quiet&want=steady` |
+| Pain | "You hate being on camera. So don't go on camera." | `/?i=make&but=camera&want=evenings` |
+| Pain | "They weren't picked because they're better." | `/?i=home&but=worse&want=name` |
+| Pain | "Your advert isn't broken. They've seen it." | `/?i=shop&but=tired&want=steady` |
+| Pain | "Ten at night, trying to think of something to post." | `/?i=small&but=time&want=evenings` |
+| Pain | "When did a stranger last find you on their own?" | `/?i=small&but=unknown&want=choose` |
+| Prize | An ordinary Tuesday, told as a tiny story | the same endings |
+| News | Something a famous brand did this week, and what a small business can take from it | `/` |
+
+**On a call, ask in this order:** What's getting in the way? What have you tried? What would a good ordinary week look like? What happens if nothing changes? Then say what you'd do first, and stop talking.
 
 ## The pitch
 
@@ -249,7 +268,7 @@ Like the others, the brush is made up. For a real client, every line has to be t
 
 ## The realistic presenter
 
-**Made 28 December, for £0.** `cl/out/presenter-brush.mp4`, 16 seconds. A realistic AI woman in a normal kitchen shows the made-up dog brush. She never says she owns or uses it. **Joe said yes on 28 December, so she's on cornerstoneaigroup.com and can be offered to clients.** Say she's AI, and the brush is made up, every time it's sent or posted.
+**Made 28 December, for £0.** `cl/out/presenter-brush.mp4`, 16 seconds. A realistic AI woman in a normal kitchen shows the made-up dog brush. She never says she owns or uses it. **Later on 28 December Joe said the samples aren't up to standard, so she's coming off the website and isn't shown to clients.** Say she's AI, and the brush is made up, every time it's sent or posted.
 
 | Seconds | Picture | She says |
 | --- | --- | --- |

@@ -22,7 +22,7 @@ The plan behind this is `ceo.md`. All of these are Joe's:
 - ☑ **Claude:** new cornerstoneaigroup.com is live (28 Dec)
 - ☐ **Joe:** send yourself one test through the form and check it reaches hello@cornerstoneaigroup.com
 - ☑ Realistic presenter sample made (28 Dec, £0): `cl/out/presenter-brush.mp4`
-- ☑ On cornerstoneaigroup.com as the first of three samples (28 Dec)
+- ☐ **Together:** make one sample advert Joe is proud to send. The first ones aren't up to standard, so none go on the site (Joe, 28 Dec)
 - ☐ **Joe:** first paid trial by 31 January
 
 **After that, Claude:** the longer Frank fraud story, by 31 January. Work out the voice cost first.
