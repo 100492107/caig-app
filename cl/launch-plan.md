@@ -19,8 +19,8 @@ The plan behind this is `ceo.md`. All of these are Joe's:
 - ☑ **Claude:** first 20 to contact, with a message for each (28 Dec; private, kept outside this project)
 - ☐ **Joe:** send the first 10, add local home improvement firms, and have 10 conversations by Sunday 3 January
 - ☑ **Claude:** 4 samples, 5 videos with the two extra openings (scripts in `clients.md`, videos in `cl/out/`). When sending one, say it's a sample and the brand is made up
-- ☑ **Claude:** new cornerstoneaigroup.com built and tested, on a private preview (28 Dec)
-- ☐ **Joe:** say yes to putting it live, then send yourself one test through the form
+- ☑ **Claude:** new cornerstoneaigroup.com is live (28 Dec)
+- ☐ **Joe:** send yourself one test through the form and check it reaches hello@cornerstoneaigroup.com
 - ☐ **Joe:** say yes or no to the realistic presenter sample (£0, plan in `clients.md`)
 - ☐ **Joe:** first paid trial by 31 January
 

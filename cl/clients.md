@@ -151,7 +151,7 @@ See any firm's live adverts free in Meta's Ad Library. **Skip** loans, solar sav
 
 The current list of names and messages is private and lives outside this project.
 
-**The website is now cornerstoneaigroup.com** (28 Dec; new version built, waiting for Joe's yes). **Parked (Joe, 27 Dec):** the brands page on caraandlila.com, and a daily short from Joe's own accounts leading to it. Send samples as a file or an unlisted YouTube link until Joe brings it back.
+**The website is now cornerstoneaigroup.com** (28 Dec, live). **Parked (Joe, 27 Dec):** the brands page on caraandlila.com, and a daily short from Joe's own accounts leading to it. Send samples as a file or an unlisted YouTube link until Joe brings it back.
 
 ## What to say
 
