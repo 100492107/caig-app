@@ -55,7 +55,7 @@ RevenueCat's 2026 figure for apps that are free to start is about 2.1% paying wi
 
 **Running costs:** Vercel's paid plan at $20 a month (its free plan isn't for selling), plus a database that starts free and then costs by use. Roughly £15 to £30 a month to begin with, covered by about 12 subscribers.
 
-**Needed before anyone can pay:** accounts and a private database (separate from Joe's New Life), Stripe checkout, cancel in one tap, a privacy page and terms for a paid app, and an answer on VAT, because digital sales to people in the EU can owe VAT from the first sale. Joe opens the Stripe and Vercel accounts himself.
+**Needed before anyone can pay:** accounts and a private database (separate from Joe's New Life), Stripe checkout, cancel in one tap, a privacy page and terms for a paid app, and an answer on VAT, because digital sales to people in the EU can owe VAT from the first sale. [Stripe's Managed Payments](https://docs.stripe.com/payments/managed-payments.md) can handle that for an extra fee, not yet checked. Joe opens the Stripe and Vercel accounts himself.
 
 **Steps, each earning the next:**
 1. **Now:** the interactive book is built as a preview on the `year-book` branch. It saves on one phone only and takes no money. See `year/README.md`.
