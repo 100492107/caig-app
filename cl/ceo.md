@@ -8,9 +8,9 @@ What we sell to businesses is in `clients.md`. What Cara & Lila make is in `stor
 
 ---
 
-## 0. Proposal, 29 Dec (waiting for Joe's yes)
+## 0. New direction, 29 Dec (Joe: "Yes. This is better. Much better.")
 
-Joe doubts the whole Cornerstone website and wants the company to make a lot of money. This comes from the 19 posts and 2 videos he sent, checked where it mattered. **Until he says yes, the plan below still stands.**
+Joe doubts the whole Cornerstone website and wants the company to make a lot of money. This comes from the 19 posts and 2 videos he sent, checked where it mattered. Where the sections below disagree, this one wins.
 
 **The mistake we kept making:** asking the Cornerstone page to sell. Nobody goes looking for a parent company. Six versions couldn't fix that.
 
@@ -18,7 +18,7 @@ Joe doubts the whole Cornerstone website and wants the company to make a lot of 
 | --- | --- | --- |
 | **Cornerstone AI Group** | Owns everything. Contracts, invoices, one plain page. | It doesn't sell |
 | **Client work** | Cash now. Joe sells it by talking to people. | £500, then monthly |
-| **New Life** | The product anyone can buy | Free 2027 Master Plan, then a paid app |
+| **New Life** | The product anyone can buy | *The Year I Did It*, a free 2027 book, then a paid app |
 | **Cara & Lila** | Their own audience, for true stories | Sponsors, books, adverts. Labelled spots for New Life only if a test works. |
 
 **Why New Life:**
@@ -34,7 +34,7 @@ Joe doubts the whole Cornerstone website and wants the company to make a lot of 
 - £513,000 profit from New Life alone = about 16,500 sales. So clients still carry the goal.
 
 **Steps, each earning the next:**
-1. **This week:** a free, printable 2027 Master Plan and a sign-up page. Joe prints it and films his hands turning the pages. No face, no AI. Interest falls away in January, so days matter.
+1. **This week:** *The Year I Did It*, a free printable book, and its sign-up page. Both made on 29 Dec, not live yet: see `year/README.md`. Never called a master plan. Joe prints it and films his hands turning the pages. No face, no AI. Interest falls away in January, so days matter.
 2. **By 18 January:** 10 flip-through videos. **Pass mark: 300 sign-ups** *(guess)*. Fewer than 100 and it stops there.
 3. **If it passes:** offer the paid app to the list before building it. **Pass mark: 30 people say they'd pay £39.** Take no money until it exists.
 4. **Then build** a separate customer version with proper accounts. Joe's own app and everything in it stays private and is never copied across.

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>The Year I Did It: 2027</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=block">
+<style>
+:root{--w:210mm;--h:297mm;--ink:#14183A;--blue:#4349CF;--pale:#E7E9FB;--rule:#A9AFD0;--soft:#5B6184}
+*{box-sizing:border-box;margin:0;padding:0}
+body{color:var(--ink);font:400 12.5pt/1.5 Literata,Georgia,serif;-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+section{width:var(--w);height:var(--h);padding:17mm 17mm 13mm 25mm;display:flex;flex-direction:column;break-after:page;overflow:hidden;position:relative}
+section:last-child{break-after:auto}
+h1,h2,h3,.n,.day{font-family:"Bricolage Grotesque",sans-serif}
+h2{font-size:40pt;font-weight:800;line-height:.95;letter-spacing:-.045em}
+h3{font-size:12.5pt;font-weight:800;line-height:1.25;letter-spacing:-.01em}
+.in{margin-top:4mm;max-width:138mm;color:var(--soft)}
+.foot{margin-top:6mm;font-size:9pt;color:var(--soft);display:flex;justify-content:space-between}
+.ln{flex:1;min-height:7.5mm;border-bottom:.25mm solid var(--rule)}
+.lines{display:flex;flex-direction:column}.lines.g{flex:1}
+/* the story with gaps */
+.tale{font-size:16pt;line-height:2.05}
+.tale i.b{display:inline-block;border-bottom:.35mm solid var(--ink);height:.95em;vertical-align:baseline}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:9mm}.four{display:grid;grid-template-columns:1fr 1fr;gap:6mm 9mm}
+.two>div,.four>div{display:flex;flex-direction:column}
+.gap{margin-top:8mm}
+/* cover */
+.cover{background:var(--blue);color:#fff;padding:15mm 18mm 16mm}
+.cover h1{font-size:176pt;font-weight:800;line-height:.8;letter-spacing:-.035em}.cover h1 span{display:flex;justify-content:space-between;align-items:baseline}
+.cover .y{font-size:62pt;letter-spacing:-.04em}
+.cover .by{background:#fff;color:var(--ink);margin-top:auto;height:32mm;display:flex;align-items:flex-end;padding:0 8mm 7mm;gap:5mm;font-size:22pt;font-style:italic}
+.cover .by span{flex:1;border-bottom:.4mm solid var(--ink)}
+/* months */
+.mh{display:flex;justify-content:space-between;align-items:flex-end}
+.mh p{font-size:12pt;color:var(--soft)}
+table{border-collapse:collapse;width:100%;table-layout:fixed;margin-top:3mm}
+td,th{border:.25mm solid var(--rule);height:9mm;text-align:center;font:500 7.5pt/1 "Bricolage Grotesque";color:var(--soft)}
+th{border:0;height:5mm}th.we,td.we{background:var(--pale)}tr>:first-child{width:38mm;text-align:left}td:first-child{border-left:0}
+.score{display:grid;grid-template-columns:repeat(5,1fr);gap:4mm;margin-top:3mm}
+.score div{border-bottom:.35mm solid var(--ink);padding:0 0 1.5mm;display:flex;justify-content:space-between;align-items:flex-end;height:11mm;font-size:11pt}
+.score small{color:var(--soft);font-size:9pt}
+ol{list-style:none;margin-top:9mm}ol li{display:grid;grid-template-columns:19mm 1fr;padding:6mm 0;border-top:.25mm solid var(--rule)}ol .n{font-size:34pt;font-weight:800;line-height:.9;color:var(--blue)}ol p{margin-top:1mm}
+.day{display:grid;grid-template-columns:20mm 1fr;align-items:end;flex:1;border-bottom:.25mm solid var(--rule);font-weight:500;font-size:11pt;padding-bottom:1.5mm;color:var(--soft)}
+.sign{display:grid;grid-template-columns:1.6fr 1fr;gap:9mm;margin-top:14mm}.sign div{border-top:.35mm solid var(--ink);padding-top:1.5mm;font-size:10pt;color:var(--soft)}
+.end{background:var(--pale)}
+@media screen{body{background:#cfd2e6}section{margin:0 auto 8mm;background-color:#fff}.cover{background:var(--blue)}.end{background:var(--pale)}}
+</style></head><body><script>
+const L=new URLSearchParams(location.search).has('letter');
+if(L){document.documentElement.style.setProperty('--w','215.9mm');document.documentElement.style.setProperty('--h','279.4mm')}
+document.head.insertAdjacentHTML('beforeend',`<style>@page{size:${L?'8.5in 11in':'210mm 297mm'};margin:0}</style>`);
+const b=(mm)=>`<i class="b" style="width:${mm}mm"></i>`,lines=(n,g)=>`<div class="lines ${g?'g':''}">${'<div class="ln"></div>'.repeat(n)}</div>`;
+let p=1;const foot=()=>`<div class="foot"><span>The Year I Did It</span><span>${p}</span></div>`,out=[];
+const page=(html,c='')=>{p++;out.push(`<section class="${c}">${html}${foot()}</section>`)};
+out.push(`<section class="cover"><h1>The<br>Year<br>I Did<br><span>It<b class="y">2027</b></span></h1><div class="by">by<span></span></div></section>`);
+
+page(`<h2>Write this one backwards</h2><p class="in">Most plans say what you're going to do. This is the story of a year you've already had. You just haven't lived it yet.</p>
+<ol><li><span class="n">1</span><div><h3>Put your name on the cover</h3><p>It's your book. You're the author and the main character.</p></div></li>
+<li><span class="n">2</span><div><h3>Start with the last day</h3><p>Go to page 3 and write 31 December first. Write it like it happened: "I did", never "I will".</p></div></li>
+<li><span class="n">3</span><div><h3>Fill the gaps</h3><p>The next eight pages are half written. A pen and an hour is enough. Leave any part that isn't you.</p></div></li>
+<li><span class="n">4</span><div><h3>Then live it, a chapter a month</h3><p>Every month has one page. Plan the top on the first day and write the bottom on the last.</p></div></li></ol>
+<p style="margin-top:auto">Bad month? Write that down too. Every good story has one, and the next page is still blank.</p>`);
+
+page(`<h2>31 December</h2><p class="in">The last day comes first. Where are you, who's with you, and what are you proud of?</p><p class="tale gap" style="line-height:1.4">It's the last night of 2027, and I can't stop smiling because</p>${lines(20,1)}`);
+
+page(`<h2>The main character</h2><p class="in">Same person, two versions.</p>
+<div class="two gap" style="flex:1.3"><div><h3>In January, I was someone who</h3>${lines(7,1)}</div><div><h3>By December, I was someone who</h3>${lines(7,1)}</div></div>
+<h3 class="gap">The one thing that made everything else easier</h3>${lines(2)}
+<h3 class="gap">Three things I did every day, even on bad days</h3>${lines(3)}
+<h3 class="gap">Things I stopped doing</h3>${lines(3)}`);
+
+const area=(h,sub,tale,q)=>page(`<h2>${h}</h2><p class="in">${sub}</p><p class="tale gap">${tale}</p>
+<div class="four gap" style="flex:1">${[['By the end of March',3],['By the end of June',3],['By the end of September',3],['By the end of December',3]].map(([t,n])=>`<div><h3>${t}</h3>${lines(n,1)}</div>`).join('')}</div>
+<div class="two gap"><div><h3>What I did every day</h3>${lines(2)}</div><div><h3>What I did every week</h3>${lines(2)}</div></div><h3 class="gap">${q}</h3>${lines(2)}`);
+area('My body','How I moved, ate, slept and felt.',`I started the year at ${b(32)} and finished it at ${b(32)}. It mattered because ${b(88)}. The day I knew it was working was ${b(58)}.`,'When I didn\'t feel like it, I');
+area('My work','What I did all day, and what it turned into.',`In January I was working as ${b(68)}. By December I was ${b(82)}. The thing I'm proudest of making is ${b(56)}.`,'What I said no to');
+area('My money','Where it came from and where it went.',`I went from ${b(30)} to ${b(30)} by ${b(34)}. I got there by ${b(100)}. The first thing I did with it was ${b(56)}.`,'What I stopped paying for');
+area('My people','The ones I made time for.',`I saw a lot more of ${b(74)}. We finally ${b(94)}. I said sorry to, or thanked, ${b(110)}.`,'The night we still talk about');
+area('My mind','What I learned, and what I stopped worrying about.',`I learned how to ${b(78)}. I used to be scared of ${b(66)}, and then I ${b(130)}.`,'The books, people and ideas that changed me');
+
+const hrs=['6am','7am','8am','9am','10am','11am','12pm','1pm','2pm','3pm','4pm','5pm','6pm','7pm','8pm','9pm','10pm'];
+page(`<h2>An ordinary Tuesday</h2><p class="in">Not the holiday or the big day. A plain Tuesday in October, once this is your life. What did you do?</p><div class="gap" style="flex:1;display:flex;flex-direction:column">${hrs.map(h=>`<div class="day"><span>${h}</span></div>`).join('')}</div>`);
+
+page(`<h2>The bit where I nearly quit</h2><p class="in">It's in every good story. Write it now, so you know the way out when you get there.</p>
+<p class="tale gap">It was around ${b(48)}, and I nearly gave up because ${b(126)}. Instead, I ${b(124)}. I rang ${b(98)}, and I remembered ${b(120)}.</p>
+<h3 class="gap">A letter to me, for the day I want to stop</h3>${lines(9,1)}
+<div class="sign"><div>Signed</div><div>Date</div></div>`);
+
+const M=['January','February','March','April','May','June','July','August','September','October','November','December'],
+A=['The first page is the hardest one.','Boring is allowed. Keep going.','A quarter of the book is written.','Read page 3 again.','What would make this the good bit?','Halfway. Look how far back page 1 is.','Rest counts too.','The quiet chapter, where it all gets built.','A second new year, if you want one.','Is this your ordinary Tuesday yet?','Don\'t save it all for the ending.','Write the ending you said you would.'];
+M.forEach((m,i)=>{const n=new Date(2027,i+1,0).getDate(),D=[...Array(n)].map((_,d)=>new Date(2027,i,d+1).getDay()),we=(d)=>d===0||d===6?' class="we"':'';
+const row=`<tr><td></td>${D.map(d=>`<td${we(d)}></td>`).join('')}</tr>`;
+page(`<div class="mh"><h2>${m}</h2><p>Chapter ${i+1}</p></div><p class="in">${A[i]}</p>
+<h3 class="gap">The one thing that has to happen this month</h3>${lines(1)}
+<h3 class="gap">The first small step, and the day I'll do it</h3>${lines(1)}
+<h3 class="gap">My daily things: colour in the days I did them</h3><table><tr><th></th>${D.map((d,k)=>`<th${we(d)}>${k+1}</th>`).join('')}</tr>${row.repeat(3)}</table>
+<h3 class="gap">What happened, written on the last day</h3>${lines(8,1)}
+<h3 class="gap">The best moment</h3>${lines(1)}
+<h3 class="gap">Marks out of 10</h3><div class="score">${['Body','Work','Money','People','Mind'].map(x=>`<div><span>${x}</span><small>/10</small></div>`).join('')}</div>`)});
+
+p++;out.push(`<section class="end"><h2>The end</h2><p class="in" style="color:var(--ink)">Turn back to page 3 and read what you wrote. Then finish this.</p><p class="tale gap" style="line-height:1.4">What came true, what didn't, and what happened that I never saw coming</p>${lines(12,1)}<h3 class="gap">If this book had a sequel, it would be called</h3>${lines(1)}<div class="sign"><div>Signed, the author</div><div>31 December 2027</div></div><div class="foot"><span>Made by New Life, from Cornerstone AI Group</span><span>${p}</span></div></section>`);
+document.body.innerHTML=out.join('');
+</script></body></html>
