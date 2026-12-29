@@ -47,3 +47,5 @@ Same rules: structure only, claims unverified.
 | Wealthlevels, free ads for software firms | Show a finished sample. **Not taken:** emailing daily until they answer | New Life Blueprint |
 | Five Claude skills for creators | Read the retention graph, then fix the line where people left | Studio, Videos, Fix it |
 | Nine slides, Claude for YouTube | The YouTube rules slide, checked on YouTube's own page | `tea.md`, "YouTube's money rules" |
+| Build systems so you never have to decide (29 Dec) | To-dos that repeat by themselves | New Life, Today and Calendar; Blueprint 33 |
+| @edgarasandovaljr, lose the poverty mentality (29 Dec) | Work from who you are, not to earn it | New Life Blueprint 34 |

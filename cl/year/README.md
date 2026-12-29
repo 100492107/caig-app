@@ -1,6 +1,18 @@
-# The Year I Did It (free 2027 book)
+# The Year I Did It (the 2027 book)
 
-A 24-page book people print and fill in. They write the ending first, then live it a chapter a month. Free, in exchange for an email address. Never call it a master plan (Joe, 29 Dec).
+**Changed 29 Dec (Joe): it's a digital product people interact with, for about £2.99 a month, not a printout.** Never call it a master plan. The price, costs and pass marks are in `../ceo.md`, section 0.
+
+- **The book:** branch `year-book` of the Cornerstone site (working copy `/Users/joseph/Business/cornerstone-year`), `site/year/book.html`, `book.css`, `book.js`. Three parts: Today (three daily things, one line, a house that goes up), Story (nine pages to write, then read back), Year (twelve houses, one a month, and a page for each).
+- **Look inside:** `/year/book?demo` opens a made-up reader, Sam, on 17 June 2027. Nothing done there is saved.
+- **The front page:** `site/year/index.html`.
+- **Preview limits:** it saves in one browser on one device, so clearing the browser loses it (Safari can do that after a week unused). No accounts, no payment, no second person yet. Those come with the paid version.
+- **To go live:** Joe's yes, then merge `year-book` into `main`.
+
+---
+
+# Set aside: the printed version
+
+The A4 and Letter PDFs, the Sender form and the emails below were made for the free printout. Not live. Keep them in case a printed copy becomes a gift for yearly members.
 
 - **The book:** `book.html`. Make the PDFs with `sh make.sh <folder>` (A4 and US Letter).
 - **The page:** branch `year-book` of the Cornerstone site, folder `site/year` (working copy: `/Users/joseph/Business/cornerstone-year`). It branches from what's live, so the homepage doesn't change.

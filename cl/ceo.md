@@ -18,7 +18,7 @@ Joe doubts the whole Cornerstone website and wants the company to make a lot of 
 | --- | --- | --- |
 | **Cornerstone AI Group** | Owns everything. Contracts, invoices, one plain page. | It doesn't sell |
 | **Client work** | Cash now. Joe sells it by talking to people. | £500, then monthly |
-| **New Life** | The product anyone can buy | *The Year I Did It*, a free 2027 book, then a paid app |
+| **New Life** | The product anyone can buy | *The Year I Did It*, an interactive 2027 book, about £2.99 a month |
 | **Cara & Lila** | Their own audience, for true stories | Sponsors, books, adverts. Labelled spots for New Life only if a test works. |
 
 **Why New Life:**
@@ -29,15 +29,40 @@ Joe doubts the whole Cornerstone website and wants the company to make a lot of 
 
 **The odds:** in RevenueCat's 2026 report, the typical new subscription app made about $72 a month after a year. About 17% reached $1,000 a month within two years, and 4.6% reached $10,000. So New Life is the upside, never the plan for the house money.
 
-**The sums at £39 a year** *(guess)*, keeping about £31 after VAT and fees:
-- 10,000 people on the email list, 3% buying *(guess)* = 300 sales = about £9,300.
-- £513,000 profit from New Life alone = about 16,500 sales. So clients still carry the goal.
+**Changed later on 29 Dec (Joe):** the book is digital, people interact with it, and it costs something small, "like $3 a month", with enough in it that they see why. Not a printout.
+
+**What's free and what's paid** *(proposal)*
+- **Free:** writing the whole story, from 31 December back to the bit where I nearly quit, and reading it back.
+- **Paid, £2.99 a month or £24.99 a year:** living it. Daily ticks, the house and the street, a page a month, your own letter on a bad day, the book saved on every phone you own, a reminder, and a second person (a wife, husband or friend) included.
+- Why it splits there: by the time they're asked to pay, they've already written their own ending.
+
+**What we keep** (UK card, before VAT and income tax)
+
+| | They pay | Stripe takes | We keep |
+| --- | --- | --- | --- |
+| Monthly | £2.99 | about 27p | about £2.72 |
+| Yearly | £24.99 | about 75p | about £24.24, all at once |
+
+Push the yearly one: the fixed 20p hurts at £2.99, and people drop habit apps quickly.
+
+| Paying each month | We keep a month |
+| --- | --- |
+| 100 | about £270 |
+| 1,000 | about £2,700 |
+| 11,000 for 17 months | about £513,000, the profit the house needs |
+
+RevenueCat's 2026 figure for apps that are free to start is about 2.1% paying within 35 days. At that rate 1,000 payers needs about 48,000 people starting a book. **So this is a real product, but clients still carry the house.**
+
+**Running costs:** Vercel's paid plan at $20 a month (its free plan isn't for selling), plus a database that starts free and then costs by use. Roughly £15 to £30 a month to begin with, covered by about 12 subscribers.
+
+**Needed before anyone can pay:** accounts and a private database (separate from Joe's New Life), Stripe checkout, cancel in one tap, a privacy page and terms for a paid app, and an answer on VAT, because digital sales to people in the EU can owe VAT from the first sale. Joe opens the Stripe and Vercel accounts himself.
 
 **Steps, each earning the next:**
-1. **This week:** *The Year I Did It*, a free printable book, and its sign-up page. Both made on 29 Dec, not live yet: see `year/README.md`. Never called a master plan. Joe prints it and films his hands turning the pages. No face, no AI. Interest falls away in January, so days matter.
-2. **By 18 January:** 10 flip-through videos. **Pass mark: 300 sign-ups** *(guess)*. Fewer than 100 and it stops there.
-3. **If it passes:** offer the paid app to the list before building it. **Pass mark: 30 people say they'd pay £39.** Take no money until it exists.
-4. **Then build** a separate customer version with proper accounts. Joe's own app and everything in it stays private and is never copied across.
+1. **Now:** the interactive book is built as a preview on the `year-book` branch. It saves on one phone only and takes no money. See `year/README.md`.
+2. **Joe and Magda use it for a day.** Fix what annoys them.
+3. **Put the free part live early in January,** with 10 short videos of the book being filled in on a phone.
+4. **Pass mark by 18 January:** 300 people write their ending and 30 press the button to pay *(guesses)*. Under 100 writers, stop there.
+5. **Then switch on accounts and payment.** Joe's own New Life stays private and nothing is copied across.
 
 **Alongside, unchanged:** 75 minutes a day talking to firms, and the 20-shop test. No website needed for either.
 
@@ -48,7 +73,7 @@ Joe doubts the whole Cornerstone website and wants the company to make a lot of 
 
 **Taken for Cara & Lila:** open on a question and answer it last; several openings for one video, and keep the winner; remake what works; make things people save or send to a friend.
 
-**Sources:** [RevenueCat 2026](https://www.revenuecat.com/state-of-subscription-apps/) (read partly as a summary), [the 4.4M video](https://www.tiktok.com/@gojos1.wife/video/7714434945376193822), [the 3.8M video](https://www.instagram.com/reel/DhdklQFAhy5), [free template in her bio](https://www.tiktok.com/@diaryofasalesgirl), [FCA](https://fca.org.uk/news/press-releases/fca-opens-retail-access-crypto-etns), [UK call-answering prices](https://whito.co.uk/trades/call-answering-ai-receptionist-prices-uk/) (search summary). The posts' own income claims are the authors' word.
+**Sources:** [Stripe UK prices](https://stripe.com/gb/pricing), [Stripe Billing](https://stripe.com/gb/billing/pricing), [Vercel plans](https://vercel.com/pricing), [Neon prices](https://neon.com/pricing), [RevenueCat 2026](https://www.revenuecat.com/state-of-subscription-apps/) (read partly as a summary), [the 4.4M video](https://www.tiktok.com/@gojos1.wife/video/7714434945376193822), [the 3.8M video](https://www.instagram.com/reel/DhdklQFAhy5), [free template in her bio](https://www.tiktok.com/@diaryofasalesgirl), [FCA](https://fca.org.uk/news/press-releases/fca-opens-retail-access-crypto-etns), [UK call-answering prices](https://whito.co.uk/trades/call-answering-ai-receptionist-prices-uk/) (search summary). The posts' own income claims are the authors' word.
 
 ---
 
