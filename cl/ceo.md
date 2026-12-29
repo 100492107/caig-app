@@ -8,6 +8,50 @@ What we sell to businesses is in `clients.md`. What Cara & Lila make is in `stor
 
 ---
 
+## 0. Proposal, 29 Dec (waiting for Joe's yes)
+
+Joe doubts the whole Cornerstone website and wants the company to make a lot of money. This comes from the 19 posts and 2 videos he sent, checked where it mattered. **Until he says yes, the plan below still stands.**
+
+**The mistake we kept making:** asking the Cornerstone page to sell. Nobody goes looking for a parent company. Six versions couldn't fix that.
+
+| Part | Its one job | How it earns |
+| --- | --- | --- |
+| **Cornerstone AI Group** | Owns everything. Contracts, invoices, one plain page. | It doesn't sell |
+| **Client work** | Cash now. Joe sells it by talking to people. | £500, then monthly |
+| **New Life** | The product anyone can buy | Free 2027 Master Plan, then a paid app |
+| **Cara & Lila** | Their own audience, for true stories | Sponsors, books, adverts. Labelled spots for New Life only if a test works. |
+
+**Why New Life:**
+- "2027 Master Plan" binder videos are taking off now. One account with 2,300 followers got 4.4 million views from a 12-second flip-through. Another got 3.8 million (she has 2 million followers).
+- New Life already has that plan: five areas, quarters, daily actions and a print button.
+- **But the template is usually free.** The creator in Joe's video gives hers away through a sign-up page, and her company sells sales training. So we give the plan away and sell the app that keeps people to it.
+- Selling an app isn't limited by Joe's hours. Client work is.
+
+**The odds:** in RevenueCat's 2026 report, the typical new subscription app made about $72 a month after a year. About 17% reached $1,000 a month within two years, and 4.6% reached $10,000. So New Life is the upside, never the plan for the house money.
+
+**The sums at £39 a year** *(guess)*, keeping about £31 after VAT and fees:
+- 10,000 people on the email list, 3% buying *(guess)* = 300 sales = about £9,300.
+- £513,000 profit from New Life alone = about 16,500 sales. So clients still carry the goal.
+
+**Steps, each earning the next:**
+1. **This week:** a free, printable 2027 Master Plan and a sign-up page. Joe prints it and films his hands turning the pages. No face, no AI. Interest falls away in January, so days matter.
+2. **By 18 January:** 10 flip-through videos. **Pass mark: 300 sign-ups** *(guess)*. Fewer than 100 and it stops there.
+3. **If it passes:** offer the paid app to the list before building it. **Pass mark: 30 people say they'd pay £39.** Take no money until it exists.
+4. **Then build** a separate customer version with proper accounts. Joe's own app and everything in it stays private and is never copied across.
+
+**Alongside, unchanged:** 75 minutes a day talking to firms, and the 20-shop test. No website needed for either.
+
+**Left out on purpose:**
+- **The six trading posts.** The big results shown are simulations or tests on old prices. Some posts carry the author's own links or adverts. They lean on crypto futures, which the FCA bans firms from selling to ordinary UK customers. The house money stays out (section 4).
+- **AI phone answering for trades.** Real problem, but it already sells for about £39 to £99 a month.
+- **Clipping for pay-per-view.** Around $1 per 1,000 views, so a million views is about $1,000.
+
+**Taken for Cara & Lila:** open on a question and answer it last; several openings for one video, and keep the winner; remake what works; make things people save or send to a friend.
+
+**Sources:** [RevenueCat 2026](https://www.revenuecat.com/state-of-subscription-apps/) (read partly as a summary), [the 4.4M video](https://www.tiktok.com/@gojos1.wife/video/7714434945376193822), [the 3.8M video](https://www.instagram.com/reel/DhdklQFAhy5), [free template in her bio](https://www.tiktok.com/@diaryofasalesgirl), [FCA](https://fca.org.uk/news/press-releases/fca-opens-retail-access-crypto-etns), [UK call-answering prices](https://whito.co.uk/trades/call-answering-ai-receptionist-prices-uk/) (search summary). The posts' own income claims are the authors' word.
+
+---
+
 ## 1. The plan on one page
 
 > **Clients pay for the house. Cara & Lila is what you own afterwards.**
