@@ -49,3 +49,4 @@ Same rules: structure only, claims unverified.
 | Nine slides, Claude for YouTube | The YouTube rules slide, checked on YouTube's own page | `tea.md`, "YouTube's money rules" |
 | Build systems so you never have to decide (29 Dec) | To-dos that repeat by themselves | New Life, Today and Calendar; Blueprint 33 |
 | @edgarasandovaljr, lose the poverty mentality (29 Dec) | Work from who you are, not to earn it | New Life Blueprint 34 |
+| Shelby Sapp, four rules (30 Dec) | Big goals, work, count what you control, urgency. Not taken: "take every single risk", since people depend on Joe | New Life: a nudge when a goal goes quiet; Blueprint 37 |
