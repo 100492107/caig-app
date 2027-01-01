@@ -1,6 +1,6 @@
 # Cara + Lila: THE plan
 
-**Read this first. It is the only plan.** (27 Dec, Joe: £300,000 in cash by June 2028. So selling video adverts to businesses is back on and comes first: see `cl/ceo.md` and `cl/clients.md`.) Everything else (the old B2B plans, Track A, Track B automation, research workers, Fanvue, the older blueprints and franchise docs) is **parked or dropped**. Don't start work from those documents unless Joe (the operator) says so.
+**Read this first. It is the only plan.** (1 Jan 2027, Joe: the savings goal is £15,000 first; the £300,000 house is the goal after it. So selling video adverts to businesses is back on and comes first: see `cl/ceo.md` and `cl/clients.md`.) Everything else (the old B2B plans, Track A, Track B automation, research workers, Fanvue, the older blueprints and franchise docs) is **parked or dropped**. Don't start work from those documents unless Joe (the operator) says so.
 
 ## START HERE (27 Dec): `cl/stories.md` is the niche
 
@@ -27,7 +27,7 @@ A **content factory**: two recurring AI characters, Cara and Lila, presenting ch
 
 **The edge.** Most faceless affiliate accounts are one person editing by hand, so they post 1 video a day at most. Here, Claude Code plus a Remotion template makes each extra video almost free. That means **more tests, a faster read on what sells, and more posts of the winners.** Volume plus fast learning is how this wins, not one perfect video.
 
-## Goal 1: £300,000 for a house in cash
+## The goals: £15,000 saved first (Joe, 1 Jan 2027), then £300,000 for a house in cash
 
 **The current route, stages and tax-checked maths are in `cl/ceo.md` (27 Dec). The table and maths below are the old plan.**
 
