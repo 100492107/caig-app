@@ -81,8 +81,8 @@ RevenueCat's 2026 figure for apps that are free to start is about 2.1% paying wi
 
 > **Clients pay for the house. Cara & Lila is what you own afterwards.**
 
-- **The goal now:** £15,000 saved (Joe, 1 January 2027). No date given yet.
-- **What that takes:** about **£20,000 profit**, with 25% put aside for tax. At 20% costs *(guess)* that's about £25,000 of sales: 2 clients paying £1,500 a month for 8 to 9 months, or 2 paying £3,000 for 4 to 5. It assumes your bills are covered by other money. Anything you've already saved cuts it.
+- **The goal now:** £15,000 saved by 31 December 2027 (Joe, 1 January 2027), which is £1,250 a month from nothing. Once it's hit, Joe sets the next one.
+- **What that takes:** about **£20,000 profit**, with 25% put aside for tax. At 20% costs *(guess)* that's about £25,000 of sales: 2 clients paying £1,500 a month for 8 to 9 months, or 2 paying £3,000 for 4 to 5. So 2 clients signed by the end of March gets there with time to spare, even at the lower price. It assumes your bills are covered by other money. Anything you've already saved cuts it.
 - **The goal after that:** £300,000 in cash for the house, after tax. The 30 June 2028 date below is from 27 December. Everything from here down, including the sums, is for the house.
 - **What it takes:** about **£513,000 profit** in 18 months. Videos alone won't do that in the time.
 - **The fast income:** making video adverts for businesses, for a monthly fee. **Online brands and home improvement firms,** tested side by side in January. The top offer is giving a brand its own characters, like Cara and Lila.
@@ -254,7 +254,7 @@ A house bought in cash, with no mortgage. After that you own two things: a busin
 | 27 Dec | **Joe: the full £300,000 in cash within 18 months.** So selling to businesses is back on, and it comes first. |
 | 28 Dec | **Joe: sales is the most important thing.** Pitch, prices, extras and funnel rebuilt in `clients.md`. |
 | 28 Dec | **Joe: Cornerstone AI Group is the firm over everything.** It sells advice first: a free one-page check, a full check for £450, then the fix. |
-| 1 Jan | **Joe: the savings goal is £15,000.** It comes first. The house stays a goal, left out of New Life on purpose. |
+| 1 Jan | **Joe: the savings goal is £15,000 by the end of 2027.** It comes first, and he raises it once it's hit. The house stays a goal, left out of New Life on purpose. |
 | 27 Dec | **Joe: not gyms. Online brands and home improvement firms.** AI characters present; they never pose as customers. |
 
 ## 11. Where the numbers come from (checked 27 December 2026)
